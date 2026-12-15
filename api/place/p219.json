@@ -1,13 +1,18 @@
 {
  "id": "p219",
- "place_id": "ChIJMZbMKPht5kcR6B7WZIZLi7Q",
  "name": "Les Artistes Gourmands",
- "arrondissement": 11,
- "address": "83 Rue de la Roquette, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Artistes+Gourmands&query_place_id=ChIJMZbMKPht5kcR6B7WZIZLi7Q",
+ "arr": 11,
+ "addr": "83 Rue de la Roquette, 75011",
+ "lat": 48.85699,
+ "lng": 2.37821,
+ "metro": "Voltaire (9) ~170 m",
+ "pid": "ChIJMZbMKPht5kcR6B7WZIZLi7Q",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Les+Artistes+Gourmands&query_place_id=ChIJMZbMKPht5kcR6B7WZIZLi7Q",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Les+Artistes+Gourmands&destination_place_id=ChIJMZbMKPht5kcR6B7WZIZLi7Q",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

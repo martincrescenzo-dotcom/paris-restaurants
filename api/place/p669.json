@@ -1,0 +1,30 @@
+{
+ "id": "p669",
+ "name": "Le Maxan",
+ "arr": 8,
+ "addr": "3 Rue Quentin Bauchart, 75008",
+ "lat": 48.86896,
+ "lng": 2.29939,
+ "metro": "George V (1) ~350 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJNVSUEclv5kcR4cG4x7GzTLE",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Maxan&query_place_id=ChIJNVSUEclv5kcR4cG4x7GzTLE",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Maxan&destination_place_id=ChIJNVSUEclv5kcR4cG4x7GzTLE",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

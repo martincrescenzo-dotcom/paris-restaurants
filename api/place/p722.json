@@ -1,0 +1,27 @@
+{
+ "id": "p722",
+ "name": "O’Chicken Grill",
+ "arr": 11,
+ "addr": "144 Rue de Charonne, 75011",
+ "lat": 48.85533,
+ "lng": 2.38899,
+ "metro": "Charonne (9) ~310 m",
+ "pid": "ChIJi1w9IKhz5kcRbq8NpsuloZI",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=O%E2%80%99Chicken+Grill&query_place_id=ChIJi1w9IKhz5kcRbq8NpsuloZI",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=O’Chicken+Grill&destination_place_id=ChIJi1w9IKhz5kcRbq8NpsuloZI",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

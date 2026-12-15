@@ -1,0 +1,34 @@
+{
+ "id": "p730",
+ "name": "Mon Poké",
+ "arr": 9,
+ "addr": "12 Rue Vignon, 75009",
+ "cuisines": [
+  "poke"
+ ],
+ "lat": 48.87078,
+ "lng": 2.32624,
+ "metro": "Madeleine (12,14,8) ~80 m",
+ "hood": [
+  "saint-lazare",
+  "opera"
+ ],
+ "pid": "ChIJZa38CCRv5kcRAwSmjGiQGgk",
+ "cl": "poke",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mon+Pok%C3%A9&query_place_id=ChIJZa38CCRv5kcRAwSmjGiQGgk",
+ "lists": [
+  "poke"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mon+Poké&destination_place_id=ChIJZa38CCRv5kcRAwSmjGiQGgk",
+ "in_lists": [
+  {
+   "id": "poke",
+   "name": "TOP MAP POKE",
+   "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

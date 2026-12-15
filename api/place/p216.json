@@ -1,13 +1,21 @@
 {
  "id": "p216",
- "place_id": "ChIJO_EnSPlz5kcRFF_eAaqq_hc",
  "name": "La Plume de Phénix",
- "arrondissement": 11,
- "address": "100 Rue de Montreuil, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Plume+de+Ph%C3%A9nix&query_place_id=ChIJO_EnSPlz5kcRFF_eAaqq_hc",
+ "arr": 11,
+ "addr": "100 Rue de Montreuil, 75011",
+ "lat": 48.85081,
+ "lng": 2.39601,
+ "metro": "Nation (1,2,6,9) ~300 m",
+ "hood": [
+  "nation"
+ ],
+ "pid": "ChIJO_EnSPlz5kcRFF_eAaqq_hc",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Plume+de+Ph%C3%A9nix&query_place_id=ChIJO_EnSPlz5kcRFF_eAaqq_hc",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Plume+de+Phénix&destination_place_id=ChIJO_EnSPlz5kcRFF_eAaqq_hc",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

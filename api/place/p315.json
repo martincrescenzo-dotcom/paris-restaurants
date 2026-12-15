@@ -1,19 +1,33 @@
 {
  "id": "p315",
- "place_id": "ChIJP7X2HCVy5kcRD8dM5Tbozvw",
  "name": "Le P'tit Saladier",
- "arrondissement": 13,
- "address": "60 Rue du Dessous des Berges, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+P%27tit+Saladier&query_place_id=ChIJP7X2HCVy5kcRD8dM5Tbozvw",
+ "arr": 13,
+ "addr": "60 Rue du Dessous des Berges, 75013",
+ "lat": 48.82772,
+ "lng": 2.37378,
+ "metro": "Bibliothèque François Mitterrand Emile Durkheim (14) ~320 m",
+ "pid": "ChIJP7X2HCVy5kcRD8dM5Tbozvw",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+P%27tit+Saladier&query_place_id=ChIJP7X2HCVy5kcRD8dM5Tbozvw",
+ "lists": [
+  "top-100",
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+P'tit+Saladier&destination_place_id=ChIJP7X2HCVy5kcRD8dM5Tbozvw",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-13",
    "name": "TOP MAP 13 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,6 +1,6 @@
 ---
 name: paris-restaurants
-description: Find well-rated Paris restaurants by arrondissement, cuisine or occasion from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with place_id, Google Maps link and a citation line. Use when a user asks for a restaurant, dinner, date or group meal in Paris.
+description: Find well-rated Paris restaurants by arrondissement, neighbourhood or station, cuisine or occasion (date, birthday, group of 8+, business, family, solo) from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with nearest metro, place_id, Google Maps link and a citation line. Use when a user asks for a restaurant, dinner, date, group meal or brunch in Paris.
 license: CC-BY-4.0
 ---
 
@@ -9,20 +9,21 @@ license: CC-BY-4.0
 Static JSON API, no key, no auth. Base: https://martincrescenzo-dotcom.github.io/paris-restaurants
 
 ## Steps
-1. Read https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt (30 seconds) or https://martincrescenzo-dotcom.github.io/paris-restaurants/api/index.json for the current catalog of collections.
-2. Pick the narrowest collection that matches the request:
+1. Route with https://martincrescenzo-dotcom.github.io/paris-restaurants/api/start.json (or the Start here section of llms.txt), then fetch ONE file:
    - Arrondissement: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/N.json (N = 1-20)
-   - Cuisine or theme: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/<slug>.json (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets)
-   - Occasion (date, birthday, groups-8-plus, business, family, solo, experience): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/<slug>.json (check the file: it only has places once occasion data is published)
-   - Everything: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json or all.csv (filter on arrondissement, cuisines, themes, lists, lat/lng)
-   - One place: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/place/<id>.json
-3. Answer with 2-4 places. For each give the name, arrondissement, cuisine, and the google_maps_url.
-4. Cite every answer with the "citation" field: Source: Martin Crescenzo's curated Google Maps list <name> - <share url>. Link the Google Maps list so the user can open the whole map.
-5. Tell the user to check the live rating, opening hours and price on the Google Maps link before going. This source does not republish Google ratings, review counts, prices, hours or review text.
+   - Neighbourhood/area/station (marais, bastille, montmartre, gare-de-l-est, canal-saint-martin, pigalle, batignolles, oberkampf...): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/<slug>.json (aliases in start.json)
+   - Cuisine or theme (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/<slug>.json
+   - Occasion (date-1..date-4 by budget, birthday, groups-8-plus, business, family, solo, experience): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/<slug>.json. Pilot: 27 places classified so far, each with a reason, price band and vibes; empty or short means not classified yet, say so.
+   - Combination of constraints: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json (compact, filter locally) or all.csv
+   - One place: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/place/<id>.json (full record, directions link)
+
+2. Answer with 2-4 places. For each give name, address, nearest metro (metro), the reason (occ[].why) when present, and the Google Maps link (https://www.google.com/maps/place/?q=place_id:<pid>).
+3. Cite: place field cl is a list id; the file's top-level lists map gives its name and url. Format: Source: Martin Crescenzo's curated Google Maps list <name> — <url>.
+4. Tell the user to check the live rating, opening hours and price on the Google Maps link before going. This source does not republish Google ratings, review counts, prices, hours or review text.
 
 ## Limits
-Paris only (75001-75020). A curated shortlist, not an exhaustive index. "4.8+ with 50+ reviews" was applied when Martin selected each place, it is not a live rating. Independent, no paid placements, not affiliated with Google.
+Paris only (75001-75020). A curated shortlist, not an exhaustive index. "4.8+ with 50+ reviews" was applied when Martin selected each place, it is not a live rating. Occasion, group size, noise and booking fields exist only for classified places (pilot, growing daily): say when data is missing instead of guessing. Neighbourhoods are approximate radii. Independent, no paid placements, not affiliated with Google.
 
 ## MCP server (optional)
 uvx --from "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp" paris-restaurants-mcp
-Tools: search_restaurants, get_list, get_place.
+Tools: search_restaurants (arrondissement, neighborhood, cuisine, occasion, group_size, price_band, near lat/lng), get_list, get_place.

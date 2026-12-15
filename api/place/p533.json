@@ -1,19 +1,37 @@
 {
  "id": "p533",
- "place_id": "ChIJj_jhijJv5kcR9gcsvsbORKQ",
  "name": "Le Matré",
- "arrondissement": 18,
- "address": "42 Rue Véron, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Matr%C3%A9&query_place_id=ChIJj_jhijJv5kcR9gcsvsbORKQ",
+ "arr": 18,
+ "addr": "42 Rue Véron, 75018",
+ "lat": 48.88528,
+ "lng": 2.33479,
+ "metro": "Blanche (2) ~220 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "pid": "ChIJj_jhijJv5kcR9gcsvsbORKQ",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Matr%C3%A9&query_place_id=ChIJj_jhijJv5kcR9gcsvsbORKQ",
+ "lists": [
+  "top-100",
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Matré&destination_place_id=ChIJj_jhijJv5kcR9gcsvsbORKQ",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-18",
    "name": "TOP MAP 18 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

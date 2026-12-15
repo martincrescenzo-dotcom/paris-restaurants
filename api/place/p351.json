@@ -1,13 +1,18 @@
 {
  "id": "p351",
- "place_id": "ChIJw69IlNVx5kcRAELh7PAtSOQ",
  "name": "le petit plaisir",
- "arrondissement": 14,
- "address": "15 Rue des Suisses, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=le+petit+plaisir&query_place_id=ChIJw69IlNVx5kcRAELh7PAtSOQ",
+ "arr": 14,
+ "addr": "15 Rue des Suisses, 75014",
+ "lat": 48.83022,
+ "lng": 2.31366,
+ "metro": "Plaisance / Vercingétorix (13) ~180 m",
+ "pid": "ChIJw69IlNVx5kcRAELh7PAtSOQ",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=le+petit+plaisir&query_place_id=ChIJw69IlNVx5kcRAELh7PAtSOQ",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=le+petit+plaisir&destination_place_id=ChIJw69IlNVx5kcRAELh7PAtSOQ",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

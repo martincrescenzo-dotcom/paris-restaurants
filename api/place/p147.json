@@ -1,21 +1,40 @@
 {
  "id": "p147",
- "place_id": "ChIJT5zam9Vv5kcRHkVDd60OTrs",
  "name": "Le Petit Brady - Pizzeria Paris 10",
- "arrondissement": 10,
- "address": "97 Pass. Brady, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "97 Pass. Brady, 75010",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Brady+-+Pizzeria+Paris+10&query_place_id=ChIJT5zam9Vv5kcRHkVDd60OTrs",
+ "lat": 48.8715,
+ "lng": 2.35395,
+ "metro": "Château d'Eau / Mairie du 10e (4) ~200 m",
+ "hood": [
+  "canal-saint-martin",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJT5zam9Vv5kcRHkVDd60OTrs",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Brady+-+Pizzeria+Paris+10&query_place_id=ChIJT5zam9Vv5kcRHkVDd60OTrs",
+ "lists": [
+  "arr-10",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Petit+Brady+-+Pizzeria+Paris+10&destination_place_id=ChIJT5zam9Vv5kcRHkVDd60OTrs",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

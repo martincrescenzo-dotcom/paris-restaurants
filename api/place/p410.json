@@ -1,24 +1,39 @@
 {
  "id": "p410",
- "place_id": "ChIJa5gHDBpw5kcRxO9VFrbA2KA",
  "name": "Tiam - Chez Darius",
- "arrondissement": 15,
- "address": "81 Rue du Théâtre, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tiam+-+Chez+Darius&query_place_id=ChIJa5gHDBpw5kcRxO9VFrbA2KA",
- "in_lists": [
+ "arr": 15,
+ "addr": "81 Rue du Théâtre, 75015",
+ "lat": 48.84748,
+ "lng": 2.29199,
+ "metro": "Avenue Émile Zola (10) ~230 m",
+ "occ": [
   {
-   "id": "arr-15",
-   "name": "TOP MAP 15 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
-  },
+   "id": "family",
+   "why": "works for family meals"
+  }
+ ],
+ "pid": "ChIJa5gHDBpw5kcRxO9VFrbA2KA",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Tiam+-+Chez+Darius&query_place_id=ChIJa5gHDBpw5kcRxO9VFrbA2KA",
+ "lists": [
+  "top-200",
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Tiam+-+Chez+Darius&destination_place_id=ChIJa5gHDBpw5kcRxO9VFrbA2KA",
+ "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,0 +1,30 @@
+{
+ "id": "p664",
+ "name": "ONOR par Thierry Marx",
+ "arr": 8,
+ "addr": "258 Rue du Faubourg Saint-Honoré, 75008",
+ "lat": 48.87267,
+ "lng": 2.31158,
+ "metro": "Saint-Philippe du Roule (9) ~130 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJswl0oJdv5kcR5M9tkvzjpnM",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=ONOR+par+Thierry+Marx&query_place_id=ChIJswl0oJdv5kcR5M9tkvzjpnM",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=ONOR+par+Thierry+Marx&destination_place_id=ChIJswl0oJdv5kcR5M9tkvzjpnM",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

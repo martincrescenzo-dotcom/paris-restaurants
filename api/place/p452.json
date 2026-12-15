@@ -1,13 +1,18 @@
 {
  "id": "p452",
- "place_id": "ChIJI5VVVetv5kcRgjhiFj_9T3k",
  "name": "La Cantina Chic",
- "arrondissement": 17,
- "address": "14 Rue de l'Étoile, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Cantina+Chic&query_place_id=ChIJI5VVVetv5kcRgjhiFj_9T3k",
+ "arr": 17,
+ "addr": "14 Rue de l'Étoile, 75017",
+ "lat": 48.87729,
+ "lng": 2.29556,
+ "metro": "Ternes (2) ~210 m",
+ "pid": "ChIJI5VVVetv5kcRgjhiFj_9T3k",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Cantina+Chic&query_place_id=ChIJI5VVVetv5kcRgjhiFj_9T3k",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Cantina+Chic&destination_place_id=ChIJI5VVVetv5kcRgjhiFj_9T3k",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

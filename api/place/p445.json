@@ -1,13 +1,21 @@
 {
  "id": "p445",
- "place_id": "ChIJPbYwrbFv5kcR9EeepC0ts60",
  "name": "Chez Maxence",
- "arrondissement": 17,
- "address": "52 Rue Legendre, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Maxence&query_place_id=ChIJPbYwrbFv5kcR9EeepC0ts60",
+ "arr": 17,
+ "addr": "52 Rue Legendre, 75017",
+ "lat": 48.88503,
+ "lng": 2.31588,
+ "metro": "Villiers (2,3) ~450 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJPbYwrbFv5kcR9EeepC0ts60",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Maxence&query_place_id=ChIJPbYwrbFv5kcR9EeepC0ts60",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Maxence&destination_place_id=ChIJPbYwrbFv5kcR9EeepC0ts60",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

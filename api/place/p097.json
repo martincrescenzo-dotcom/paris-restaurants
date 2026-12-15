@@ -1,17 +1,21 @@
 {
  "id": "p097",
- "place_id": "ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
  "name": "Brocart",
- "arrondissement": 9,
- "address": "1 Rue de Maubeuge, 75009 Paris, France",
- "location": {
-  "lat": 48.8762725,
-  "lng": 2.34048,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brocart&query_place_id=ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
+ "arr": 9,
+ "addr": "1 Rue de Maubeuge, 75009",
+ "lat": 48.87623,
+ "lng": 2.3404,
+ "metro": "Le Peletier (7) ~140 m",
+ "hood": [
+  "pigalle"
+ ],
+ "pid": "ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Brocart&query_place_id=ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Brocart&destination_place_id=ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

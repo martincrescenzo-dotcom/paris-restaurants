@@ -1,15 +1,24 @@
 {
  "id": "p568",
- "place_id": "ChIJaxJt4olt5kcRpP7gZsOrZ0A",
  "name": "Flying Noodles Paris",
- "arrondissement": 19,
- "address": "2 Rue de Palestine, 75019 Paris, France",
- "location": null,
+ "arr": 19,
+ "addr": "2 Rue de Palestine, 75019",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Flying+Noodles+Paris&query_place_id=ChIJaxJt4olt5kcRpP7gZsOrZ0A",
+ "lat": 48.87552,
+ "lng": 2.38968,
+ "metro": "Jourdain (11) ~50 m",
+ "hood": [
+  "belleville"
+ ],
+ "pid": "ChIJaxJt4olt5kcRpP7gZsOrZ0A",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Flying+Noodles+Paris&query_place_id=ChIJaxJt4olt5kcRpP7gZsOrZ0A",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Flying+Noodles+Paris&destination_place_id=ChIJaxJt4olt5kcRpP7gZsOrZ0A",
  "in_lists": [
   {
    "id": "asian",
@@ -17,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

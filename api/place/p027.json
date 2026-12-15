@@ -1,13 +1,22 @@
 {
  "id": "p027",
- "place_id": "ChIJjyA79Hdz5kcRNbvI7ozbKFE",
  "name": "BOUKAN CARIBBEAN SMOKEHOUSE",
- "arrondissement": 3,
- "address": "16 Rue Dupetit-Thouars, 75003 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BOUKAN+CARIBBEAN+SMOKEHOUSE&query_place_id=ChIJjyA79Hdz5kcRNbvI7ozbKFE",
+ "arr": 3,
+ "addr": "16 Rue Dupetit-Thouars, 75003",
+ "lat": 48.86561,
+ "lng": 2.36155,
+ "metro": "Temple (3) ~110 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "pid": "ChIJjyA79Hdz5kcRNbvI7ozbKFE",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=BOUKAN+CARIBBEAN+SMOKEHOUSE&query_place_id=ChIJjyA79Hdz5kcRNbvI7ozbKFE",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=BOUKAN+CARIBBEAN+SMOKEHOUSE&destination_place_id=ChIJjyA79Hdz5kcRNbvI7ozbKFE",
  "in_lists": [
   {
    "id": "top-200",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

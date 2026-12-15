@@ -1,15 +1,22 @@
 {
  "id": "p359",
- "place_id": "ChIJwfKScqBx5kcRnVAP20FzxKA",
  "name": "O'Bella Ciao",
- "arrondissement": 14,
- "address": "147 Av. du Maine, 75014 Paris, France",
- "location": null,
+ "arr": 14,
+ "addr": "147 Av. du Maine, 75014",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Bella+Ciao&query_place_id=ChIJwfKScqBx5kcRnVAP20FzxKA",
+ "lat": 48.83393,
+ "lng": 2.32464,
+ "metro": "Pernety (13) ~440 m",
+ "pid": "ChIJwfKScqBx5kcRnVAP20FzxKA",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=O%27Bella+Ciao&query_place_id=ChIJwfKScqBx5kcRnVAP20FzxKA",
+ "lists": [
+  "arr-14",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=O'Bella+Ciao&destination_place_id=ChIJwfKScqBx5kcRnVAP20FzxKA",
  "in_lists": [
   {
    "id": "arr-14",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

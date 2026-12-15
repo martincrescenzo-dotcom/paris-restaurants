@@ -1,13 +1,18 @@
 {
  "id": "p598",
- "place_id": "ChIJCzk9zRZt5kcRiTuRPOQZkjs",
  "name": "Wupisi",
- "arrondissement": 20,
- "address": "54 Rue de Terre Neuve, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wupisi&query_place_id=ChIJCzk9zRZt5kcRiTuRPOQZkjs",
+ "arr": 20,
+ "addr": "54 Rue de Terre Neuve, 75020",
+ "lat": 48.85536,
+ "lng": 2.40034,
+ "metro": "Buzenval / Avron (2,9) ~380 m",
+ "pid": "ChIJCzk9zRZt5kcRiTuRPOQZkjs",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Wupisi&query_place_id=ChIJCzk9zRZt5kcRiTuRPOQZkjs",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Wupisi&destination_place_id=ChIJCzk9zRZt5kcRiTuRPOQZkjs",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

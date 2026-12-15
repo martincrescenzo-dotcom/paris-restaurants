@@ -1,13 +1,18 @@
 {
  "id": "p468",
- "place_id": "ChIJS1qbQthv5kcRKG3wzRYcy7c",
  "name": "MOJO",
- "arrondissement": 17,
- "address": "9 Rue du Général Lanrezac, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MOJO&query_place_id=ChIJS1qbQthv5kcRKG3wzRYcy7c",
+ "arr": 17,
+ "addr": "9 Rue du Général Lanrezac, 75017",
+ "lat": 48.8765,
+ "lng": 2.29411,
+ "metro": "Charles de Gaulle - Etoile (1,2,6) ~210 m",
+ "pid": "ChIJS1qbQthv5kcRKG3wzRYcy7c",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=MOJO&query_place_id=ChIJS1qbQthv5kcRKG3wzRYcy7c",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=MOJO&destination_place_id=ChIJS1qbQthv5kcRKG3wzRYcy7c",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

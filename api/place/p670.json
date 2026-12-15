@@ -1,0 +1,27 @@
+{
+ "id": "p670",
+ "name": "Bartoque",
+ "arr": 8,
+ "addr": "9 Rue de la Ville-l'Évêque, 75008",
+ "lat": 48.87124,
+ "lng": 2.32111,
+ "metro": "Madeleine (12,14,8) ~360 m",
+ "pid": "ChIJAQBUhcxv5kcRXlGMpvkTlkA",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bartoque&query_place_id=ChIJAQBUhcxv5kcRXlGMpvkTlkA",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bartoque&destination_place_id=ChIJAQBUhcxv5kcRXlGMpvkTlkA",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

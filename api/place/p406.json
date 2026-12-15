@@ -1,26 +1,42 @@
 {
  "id": "p406",
- "place_id": "ChIJdQcker9x5kcRq_7xLQQnsE8",
  "name": "Ristorante Italiano da Pupetta",
- "arrondissement": 15,
- "address": "55 Rue Brancion, 75015 Paris, France",
- "location": null,
+ "arr": 15,
+ "addr": "55 Rue Brancion, 75015",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ristorante+Italiano+da+Pupetta&query_place_id=ChIJdQcker9x5kcRq_7xLQQnsE8",
+ "lat": 48.83311,
+ "lng": 2.30393,
+ "metro": "Porte de Vanves (13) ~600 m",
+ "pid": "ChIJdQcker9x5kcRq_7xLQQnsE8",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Ristorante+Italiano+da+Pupetta&query_place_id=ChIJdQcker9x5kcRq_7xLQQnsE8",
+ "lists": [
+  "top-100",
+  "top-200",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Ristorante+Italiano+da+Pupetta&destination_place_id=ChIJdQcker9x5kcRq_7xLQQnsE8",
  "in_lists": [
   {
-   "id": "italian",
-   "name": "TOP MAP ITALIEN",
-   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
   },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

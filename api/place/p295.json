@@ -1,24 +1,33 @@
 {
  "id": "p295",
- "place_id": "ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
  "name": "ZAÏ ZAÏ CAFÉ",
- "arrondissement": 12,
- "address": "11 Rue Dubrunfaut, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ZA%C3%8F+ZA%C3%8F+CAF%C3%89&query_place_id=ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
+ "arr": 12,
+ "addr": "11 Rue Dubrunfaut, 75012",
+ "lat": 48.84014,
+ "lng": 2.39039,
+ "metro": "Dugommier (6) ~130 m",
+ "pid": "ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=ZA%C3%8F+ZA%C3%8F+CAF%C3%89&query_place_id=ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
+ "lists": [
+  "top-200",
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=ZAÏ+ZAÏ+CAFÉ&destination_place_id=ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
  "in_lists": [
-  {
-   "id": "arr-12",
-   "name": "TOP MAP 12 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

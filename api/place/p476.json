@@ -1,19 +1,59 @@
 {
  "id": "p476",
- "place_id": "ChIJgT6bGlVv5kcREy99a7ELb2E",
  "name": "Plaka Paris",
- "arrondissement": 17,
- "address": "46 Rue Legendre, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Plaka+Paris&query_place_id=ChIJgT6bGlVv5kcREy99a7ELb2E",
+ "arr": 17,
+ "addr": "46 Rue Legendre, 75017",
+ "lat": 48.88474,
+ "lng": 2.31537,
+ "metro": "Villiers (2,3) ~410 m",
+ "hood": [
+  "batignolles"
+ ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "deli counter for a quick bite; also does catering",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "takeaway-leaning",
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "quick lunch",
+  "takeaway-leaning"
+ ],
+ "pid": "ChIJgT6bGlVv5kcREy99a7ELb2E",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Plaka+Paris&query_place_id=ChIJgT6bGlVv5kcREy99a7ELb2E",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Plaka+Paris&destination_place_id=ChIJgT6bGlVv5kcREy99a7ELb2E",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-17",
    "name": "TOP MAP 17 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

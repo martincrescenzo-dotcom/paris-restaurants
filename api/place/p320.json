@@ -1,13 +1,21 @@
 {
  "id": "p320",
- "place_id": "ChIJQSSMGnRx5kcRbs3Jd6p9uSk",
  "name": "Marso & co",
- "arrondissement": 13,
- "address": "16 Rue Vulpian, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marso+%26+co&query_place_id=ChIJQSSMGnRx5kcRbs3Jd6p9uSk",
+ "arr": 13,
+ "addr": "16 Rue Vulpian, 75013",
+ "lat": 48.83172,
+ "lng": 2.34636,
+ "metro": "Glacière (6) ~220 m",
+ "hood": [
+  "butte-aux-cailles"
+ ],
+ "pid": "ChIJQSSMGnRx5kcRbs3Jd6p9uSk",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Marso+%26+co&query_place_id=ChIJQSSMGnRx5kcRbs3Jd6p9uSk",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Marso+&+co&destination_place_id=ChIJQSSMGnRx5kcRbs3Jd6p9uSk",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

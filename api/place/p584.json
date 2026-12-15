@@ -1,24 +1,36 @@
 {
  "id": "p584",
- "place_id": "ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
  "name": "KALANK",
- "arrondissement": 20,
- "address": "52 Boulevard de Charonne, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KALANK&query_place_id=ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
+ "arr": 20,
+ "addr": "52 Boulevard de Charonne, 75020",
+ "lat": 48.85195,
+ "lng": 2.39829,
+ "metro": "Buzenval / Avron (2,9) ~120 m",
+ "hood": [
+  "nation"
+ ],
+ "pid": "ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=KALANK&query_place_id=ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
+ "lists": [
+  "top-200",
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=KALANK&destination_place_id=ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
  "in_lists": [
-  {
-   "id": "arr-20",
-   "name": "TOP MAP 20 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

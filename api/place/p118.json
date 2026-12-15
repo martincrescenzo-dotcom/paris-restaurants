@@ -1,15 +1,25 @@
 {
  "id": "p118",
- "place_id": "ChIJNRgQVrJv5kcRS0U-8VpiCGk",
  "name": "Les RDV Italiens",
- "arrondissement": 9,
- "address": "151 Rue du Faubourg Poissonnière, 75009 Paris, France",
- "location": null,
+ "arr": 9,
+ "addr": "151 Rue du Faubourg Poissonnière, 75009",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+RDV+Italiens&query_place_id=ChIJNRgQVrJv5kcRS0U-8VpiCGk",
+ "lat": 48.8801,
+ "lng": 2.34957,
+ "metro": "Poissonnière (7) ~340 m",
+ "hood": [
+  "montmartre",
+  "gare-du-nord"
+ ],
+ "pid": "ChIJNRgQVrJv5kcRS0U-8VpiCGk",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Les+RDV+Italiens&query_place_id=ChIJNRgQVrJv5kcRS0U-8VpiCGk",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Les+RDV+Italiens&destination_place_id=ChIJNRgQVrJv5kcRS0U-8VpiCGk",
  "in_lists": [
   {
    "id": "italian",
@@ -17,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

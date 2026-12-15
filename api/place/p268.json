@@ -1,13 +1,21 @@
 {
  "id": "p268",
- "place_id": "ChIJpYL6UQ9y5kcRi0_4fGFspL8",
  "name": "DO & Coco",
- "arrondissement": 12,
- "address": "24 Rue de Cotte, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DO+%26+Coco&query_place_id=ChIJpYL6UQ9y5kcRi0_4fGFspL8",
+ "arr": 12,
+ "addr": "24 Rue de Cotte, 75012",
+ "lat": 48.85022,
+ "lng": 2.37831,
+ "metro": "Ledru Rollin (8) ~280 m",
+ "hood": [
+  "aligre"
+ ],
+ "pid": "ChIJpYL6UQ9y5kcRi0_4fGFspL8",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=DO+%26+Coco&query_place_id=ChIJpYL6UQ9y5kcRi0_4fGFspL8",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=DO+&+Coco&destination_place_id=ChIJpYL6UQ9y5kcRi0_4fGFspL8",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

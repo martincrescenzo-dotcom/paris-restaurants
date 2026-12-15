@@ -1,19 +1,33 @@
 {
  "id": "p444",
- "place_id": "ChIJs2-t5DFv5kcRFXfJAOf1YUY",
  "name": "Champotes",
- "arrondissement": 17,
- "address": "3 Vla Berthier, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Champotes&query_place_id=ChIJs2-t5DFv5kcRFXfJAOf1YUY",
+ "arr": 17,
+ "addr": "3 Vla Berthier, 75017",
+ "lat": 48.88524,
+ "lng": 2.29321,
+ "metro": "Porte de Champerret (3) ~90 m",
+ "pid": "ChIJs2-t5DFv5kcRFXfJAOf1YUY",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Champotes&query_place_id=ChIJs2-t5DFv5kcRFXfJAOf1YUY",
+ "lists": [
+  "top-200",
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Champotes&destination_place_id=ChIJs2-t5DFv5kcRFXfJAOf1YUY",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-17",
    "name": "TOP MAP 17 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

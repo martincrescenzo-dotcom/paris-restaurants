@@ -1,0 +1,27 @@
+{
+ "id": "p711",
+ "name": "Focaccia NOVETTINO - Faubourg Poissonnière",
+ "arr": 10,
+ "addr": "54 Rue du Faubourg Poissonnière, 75010",
+ "lat": 48.87477,
+ "lng": 2.34814,
+ "metro": "Poissonnière (7) ~260 m",
+ "pid": "ChIJ1Z3rNXhv5kcRHKGrAilkjLs",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Focaccia+NOVETTINO+-+Faubourg+Poissonni%C3%A8re&query_place_id=ChIJ1Z3rNXhv5kcRHKGrAilkjLs",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Focaccia+NOVETTINO+-+Faubourg+Poissonnière&destination_place_id=ChIJ1Z3rNXhv5kcRHKGrAilkjLs",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

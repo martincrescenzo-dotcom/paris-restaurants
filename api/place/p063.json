@@ -1,17 +1,21 @@
 {
  "id": "p063",
- "place_id": "ChIJ6YUKZmVx5kcR8wbDeph029E",
  "name": "Ostra Paris",
- "arrondissement": 5,
- "address": "17 Rue du Petit Pont, 75005 Paris, France",
- "location": {
-  "lat": 48.8522892,
-  "lng": 2.346532,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ostra+Paris&query_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
+ "arr": 5,
+ "addr": "17 Rue du Petit Pont, 75005",
+ "lat": 48.85226,
+ "lng": 2.34652,
+ "metro": "Cluny - La Sorbonne (10) ~210 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJ6YUKZmVx5kcR8wbDeph029E",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Ostra+Paris&query_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Ostra+Paris&destination_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,15 +1,22 @@
 {
  "id": "p403",
- "place_id": "ChIJ84EA5f1x5kcRfWaW2MOtPSc",
  "name": "POPOT' Bubble tea & Asian food",
- "arrondissement": 15,
- "address": "4 Rue Lacretelle, 75015 Paris, France",
- "location": null,
+ "arr": 15,
+ "addr": "4 Rue Lacretelle, 75015",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=POPOT%27+Bubble+tea+%26+Asian+food&query_place_id=ChIJ84EA5f1x5kcRfWaW2MOtPSc",
+ "lat": 48.83385,
+ "lng": 2.29066,
+ "metro": "Porte de Versailles (12) ~250 m",
+ "pid": "ChIJ84EA5f1x5kcRfWaW2MOtPSc",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=POPOT%27+Bubble+tea+%26+Asian+food&query_place_id=ChIJ84EA5f1x5kcRfWaW2MOtPSc",
+ "lists": [
+  "arr-15",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=POPOT'+Bubble+tea+&+Asian+food&destination_place_id=ChIJ84EA5f1x5kcRfWaW2MOtPSc",
  "in_lists": [
   {
    "id": "arr-15",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

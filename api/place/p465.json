@@ -1,13 +1,18 @@
 {
  "id": "p465",
- "place_id": "ChIJM4_nbTpv5kcRFJubN2v3Cpw",
  "name": "Mallory Gabsi",
- "arrondissement": 17,
- "address": "28 Rue des Acacias, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mallory+Gabsi&query_place_id=ChIJM4_nbTpv5kcRFJubN2v3Cpw",
+ "arr": 17,
+ "addr": "28 Rue des Acacias, 75017",
+ "lat": 48.87675,
+ "lng": 2.2915,
+ "metro": "Argentine (1) ~190 m",
+ "pid": "ChIJM4_nbTpv5kcRFJubN2v3Cpw",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mallory+Gabsi&query_place_id=ChIJM4_nbTpv5kcRFJubN2v3Cpw",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mallory+Gabsi&destination_place_id=ChIJM4_nbTpv5kcRFJubN2v3Cpw",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

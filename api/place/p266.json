@@ -1,19 +1,33 @@
 {
  "id": "p266",
- "place_id": "ChIJZ7NoTV5t5kcRTKtmwajX-04",
  "name": "Cuisi'Nad",
- "arrondissement": 12,
- "address": "69 Av. du Dr Arnold Netter, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cuisi%27Nad&query_place_id=ChIJZ7NoTV5t5kcRTKtmwajX-04",
+ "arr": 12,
+ "addr": "69 Av. du Dr Arnold Netter, 75012",
+ "lat": 48.84577,
+ "lng": 2.40581,
+ "metro": "Porte de Vincennes (1) ~240 m",
+ "pid": "ChIJZ7NoTV5t5kcRTKtmwajX-04",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Cuisi%27Nad&query_place_id=ChIJZ7NoTV5t5kcRTKtmwajX-04",
+ "lists": [
+  "top-100",
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Cuisi'Nad&destination_place_id=ChIJZ7NoTV5t5kcRTKtmwajX-04",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-12",
    "name": "TOP MAP 12 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

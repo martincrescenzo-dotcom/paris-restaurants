@@ -1,19 +1,36 @@
 {
  "id": "p201",
- "place_id": "ChIJNR78Anlt5kcRlllT8I9KkVM",
  "name": "Isola Sarda Paris",
- "arrondissement": 11,
- "address": "16 R. Bréguet, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Isola+Sarda+Paris&query_place_id=ChIJNR78Anlt5kcRlllT8I9KkVM",
+ "arr": 11,
+ "addr": "16 R. Bréguet, 75011",
+ "lat": 48.85706,
+ "lng": 2.37271,
+ "metro": "Bréguet-Sabin (5) ~210 m",
+ "hood": [
+  "bastille"
+ ],
+ "pid": "ChIJNR78Anlt5kcRlllT8I9KkVM",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Isola+Sarda+Paris&query_place_id=ChIJNR78Anlt5kcRlllT8I9KkVM",
+ "lists": [
+  "top-100",
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Isola+Sarda+Paris&destination_place_id=ChIJNR78Anlt5kcRlllT8I9KkVM",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-11",
    "name": "TOP MAP 11 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

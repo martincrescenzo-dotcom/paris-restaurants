@@ -1,13 +1,21 @@
 {
  "id": "p369",
- "place_id": "ChIJAQA8Nc9x5kcRIqFSkSm0V3g",
  "name": "Terra Mia",
- "arrondissement": 14,
- "address": "118 Bd du Montparnasse, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Terra+Mia&query_place_id=ChIJAQA8Nc9x5kcRIqFSkSm0V3g",
+ "arr": 14,
+ "addr": "118 Bd du Montparnasse, 75014",
+ "lat": 48.84148,
+ "lng": 2.33053,
+ "metro": "Vavin (4) ~140 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJAQA8Nc9x5kcRIqFSkSm0V3g",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Terra+Mia&query_place_id=ChIJAQA8Nc9x5kcRIqFSkSm0V3g",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Terra+Mia&destination_place_id=ChIJAQA8Nc9x5kcRIqFSkSm0V3g",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

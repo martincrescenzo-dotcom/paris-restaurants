@@ -1,13 +1,28 @@
 {
  "id": "p251",
- "place_id": null,
  "name": "TRÂM 130",
- "arrondissement": 11,
- "address": "130 Rue Saint-Maur,, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TR%C3%82M+130+130+Rue+Saint-Maur%2C+75011+Paris%2C+France",
+ "arr": 11,
+ "addr": "130 Rue Saint-Maur,, 75011",
+ "lat": 48.86801,
+ "lng": 2.37538,
+ "metro": "Parmentier (3) ~310 m",
+ "hood": [
+  "oberkampf"
+ ],
+ "occ": [
+  {
+   "id": "date-3",
+   "why": "dinner for two, listed in the 60–100 € date band (place itself priced about 40–70 €)",
+   "band": "€€€"
+  }
+ ],
+ "price_band": "€€€",
+ "maps": "https://www.google.com/maps/search/?api=1&query=TR%C3%82M+130+130+Rue+Saint-Maur%2C+75011+Paris%2C+France",
+ "cl": "top-200",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=TRÂM+130",
  "in_lists": [
   {
    "id": "top-200",
@@ -15,5 +30,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

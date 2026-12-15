@@ -1,21 +1,36 @@
 {
  "id": "p143",
- "place_id": "ChIJA4YgkKxv5kcRbVPZpfyuFk0",
  "name": "Da Giuseppe - Pizzeria Paris 10",
- "arrondissement": 10,
- "address": "76 Rue du Faubourg Poissonnière, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "76 Rue du Faubourg Poissonnière, 75010",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Giuseppe+-+Pizzeria+Paris+10&query_place_id=ChIJA4YgkKxv5kcRbVPZpfyuFk0",
+ "lat": 48.87638,
+ "lng": 2.34861,
+ "metro": "Poissonnière (7) ~80 m",
+ "pid": "ChIJA4YgkKxv5kcRbVPZpfyuFk0",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Da+Giuseppe+-+Pizzeria+Paris+10&query_place_id=ChIJA4YgkKxv5kcRbVPZpfyuFk0",
+ "lists": [
+  "arr-10",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Da+Giuseppe+-+Pizzeria+Paris+10&destination_place_id=ChIJA4YgkKxv5kcRbVPZpfyuFk0",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

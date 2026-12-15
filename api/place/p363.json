@@ -1,16 +1,29 @@
 {
  "id": "p363",
- "place_id": "ChIJLR9z9ftx5kcRA7C3t-0dNTg",
  "name": "Pizza Angelina - Pizzeria Paris 14",
- "arrondissement": 14,
- "address": "197 Rue Raymond Losserand, 75014 Paris, France",
- "location": null,
+ "arr": 14,
+ "addr": "197 Rue Raymond Losserand, 75014",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza+Angelina+-+Pizzeria+Paris+14&query_place_id=ChIJLR9z9ftx5kcRA7C3t-0dNTg",
+ "lat": 48.82913,
+ "lng": 2.30861,
+ "metro": "Porte de Vanves (13) ~270 m",
+ "pid": "ChIJLR9z9ftx5kcRA7C3t-0dNTg",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pizza+Angelina+-+Pizzeria+Paris+14&query_place_id=ChIJLR9z9ftx5kcRA7C3t-0dNTg",
+ "lists": [
+  "top-200",
+  "arr-14",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pizza+Angelina+-+Pizzeria+Paris+14&destination_place_id=ChIJLR9z9ftx5kcRA7C3t-0dNTg",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-14",
    "name": "TOP MAP 14 ARRT",
@@ -20,12 +33,10 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
-  },
-  {
-   "id": "top-200",
-   "name": "BIG MAP TOP 200",
-   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

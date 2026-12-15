@@ -1,15 +1,21 @@
 {
  "id": "p364",
- "place_id": "ChIJOVhA5XRx5kcRzbgA7UFiWNs",
  "name": "RAMEN WANG",
- "arrondissement": 14,
- "address": "20 Rue des Plantes, 75014 Paris, France",
- "location": null,
+ "arr": 14,
+ "addr": "20 Rue des Plantes, 75014",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RAMEN+WANG&query_place_id=ChIJOVhA5XRx5kcRzbgA7UFiWNs",
+ "lat": 48.83125,
+ "lng": 2.32406,
+ "metro": "Alésia (4) ~410 m",
+ "pid": "ChIJOVhA5XRx5kcRzbgA7UFiWNs",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=RAMEN+WANG&query_place_id=ChIJOVhA5XRx5kcRzbgA7UFiWNs",
+ "lists": [
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=RAMEN+WANG&destination_place_id=ChIJOVhA5XRx5kcRzbgA7UFiWNs",
  "in_lists": [
   {
    "id": "japanese",
@@ -17,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

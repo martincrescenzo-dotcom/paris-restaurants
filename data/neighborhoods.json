@@ -1,0 +1,356 @@
+{
+ "_comment": "Approximate centres and radii (own definition, not official boundaries). A place belongs to a neighbourhood when its geocoded point is within radius_m of the centre.",
+ "neighborhoods": [
+  {
+   "slug": "marais",
+   "name_en": "Le Marais",
+   "name_fr": "Le Marais",
+   "aliases": [
+    "marais",
+    "le marais",
+    "haut marais",
+    "bas marais"
+   ],
+   "lat": 48.8575,
+   "lng": 2.359,
+   "radius_m": 900
+  },
+  {
+   "slug": "bastille",
+   "name_en": "Bastille",
+   "name_fr": "Bastille",
+   "aliases": [
+    "bastille",
+    "faubourg saint-antoine"
+   ],
+   "lat": 48.8531,
+   "lng": 2.3692,
+   "radius_m": 700
+  },
+  {
+   "slug": "montmartre",
+   "name_en": "Montmartre",
+   "name_fr": "Montmartre",
+   "aliases": [
+    "montmartre",
+    "abbesses",
+    "butte montmartre"
+   ],
+   "lat": 48.8867,
+   "lng": 2.3431,
+   "radius_m": 900
+  },
+  {
+   "slug": "saint-germain-des-pres",
+   "name_en": "Saint-Germain-des-Prés",
+   "name_fr": "Saint-Germain-des-Prés",
+   "aliases": [
+    "saint-germain",
+    "saint germain des pres",
+    "saint-germain-des-pres",
+    "odeon"
+   ],
+   "lat": 48.8539,
+   "lng": 2.3338,
+   "radius_m": 800
+  },
+  {
+   "slug": "canal-saint-martin",
+   "name_en": "Canal Saint-Martin",
+   "name_fr": "Canal Saint-Martin",
+   "aliases": [
+    "canal saint-martin",
+    "canal st martin",
+    "jaures",
+    "stalingrad"
+   ],
+   "lat": 48.8711,
+   "lng": 2.3646,
+   "radius_m": 800
+  },
+  {
+   "slug": "pigalle",
+   "name_en": "Pigalle / South Pigalle (SoPi)",
+   "name_fr": "Pigalle / SoPi",
+   "aliases": [
+    "pigalle",
+    "sopi",
+    "south pigalle"
+   ],
+   "lat": 48.882,
+   "lng": 2.3379,
+   "radius_m": 700
+  },
+  {
+   "slug": "batignolles",
+   "name_en": "Batignolles",
+   "name_fr": "Batignolles",
+   "aliases": [
+    "batignolles",
+    "les batignolles"
+   ],
+   "lat": 48.8847,
+   "lng": 2.32,
+   "radius_m": 800
+  },
+  {
+   "slug": "oberkampf",
+   "name_en": "Oberkampf",
+   "name_fr": "Oberkampf",
+   "aliases": [
+    "oberkampf",
+    "parmentier",
+    "menilmontant"
+   ],
+   "lat": 48.8648,
+   "lng": 2.3786,
+   "radius_m": 700
+  },
+  {
+   "slug": "gare-de-l-est",
+   "name_en": "Gare de l'Est",
+   "name_fr": "Gare de l'Est",
+   "aliases": [
+    "gare de l'est",
+    "gare de l est",
+    "gare de lest"
+   ],
+   "lat": 48.8768,
+   "lng": 2.3593,
+   "radius_m": 600
+  },
+  {
+   "slug": "gare-du-nord",
+   "name_en": "Gare du Nord",
+   "name_fr": "Gare du Nord",
+   "aliases": [
+    "gare du nord"
+   ],
+   "lat": 48.8809,
+   "lng": 2.3553,
+   "radius_m": 600
+  },
+  {
+   "slug": "gare-de-lyon",
+   "name_en": "Gare de Lyon",
+   "name_fr": "Gare de Lyon",
+   "aliases": [
+    "gare de lyon"
+   ],
+   "lat": 48.8443,
+   "lng": 2.3736,
+   "radius_m": 700
+  },
+  {
+   "slug": "montparnasse",
+   "name_en": "Montparnasse",
+   "name_fr": "Montparnasse",
+   "aliases": [
+    "montparnasse",
+    "gare montparnasse"
+   ],
+   "lat": 48.842,
+   "lng": 2.3219,
+   "radius_m": 800
+  },
+  {
+   "slug": "saint-lazare",
+   "name_en": "Gare Saint-Lazare",
+   "name_fr": "Gare Saint-Lazare",
+   "aliases": [
+    "saint-lazare",
+    "gare saint lazare",
+    "saint lazare"
+   ],
+   "lat": 48.876,
+   "lng": 2.325,
+   "radius_m": 600
+  },
+  {
+   "slug": "opera",
+   "name_en": "Opéra",
+   "name_fr": "Opéra",
+   "aliases": [
+    "opera",
+    "grands boulevards",
+    "madeleine"
+   ],
+   "lat": 48.8708,
+   "lng": 2.332,
+   "radius_m": 700
+  },
+  {
+   "slug": "chatelet-les-halles",
+   "name_en": "Châtelet – Les Halles",
+   "name_fr": "Châtelet – Les Halles",
+   "aliases": [
+    "chatelet",
+    "les halles",
+    "chatelet-les-halles"
+   ],
+   "lat": 48.8627,
+   "lng": 2.347,
+   "radius_m": 700
+  },
+  {
+   "slug": "sentier-montorgueil",
+   "name_en": "Sentier / Montorgueil",
+   "name_fr": "Sentier / Montorgueil",
+   "aliases": [
+    "sentier",
+    "montorgueil",
+    "etienne marcel"
+   ],
+   "lat": 48.8665,
+   "lng": 2.3465,
+   "radius_m": 600
+  },
+  {
+   "slug": "republique",
+   "name_en": "République",
+   "name_fr": "République",
+   "aliases": [
+    "republique",
+    "place de la republique"
+   ],
+   "lat": 48.8674,
+   "lng": 2.3638,
+   "radius_m": 600
+  },
+  {
+   "slug": "quartier-latin",
+   "name_en": "Quartier Latin",
+   "name_fr": "Quartier Latin",
+   "aliases": [
+    "quartier latin",
+    "latin quarter",
+    "maubert",
+    "saint-michel",
+    "jardin des plantes"
+   ],
+   "lat": 48.8496,
+   "lng": 2.347,
+   "radius_m": 800
+  },
+  {
+   "slug": "belleville",
+   "name_en": "Belleville",
+   "name_fr": "Belleville",
+   "aliases": [
+    "belleville",
+    "couronnes"
+   ],
+   "lat": 48.8721,
+   "lng": 2.3855,
+   "radius_m": 800
+  },
+  {
+   "slug": "champs-elysees",
+   "name_en": "Champs-Élysées",
+   "name_fr": "Champs-Élysées",
+   "aliases": [
+    "champs-elysees",
+    "champs elysees",
+    "triangle d'or",
+    "george v"
+   ],
+   "lat": 48.8698,
+   "lng": 2.3076,
+   "radius_m": 900
+  },
+  {
+   "slug": "trocadero-tour-eiffel",
+   "name_en": "Tour Eiffel / Trocadéro",
+   "name_fr": "Tour Eiffel / Trocadéro",
+   "aliases": [
+    "tour eiffel",
+    "eiffel tower",
+    "trocadero",
+    "champ de mars"
+   ],
+   "lat": 48.8584,
+   "lng": 2.2945,
+   "radius_m": 900
+  },
+  {
+   "slug": "louvre-palais-royal",
+   "name_en": "Louvre / Palais-Royal",
+   "name_fr": "Louvre / Palais-Royal",
+   "aliases": [
+    "louvre",
+    "palais-royal",
+    "palais royal",
+    "tuileries"
+   ],
+   "lat": 48.8625,
+   "lng": 2.3364,
+   "radius_m": 700
+  },
+  {
+   "slug": "nation",
+   "name_en": "Nation",
+   "name_fr": "Nation",
+   "aliases": [
+    "nation",
+    "place de la nation"
+   ],
+   "lat": 48.8483,
+   "lng": 2.3959,
+   "radius_m": 700
+  },
+  {
+   "slug": "aligre",
+   "name_en": "Aligre",
+   "name_fr": "Aligre",
+   "aliases": [
+    "aligre",
+    "marche d'aligre",
+    "ledru-rollin"
+   ],
+   "lat": 48.8487,
+   "lng": 2.3786,
+   "radius_m": 600
+  },
+  {
+   "slug": "butte-aux-cailles",
+   "name_en": "Butte-aux-Cailles / Place d'Italie",
+   "name_fr": "Butte-aux-Cailles / Place d'Italie",
+   "aliases": [
+    "butte-aux-cailles",
+    "butte aux cailles",
+    "place d'italie",
+    "italie"
+   ],
+   "lat": 48.8274,
+   "lng": 2.3507,
+   "radius_m": 800
+  },
+  {
+   "slug": "strasbourg-saint-denis",
+   "name_en": "Strasbourg-Saint-Denis / Faubourg Saint-Denis",
+   "name_fr": "Strasbourg-Saint-Denis / Faubourg Saint-Denis",
+   "aliases": [
+    "strasbourg-saint-denis",
+    "faubourg saint-denis",
+    "chateau d'eau",
+    "porte saint-denis"
+   ],
+   "lat": 48.8695,
+   "lng": 2.354,
+   "radius_m": 600
+  },
+  {
+   "slug": "ile-saint-louis-notre-dame",
+   "name_en": "Île de la Cité / Île Saint-Louis",
+   "name_fr": "Île de la Cité / Île Saint-Louis",
+   "aliases": [
+    "ile saint-louis",
+    "ile de la cite",
+    "notre-dame"
+   ],
+   "lat": 48.853,
+   "lng": 2.3569,
+   "radius_m": 500
+  }
+ ]
+}

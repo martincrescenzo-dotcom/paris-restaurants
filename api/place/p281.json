@@ -1,31 +1,54 @@
 {
  "id": "p281",
- "place_id": "ChIJu6iiJLJz5kcRSBgHjnmPFfA",
  "name": "M.A.D Waffles Chicken Burgers",
- "arrondissement": 12,
- "address": "50 Bd de Picpus, 75012 Paris, France",
- "location": null,
+ "arr": 12,
+ "addr": "50 Bd de Picpus, 75012",
  "cuisines": [
   "burger"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=M.A.D+Waffles+Chicken+Burgers&query_place_id=ChIJu6iiJLJz5kcRSBgHjnmPFfA",
+ "themes": [
+  "sweets"
+ ],
+ "lat": 48.84393,
+ "lng": 2.3963,
+ "metro": "Picpus (6) ~390 m",
+ "hood": [
+  "nation"
+ ],
+ "pid": "ChIJu6iiJLJz5kcRSBgHjnmPFfA",
+ "cl": "burgers",
+ "maps": "https://www.google.com/maps/search/?api=1&query=M.A.D+Waffles+Chicken+Burgers&query_place_id=ChIJu6iiJLJz5kcRSBgHjnmPFfA",
+ "lists": [
+  "top-200",
+  "arr-12",
+  "sweets",
+  "burgers"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=M.A.D+Waffles+Chicken+Burgers&destination_place_id=ChIJu6iiJLJz5kcRSBgHjnmPFfA",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-12",
    "name": "TOP MAP 12 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   },
   {
+   "id": "sweets",
+   "name": "TOP MAP SWEETS",
+   "google_maps_list": "https://maps.app.goo.gl/pLBrCxi853uGdRZk7"
+  },
+  {
    "id": "burgers",
    "name": "TOP MAP BURGERS",
    "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
-  },
-  {
-   "id": "top-200",
-   "name": "BIG MAP TOP 200",
-   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

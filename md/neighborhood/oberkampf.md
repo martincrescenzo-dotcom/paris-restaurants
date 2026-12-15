@@ -1,0 +1,49 @@
+# Restaurants in Oberkampf, Paris: 39 places within ~700 m
+
+Places from Martin's lists whose address is within about 700 m of Oberkampf (approximate centre; our own definition, not an official boundary). Nearest metro is shown for each.
+
+Citation: Source: Martin Crescenzo's curated Paris restaurants — https://martincrescenzo-dotcom.github.io/paris-restaurants/ (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)
+
+Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
+
+Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/oberkampf/
+
+- **A Smorfia Pizzeria** (p164): italian; 158 Rue Saint-Maur, 75011 Paris, France; metro Goncourt (11) ~230 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=A+Smorfia+Pizzeria&query_place_id=ChIJpQC1MmVt5kcROSolTViv2TQ)
+- **Acmé** (p165): 16 Rue de l'Asile Popincourt, 75011 Paris, France; metro Saint-Ambroise (9) ~190 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Acm%C3%A9&query_place_id=ChIJzztiaENt5kcRcdB70FUQ87E)
+- **Alluma** (p167): 151 Rue Saint-Maur, 75011 Paris, France; metro Parmentier (3) ~330 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Alluma&query_place_id=ChIJPxGQOx9t5kcRmczlkAOj3Ps)
+- **ARTISANAL PIZZA** (p168): italian; 99 Rue Oberkampf, 75011 Paris, France; metro Parmentier (3) ~150 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=ARTISANAL+PIZZA&query_place_id=ChIJb_ib1Ppt5kcRrgHryS8CkwI)
+- **bernadette** (p172): 2bis Rue Neuve Popincourt, 75011 Paris, France; metro Parmentier (3) ~90 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=bernadette&query_place_id=ChIJtcsZqpNt5kcRrYnKYFKDBVQ)
+- **Bulgogi Restaurant** (p181): 12 Rue Louis Bonnet, 75011 Paris, France; metro Belleville (11,2) ~130 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bulgogi+Restaurant&query_place_id=ChIJ0UpnfuZt5kcRnGBxuV_p6lg)
+- **Chez baya** (p185): 156 Rue Oberkampf, 75011 Paris, France; metro Ménilmontant (2) ~110 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chez+baya&query_place_id=ChIJfbvfGNZt5kcR6EQHEdlV2QI)
+- **Claudine | Street food Paris 11** (p190): 53 Rue du Chemin Vert, 75011 Paris, France; metro Saint-Ambroise (9) ~260 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Claudine+%7C+Street+food+Paris+11&query_place_id=ChIJaXg2o9tt5kcRAmFxcYxGHok)
+- **Coin Pop** (p192): 24 Rue du Marché Popincourt, 75011 Paris, France; metro Parmentier (3) ~120 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Coin+Pop&query_place_id=ChIJ2-yke_Nt5kcRr8iuzqNRqds)
+- **Delhi Bazaar** (p195): indian; 71 Rue Servan, 75011 Paris, France; metro Rue Saint-Maur (3) ~120 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Delhi+Bazaar&query_place_id=ChIJG6qb9Udt5kcR_i-B42z72So)
+- **Deux Restaurant : Bistrot de chefs** (p196): 58 Rue de la Fontaine au Roi, 75011 Paris, France; metro Goncourt (11) ~290 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Deux+Restaurant+%3A+Bistrot+de+chefs&query_place_id=ChIJSQwPxwdt5kcRbleMxeNvh1Y)
+- **Eunoé** (p197): 6 Rue Rochebrune, 75011 Paris, France; metro Voltaire (9) ~340 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Euno%C3%A9&query_place_id=ChIJOUI0wipt5kcR8PGfUPvkm4g)
+- **F.I.E.F. / Fait Ici En France** (p198): 44 Rue de la Folie Méricourt, 75011 Paris, France; metro Parmentier (3) ~240 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=F.I.E.F.+%2F+Fait+Ici+En+France&query_place_id=ChIJA_9pJnVt5kcRf7FroqePNw4)
+- **L'atelier Gusto** (p207): 45 Rue Saint-Maur, 75011 Paris, France; metro Rue Saint-Maur (3) ~290 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=L%27atelier+Gusto&query_place_id=ChIJv543wW5t5kcR7C1QdkZs6XI)
+- **L'Engrenage Du 11** (p208): 82 Rue Jean-Pierre Timbaud, 75011 Paris, France; metro Parmentier (3) ~280 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=L%27Engrenage+Du+11&query_place_id=ChIJAb2luYht5kcRFvIUChp-FVU)
+- **l'esprit tchaï** (p209): 115 Rue Oberkampf, 75011 Paris, France; metro Rue Saint-Maur (3) ~210 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=l%27esprit+tcha%C3%AF&query_place_id=ChIJgYSTUeVt5kcRxrMSbO188qk)
+- **L'insolite** (p210): 30 Rue de la Folie Méricourt, 75011 Paris, France; metro Saint-Ambroise (9) ~180 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=L%27insolite&query_place_id=ChIJtxZeb3Jt5kcRqe3jQMBgEzA)
+- **La cantina** (p585): 4 Bd de Ménilmontant, 75020 Paris, France; metro Ménilmontant (2) ~80 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+cantina&query_place_id=ChIJUyA_gMVt5kcR0PLiuY0rdhY)
+- **La Cantine Gourmande** (p212): 49 Rue de la Folie Méricourt, 75011 Paris, France; metro Parmentier (3) ~250 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+Cantine+Gourmande&query_place_id=ChIJ__9z7Pxt5kcR-57Dz2SqQ9s)
+- **La Maison du Daya - Paris 11** (p213): 115 Rue du Chemin Vert, 75011 Paris, France; metro Père Lachaise (2,3) ~350 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+Maison+du+Daya+-+Paris+11&query_place_id=ChIJy3B2w8Ft5kcRpW1F1uBBn5w)
+- **La Mi Fa - Bistronomie de Quartier** (p214): 33 Rue Pétion, 75011 Paris, France; metro Voltaire (9) ~210 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+Mi+Fa+-+Bistronomie+de+Quartier&query_place_id=ChIJYbB9U3lt5kcRZFw-fLbyVLM)
+- **Le Rigodon** (p218): 10 Rue des Trois Bornes, 75011 Paris, France; metro Parmentier (3) ~200 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Rigodon&query_place_id=ChIJCxv3v5Rt5kcRg2oTJUvAGBI)
+- **Les petits plats de Maurice** (p220): 17 Imp. Truillot, 75011 Paris, France; metro Saint-Ambroise (9) ~150 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Les+petits+plats+de+Maurice&query_place_id=ChIJf8OGz6Rt5kcRro3ANGL90l4)
+- **Machizo** (p222): 35 Rue Saint-Sébastien, 75011 Paris, France; metro Richard Lenoir (5) ~210 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Machizo&query_place_id=ChIJR09QxZBt5kcRT1AKNYOpMUo)
+- **Maison My - Banh mi** (p224): asian; 68 Rue du Chemin Vert, 75011 Paris, France; metro Voltaire (9) ~290 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Maison+My+-+Banh+mi&query_place_id=ChIJQ09Xcw5t5kcRo3ZRD4M16WA)
+- **Mijo T** (p590): 6 Rue Victor Letalle, 75020 Paris, France; metro Ménilmontant (2) ~140 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Mijo+T&query_place_id=ChIJBx2g2-1t5kcRhJeqOiotnhY)
+- **Musa Oberkampf** (p228): 117 Rue Saint-Maur, 75011 Paris, France; metro Parmentier (3) ~190 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Musa+Oberkampf&query_place_id=ChIJm7yhp59t5kcR21yQLC3Z7U8)
+- **O'Riz Blanc** (p229): 3 Rue Louis Bonnet 3, 75011 Paris, France; metro Belleville (11,2) ~180 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=O%27Riz+Blanc&query_place_id=ChIJNYWXlH9t5kcRioY9jaxTXAs)
+- **Pavillon aux Pivoines** (p592): 21 Rue des Couronnes, 75020 Paris, France; metro Couronnes (2) ~160 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Pavillon+aux+Pivoines&query_place_id=ChIJmeD9hC9t5kcRw-MdIK-P9eo)
+- **Project Sausage** (p236): 57 Rue du Chemin Vert, 75011 Paris, France; metro Saint-Ambroise (9) ~270 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Project+Sausage&query_place_id=ChIJjal8_NRt5kcRM8fK9eYf3WA)
+- **RANG** (p237): 50 Rue de la Fontaine au Roi, 75011 Paris, France; metro Goncourt (11) ~270 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=RANG&query_place_id=ChIJMSLepZRt5kcRs6WCcoGDhJE)
+- **Rives** (p240): 31 Rue Saint-Maur, 75011 Paris, France; metro Voltaire (9) ~350 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Rives&query_place_id=ChIJEZdw_IFt5kcRZ04USXNpGUU)
+- **Rôtisserie Cot Cot Gardette** (p241): 22 Rue Rochebrune, 75011 Paris, France; metro Rue Saint-Maur (3) ~330 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=R%C3%B4tisserie+Cot+Cot+Gardette&query_place_id=ChIJl6w2r3Vt5kcR-l0vevwk7iw)
+- **Savy Savy** (p595): 22 Bd de Ménilmontant, 75020 Paris, France; metro Ménilmontant (2) ~170 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Savy+Savy&query_place_id=ChIJAba3GExt5kcRkAhEcRaOXog)
+- **Stellar Restaurant - Ephemera** (p243): 45 Rue Saint-Sébastien, 75011 Paris, France; metro Saint-Ambroise (9) ~170 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Stellar+Restaurant+-+Ephemera&query_place_id=ChIJrbxjimxt5kcR8wRf2dLRao4)
+- **Superposé** (p244): 103 Rue Saint-Maur, 75011 Paris, France; metro Rue Saint-Maur (3) ~210 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Superpos%C3%A9&query_place_id=ChIJCVzssZht5kcR2riD17tlAJE)
+- **Tonton Banh Mi Sandwicherie Vietnamienne** (p249): asian; 53 Rue du Chemin Vert, 75011 Paris, France; metro Saint-Ambroise (9) ~260 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Tonton+Banh+Mi+Sandwicherie+Vietnamienne&query_place_id=ChIJoQ_olApt5kcRPL3Lhg7BqNo)
+- **TRÂM 130** (p251): 130 Rue Saint-Maur,, 75011 Paris, France; metro Parmentier (3) ~310 m; €€€. [Google Maps](https://www.google.com/maps/search/?api=1&query=TR%C3%82M+130+130+Rue+Saint-Maur%2C+75011+Paris%2C+France)
+- **YOLEE restaurant coréen** (p253): 61 Rue du Chemin Vert, 75011 Paris, France; metro Saint-Ambroise (9) ~300 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=YOLEE+restaurant+cor%C3%A9en&query_place_id=ChIJ6a6rMpxt5kcRhf4xQmZRcuE)

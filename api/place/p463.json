@@ -1,13 +1,18 @@
 {
  "id": "p463",
- "place_id": "ChIJi-Lau4pv5kcRE_-CIIbwaYY",
  "name": "Little Capri",
- "arrondissement": 17,
- "address": "3 Sq. Paul Paray, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Little+Capri&query_place_id=ChIJi-Lau4pv5kcRE_-CIIbwaYY",
+ "arr": 17,
+ "addr": "3 Sq. Paul Paray, 75017",
+ "lat": 48.88935,
+ "lng": 2.30792,
+ "metro": "Pont Cardinet (14) ~530 m",
+ "pid": "ChIJi-Lau4pv5kcRE_-CIIbwaYY",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Little+Capri&query_place_id=ChIJi-Lau4pv5kcRE_-CIIbwaYY",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Little+Capri&destination_place_id=ChIJi-Lau4pv5kcRE_-CIIbwaYY",
  "in_lists": [
   {
    "id": "top-200",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

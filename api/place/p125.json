@@ -1,15 +1,25 @@
 {
  "id": "p125",
- "place_id": "ChIJsSBXkz9v5kcRtPl2X806ZSs",
  "name": "Peppe Pizzeria Martyrs",
- "arrondissement": 9,
- "address": "61 R. des Martyrs, 75009 Paris, France",
- "location": null,
+ "arr": 9,
+ "addr": "61 R. des Martyrs, 75009",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Peppe+Pizzeria+Martyrs&query_place_id=ChIJsSBXkz9v5kcRtPl2X806ZSs",
+ "lat": 48.88101,
+ "lng": 2.34,
+ "metro": "Pigalle (12,2) ~220 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "pid": "ChIJsSBXkz9v5kcRtPl2X806ZSs",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Peppe+Pizzeria+Martyrs&query_place_id=ChIJsSBXkz9v5kcRtPl2X806ZSs",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Peppe+Pizzeria+Martyrs&destination_place_id=ChIJsSBXkz9v5kcRtPl2X806ZSs",
  "in_lists": [
   {
    "id": "italian",
@@ -17,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,0 +1,30 @@
+{
+ "id": "p634",
+ "name": "Le Cabanon Pigalle",
+ "arr": 9,
+ "addr": "14 Rue Jean-Baptiste Pigalle, 75009",
+ "lat": 48.8787,
+ "lng": 2.33289,
+ "metro": "Trinité d'Estienne d'Orves (12) ~260 m",
+ "hood": [
+  "pigalle"
+ ],
+ "pid": "ChIJk8s95NNv5kcR7JDpq8-ducA",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Cabanon+Pigalle&query_place_id=ChIJk8s95NNv5kcR7JDpq8-ducA",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Cabanon+Pigalle&destination_place_id=ChIJk8s95NNv5kcR7JDpq8-ducA",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

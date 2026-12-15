@@ -1,19 +1,33 @@
 {
  "id": "p134",
- "place_id": "ChIJmeao7e9v5kcRa1pBOn1fk8w",
  "name": "Vale&Ale Restaurant - Pinseria",
- "arrondissement": 9,
- "address": "7 Rue Geoffroy-Marie, 75009 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vale%26Ale+Restaurant+-+Pinseria&query_place_id=ChIJmeao7e9v5kcRa1pBOn1fk8w",
+ "arr": 9,
+ "addr": "7 Rue Geoffroy-Marie, 75009",
+ "lat": 48.87347,
+ "lng": 2.3437,
+ "metro": "Grands Boulevards (8,9) ~250 m",
+ "pid": "ChIJmeao7e9v5kcRa1pBOn1fk8w",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Vale%26Ale+Restaurant+-+Pinseria&query_place_id=ChIJmeao7e9v5kcRa1pBOn1fk8w",
+ "lists": [
+  "top-100",
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Vale&Ale+Restaurant+-+Pinseria&destination_place_id=ChIJmeao7e9v5kcRa1pBOn1fk8w",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

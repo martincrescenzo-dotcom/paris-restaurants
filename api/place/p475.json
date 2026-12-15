@@ -1,15 +1,25 @@
 {
  "id": "p475",
- "place_id": "ChIJWz74pbNv5kcRs8cbSEFBB0s",
  "name": "Pizzeria - Via Roma 17e",
- "arrondissement": 17,
- "address": "56 Rue des Dames, 75017 Paris, France",
- "location": null,
+ "arr": 17,
+ "addr": "56 Rue des Dames, 75017",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+-+Via+Roma+17e&query_place_id=ChIJWz74pbNv5kcRs8cbSEFBB0s",
+ "lat": 48.88377,
+ "lng": 2.32097,
+ "metro": "Rome (2) ~170 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJWz74pbNv5kcRs8cbSEFBB0s",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pizzeria+-+Via+Roma+17e&query_place_id=ChIJWz74pbNv5kcRs8cbSEFBB0s",
+ "lists": [
+  "arr-17",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pizzeria+-+Via+Roma+17e&destination_place_id=ChIJWz74pbNv5kcRs8cbSEFBB0s",
  "in_lists": [
   {
    "id": "arr-17",
@@ -22,5 +32,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

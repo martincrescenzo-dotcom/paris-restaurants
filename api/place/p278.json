@@ -1,16 +1,66 @@
 {
  "id": "p278",
- "place_id": "ChIJ-76oE0Zz5kcRwtx23dBdnjo",
  "name": "Le Coqui",
- "arrondissement": 12,
- "address": "44 Rue de Charenton, 75012 Paris, France",
- "location": null,
+ "arr": 12,
+ "addr": "44 Rue de Charenton, 75012",
  "cuisines": [
   "seafood"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Coqui&query_place_id=ChIJ-76oE0Zz5kcRwtx23dBdnjo",
+ "lat": 48.85024,
+ "lng": 2.37346,
+ "metro": "Ledru Rollin (8) ~190 m",
+ "hood": [
+  "bastille",
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "occ": [
+  {
+   "id": "date-2",
+   "why": "dinner for two in the 30–60 € range",
+   "band": "€€€",
+   "vibes": [
+    "counter"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "can be privatised for a celebration",
+   "sub": "private",
+   "band": "€€€",
+   "vibes": [
+    "counter"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "counter seats suit a solo diner",
+   "sub": "counter",
+   "band": "€€€",
+   "vibes": [
+    "counter"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "vibes": [
+  "counter"
+ ],
+ "pid": "ChIJ-76oE0Zz5kcRwtx23dBdnjo",
+ "cl": "seafood",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Coqui&query_place_id=ChIJ-76oE0Zz5kcRwtx23dBdnjo",
+ "lists": [
+  "top-200",
+  "arr-12",
+  "seafood"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Coqui&destination_place_id=ChIJ-76oE0Zz5kcRwtx23dBdnjo",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-12",
    "name": "TOP MAP 12 ARRT",
@@ -20,12 +70,10 @@
    "id": "seafood",
    "name": "TOP MAP POISSON",
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
-  },
-  {
-   "id": "top-200",
-   "name": "BIG MAP TOP 200",
-   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

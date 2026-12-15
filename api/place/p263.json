@@ -1,13 +1,18 @@
 {
  "id": "p263",
- "place_id": "ChIJgfPF5WBy5kcRt4NW5kGoffs",
  "name": "BSR RESTAURANT GROUPE CLUB ANNIVERSAIRE",
- "arrondissement": 12,
- "address": "7 ter Rue du Colonel Oudot, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BSR+RESTAURANT+GROUPE+CLUB+ANNIVERSAIRE&query_place_id=ChIJgfPF5WBy5kcRt4NW5kGoffs",
+ "arr": 12,
+ "addr": "7 ter Rue du Colonel Oudot, 75012",
+ "lat": 48.83702,
+ "lng": 2.40683,
+ "metro": "Porte Dorée (8) ~270 m",
+ "pid": "ChIJgfPF5WBy5kcRt4NW5kGoffs",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=BSR+RESTAURANT+GROUPE+CLUB+ANNIVERSAIRE&query_place_id=ChIJgfPF5WBy5kcRt4NW5kGoffs",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=BSR+RESTAURANT+GROUPE+CLUB+ANNIVERSAIRE&destination_place_id=ChIJgfPF5WBy5kcRt4NW5kGoffs",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,18 @@
 {
  "id": "p256",
- "place_id": "ChIJMUU3tmBy5kcRzeL-OBA3wJI",
  "name": "Au Bois Doree",
- "arrondissement": 12,
- "address": "270 Av. Daumesnil, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+Bois+Doree&query_place_id=ChIJMUU3tmBy5kcRzeL-OBA3wJI",
+ "arr": 12,
+ "addr": "270 Av. Daumesnil, 75012",
+ "lat": 48.83592,
+ "lng": 2.40494,
+ "metro": "Porte Dorée (8) ~130 m",
+ "pid": "ChIJMUU3tmBy5kcRzeL-OBA3wJI",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Au+Bois+Doree&query_place_id=ChIJMUU3tmBy5kcRzeL-OBA3wJI",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Au+Bois+Doree&destination_place_id=ChIJMUU3tmBy5kcRzeL-OBA3wJI",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

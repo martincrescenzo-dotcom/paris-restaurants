@@ -1,0 +1,30 @@
+{
+ "id": "p681",
+ "name": "Spok Boetie | Cantines du déjeuner",
+ "arr": 8,
+ "addr": "20 BIS Rue La Boétie, 75008",
+ "lat": 48.87412,
+ "lng": 2.31648,
+ "metro": "Miromesnil (13,9) ~140 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJMzOPI1hv5kcRK5mvOZMXL3k",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Spok+Boetie+%7C+Cantines+du+d%C3%A9jeuner&query_place_id=ChIJMzOPI1hv5kcRK5mvOZMXL3k",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Spok+Boetie+|+Cantines+du+déjeuner&destination_place_id=ChIJMzOPI1hv5kcRK5mvOZMXL3k",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

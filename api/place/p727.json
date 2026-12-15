@@ -1,0 +1,26 @@
+{
+ "id": "p727",
+ "name": "Monts et Rizières",
+ "addr": "162",
+ "cuisines": [
+  "asian"
+ ],
+ "pid": "ChIJXaER0u1x5kcRGESqKWhgUhU",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Monts+et+Rizi%C3%A8res&query_place_id=ChIJXaER0u1x5kcRGESqKWhgUhU",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Monts+et+Rizières&destination_place_id=ChIJXaER0u1x5kcRGESqKWhgUhU",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": null,
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

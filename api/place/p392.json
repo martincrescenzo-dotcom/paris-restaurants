@@ -1,13 +1,21 @@
 {
  "id": "p392",
- "place_id": "ChIJG-Ypy8xx5kcRHZI1UGyum0E",
  "name": "Le Clos Y",
- "arrondissement": 15,
- "address": "27 Av. du Maine, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Clos+Y&query_place_id=ChIJG-Ypy8xx5kcRHZI1UGyum0E",
+ "arr": 15,
+ "addr": "27 Av. du Maine, 75015",
+ "lat": 48.84302,
+ "lng": 2.32092,
+ "metro": "Gare Montparnasse (12,13,4,6) ~130 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJG-Ypy8xx5kcRHZI1UGyum0E",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Clos+Y&query_place_id=ChIJG-Ypy8xx5kcRHZI1UGyum0E",
+ "lists": [
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Clos+Y&destination_place_id=ChIJG-Ypy8xx5kcRHZI1UGyum0E",
  "in_lists": [
   {
    "id": "arr-15",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

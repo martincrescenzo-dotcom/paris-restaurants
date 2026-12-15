@@ -1,0 +1,31 @@
+{
+ "id": "p687",
+ "name": "Café Margo",
+ "arr": 10,
+ "addr": "12 Av. Richerand, 75010",
+ "lat": 48.87222,
+ "lng": 2.36629,
+ "metro": "Jacques Bonsergent (5) ~410 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "pid": "ChIJH19D8oxv5kcR06hIm88UqXU",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Margo&query_place_id=ChIJH19D8oxv5kcR06hIm88UqXU",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Café+Margo&destination_place_id=ChIJH19D8oxv5kcR06hIm88UqXU",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

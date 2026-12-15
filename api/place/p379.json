@@ -1,15 +1,22 @@
 {
  "id": "p379",
- "place_id": "ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
  "name": "Fratelli Castellano",
- "arrondissement": 15,
- "address": "43 Rue Fondary, 75015 Paris, France",
- "location": null,
+ "arr": 15,
+ "addr": "43 Rue Fondary, 75015",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fratelli+Castellano&query_place_id=ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
+ "lat": 48.84768,
+ "lng": 2.29443,
+ "metro": "Avenue Émile Zola (10) ~90 m",
+ "pid": "ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Fratelli+Castellano&query_place_id=ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
+ "lists": [
+  "arr-15",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Fratelli+Castellano&destination_place_id=ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
  "in_lists": [
   {
    "id": "arr-15",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

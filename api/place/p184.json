@@ -1,19 +1,56 @@
 {
  "id": "p184",
- "place_id": "ChIJhTmRlWFz5kcRDkmQTLvvHfw",
  "name": "Chefs à Table",
- "arrondissement": 11,
- "address": "15 Rue Trousseau, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chefs+%C3%A0+Table&query_place_id=ChIJhTmRlWFz5kcRDkmQTLvvHfw",
+ "arr": 11,
+ "addr": "15 Rue Trousseau, 75011",
+ "lat": 48.8519,
+ "lng": 2.37879,
+ "metro": "Ledru Rollin (8) ~270 m",
+ "hood": [
+  "aligre"
+ ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "set 5-course menu suits a small celebration",
+   "sub": "small",
+   "vibes": [
+    "tasting menu"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "set multi-course menu, a night out in itself",
+   "vibes": [
+    "tasting menu"
+   ]
+  }
+ ],
+ "vibes": [
+  "tasting menu"
+ ],
+ "pid": "ChIJhTmRlWFz5kcRDkmQTLvvHfw",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chefs+%C3%A0+Table&query_place_id=ChIJhTmRlWFz5kcRDkmQTLvvHfw",
+ "lists": [
+  "top-200",
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chefs+à+Table&destination_place_id=ChIJhTmRlWFz5kcRDkmQTLvvHfw",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-11",
    "name": "TOP MAP 11 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

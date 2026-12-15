@@ -1,13 +1,21 @@
 {
  "id": "p528",
- "place_id": "ChIJO8bMdyFv5kcRgNUsT4Qt9oc",
  "name": "La Locanda di Pulcinella",
- "arrondissement": 18,
- "address": "17 Rue Damrémont, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Locanda+di+Pulcinella&query_place_id=ChIJO8bMdyFv5kcRgNUsT4Qt9oc",
+ "arr": 18,
+ "addr": "17 Rue Damrémont, 75018",
+ "lat": 48.88842,
+ "lng": 2.3329,
+ "metro": "Lamarck Caulaincourt (12) ~450 m",
+ "hood": [
+  "montmartre"
+ ],
+ "pid": "ChIJO8bMdyFv5kcRgNUsT4Qt9oc",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Locanda+di+Pulcinella&query_place_id=ChIJO8bMdyFv5kcRgNUsT4Qt9oc",
+ "lists": [
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Locanda+di+Pulcinella&destination_place_id=ChIJO8bMdyFv5kcRgNUsT4Qt9oc",
  "in_lists": [
   {
    "id": "arr-18",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

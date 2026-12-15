@@ -1,26 +1,39 @@
 {
  "id": "p130",
- "place_id": "ChIJa-cJVkdv5kcRJU0sKgX6BAM",
  "name": "Restaurant Chefs à Table",
- "arrondissement": 9,
- "address": "15 Rue Manuel, 75009 Paris, France",
- "location": null,
+ "arr": 9,
+ "addr": "15 Rue Manuel, 75009",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Chefs+%C3%A0+Table&query_place_id=ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+ "lat": 48.87832,
+ "lng": 2.34002,
+ "metro": "Saint-Georges (12) ~160 m",
+ "hood": [
+  "pigalle"
+ ],
+ "pid": "ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Chefs+%C3%A0+Table&query_place_id=ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+ "lists": [
+  "top-200",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Chefs+à+Table&destination_place_id=ChIJa-cJVkdv5kcRJU0sKgX6BAM",
  "in_lists": [
-  {
-   "id": "asian",
-   "name": "TOP MAP ASIATIQUE",
-   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

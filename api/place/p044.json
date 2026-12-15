@@ -1,19 +1,26 @@
 {
  "id": "p044",
- "place_id": "ChIJ1Y0mLg5x5kcRG-8IvGJDHIM",
  "name": "Mezz’amour",
- "arrondissement": 4,
- "address": "6 Rue Malher, 75004 Paris, France",
- "location": {
-  "lat": 48.855743499999996,
-  "lng": 2.3613920999999998,
-  "fetched": "2026-12-15"
- },
+ "arr": 4,
+ "addr": "6 Rue Malher, 75004",
  "cuisines": [
   "middle-eastern"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mezz%E2%80%99amour&query_place_id=ChIJ1Y0mLg5x5kcRG-8IvGJDHIM",
+ "lat": 48.85575,
+ "lng": 2.36133,
+ "metro": "Saint-Paul (Le Marais) (1) ~60 m",
+ "hood": [
+  "marais",
+  "bastille",
+  "ile-saint-louis-notre-dame"
+ ],
+ "pid": "ChIJ1Y0mLg5x5kcRG-8IvGJDHIM",
+ "cl": "middle-eastern",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mezz%E2%80%99amour&query_place_id=ChIJ1Y0mLg5x5kcRG-8IvGJDHIM",
+ "lists": [
+  "middle-eastern"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mezz’amour&destination_place_id=ChIJ1Y0mLg5x5kcRG-8IvGJDHIM",
  "in_lists": [
   {
    "id": "middle-eastern",
@@ -21,5 +28,8 @@
    "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

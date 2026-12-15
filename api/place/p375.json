@@ -1,13 +1,18 @@
 {
  "id": "p375",
- "place_id": "ChIJ_RQ0_Xpx5kcRIirH9sGHO2Q",
  "name": "Bistrot Le dôme",
- "arrondissement": 15,
- "address": "6 Rue du Hameau, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Le+d%C3%B4me&query_place_id=ChIJ_RQ0_Xpx5kcRIirH9sGHO2Q",
+ "arr": 15,
+ "addr": "6 Rue du Hameau, 75015",
+ "lat": 48.83546,
+ "lng": 2.28932,
+ "metro": "Porte de Versailles (12) ~350 m",
+ "pid": "ChIJ_RQ0_Xpx5kcRIirH9sGHO2Q",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+Le+d%C3%B4me&query_place_id=ChIJ_RQ0_Xpx5kcRIirH9sGHO2Q",
+ "lists": [
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bistrot+Le+dôme&destination_place_id=ChIJ_RQ0_Xpx5kcRIirH9sGHO2Q",
  "in_lists": [
   {
    "id": "arr-15",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

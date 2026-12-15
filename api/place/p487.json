@@ -1,15 +1,22 @@
 {
  "id": "p487",
- "place_id": "ChIJidZqyvFv5kcRju7VHvRBfWM",
  "name": "Simo e i suoi Fratelli",
- "arrondissement": 17,
- "address": "39 Rue Saint-Ferdinand, 75017 Paris, France",
- "location": null,
+ "arr": 17,
+ "addr": "39 Rue Saint-Ferdinand, 75017",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Simo+e+i+suoi+Fratelli&query_place_id=ChIJidZqyvFv5kcRju7VHvRBfWM",
+ "lat": 48.87765,
+ "lng": 2.28744,
+ "metro": "Porte Maillot (1) ~310 m",
+ "pid": "ChIJidZqyvFv5kcRju7VHvRBfWM",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Simo+e+i+suoi+Fratelli&query_place_id=ChIJidZqyvFv5kcRju7VHvRBfWM",
+ "lists": [
+  "arr-17",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Simo+e+i+suoi+Fratelli&destination_place_id=ChIJidZqyvFv5kcRju7VHvRBfWM",
  "in_lists": [
   {
    "id": "arr-17",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,18 @@
 {
  "id": "p577",
- "place_id": "ChIJodEt3FNz5kcRPoeiv9ekr_U",
  "name": "Becchi - Nation Cours de Vincennes",
- "arrondissement": 20,
- "address": "67 Cr de Vincennes, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Becchi+-+Nation+Cours+de+Vincennes&query_place_id=ChIJodEt3FNz5kcRPoeiv9ekr_U",
+ "arr": 20,
+ "addr": "67 Cr de Vincennes, 75020",
+ "lat": 48.8479,
+ "lng": 2.40571,
+ "metro": "Porte de Vincennes (1) ~190 m",
+ "pid": "ChIJodEt3FNz5kcRPoeiv9ekr_U",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Becchi+-+Nation+Cours+de+Vincennes&query_place_id=ChIJodEt3FNz5kcRPoeiv9ekr_U",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Becchi+-+Nation+Cours+de+Vincennes&destination_place_id=ChIJodEt3FNz5kcRPoeiv9ekr_U",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

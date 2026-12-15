@@ -1,19 +1,26 @@
 {
  "id": "p024",
- "place_id": "ChIJE4ke9Htv5kcRy0T3sijSkwM",
  "name": "Zuzuttomo - Original Ramen Noodles from 日本",
- "arrondissement": 2,
- "address": "10 Rue Poissonnière, 75002 Paris, France",
- "location": {
-  "lat": 48.8688839,
-  "lng": 2.34782,
-  "fetched": "2026-12-15"
- },
+ "arr": 2,
+ "addr": "10 Rue Poissonnière, 75002",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Zuzuttomo+-+Original+Ramen+Noodles+from+%E6%97%A5%E6%9C%AC&query_place_id=ChIJE4ke9Htv5kcRy0T3sijSkwM",
+ "lat": 48.86891,
+ "lng": 2.34782,
+ "metro": "Sentier (3) ~180 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJE4ke9Htv5kcRy0T3sijSkwM",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Zuzuttomo+-+Original+Ramen+Noodles+from+%E6%97%A5%E6%9C%AC&query_place_id=ChIJE4ke9Htv5kcRy0T3sijSkwM",
+ "lists": [
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Zuzuttomo+-+Original+Ramen+Noodles+from+日本&destination_place_id=ChIJE4ke9Htv5kcRy0T3sijSkwM",
  "in_lists": [
   {
    "id": "japanese",
@@ -21,5 +28,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

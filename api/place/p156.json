@@ -1,21 +1,45 @@
 {
  "id": "p156",
- "place_id": "ChIJG5K_tFVv5kcRUiGIJFyRzmA",
  "name": "Pizza Bellucci - Pizzeria Paris",
- "arrondissement": 10,
- "address": "30 Rue de Belzunce, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "30 Rue de Belzunce, 75010",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza+Bellucci+-+Pizzeria+Paris&query_place_id=ChIJG5K_tFVv5kcRUiGIJFyRzmA",
+ "lat": 48.87965,
+ "lng": 2.35003,
+ "metro": "Poissonnière (7) ~300 m",
+ "hood": [
+  "gare-du-nord"
+ ],
+ "pid": "ChIJG5K_tFVv5kcRUiGIJFyRzmA",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pizza+Bellucci+-+Pizzeria+Paris&query_place_id=ChIJG5K_tFVv5kcRUiGIJFyRzmA",
+ "lists": [
+  "top-100",
+  "arr-10",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pizza+Bellucci+-+Pizzeria+Paris&destination_place_id=ChIJG5K_tFVv5kcRUiGIJFyRzmA",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

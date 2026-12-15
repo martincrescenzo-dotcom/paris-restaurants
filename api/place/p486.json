@@ -1,24 +1,53 @@
 {
  "id": "p486",
- "place_id": "ChIJKdULAVBv5kcRicmEEmQDF9I",
  "name": "Seoul Toque",
- "arrondissement": 17,
- "address": "54 Rue Laugier, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seoul+Toque&query_place_id=ChIJKdULAVBv5kcRicmEEmQDF9I",
- "in_lists": [
+ "arr": 17,
+ "addr": "54 Rue Laugier, 75017",
+ "lat": 48.88336,
+ "lng": 2.29333,
+ "metro": "Porte de Champerret (3) ~290 m",
+ "occ": [
   {
-   "id": "arr-17",
-   "name": "TOP MAP 17 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+   "id": "family",
+   "why": "small place for a family meal; not suited to big groups",
+   "band": "€"
   },
+  {
+   "id": "birthday",
+   "why": "fits a small birthday table",
+   "sub": "small",
+   "band": "€"
+  }
+ ],
+ "price_band": "€",
+ "pid": "ChIJKdULAVBv5kcRicmEEmQDF9I",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Seoul+Toque&query_place_id=ChIJKdULAVBv5kcRicmEEmQDF9I",
+ "lists": [
+  "top-200",
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Seoul+Toque&destination_place_id=ChIJKdULAVBv5kcRicmEEmQDF9I",
+ "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "not suited to groups",
+   "supporting_reviews": null
+  }
+ ],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

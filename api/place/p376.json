@@ -1,15 +1,22 @@
 {
  "id": "p376",
- "place_id": "ChIJXZOfs6Zx5kcRLQByGMVUS1A",
  "name": "Chakaiseki Akiyoshi",
- "arrondissement": 15,
- "address": "59 Rue Letellier, 75015 Paris, France",
- "location": null,
+ "arr": 15,
+ "addr": "59 Rue Letellier, 75015",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chakaiseki+Akiyoshi&query_place_id=ChIJXZOfs6Zx5kcRLQByGMVUS1A",
+ "lat": 48.84699,
+ "lng": 2.29884,
+ "metro": "La Motte Picquet - Grenelle (10,6,8) ~260 m",
+ "pid": "ChIJXZOfs6Zx5kcRLQByGMVUS1A",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chakaiseki+Akiyoshi&query_place_id=ChIJXZOfs6Zx5kcRLQByGMVUS1A",
+ "lists": [
+  "arr-15",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chakaiseki+Akiyoshi&destination_place_id=ChIJXZOfs6Zx5kcRLQByGMVUS1A",
  "in_lists": [
   {
    "id": "arr-15",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

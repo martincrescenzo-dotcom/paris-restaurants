@@ -1,13 +1,22 @@
 {
  "id": "p590",
- "place_id": "ChIJBx2g2-1t5kcRhJeqOiotnhY",
  "name": "Mijo T",
- "arrondissement": 20,
- "address": "6 Rue Victor Letalle, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mijo+T&query_place_id=ChIJBx2g2-1t5kcRhJeqOiotnhY",
+ "arr": 20,
+ "addr": "6 Rue Victor Letalle, 75020",
+ "lat": 48.86713,
+ "lng": 2.38526,
+ "metro": "Ménilmontant (2) ~140 m",
+ "hood": [
+  "oberkampf",
+  "belleville"
+ ],
+ "pid": "ChIJBx2g2-1t5kcRhJeqOiotnhY",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mijo+T&query_place_id=ChIJBx2g2-1t5kcRhJeqOiotnhY",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mijo+T&destination_place_id=ChIJBx2g2-1t5kcRhJeqOiotnhY",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

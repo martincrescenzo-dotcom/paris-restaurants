@@ -1,13 +1,22 @@
 {
  "id": "p181",
- "place_id": "ChIJ0UpnfuZt5kcRnGBxuV_p6lg",
  "name": "Bulgogi Restaurant",
- "arrondissement": 11,
- "address": "12 Rue Louis Bonnet, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bulgogi+Restaurant&query_place_id=ChIJ0UpnfuZt5kcRnGBxuV_p6lg",
+ "arr": 11,
+ "addr": "12 Rue Louis Bonnet, 75011",
+ "lat": 48.87092,
+ "lng": 2.37674,
+ "metro": "Belleville (11,2) ~130 m",
+ "hood": [
+  "oberkampf",
+  "belleville"
+ ],
+ "pid": "ChIJ0UpnfuZt5kcRnGBxuV_p6lg",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bulgogi+Restaurant&query_place_id=ChIJ0UpnfuZt5kcRnGBxuV_p6lg",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bulgogi+Restaurant&destination_place_id=ChIJ0UpnfuZt5kcRnGBxuV_p6lg",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

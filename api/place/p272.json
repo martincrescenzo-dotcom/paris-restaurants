@@ -1,13 +1,18 @@
 {
  "id": "p272",
- "place_id": "ChIJO-S4gnFz5kcRwWJ7LgNnPWM",
  "name": "KALY",
- "arrondissement": 12,
- "address": "47 bis Rue Jacques Hillairet, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KALY&query_place_id=ChIJO-S4gnFz5kcRwWJ7LgNnPWM",
+ "arr": 12,
+ "addr": "47 bis Rue Jacques Hillairet, 75012",
+ "lat": 48.84309,
+ "lng": 2.38842,
+ "metro": "Montgallet (8) ~190 m",
+ "pid": "ChIJO-S4gnFz5kcRwWJ7LgNnPWM",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=KALY&query_place_id=ChIJO-S4gnFz5kcRwWJ7LgNnPWM",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=KALY&destination_place_id=ChIJO-S4gnFz5kcRwWJ7LgNnPWM",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,0 +1,22 @@
+{
+ "id": "p652",
+ "name": "loov Resto",
+ "pid": "ChIJeygrY8Fv5kcRB9QnXQBkKQc",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=loov+Resto&query_place_id=ChIJeygrY8Fv5kcRB9QnXQBkKQc",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=loov+Resto&destination_place_id=ChIJeygrY8Fv5kcRB9QnXQBkKQc",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": null,
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

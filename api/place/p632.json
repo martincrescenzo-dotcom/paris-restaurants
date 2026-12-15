@@ -1,0 +1,31 @@
+{
+ "id": "p632",
+ "name": "Plénitude",
+ "arr": 1,
+ "addr": "8 Quai du Louvre, 75001",
+ "lat": 48.85879,
+ "lng": 2.34206,
+ "metro": "Pont Neuf (7) ~30 m",
+ "hood": [
+  "chatelet-les-halles",
+  "louvre-palais-royal"
+ ],
+ "pid": "ChIJ1YFmqNZv5kcRBAVR2JH8pEo",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pl%C3%A9nitude&query_place_id=ChIJ1YFmqNZv5kcRBAVR2JH8pEo",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Plénitude&destination_place_id=ChIJ1YFmqNZv5kcRBAVR2JH8pEo",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

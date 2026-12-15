@@ -1,21 +1,36 @@
 {
  "id": "p154",
- "place_id": "ChIJra34Zr9v5kcRG2pzcYIrNd4",
  "name": "Naturale - Street food Italienne",
- "arrondissement": 10,
- "address": "40 bis Rue du Faubourg Poissonnière, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "40 bis Rue du Faubourg Poissonnière, 75010",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Naturale+-+Street+food+Italienne&query_place_id=ChIJra34Zr9v5kcRG2pzcYIrNd4",
+ "lat": 48.87371,
+ "lng": 2.34801,
+ "metro": "Bonne Nouvelle (8,9) ~350 m",
+ "pid": "ChIJra34Zr9v5kcRG2pzcYIrNd4",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Naturale+-+Street+food+Italienne&query_place_id=ChIJra34Zr9v5kcRG2pzcYIrNd4",
+ "lists": [
+  "arr-10",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Naturale+-+Street+food+Italienne&destination_place_id=ChIJra34Zr9v5kcRG2pzcYIrNd4",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

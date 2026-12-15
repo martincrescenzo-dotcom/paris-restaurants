@@ -1,15 +1,24 @@
 {
  "id": "p119",
- "place_id": "ChIJsWuZXmpu5kcRTPc_JcoDhFU",
  "name": "Léandrés happy food & coffee roaster",
- "arrondissement": 9,
- "address": "78 Rue de Maubeuge, 75009 Paris, France",
- "location": null,
- "cuisines": [],
+ "arr": 9,
+ "addr": "78 Rue de Maubeuge, 75009",
  "themes": [
   "brunch"
  ],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%C3%A9andr%C3%A9s+happy+food+%26+coffee+roaster&query_place_id=ChIJsWuZXmpu5kcRTPc_JcoDhFU",
+ "lat": 48.87915,
+ "lng": 2.34802,
+ "metro": "Poissonnière (7) ~230 m",
+ "hood": [
+  "gare-du-nord"
+ ],
+ "pid": "ChIJsWuZXmpu5kcRTPc_JcoDhFU",
+ "cl": "brunch",
+ "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A9andr%C3%A9s+happy+food+%26+coffee+roaster&query_place_id=ChIJsWuZXmpu5kcRTPc_JcoDhFU",
+ "lists": [
+  "brunch"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Léandrés+happy+food+&+coffee+roaster&destination_place_id=ChIJsWuZXmpu5kcRTPc_JcoDhFU",
  "in_lists": [
   {
    "id": "brunch",
@@ -17,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

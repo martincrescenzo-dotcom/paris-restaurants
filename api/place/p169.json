@@ -1,13 +1,21 @@
 {
  "id": "p169",
- "place_id": "ChIJYw-vC_1t5kcR4IdHL9lKfCs",
  "name": "Au Coin de Malte",
- "arrondissement": 11,
- "address": "1 Rue de Malte, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+Coin+de+Malte&query_place_id=ChIJYw-vC_1t5kcR4IdHL9lKfCs",
+ "arr": 11,
+ "addr": "1 Rue de Malte, 75011",
+ "lat": 48.8635,
+ "lng": 2.3691,
+ "metro": "Filles Du Calvaire (8) ~180 m",
+ "hood": [
+  "republique"
+ ],
+ "pid": "ChIJYw-vC_1t5kcR4IdHL9lKfCs",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Au+Coin+de+Malte&query_place_id=ChIJYw-vC_1t5kcR4IdHL9lKfCs",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Au+Coin+de+Malte&destination_place_id=ChIJYw-vC_1t5kcR4IdHL9lKfCs",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

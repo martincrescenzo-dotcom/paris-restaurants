@@ -1,19 +1,24 @@
 {
  "id": "p071",
- "place_id": "ChIJr--gFwpx5kcR44dmAvbn8xM",
  "name": "Banh Mi vietnam",
- "arrondissement": 6,
- "address": "33 Rue de Vaugirard, 75006 Paris, France",
- "location": {
-  "lat": 48.848045199999994,
-  "lng": 2.3306256999999997,
-  "fetched": "2026-12-15"
- },
+ "arr": 6,
+ "addr": "33 Rue de Vaugirard, 75006",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+vietnam&query_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM",
+ "lat": 48.84803,
+ "lng": 2.33055,
+ "metro": "Rennes (12) ~210 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "pid": "ChIJr--gFwpx5kcR44dmAvbn8xM",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+vietnam&query_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Banh+Mi+vietnam&destination_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM",
  "in_lists": [
   {
    "id": "asian",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

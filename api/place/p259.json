@@ -1,13 +1,18 @@
 {
  "id": "p259",
- "place_id": "ChIJg7m9UW9y5kcRbKduMsUbyN0",
  "name": "Aux Regals",
- "arrondissement": 12,
- "address": "17 Rue du Dr Goujon, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aux+Regals&query_place_id=ChIJg7m9UW9y5kcRbKduMsUbyN0",
+ "arr": 12,
+ "addr": "17 Rue du Dr Goujon, 75012",
+ "lat": 48.84038,
+ "lng": 2.39868,
+ "metro": "Bel-Air (6) ~200 m",
+ "pid": "ChIJg7m9UW9y5kcRbKduMsUbyN0",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Aux+Regals&query_place_id=ChIJg7m9UW9y5kcRbKduMsUbyN0",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Aux+Regals&destination_place_id=ChIJg7m9UW9y5kcRbKduMsUbyN0",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

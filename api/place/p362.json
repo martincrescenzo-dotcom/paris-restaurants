@@ -1,13 +1,18 @@
 {
  "id": "p362",
- "place_id": "ChIJl6U0wSdx5kcRKyDYZJmdLfk",
  "name": "PIACERE 2",
- "arrondissement": 14,
- "address": "2 Rue des Plantes, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PIACERE+2&query_place_id=ChIJl6U0wSdx5kcRKyDYZJmdLfk",
+ "arr": 14,
+ "addr": "2 Rue des Plantes, 75014",
+ "lat": 48.83224,
+ "lng": 2.32474,
+ "metro": "Mouton Duvernet (4) ~380 m",
+ "pid": "ChIJl6U0wSdx5kcRKyDYZJmdLfk",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=PIACERE+2&query_place_id=ChIJl6U0wSdx5kcRKyDYZJmdLfk",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=PIACERE+2&destination_place_id=ChIJl6U0wSdx5kcRKyDYZJmdLfk",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

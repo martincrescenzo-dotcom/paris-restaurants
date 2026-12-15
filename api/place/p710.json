@@ -1,0 +1,27 @@
+{
+ "id": "p710",
+ "name": "Labranda",
+ "arr": 10,
+ "addr": "18 Rue Louis Blanc, 75010",
+ "lat": 48.88027,
+ "lng": 2.36682,
+ "metro": "Louis Blanc (7,7bis) ~180 m",
+ "pid": "ChIJLdL8z3Vu5kcRWCRxYH__oko",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Labranda&query_place_id=ChIJLdL8z3Vu5kcRWCRxYH__oko",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Labranda&destination_place_id=ChIJLdL8z3Vu5kcRWCRxYH__oko",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

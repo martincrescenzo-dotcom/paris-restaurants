@@ -1,15 +1,25 @@
 {
  "id": "p493",
- "place_id": "ChIJeZZVljFv5kcRpBESgH0uNNg",
  "name": "Vu’s Hanoi Restaurant",
- "arrondissement": 17,
- "address": "22 Rue Lebouteux, 75017 Paris, France",
- "location": null,
+ "arr": 17,
+ "addr": "22 Rue Lebouteux, 75017",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vu%E2%80%99s+Hanoi+Restaurant&query_place_id=ChIJeZZVljFv5kcRpBESgH0uNNg",
+ "lat": 48.88309,
+ "lng": 2.31511,
+ "metro": "Villiers (2,3) ~220 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJeZZVljFv5kcRpBESgH0uNNg",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Vu%E2%80%99s+Hanoi+Restaurant&query_place_id=ChIJeZZVljFv5kcRpBESgH0uNNg",
+ "lists": [
+  "arr-17",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Vu’s+Hanoi+Restaurant&destination_place_id=ChIJeZZVljFv5kcRpBESgH0uNNg",
  "in_lists": [
   {
    "id": "arr-17",
@@ -22,5 +32,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

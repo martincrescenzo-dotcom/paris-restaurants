@@ -1,0 +1,36 @@
+{
+ "id": "p631",
+ "name": "Pic Nic",
+ "arr": 10,
+ "addr": "28 Rue de l'Échiquier, 75010",
+ "lat": 48.87153,
+ "lng": 2.35066,
+ "metro": "Bonne Nouvelle (8,9) ~190 m",
+ "hood": [
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJUfLPBBRu5kcRuXXwKuD86B0",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pic+Nic&query_place_id=ChIJUfLPBBRu5kcRuXXwKuD86B0",
+ "lists": [
+  "top-100",
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pic+Nic&destination_place_id=ChIJUfLPBBRu5kcRuXXwKuD86B0",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

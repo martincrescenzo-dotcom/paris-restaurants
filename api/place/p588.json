@@ -1,13 +1,18 @@
 {
  "id": "p588",
- "place_id": "ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
  "name": "Le rouge aux lèvres",
- "arrondissement": 20,
- "address": "71 Rue des Grands Champs, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+rouge+aux+l%C3%A8vres&query_place_id=ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
+ "arr": 20,
+ "addr": "71 Rue des Grands Champs, 75020",
+ "lat": 48.85141,
+ "lng": 2.40528,
+ "metro": "Maraîchers (9) ~160 m",
+ "pid": "ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+rouge+aux+l%C3%A8vres&query_place_id=ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+rouge+aux+lèvres&destination_place_id=ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

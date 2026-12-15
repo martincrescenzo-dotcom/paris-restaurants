@@ -1,15 +1,21 @@
 {
  "id": "p578",
- "place_id": "ChIJASa1Y01t5kcReTqic-SH3zI",
  "name": "Brunchy Café Paris",
- "arrondissement": 20,
- "address": "33 Rue du Surmelin, 75020 Paris, France",
- "location": null,
- "cuisines": [],
+ "arr": 20,
+ "addr": "33 Rue du Surmelin, 75020",
  "themes": [
   "brunch"
  ],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brunchy+Caf%C3%A9+Paris&query_place_id=ChIJASa1Y01t5kcReTqic-SH3zI",
+ "lat": 48.86902,
+ "lng": 2.40494,
+ "metro": "Pelleport (3bis) ~260 m",
+ "pid": "ChIJASa1Y01t5kcReTqic-SH3zI",
+ "cl": "brunch",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Brunchy+Caf%C3%A9+Paris&query_place_id=ChIJASa1Y01t5kcReTqic-SH3zI",
+ "lists": [
+  "brunch"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Brunchy+Café+Paris&destination_place_id=ChIJASa1Y01t5kcReTqic-SH3zI",
  "in_lists": [
   {
    "id": "brunch",
@@ -17,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,19 +1,24 @@
 {
  "id": "p056",
- "place_id": "ChIJ_2DTyuhx5kcRU223k4_UePM",
  "name": "Le Cèdre",
- "arrondissement": 5,
- "address": "6 Rue Mouffetard, 75005 Paris, France",
- "location": {
-  "lat": 48.8447415,
-  "lng": 2.3491192,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "6 Rue Mouffetard, 75005",
  "cuisines": [
   "middle-eastern"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+C%C3%A8dre&query_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM",
+ "lat": 48.84473,
+ "lng": 2.34913,
+ "metro": "Cardinal Lemoine (10) ~280 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJ_2DTyuhx5kcRU223k4_UePM",
+ "cl": "middle-eastern",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+C%C3%A8dre&query_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM",
+ "lists": [
+  "middle-eastern"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Cèdre&destination_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM",
  "in_lists": [
   {
    "id": "middle-eastern",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

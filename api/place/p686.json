@@ -1,0 +1,30 @@
+{
+ "id": "p686",
+ "name": "jjii restaurant",
+ "arr": 10,
+ "addr": "92 Rue du Faubourg Poissonnière, 75010",
+ "lat": 48.87787,
+ "lng": 2.34924,
+ "metro": "Poissonnière (7) ~90 m",
+ "hood": [
+  "gare-du-nord"
+ ],
+ "pid": "ChIJhaa5yeFv5kcR1CwvYTJdU5E",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=jjii+restaurant&query_place_id=ChIJhaa5yeFv5kcR1CwvYTJdU5E",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=jjii+restaurant&destination_place_id=ChIJhaa5yeFv5kcR1CwvYTJdU5E",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

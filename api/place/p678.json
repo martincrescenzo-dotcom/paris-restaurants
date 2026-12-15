@@ -1,0 +1,30 @@
+{
+ "id": "p678",
+ "name": "Les Confidences",
+ "arr": 8,
+ "addr": "12 Rue Jean Goujon, 75008",
+ "lat": 48.86646,
+ "lng": 2.30852,
+ "metro": "Franklin D. Roosevelt (1,9) ~290 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJN1bkwwdv5kcRVp8vmZOwrC4",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Les+Confidences&query_place_id=ChIJN1bkwwdv5kcRVp8vmZOwrC4",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Les+Confidences&destination_place_id=ChIJN1bkwwdv5kcRVp8vmZOwrC4",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

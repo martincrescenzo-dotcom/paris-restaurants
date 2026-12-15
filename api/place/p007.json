@@ -1,19 +1,25 @@
 {
  "id": "p007",
- "place_id": "ChIJX8M8ys1v5kcRPQhEarEQj5M",
  "name": "Bánh mì Kim Linh",
- "arrondissement": 2,
- "address": "9 Rue Tiquetonne, 75002 Paris, France",
- "location": {
-  "lat": 48.864373099999995,
-  "lng": 2.3494143,
-  "fetched": "2026-12-15"
- },
+ "arr": 2,
+ "addr": "9 Rue Tiquetonne, 75002",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+m%C3%AC+Kim+Linh&query_place_id=ChIJX8M8ys1v5kcRPQhEarEQj5M",
+ "lat": 48.86443,
+ "lng": 2.34938,
+ "metro": "Étienne Marcel (4) ~50 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil"
+ ],
+ "pid": "ChIJX8M8ys1v5kcRPQhEarEQj5M",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+m%C3%AC+Kim+Linh&query_place_id=ChIJX8M8ys1v5kcRPQhEarEQj5M",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bánh+mì+Kim+Linh&destination_place_id=ChIJX8M8ys1v5kcRPQhEarEQj5M",
  "in_lists": [
   {
    "id": "asian",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

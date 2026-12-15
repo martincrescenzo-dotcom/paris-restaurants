@@ -1,13 +1,18 @@
 {
  "id": "p434",
- "place_id": "ChIJRaRwLadv5kcRvB58Lez1MNI",
  "name": "SOGNO PARIS",
- "arrondissement": 16,
- "address": "42 Rue de l'Amiral Hamelin, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOGNO+PARIS&query_place_id=ChIJRaRwLadv5kcRvB58Lez1MNI",
+ "arr": 16,
+ "addr": "42 Rue de l'Amiral Hamelin, 75016",
+ "lat": 48.86821,
+ "lng": 2.29186,
+ "metro": "Boissière (6) ~190 m",
+ "pid": "ChIJRaRwLadv5kcRvB58Lez1MNI",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=SOGNO+PARIS&query_place_id=ChIJRaRwLadv5kcRvB58Lez1MNI",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=SOGNO+PARIS&destination_place_id=ChIJRaRwLadv5kcRvB58Lez1MNI",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

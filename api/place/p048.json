@@ -1,17 +1,21 @@
 {
  "id": "p048",
- "place_id": "ChIJI7jEef5x5kcRkWRFsJD96So",
  "name": "Bistro des Lettres",
- "arrondissement": 5,
- "address": "52 Bd Saint-Germain, 75005 Paris, France",
- "location": {
-  "lat": 48.85000050000001,
-  "lng": 2.3497224,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So",
+ "arr": 5,
+ "addr": "52 Bd Saint-Germain, 75005",
+ "lat": 48.84992,
+ "lng": 2.34982,
+ "metro": "Maubert Mutualité (10) ~120 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJI7jEef5x5kcRkWRFsJD96So",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bistro+des+Lettres&destination_place_id=ChIJI7jEef5x5kcRkWRFsJD96So",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

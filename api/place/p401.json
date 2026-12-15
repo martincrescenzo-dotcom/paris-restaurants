@@ -1,15 +1,22 @@
 {
  "id": "p401",
- "place_id": "ChIJ84mGHV1x5kcRynE7P6Vi8t0",
  "name": "OKAWARI パリ15区のお弁当屋さん",
- "arrondissement": 15,
- "address": "199 Rue de Vaugirard, 75015 Paris, France",
- "location": null,
+ "arr": 15,
+ "addr": "199 Rue de Vaugirard, 75015",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OKAWARI+%E3%83%91%E3%83%AA15%E5%8C%BA%E3%81%AE%E3%81%8A%E5%BC%81%E5%BD%93%E5%B1%8B%E3%81%95%E3%82%93&query_place_id=ChIJ84mGHV1x5kcRynE7P6Vi8t0",
+ "lat": 48.84228,
+ "lng": 2.31075,
+ "metro": "Pasteur (12,6) ~150 m",
+ "pid": "ChIJ84mGHV1x5kcRynE7P6Vi8t0",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=OKAWARI+%E3%83%91%E3%83%AA15%E5%8C%BA%E3%81%AE%E3%81%8A%E5%BC%81%E5%BD%93%E5%B1%8B%E3%81%95%E3%82%93&query_place_id=ChIJ84mGHV1x5kcRynE7P6Vi8t0",
+ "lists": [
+  "arr-15",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=OKAWARI+パリ15区のお弁当屋さん&destination_place_id=ChIJ84mGHV1x5kcRynE7P6Vi8t0",
  "in_lists": [
   {
    "id": "arr-15",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

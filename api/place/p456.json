@@ -1,15 +1,22 @@
 {
  "id": "p456",
- "place_id": "ChIJF9uUrKBv5kcRBFPUbWf6M14",
  "name": "Le Potager de Charlotte",
- "arrondissement": 17,
- "address": "21 Rue Rennequin, 75017 Paris, France",
- "location": null,
+ "arr": 17,
+ "addr": "21 Rue Rennequin, 75017",
  "cuisines": [
   "vegan"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Potager+de+Charlotte&query_place_id=ChIJF9uUrKBv5kcRBFPUbWf6M14",
+ "lat": 48.88161,
+ "lng": 2.29804,
+ "metro": "Péreire (3) ~370 m",
+ "pid": "ChIJF9uUrKBv5kcRBFPUbWf6M14",
+ "cl": "vegan",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Potager+de+Charlotte&query_place_id=ChIJF9uUrKBv5kcRBFPUbWf6M14",
+ "lists": [
+  "arr-17",
+  "vegan"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Potager+de+Charlotte&destination_place_id=ChIJF9uUrKBv5kcRBFPUbWf6M14",
  "in_lists": [
   {
    "id": "arr-17",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

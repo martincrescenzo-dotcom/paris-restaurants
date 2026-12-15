@@ -1,13 +1,22 @@
 {
  "id": "p199",
- "place_id": "ChIJe9UISv1t5kcRmu01A4B7R4U",
  "name": "Fong Lai 蓬莱",
- "arrondissement": 11,
- "address": "24 Rue Jean-Pierre Timbaud, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fong+Lai+%E8%93%AC%E8%8E%B1&query_place_id=ChIJe9UISv1t5kcRmu01A4B7R4U",
+ "arr": 11,
+ "addr": "24 Rue Jean-Pierre Timbaud, 75011",
+ "lat": 48.86545,
+ "lng": 2.36907,
+ "metro": "Oberkampf (5,9) ~100 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "pid": "ChIJe9UISv1t5kcRmu01A4B7R4U",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Fong+Lai+%E8%93%AC%E8%8E%B1&query_place_id=ChIJe9UISv1t5kcRmu01A4B7R4U",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Fong+Lai+蓬莱&destination_place_id=ChIJe9UISv1t5kcRmu01A4B7R4U",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,18 @@
 {
  "id": "p299",
- "place_id": "ChIJya-V6fJx5kcRhweonO-9MdU",
  "name": "Chefs du Quartier",
- "arrondissement": 13,
- "address": "12 Rue du Jura, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chefs+du+Quartier&query_place_id=ChIJya-V6fJx5kcRhweonO-9MdU",
+ "arr": 13,
+ "addr": "12 Rue du Jura, 75013",
+ "lat": 48.83716,
+ "lng": 2.35598,
+ "metro": "Les Gobelins (7) ~290 m",
+ "pid": "ChIJya-V6fJx5kcRhweonO-9MdU",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chefs+du+Quartier&query_place_id=ChIJya-V6fJx5kcRhweonO-9MdU",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chefs+du+Quartier&destination_place_id=ChIJya-V6fJx5kcRhweonO-9MdU",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,21 @@
 {
  "id": "p303",
- "place_id": "ChIJlTtXvdJx5kcRulJiPopmzTE",
  "name": "Cuccagna",
- "arrondissement": 13,
- "address": "69 Rue de la Glacière, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cuccagna&query_place_id=ChIJlTtXvdJx5kcRulJiPopmzTE",
+ "arr": 13,
+ "addr": "69 Rue de la Glacière, 75013",
+ "lat": 48.83036,
+ "lng": 2.34414,
+ "metro": "Glacière (6) ~100 m",
+ "hood": [
+  "butte-aux-cailles"
+ ],
+ "pid": "ChIJlTtXvdJx5kcRulJiPopmzTE",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Cuccagna&query_place_id=ChIJlTtXvdJx5kcRulJiPopmzTE",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Cuccagna&destination_place_id=ChIJlTtXvdJx5kcRulJiPopmzTE",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

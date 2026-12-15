@@ -1,24 +1,36 @@
 {
  "id": "p499",
- "place_id": "ChIJkT3sLqhv5kcRPfbrX2E5u18",
  "name": "Aléa",
- "arrondissement": 18,
- "address": "39 Rue Lamarck, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Al%C3%A9a&query_place_id=ChIJkT3sLqhv5kcRPfbrX2E5u18",
+ "arr": 18,
+ "addr": "39 Rue Lamarck, 75018",
+ "lat": 48.88933,
+ "lng": 2.34137,
+ "metro": "Lamarck Caulaincourt (12) ~190 m",
+ "hood": [
+  "montmartre"
+ ],
+ "pid": "ChIJkT3sLqhv5kcRPfbrX2E5u18",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Al%C3%A9a&query_place_id=ChIJkT3sLqhv5kcRPfbrX2E5u18",
+ "lists": [
+  "top-200",
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Aléa&destination_place_id=ChIJkT3sLqhv5kcRPfbrX2E5u18",
  "in_lists": [
-  {
-   "id": "arr-18",
-   "name": "TOP MAP 18 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

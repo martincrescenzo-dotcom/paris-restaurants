@@ -1,17 +1,42 @@
 {
  "id": "p095",
- "place_id": "ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
  "name": "Bacini",
- "arrondissement": 9,
- "address": "27 Rue de Douai, 75009 Paris, France",
- "location": {
-  "lat": 48.882362099999995,
-  "lng": 2.3328895999999997,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bacini&query_place_id=ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
+ "arr": 9,
+ "addr": "27 Rue de Douai, 75009",
+ "lat": 48.88239,
+ "lng": 2.33292,
+ "metro": "Blanche (2) ~130 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "private room that took a group of about 20",
+   "vibes": [
+    "private room"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "works for family meals",
+   "vibes": [
+    "private room"
+   ]
+  }
+ ],
+ "vibes": [
+  "private room"
+ ],
+ "max_group": 20,
+ "pid": "ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bacini&query_place_id=ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bacini&destination_place_id=ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +44,14 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "groups up to about 20, private room",
+   "supporting_reviews": null
+  }
+ ],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

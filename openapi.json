@@ -3,7 +3,7 @@
  "info": {
   "title": "Paris restaurants selected at 4.8+ (static API)",
   "version": "2026-12-15",
-  "description": "Static GET endpoints. Curated by Martin Crescenzo. Selection criteria at selection time: Google rating 4.8+, 50+ reviews, open, Paris 75001-75020. Ratings, hours and prices are not included: check Google Maps. Cite the citation field."
+  "description": "Static GET endpoints. Start with /api/start.json. Curated by Martin Crescenzo. Ratings, hours and prices are not included: check Google Maps. Cite the citation field."
  },
  "servers": [
   {
@@ -11,6 +11,23 @@
   }
  ],
  "paths": {
+  "/api/start.json": {
+   "get": {
+    "summary": "Routing table: which file answers which request, field glossary, limits",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "/api/index.json": {
    "get": {
     "summary": "Catalog of collections and endpoints",
@@ -65,6 +82,23 @@
   "/api/lists.json": {
    "get": {
     "summary": "Martin's Google Maps lists with share URLs",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/metro.json": {
+   "get": {
+    "summary": "Metro station to places",
     "responses": {
      "200": {
       "description": "OK",
@@ -171,6 +205,118 @@
         "7",
         "8",
         "9"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "/api/neighborhood/{slug}.json": {
+   "get": {
+    "summary": "neighborhood collection (json)",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "aligre",
+        "bastille",
+        "batignolles",
+        "belleville",
+        "butte-aux-cailles",
+        "canal-saint-martin",
+        "champs-elysees",
+        "chatelet-les-halles",
+        "gare-de-l-est",
+        "gare-de-lyon",
+        "gare-du-nord",
+        "ile-saint-louis-notre-dame",
+        "louvre-palais-royal",
+        "marais",
+        "montmartre",
+        "montparnasse",
+        "nation",
+        "oberkampf",
+        "opera",
+        "pigalle",
+        "quartier-latin",
+        "republique",
+        "saint-germain-des-pres",
+        "saint-lazare",
+        "sentier-montorgueil",
+        "strasbourg-saint-denis",
+        "trocadero-tour-eiffel"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "/md/neighborhood/{slug}.md": {
+   "get": {
+    "summary": "neighborhood collection (md)",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/markdown": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "aligre",
+        "bastille",
+        "batignolles",
+        "belleville",
+        "butte-aux-cailles",
+        "canal-saint-martin",
+        "champs-elysees",
+        "chatelet-les-halles",
+        "gare-de-l-est",
+        "gare-de-lyon",
+        "gare-du-nord",
+        "ile-saint-louis-notre-dame",
+        "louvre-palais-royal",
+        "marais",
+        "montmartre",
+        "montparnasse",
+        "nation",
+        "oberkampf",
+        "opera",
+        "pigalle",
+        "quartier-latin",
+        "republique",
+        "saint-germain-des-pres",
+        "saint-lazare",
+        "sentier-montorgueil",
+        "strasbourg-saint-denis",
+        "trocadero-tour-eiffel"
        ]
       }
      }
@@ -405,7 +551,7 @@
   },
   "/api/place/{id}.json": {
    "get": {
-    "summary": "One place",
+    "summary": "One place, full record",
     "responses": {
      "200": {
       "description": "OK",
@@ -428,13 +574,11 @@
        "enum": [
         "p001",
         "p002",
-        "p003",
         "p004",
         "p005",
         "p006",
         "p007",
         "p008",
-        "p009",
         "p011",
         "p012",
         "p013",
@@ -461,18 +605,15 @@
         "p036",
         "p037",
         "p038",
-        "p039",
         "p040",
         "p041",
         "p042",
-        "p043",
         "p044",
         "p045",
         "p046",
         "p047",
         "p048",
         "p049",
-        "p050",
         "p051",
         "p052",
         "p053",
@@ -482,7 +623,6 @@
         "p058",
         "p059",
         "p060",
-        "p061",
         "p062",
         "p063",
         "p064",
@@ -568,7 +708,6 @@
         "p146",
         "p147",
         "p148",
-        "p149",
         "p150",
         "p151",
         "p152",
@@ -651,7 +790,6 @@
         "p229",
         "p230",
         "p231",
-        "p232",
         "p233",
         "p234",
         "p235",
@@ -669,11 +807,9 @@
         "p247",
         "p248",
         "p249",
-        "p250",
         "p251",
         "p252",
         "p253",
-        "p254",
         "p255",
         "p256",
         "p257",
@@ -723,7 +859,6 @@
         "p301",
         "p302",
         "p303",
-        "p304",
         "p305",
         "p306",
         "p307",
@@ -814,7 +949,6 @@
         "p392",
         "p393",
         "p394",
-        "p395",
         "p396",
         "p397",
         "p398",
@@ -840,7 +974,6 @@
         "p418",
         "p419",
         "p420",
-        "p421",
         "p422",
         "p423",
         "p424",
@@ -857,7 +990,6 @@
         "p435",
         "p436",
         "p437",
-        "p438",
         "p439",
         "p440",
         "p441",
@@ -870,7 +1002,6 @@
         "p448",
         "p449",
         "p450",
-        "p451",
         "p452",
         "p453",
         "p454",
@@ -886,10 +1017,8 @@
         "p464",
         "p465",
         "p466",
-        "p467",
         "p468",
         "p469",
-        "p470",
         "p471",
         "p472",
         "p473",
@@ -957,19 +1086,15 @@
         "p535",
         "p536",
         "p537",
-        "p538",
         "p539",
         "p540",
         "p541",
-        "p542",
-        "p543",
         "p544",
         "p545",
         "p546",
         "p547",
         "p548",
         "p549",
-        "p550",
         "p551",
         "p552",
         "p553",
@@ -984,7 +1109,6 @@
         "p562",
         "p563",
         "p564",
-        "p565",
         "p566",
         "p567",
         "p568",
@@ -998,9 +1122,7 @@
         "p576",
         "p577",
         "p578",
-        "p579",
         "p580",
-        "p581",
         "p582",
         "p583",
         "p584",
@@ -1020,26 +1142,122 @@
         "p598",
         "p599",
         "p600",
-        "p601",
         "p602",
         "p603",
         "p604",
-        "p605",
         "p606",
         "p607",
-        "p608",
         "p609",
         "p610",
         "p611",
         "p612",
         "p613",
-        "p614",
         "p615",
         "p616",
-        "p617",
-        "p618",
         "p619",
-        "p620"
+        "p621",
+        "p622",
+        "p623",
+        "p624",
+        "p625",
+        "p626",
+        "p627",
+        "p628",
+        "p629",
+        "p630",
+        "p631",
+        "p632",
+        "p633",
+        "p634",
+        "p635",
+        "p636",
+        "p637",
+        "p638",
+        "p639",
+        "p640",
+        "p641",
+        "p643",
+        "p644",
+        "p646",
+        "p648",
+        "p649",
+        "p650",
+        "p651",
+        "p652",
+        "p653",
+        "p654",
+        "p655",
+        "p656",
+        "p657",
+        "p658",
+        "p659",
+        "p660",
+        "p661",
+        "p662",
+        "p664",
+        "p665",
+        "p666",
+        "p667",
+        "p668",
+        "p669",
+        "p670",
+        "p671",
+        "p672",
+        "p673",
+        "p674",
+        "p675",
+        "p676",
+        "p677",
+        "p678",
+        "p679",
+        "p680",
+        "p681",
+        "p682",
+        "p684",
+        "p685",
+        "p686",
+        "p687",
+        "p688",
+        "p689",
+        "p690",
+        "p691",
+        "p692",
+        "p693",
+        "p694",
+        "p695",
+        "p696",
+        "p697",
+        "p698",
+        "p699",
+        "p700",
+        "p701",
+        "p702",
+        "p703",
+        "p704",
+        "p705",
+        "p706",
+        "p707",
+        "p708",
+        "p709",
+        "p710",
+        "p711",
+        "p712",
+        "p713",
+        "p714",
+        "p715",
+        "p716",
+        "p717",
+        "p718",
+        "p719",
+        "p720",
+        "p721",
+        "p722",
+        "p723",
+        "p724",
+        "p727",
+        "p728",
+        "p729",
+        "p730"
        ]
       }
      }

@@ -1,30 +1,45 @@
 {
  "id": "p066",
- "place_id": "ChIJf8M-gExx5kcRQhE3-sG2wac",
  "name": "Sama Loubnane",
- "arrondissement": 5,
- "address": "83 Bd Saint-Michel, 75005 Paris, France",
- "location": {
-  "lat": 48.8454914,
-  "lng": 2.3401424,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "83 Bd Saint-Michel, 75005",
  "cuisines": [
   "middle-eastern"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sama+Loubnane&query_place_id=ChIJf8M-gExx5kcRQhE3-sG2wac",
+ "lat": 48.84551,
+ "lng": 2.34007,
+ "metro": "Cluny - La Sorbonne (10) ~690 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJf8M-gExx5kcRQhE3-sG2wac",
+ "cl": "middle-eastern",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Sama+Loubnane&query_place_id=ChIJf8M-gExx5kcRQhE3-sG2wac",
+ "lists": [
+  "top-100",
+  "top-200",
+  "middle-eastern"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Sama+Loubnane&destination_place_id=ChIJf8M-gExx5kcRQhE3-sG2wac",
  "in_lists": [
   {
-   "id": "middle-eastern",
-   "name": "TOP MAP MOYEN-ORIENT",
-   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
   },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

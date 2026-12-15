@@ -1,13 +1,21 @@
 {
  "id": "p490",
- "place_id": "ChIJVwz8cQBv5kcRK_x6Pp7ARcA",
  "name": "SUPREME DURUM",
- "arrondissement": 17,
- "address": "63 Rue des Dames, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SUPREME+DURUM&query_place_id=ChIJVwz8cQBv5kcRK_x6Pp7ARcA",
+ "arr": 17,
+ "addr": "63 Rue des Dames, 75017",
+ "lat": 48.88372,
+ "lng": 2.32117,
+ "metro": "Rome (2) ~160 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJVwz8cQBv5kcRK_x6Pp7ARcA",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=SUPREME+DURUM&query_place_id=ChIJVwz8cQBv5kcRK_x6Pp7ARcA",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=SUPREME+DURUM&destination_place_id=ChIJVwz8cQBv5kcRK_x6Pp7ARcA",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

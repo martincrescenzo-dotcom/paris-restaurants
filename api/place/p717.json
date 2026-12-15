@@ -1,0 +1,31 @@
+{
+ "id": "p717",
+ "name": "Chez Marie  paris 10",
+ "arr": 10,
+ "addr": "1 bis Rue Martel, 75010",
+ "lat": 48.87405,
+ "lng": 2.35303,
+ "metro": "Château d'Eau / Mairie du 10e (4) ~280 m",
+ "hood": [
+  "gare-de-l-est",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJ4W2vWUNv5kcReh--RiALwwc",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Marie++paris+10&query_place_id=ChIJ4W2vWUNv5kcReh--RiALwwc",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Marie+paris+10&destination_place_id=ChIJ4W2vWUNv5kcReh--RiALwwc",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

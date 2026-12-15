@@ -1,13 +1,21 @@
 {
  "id": "p344",
- "place_id": "ChIJT45xBctx5kcRocYQydn9jyE",
  "name": "Ker Beer - Bar à bières",
- "arrondissement": 14,
- "address": "10 Rue Vandamme, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ker+Beer+-+Bar+%C3%A0+bi%C3%A8res&query_place_id=ChIJT45xBctx5kcRocYQydn9jyE",
+ "arr": 14,
+ "addr": "10 Rue Vandamme, 75014",
+ "lat": 48.8396,
+ "lng": 2.32291,
+ "metro": "Gaîté (13) ~110 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJT45xBctx5kcRocYQydn9jyE",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Ker+Beer+-+Bar+%C3%A0+bi%C3%A8res&query_place_id=ChIJT45xBctx5kcRocYQydn9jyE",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Ker+Beer+-+Bar+à+bières&destination_place_id=ChIJT45xBctx5kcRocYQydn9jyE",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

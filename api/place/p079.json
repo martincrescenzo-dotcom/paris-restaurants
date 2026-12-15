@@ -1,30 +1,45 @@
 {
  "id": "p079",
- "place_id": "ChIJW0ICZg5v5kcRvyEFYPJKYxo",
  "name": "Akabeko - Restaurant fusion franco japonais",
- "arrondissement": 7,
- "address": "40 Rue de l'Université, 75007 Paris, France",
- "location": {
-  "lat": 48.8576715,
-  "lng": 2.3283996,
-  "fetched": "2026-12-15"
- },
+ "arr": 7,
+ "addr": "40 Rue de l'Université, 75007",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Akabeko+-+Restaurant+fusion+franco+japonais&query_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo",
+ "lat": 48.85762,
+ "lng": 2.32838,
+ "metro": "Rue du Bac (12) ~330 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "pid": "ChIJW0ICZg5v5kcRvyEFYPJKYxo",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Akabeko+-+Restaurant+fusion+franco+japonais&query_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo",
+ "lists": [
+  "top-200",
+  "arr-7",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Akabeko+-+Restaurant+fusion+franco+japonais&destination_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo",
  "in_lists": [
-  {
-   "id": "japanese",
-   "name": "TOP MAP JAPONAIS",
-   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  },
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

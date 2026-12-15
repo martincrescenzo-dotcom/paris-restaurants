@@ -1,19 +1,33 @@
 {
  "id": "p427",
- "place_id": "ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
  "name": "Le Jean Michel Breizh",
- "arrondissement": 16,
- "address": "7 Rue Gros, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Jean+Michel+Breizh&query_place_id=ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
+ "arr": 16,
+ "addr": "7 Rue Gros, 75016",
+ "lat": 48.85127,
+ "lng": 2.27736,
+ "metro": "Mirabeau (10) ~570 m",
+ "pid": "ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Jean+Michel+Breizh&query_place_id=ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
+ "lists": [
+  "top-100",
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Jean+Michel+Breizh&destination_place_id=ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-16",
    "name": "TOP MAP 16 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

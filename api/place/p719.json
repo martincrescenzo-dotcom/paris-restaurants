@@ -1,0 +1,30 @@
+{
+ "id": "p719",
+ "name": "Un Air de Famille",
+ "arr": 10,
+ "addr": "26 R. du Château Landon, 75010",
+ "lat": 48.8817,
+ "lng": 2.36309,
+ "metro": "Louis Blanc (7,7bis) ~140 m",
+ "hood": [
+  "gare-du-nord"
+ ],
+ "pid": "ChIJu6XfTXFu5kcRpoN4xJDUrVI",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Un+Air+de+Famille&query_place_id=ChIJu6XfTXFu5kcRpoN4xJDUrVI",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Un+Air+de+Famille&destination_place_id=ChIJu6XfTXFu5kcRpoN4xJDUrVI",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

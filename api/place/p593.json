@@ -1,24 +1,59 @@
 {
  "id": "p593",
- "place_id": "ChIJvwDvt2Vt5kcRsbXQFTrOETU",
  "name": "Restaurant Enat",
- "arrondissement": 20,
- "address": "312 Rue des Pyrénées, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Enat&query_place_id=ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+ "arr": 20,
+ "addr": "312 Rue des Pyrénées, 75020",
+ "lat": 48.87255,
+ "lng": 2.39131,
+ "metro": "Jourdain (11) ~320 m",
+ "hood": [
+  "belleville"
+ ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "tables for 12 to 14"
+  },
+  {
+   "id": "family",
+   "why": "works for family meals"
+  }
+ ],
+ "max_group": 14,
+ "pid": "ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Enat&query_place_id=ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Enat&destination_place_id=ChIJvwDvt2Vt5kcRsbXQFTrOETU",
  "in_lists": [
   {
-   "id": "arr-20",
-   "name": "TOP MAP 20 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
   },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "tables for 12 to 14",
+   "supporting_reviews": null
+  }
+ ],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

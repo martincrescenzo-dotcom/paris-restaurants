@@ -1,13 +1,18 @@
 {
  "id": "p417",
- "place_id": "ChIJZcCsrr975kcRnjrrevS3JeU",
  "name": "Chez Achille",
- "arrondissement": 16,
- "address": "137 Av. de Versailles, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Achille&query_place_id=ChIJZcCsrr975kcRnjrrevS3JeU",
+ "arr": 16,
+ "addr": "137 Av. de Versailles, 75016",
+ "lat": 48.8424,
+ "lng": 2.26857,
+ "metro": "Chardon Lagache (10) ~350 m",
+ "pid": "ChIJZcCsrr975kcRnjrrevS3JeU",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Achille&query_place_id=ChIJZcCsrr975kcRnjrrevS3JeU",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Achille&destination_place_id=ChIJZcCsrr975kcRnjrrevS3JeU",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

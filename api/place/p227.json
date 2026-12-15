@@ -1,15 +1,26 @@
 {
  "id": "p227",
- "place_id": "ChIJsV6fjq9z5kcRPAUi1NQc3SI",
  "name": "Mori café",
- "arrondissement": 11,
- "address": "2 Rue des Taillandiers, 75011 Paris, France",
- "location": null,
+ "arr": 11,
+ "addr": "2 Rue des Taillandiers, 75011",
  "cuisines": [
   "vegan"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mori+caf%C3%A9&query_place_id=ChIJsV6fjq9z5kcRPAUi1NQc3SI",
+ "lat": 48.85343,
+ "lng": 2.37576,
+ "metro": "Ledru Rollin (8) ~220 m",
+ "hood": [
+  "bastille",
+  "aligre"
+ ],
+ "pid": "ChIJsV6fjq9z5kcRPAUi1NQc3SI",
+ "cl": "vegan",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mori+caf%C3%A9&query_place_id=ChIJsV6fjq9z5kcRPAUi1NQc3SI",
+ "lists": [
+  "arr-11",
+  "vegan"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mori+café&destination_place_id=ChIJsV6fjq9z5kcRPAUi1NQc3SI",
  "in_lists": [
   {
    "id": "arr-11",
@@ -22,5 +33,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

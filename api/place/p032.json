@@ -1,17 +1,22 @@
 {
  "id": "p032",
- "place_id": "ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
  "name": "Le Reflet",
- "arrondissement": 3,
- "address": "11 Rue de Braque, 75003 Paris, France",
- "location": {
-  "lat": 48.8611253,
-  "lng": 2.3562227,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Reflet&query_place_id=ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
+ "arr": 3,
+ "addr": "11 Rue de Braque, 75003",
+ "lat": 48.86114,
+ "lng": 2.35624,
+ "metro": "Rambuteau (11) ~200 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles"
+ ],
+ "pid": "ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Reflet&query_place_id=ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Reflet&destination_place_id=ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

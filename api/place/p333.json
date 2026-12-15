@@ -1,13 +1,18 @@
 {
  "id": "p333",
- "place_id": "ChIJxUdyvfpx5kcRysE3R-o0sXU",
  "name": "Azhen",
- "arrondissement": 14,
- "address": "28 Rue d'Alésia, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Azhen&query_place_id=ChIJxUdyvfpx5kcRysE3R-o0sXU",
+ "arr": 14,
+ "addr": "28 Rue d'Alésia, 75014",
+ "lat": 48.82792,
+ "lng": 2.3308,
+ "metro": "Alésia (4) ~270 m",
+ "pid": "ChIJxUdyvfpx5kcRysE3R-o0sXU",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Azhen&query_place_id=ChIJxUdyvfpx5kcRysE3R-o0sXU",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Azhen&destination_place_id=ChIJxUdyvfpx5kcRysE3R-o0sXU",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

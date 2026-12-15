@@ -1,0 +1,31 @@
+{
+ "id": "p721",
+ "name": "BLOOM GARDEN Restaurant",
+ "arr": 10,
+ "addr": "23 R. du Château Landon, 75010",
+ "lat": 48.88137,
+ "lng": 2.36265,
+ "metro": "Louis Blanc (7,7bis) ~150 m",
+ "hood": [
+  "gare-de-l-est",
+  "gare-du-nord"
+ ],
+ "pid": "ChIJA1n6SqJv5kcRjEMCcj0PbI4",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=BLOOM+GARDEN+Restaurant&query_place_id=ChIJA1n6SqJv5kcRjEMCcj0PbI4",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=BLOOM+GARDEN+Restaurant&destination_place_id=ChIJA1n6SqJv5kcRjEMCcj0PbI4",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

@@ -1,13 +1,21 @@
 {
  "id": "p441",
- "place_id": "ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",
  "name": "Barepa - street food vénézuélienne",
- "arrondissement": 17,
- "address": "67 Rue des Dames, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barepa+-+street+food+v%C3%A9n%C3%A9zu%C3%A9lienne&query_place_id=ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",
+ "arr": 17,
+ "addr": "67 Rue des Dames, 75017",
+ "lat": 48.88366,
+ "lng": 2.32091,
+ "metro": "Rome (2) ~160 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Barepa+-+street+food+v%C3%A9n%C3%A9zu%C3%A9lienne&query_place_id=ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Barepa+-+street+food+vénézuélienne&destination_place_id=ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

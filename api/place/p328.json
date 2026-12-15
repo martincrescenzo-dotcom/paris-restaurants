@@ -1,15 +1,22 @@
 {
  "id": "p328",
- "place_id": "ChIJC71VNjdx5kcRAveqhwzdEWI",
  "name": "Tasty Saigon",
- "arrondissement": 13,
- "address": "101 Bd de l'Hôpital, 75013 Paris, France",
- "location": null,
+ "arr": 13,
+ "addr": "101 Bd de l'Hôpital, 75013",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tasty+Saigon&query_place_id=ChIJC71VNjdx5kcRAveqhwzdEWI",
+ "lat": 48.83723,
+ "lng": 2.36012,
+ "metro": "Saint-Marcel (5) ~150 m",
+ "pid": "ChIJC71VNjdx5kcRAveqhwzdEWI",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Tasty+Saigon&query_place_id=ChIJC71VNjdx5kcRAveqhwzdEWI",
+ "lists": [
+  "arr-13",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Tasty+Saigon&destination_place_id=ChIJC71VNjdx5kcRAveqhwzdEWI",
  "in_lists": [
   {
    "id": "arr-13",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

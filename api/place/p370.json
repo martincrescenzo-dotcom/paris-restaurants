@@ -1,16 +1,35 @@
 {
  "id": "p370",
- "place_id": "ChIJMTVoVZNx5kcRsEdlOaWBfKI",
  "name": "Uno Italian Pizza",
- "arrondissement": 14,
- "address": "6 Rue Montbrun, 75014 Paris, France",
- "location": null,
+ "arr": 14,
+ "addr": "6 Rue Montbrun, 75014",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Uno+Italian+Pizza&query_place_id=ChIJMTVoVZNx5kcRsEdlOaWBfKI",
+ "lat": 48.82902,
+ "lng": 2.32995,
+ "metro": "Alésia (4) ~220 m",
+ "pid": "ChIJMTVoVZNx5kcRsEdlOaWBfKI",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Uno+Italian+Pizza&query_place_id=ChIJMTVoVZNx5kcRsEdlOaWBfKI",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-14",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Uno+Italian+Pizza&destination_place_id=ChIJMTVoVZNx5kcRsEdlOaWBfKI",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-14",
    "name": "TOP MAP 14 ARRT",
@@ -20,12 +39,10 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
-  },
-  {
-   "id": "top-200",
-   "name": "BIG MAP TOP 200",
-   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,21 +1,46 @@
 {
  "id": "p144",
- "place_id": "ChIJvRrnqohv5kcRw52g9tqv3nc",
  "name": "IKA - Restaurant Curry Japonais Paris 10",
- "arrondissement": 10,
- "address": "26 Rue de Chabrol, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "26 Rue de Chabrol, 75010",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=IKA+-+Restaurant+Curry+Japonais+Paris+10&query_place_id=ChIJvRrnqohv5kcRw52g9tqv3nc",
+ "lat": 48.87692,
+ "lng": 2.35316,
+ "metro": "Poissonnière (7) ~320 m",
+ "hood": [
+  "gare-de-l-est",
+  "gare-du-nord"
+ ],
+ "pid": "ChIJvRrnqohv5kcRw52g9tqv3nc",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=IKA+-+Restaurant+Curry+Japonais+Paris+10&query_place_id=ChIJvRrnqohv5kcRw52g9tqv3nc",
+ "lists": [
+  "top-100",
+  "arr-10",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=IKA+-+Restaurant+Curry+Japonais+Paris+10&destination_place_id=ChIJvRrnqohv5kcRw52g9tqv3nc",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,19 +1,24 @@
 {
  "id": "p075",
- "place_id": "ChIJwXl0r1Zx5kcROBburF1IhKA",
  "name": "Osteria del Sesto",
- "arrondissement": 6,
- "address": "11 Rue de la Grande Chaumière, 75006 Paris, France",
- "location": {
-  "lat": 48.8422128,
-  "lng": 2.3306850999999997,
-  "fetched": "2026-12-15"
- },
+ "arr": 6,
+ "addr": "11 Rue de la Grande Chaumière, 75006",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Osteria+del+Sesto&query_place_id=ChIJwXl0r1Zx5kcROBburF1IhKA",
+ "lat": 48.8422,
+ "lng": 2.33068,
+ "metro": "Vavin (4) ~120 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJwXl0r1Zx5kcROBburF1IhKA",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Osteria+del+Sesto&query_place_id=ChIJwXl0r1Zx5kcROBburF1IhKA",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Osteria+del+Sesto&destination_place_id=ChIJwXl0r1Zx5kcROBburF1IhKA",
  "in_lists": [
   {
    "id": "italian",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,19 +1,21 @@
 {
  "id": "p052",
- "place_id": "ChIJ0ff45lRx5kcRMKbxY7P4RtU",
  "name": "Il était un burger...",
- "arrondissement": 5,
- "address": "78 Rue Mouffetard, 75005 Paris, France",
- "location": {
-  "lat": 48.8423789,
-  "lng": 2.3495616,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "78 Rue Mouffetard, 75005",
  "cuisines": [
   "burger"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Il+%C3%A9tait+un+burger...&query_place_id=ChIJ0ff45lRx5kcRMKbxY7P4RtU",
+ "lat": 48.84239,
+ "lng": 2.34969,
+ "metro": "Place Monge (7) ~190 m",
+ "pid": "ChIJ0ff45lRx5kcRMKbxY7P4RtU",
+ "cl": "burgers",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Il+%C3%A9tait+un+burger...&query_place_id=ChIJ0ff45lRx5kcRMKbxY7P4RtU",
+ "lists": [
+  "burgers"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Il+était+un+burger...&destination_place_id=ChIJ0ff45lRx5kcRMKbxY7P4RtU",
  "in_lists": [
   {
    "id": "burgers",
@@ -21,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

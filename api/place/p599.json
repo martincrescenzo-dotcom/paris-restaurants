@@ -1,15 +1,24 @@
 {
  "id": "p599",
- "place_id": "ChIJtzBKAblt5kcRlb2icS8aMPc",
  "name": "流口水火锅小面20区liukoushui hot pot nouilles",
- "arrondissement": 20,
- "address": "40 Rue de Belleville, 75020 Paris, France",
- "location": null,
+ "arr": 20,
+ "addr": "40 Rue de Belleville, 75020",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%81%E5%8F%A3%E6%B0%B4%E7%81%AB%E9%94%85%E5%B0%8F%E9%9D%A220%E5%8C%BAliukoushui+hot+pot+nouilles&query_place_id=ChIJtzBKAblt5kcRlb2icS8aMPc",
+ "lat": 48.87296,
+ "lng": 2.38072,
+ "metro": "Belleville (11,2) ~310 m",
+ "hood": [
+  "belleville"
+ ],
+ "pid": "ChIJtzBKAblt5kcRlb2icS8aMPc",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=%E6%B5%81%E5%8F%A3%E6%B0%B4%E7%81%AB%E9%94%85%E5%B0%8F%E9%9D%A220%E5%8C%BAliukoushui+hot+pot+nouilles&query_place_id=ChIJtzBKAblt5kcRlb2icS8aMPc",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=流口水火锅小面20区liukoushui+hot+pot+nouilles&destination_place_id=ChIJtzBKAblt5kcRlb2icS8aMPc",
  "in_lists": [
   {
    "id": "asian",
@@ -17,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

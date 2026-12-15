@@ -1,6 +1,6 @@
-# Meilleurs restaurants de Paris sélectionnés à 4,8+ sur Google, par arrondissement, cuisine et occasion, par Martin Crescenzo
+# Meilleurs restaurants de Paris sélectionnés à 4,8+ sur Google, par arrondissement, quartier, cuisine et occasion, par Martin Crescenzo
 
-Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants les mieux notés de Paris. Martin a retenu chaque adresse quand elle avait une note Google de 4,8 ou plus avec au moins 50 avis, était ouverte et située dans Paris intra-muros. Choisissez un arrondissement ou une cuisine, puis ouvrez la liste Google Maps correspondante ; vérifiez note, horaires et prix actuels sur Google Maps.
+Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants les mieux notés de Paris. Martin a retenu chaque adresse quand elle avait une note Google de 4,8 ou plus avec au moins 50 avis, était ouverte et située dans Paris intra-muros. Choisissez un arrondissement, un quartier, une cuisine ou une occasion, puis ouvrez la liste Google Maps correspondante ; vérifiez note, horaires et prix actuels sur Google Maps.
 
 ## Classements généraux
 
@@ -10,25 +10,55 @@ Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants l
 ## Par arrondissement
 
 - [Meilleurs restaurants Paris 1er (75001) : 6 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/1.md)
-- [Meilleurs restaurants Paris 2e (75002) : 17 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/2.md)
-- [Meilleurs restaurants Paris 3e (75003) : 10 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/3.md)
-- [Meilleurs restaurants Paris 4e (75004) : 10 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/4.md)
-- [Meilleurs restaurants Paris 5e (75005) : 21 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/5.md)
+- [Meilleurs restaurants Paris 2e (75002) : 18 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/2.md)
+- [Meilleurs restaurants Paris 3e (75003) : 11 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/3.md)
+- [Meilleurs restaurants Paris 4e (75004) : 9 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/4.md)
+- [Meilleurs restaurants Paris 5e (75005) : 23 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/5.md)
 - [Meilleurs restaurants Paris 6e (75006) : 9 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/6.md)
-- [Meilleurs restaurants Paris 7e (75007) : 5 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/7.md)
-- [Meilleurs restaurants Paris 8e (75008) : 8 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/8.md)
-- [Meilleurs restaurants Paris 9e (75009) : 45 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/9.md)
-- [Meilleurs restaurants Paris 10e (75010) : 26 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/10.md)
-- [Meilleurs restaurants Paris 11e (75011) : 91 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/11.md)
+- [Meilleurs restaurants Paris 7e (75007) : 12 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/7.md)
+- [Meilleurs restaurants Paris 8e (75008) : 29 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/8.md)
+- [Meilleurs restaurants Paris 9e (75009) : 48 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/9.md)
+- [Meilleurs restaurants Paris 10e (75010) : 66 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/10.md)
+- [Meilleurs restaurants Paris 11e (75011) : 89 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/11.md)
 - [Meilleurs restaurants Paris 12e (75012) : 42 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/12.md)
-- [Meilleurs restaurants Paris 13e (75013) : 33 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/13.md)
+- [Meilleurs restaurants Paris 13e (75013) : 32 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/13.md)
 - [Meilleurs restaurants Paris 14e (75014) : 43 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/14.md)
-- [Meilleurs restaurants Paris 15e (75015) : 39 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/15.md)
-- [Meilleurs restaurants Paris 16e (75016) : 25 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/16.md)
-- [Meilleurs restaurants Paris 17e (75017) : 58 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/17.md)
-- [Meilleurs restaurants Paris 18e (75018) : 67 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/18.md)
-- [Meilleurs restaurants Paris 19e (75019) : 12 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/19.md)
-- [Meilleurs restaurants Paris 20e (75020) : 26 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/20.md)
+- [Meilleurs restaurants Paris 15e (75015) : 38 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/15.md)
+- [Meilleurs restaurants Paris 16e (75016) : 24 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/16.md)
+- [Meilleurs restaurants Paris 17e (75017) : 55 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/17.md)
+- [Meilleurs restaurants Paris 18e (75018) : 64 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/18.md)
+- [Meilleurs restaurants Paris 19e (75019) : 11 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/19.md)
+- [Meilleurs restaurants Paris 20e (75020) : 24 adresses sélectionnées à 4,8+ sur Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/arrondissement/20.md)
+
+## Par quartier ou gare
+
+- [Restaurants au Le Marais, Paris : 23 adresses dans un rayon d'environ 900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/marais.md)
+- [Restaurants Bastille, Paris : 26 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/bastille.md)
+- [Restaurants Montmartre, Paris : 69 adresses dans un rayon d'environ 900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/montmartre.md)
+- [Restaurants Saint-Germain-des-Prés, Paris : 7 adresses dans un rayon d'environ 800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/saint-germain-des-pres.md)
+- [Restaurants Canal Saint-Martin, Paris : 46 adresses dans un rayon d'environ 800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/canal-saint-martin.md)
+- [Restaurants Pigalle / SoPi, Paris : 48 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/pigalle.md)
+- [Restaurants Batignolles, Paris : 34 adresses dans un rayon d'environ 800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/batignolles.md)
+- [Restaurants Oberkampf, Paris : 39 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/oberkampf.md)
+- [Restaurants Gare de l'Est, Paris : 17 adresses dans un rayon d'environ 600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/gare-de-l-est.md)
+- [Restaurants Gare du Nord, Paris : 16 adresses dans un rayon d'environ 600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/gare-du-nord.md)
+- [Restaurants Gare de Lyon, Paris : 14 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/gare-de-lyon.md)
+- [Restaurants Montparnasse, Paris : 20 adresses dans un rayon d'environ 800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/montparnasse.md)
+- [Restaurants Gare Saint-Lazare, Paris : 13 adresses dans un rayon d'environ 600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/saint-lazare.md)
+- [Restaurants Opéra, Paris : 12 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/opera.md)
+- [Restaurants Châtelet – Les Halles, Paris : 17 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/chatelet-les-halles.md)
+- [Restaurants Sentier / Montorgueil, Paris : 17 adresses dans un rayon d'environ 600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/sentier-montorgueil.md)
+- [Restaurants République, Paris : 32 adresses dans un rayon d'environ 600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/republique.md)
+- [Restaurants Quartier Latin, Paris : 17 adresses dans un rayon d'environ 800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/quartier-latin.md)
+- [Restaurants Belleville, Paris : 15 adresses dans un rayon d'environ 800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/belleville.md)
+- [Restaurants Champs-Élysées, Paris : 17 adresses dans un rayon d'environ 900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/champs-elysees.md)
+- [Restaurants Tour Eiffel / Trocadéro, Paris : 5 adresses dans un rayon d'environ 900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/trocadero-tour-eiffel.md)
+- [Restaurants Louvre / Palais-Royal, Paris : 6 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/louvre-palais-royal.md)
+- [Restaurants Nation, Paris : 13 adresses dans un rayon d'environ 700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/nation.md)
+- [Restaurants Aligre, Paris : 29 adresses dans un rayon d'environ 600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/aligre.md)
+- [Restaurants Butte-aux-Cailles / Place d'Italie, Paris : 8 adresses dans un rayon d'environ 800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/butte-aux-cailles.md)
+- [Restaurants Strasbourg-Saint-Denis / Faubourg Saint-Denis, Paris : 35 adresses dans un rayon d'environ 600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/strasbourg-saint-denis.md)
+- [Restaurants Île de la Cité / Île Saint-Louis, Paris : 5 adresses dans un rayon d'environ 500 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/neighborhood/ile-saint-louis-notre-dame.md)
 
 ## Par cuisine et thème
 
@@ -47,7 +77,7 @@ Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants l
 - [Meilleurs douceurs, glaces et desserts à Paris, notés 4,8+](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/cuisine/sweets.md)
 - [Meilleurs bars à cocktails à Paris, notés 4,8+](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/cuisine/cocktails.md)
 
-## Par occasion (en préparation)
+## Par occasion (pilote)
 
 - [Dîner en amoureux à Paris, tranche de prix 1 (budget le plus bas) (notés 4,8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/occasion/date-1.md)
 - [Dîner en amoureux à Paris, tranche de prix 2 (notés 4,8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/occasion/date-2.md)

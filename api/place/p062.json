@@ -1,19 +1,21 @@
 {
  "id": "p062",
- "place_id": "ChIJec6I8_Bx5kcRXsHTzcKn7fw",
  "name": "Osteria Brutto - Restaurant Italien Paris 5",
- "arrondissement": 5,
- "address": "15 Rue Gracieuse, 75005 Paris, France",
- "location": {
-  "lat": 48.8425138,
-  "lng": 2.3514424,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "15 Rue Gracieuse, 75005",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Osteria+Brutto+-+Restaurant+Italien+Paris+5&query_place_id=ChIJec6I8_Bx5kcRXsHTzcKn7fw",
+ "lat": 48.84248,
+ "lng": 2.35139,
+ "metro": "Place Monge (7) ~70 m",
+ "pid": "ChIJec6I8_Bx5kcRXsHTzcKn7fw",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Osteria+Brutto+-+Restaurant+Italien+Paris+5&query_place_id=ChIJec6I8_Bx5kcRXsHTzcKn7fw",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Osteria+Brutto+-+Restaurant+Italien+Paris+5&destination_place_id=ChIJec6I8_Bx5kcRXsHTzcKn7fw",
  "in_lists": [
   {
    "id": "italian",
@@ -21,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

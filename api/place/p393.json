@@ -1,24 +1,33 @@
 {
  "id": "p393",
- "place_id": "ChIJjWQrEoJx5kcRAWHy5u8oILA",
  "name": "Les Animés Restaurant",
- "arrondissement": 15,
- "address": "74 Rue Olivier de Serres, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Anim%C3%A9s+Restaurant&query_place_id=ChIJjWQrEoJx5kcRAWHy5u8oILA",
+ "arr": 15,
+ "addr": "74 Rue Olivier de Serres, 75015",
+ "lat": 48.83349,
+ "lng": 2.2946,
+ "metro": "Convention (12) ~420 m",
+ "pid": "ChIJjWQrEoJx5kcRAWHy5u8oILA",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Les+Anim%C3%A9s+Restaurant&query_place_id=ChIJjWQrEoJx5kcRAWHy5u8oILA",
+ "lists": [
+  "top-200",
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Les+Animés+Restaurant&destination_place_id=ChIJjWQrEoJx5kcRAWHy5u8oILA",
  "in_lists": [
-  {
-   "id": "arr-15",
-   "name": "TOP MAP 15 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

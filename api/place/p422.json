@@ -1,15 +1,22 @@
 {
  "id": "p422",
- "place_id": "ChIJ0_xzNQBw5kcRQhkYhT536L0",
  "name": "HSP La Table - Huîtres et Saumons de Passy",
- "arrondissement": 16,
- "address": "17 Rue de l'Annonciation, 75016 Paris, France",
- "location": null,
+ "arr": 16,
+ "addr": "17 Rue de l'Annonciation, 75016",
  "cuisines": [
   "seafood"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HSP+La+Table+-+Hu%C3%AEtres+et+Saumons+de+Passy&query_place_id=ChIJ0_xzNQBw5kcRQhkYhT536L0",
+ "lat": 48.85631,
+ "lng": 2.27973,
+ "metro": "La Muette (9) ~450 m",
+ "pid": "ChIJ0_xzNQBw5kcRQhkYhT536L0",
+ "cl": "seafood",
+ "maps": "https://www.google.com/maps/search/?api=1&query=HSP+La+Table+-+Hu%C3%AEtres+et+Saumons+de+Passy&query_place_id=ChIJ0_xzNQBw5kcRQhkYhT536L0",
+ "lists": [
+  "arr-16",
+  "seafood"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=HSP+La+Table+-+Huîtres+et+Saumons+de+Passy&destination_place_id=ChIJ0_xzNQBw5kcRQhkYhT536L0",
  "in_lists": [
   {
    "id": "arr-16",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

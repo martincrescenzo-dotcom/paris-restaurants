@@ -1,15 +1,25 @@
 {
  "id": "p131",
- "place_id": "ChIJn1dJFWVv5kcREL50dRpav8c",
  "name": "So Noodles",
- "arrondissement": 9,
- "address": "46 bis Rue de Clichy, 75009 Paris, France",
- "location": null,
+ "arr": 9,
+ "addr": "46 bis Rue de Clichy, 75009",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=So+Noodles&query_place_id=ChIJn1dJFWVv5kcREL50dRpav8c",
+ "lat": 48.87999,
+ "lng": 2.32917,
+ "metro": "Liège (13) ~160 m",
+ "hood": [
+  "pigalle",
+  "saint-lazare"
+ ],
+ "pid": "ChIJn1dJFWVv5kcREL50dRpav8c",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=So+Noodles&query_place_id=ChIJn1dJFWVv5kcREL50dRpav8c",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=So+Noodles&destination_place_id=ChIJn1dJFWVv5kcREL50dRpav8c",
  "in_lists": [
   {
    "id": "asian",
@@ -17,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

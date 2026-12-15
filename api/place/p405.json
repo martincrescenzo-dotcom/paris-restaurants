@@ -1,13 +1,18 @@
 {
  "id": "p405",
- "place_id": "ChIJ0zk0_Qdx5kcRwfeTELx5wJ0",
  "name": "Restaurant Goulu(e)",
- "arrondissement": 15,
- "address": "33 Rue Georges Pitard, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Goulu%28e%29&query_place_id=ChIJ0zk0_Qdx5kcRwfeTELx5wJ0",
+ "arr": 15,
+ "addr": "33 Rue Georges Pitard, 75015",
+ "lat": 48.83393,
+ "lng": 2.30965,
+ "metro": "Plaisance / Vercingétorix (13) ~400 m",
+ "pid": "ChIJ0zk0_Qdx5kcRwfeTELx5wJ0",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Goulu%28e%29&query_place_id=ChIJ0zk0_Qdx5kcRwfeTELx5wJ0",
+ "lists": [
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Goulu(e)&destination_place_id=ChIJ0zk0_Qdx5kcRwfeTELx5wJ0",
  "in_lists": [
   {
    "id": "arr-15",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

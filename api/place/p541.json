@@ -1,15 +1,25 @@
 {
  "id": "p541",
- "place_id": "ChIJg-mb4G9v5kcRWsVeuKsy6sk",
  "name": "Les Darons Wine Bar",
- "arrondissement": 18,
- "address": "104 Rue Caulaincourt, 75018 Paris, France",
- "location": null,
- "cuisines": [],
+ "arr": 18,
+ "addr": "104 Rue Caulaincourt, 75018",
  "themes": [
   "wine"
  ],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Darons+Wine+Bar&query_place_id=ChIJg-mb4G9v5kcRWsVeuKsy6sk",
+ "lat": 48.88957,
+ "lng": 2.33974,
+ "metro": "Lamarck Caulaincourt (12) ~70 m",
+ "hood": [
+  "montmartre"
+ ],
+ "pid": "ChIJg-mb4G9v5kcRWsVeuKsy6sk",
+ "cl": "wine",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Les+Darons+Wine+Bar&query_place_id=ChIJg-mb4G9v5kcRWsVeuKsy6sk",
+ "lists": [
+  "arr-18",
+  "wine"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Les+Darons+Wine+Bar&destination_place_id=ChIJg-mb4G9v5kcRWsVeuKsy6sk",
  "in_lists": [
   {
    "id": "arr-18",
@@ -22,5 +32,8 @@
    "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

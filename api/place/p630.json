@@ -1,0 +1,21 @@
+{
+ "id": "p630",
+ "name": "El Chalten Paris Bastille",
+ "maps": "https://www.google.com/maps/search/?api=1&query=El+Chalten+Paris+Bastille+Paris",
+ "cl": "top-100",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=El+Chalten+Paris+Bastille",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": null,
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

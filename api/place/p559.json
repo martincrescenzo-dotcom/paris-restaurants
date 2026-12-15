@@ -1,16 +1,29 @@
 {
  "id": "p559",
- "place_id": "ChIJPS_3kFdv5kcR4GwiC7yTM5g",
  "name": "TIBET CORNER",
- "arrondissement": 18,
- "address": "30 Bd de la Chapelle, 75018 Paris, France",
- "location": null,
+ "arr": 18,
+ "addr": "30 Bd de la Chapelle, 75018",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TIBET+CORNER&query_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+ "lat": 48.8924,
+ "lng": 2.35995,
+ "metro": "Marx Dormoy (12) ~210 m",
+ "pid": "ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=TIBET+CORNER&query_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+ "lists": [
+  "top-200",
+  "arr-18",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=TIBET+CORNER&destination_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-18",
    "name": "TOP MAP 18 ARRT",
@@ -20,12 +33,10 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
-  },
-  {
-   "id": "top-200",
-   "name": "BIG MAP TOP 200",
-   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

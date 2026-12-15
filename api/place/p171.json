@@ -1,13 +1,18 @@
 {
  "id": "p171",
- "place_id": "ChIJ-8NucBVz5kcRhlyGaH7Qqtc",
  "name": "BENTI - Restaurant tunisien Paris 11",
- "arrondissement": 11,
- "address": "31 Rue Léon Frot, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BENTI+-+Restaurant+tunisien+Paris+11&query_place_id=ChIJ-8NucBVz5kcRhlyGaH7Qqtc",
+ "arr": 11,
+ "addr": "31 Rue Léon Frot, 75011",
+ "lat": 48.85491,
+ "lng": 2.38719,
+ "metro": "Charonne (9) ~180 m",
+ "pid": "ChIJ-8NucBVz5kcRhlyGaH7Qqtc",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=BENTI+-+Restaurant+tunisien+Paris+11&query_place_id=ChIJ-8NucBVz5kcRhlyGaH7Qqtc",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=BENTI+-+Restaurant+tunisien+Paris+11&destination_place_id=ChIJ-8NucBVz5kcRhlyGaH7Qqtc",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

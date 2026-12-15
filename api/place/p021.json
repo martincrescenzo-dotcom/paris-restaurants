@@ -1,19 +1,25 @@
 {
  "id": "p021",
- "place_id": "ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
  "name": "Vin-Huit - Rue Léopold Bellan",
- "arrondissement": 2,
- "address": "28 Rue Léopold Bellan, 75002 Paris, France",
- "location": {
-  "lat": 48.8667921,
-  "lng": 2.3451999999999997,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
+ "arr": 2,
+ "addr": "28 Rue Léopold Bellan, 75002",
  "themes": [
   "wine"
  ],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vin-Huit+-+Rue+L%C3%A9opold+Bellan&query_place_id=ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
+ "lat": 48.86673,
+ "lng": 2.34527,
+ "metro": "Sentier (3) ~130 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil"
+ ],
+ "pid": "ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
+ "cl": "wine",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Vin-Huit+-+Rue+L%C3%A9opold+Bellan&query_place_id=ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
+ "lists": [
+  "wine"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Vin-Huit+-+Rue+Léopold+Bellan&destination_place_id=ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
  "in_lists": [
   {
    "id": "wine",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,18 @@
 {
  "id": "p414",
- "place_id": "ChIJD9Q6Oe9v5kcRtF0fJv7Mc4c",
  "name": "Brasserie Hector",
- "arrondissement": 16,
- "address": "21 Rue Galilée, 75116 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brasserie+Hector&query_place_id=ChIJD9Q6Oe9v5kcRtF0fJv7Mc4c",
+ "arr": 16,
+ "addr": "21 Rue Galilée, 75116",
+ "lat": 48.86881,
+ "lng": 2.29391,
+ "metro": "Kléber (6) ~280 m",
+ "pid": "ChIJD9Q6Oe9v5kcRtF0fJv7Mc4c",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Brasserie+Hector&query_place_id=ChIJD9Q6Oe9v5kcRtF0fJv7Mc4c",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Brasserie+Hector&destination_place_id=ChIJD9Q6Oe9v5kcRtF0fJv7Mc4c",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

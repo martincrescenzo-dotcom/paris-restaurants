@@ -1,19 +1,25 @@
 {
  "id": "p038",
- "place_id": "ChIJib1UvSpv5kcRMO1kCk6zjb4",
  "name": "Crêperie Elo",
- "arrondissement": 4,
- "address": "8 Rue Nicolas Flamel, 75004 Paris, France",
- "location": {
-  "lat": 48.858917999999996,
-  "lng": 2.3496758,
-  "fetched": "2026-12-15"
- },
+ "arr": 4,
+ "addr": "8 Rue Nicolas Flamel, 75004",
  "cuisines": [
   "creperie"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Elo&query_place_id=ChIJib1UvSpv5kcRMO1kCk6zjb4",
+ "lat": 48.85888,
+ "lng": 2.34966,
+ "metro": "Châtelet (1,11,14,4,7) ~190 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles"
+ ],
+ "pid": "ChIJib1UvSpv5kcRMO1kCk6zjb4",
+ "cl": "creperies",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Elo&query_place_id=ChIJib1UvSpv5kcRMO1kCk6zjb4",
+ "lists": [
+  "creperies"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Crêperie+Elo&destination_place_id=ChIJib1UvSpv5kcRMO1kCk6zjb4",
  "in_lists": [
   {
    "id": "creperies",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

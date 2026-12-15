@@ -1,13 +1,21 @@
 {
  "id": "p504",
- "place_id": "ChIJp-IIuZVv5kcR7calfqbNz7s",
  "name": "Au DéTour 18",
- "arrondissement": 18,
- "address": "15 Rue Ganneron, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+D%C3%A9Tour+18&query_place_id=ChIJp-IIuZVv5kcR7calfqbNz7s",
+ "arr": 18,
+ "addr": "15 Rue Ganneron, 75018",
+ "lat": 48.8867,
+ "lng": 2.32762,
+ "metro": "La Fourche (13) ~140 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJp-IIuZVv5kcR7calfqbNz7s",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Au+D%C3%A9Tour+18&query_place_id=ChIJp-IIuZVv5kcR7calfqbNz7s",
+ "lists": [
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Au+DéTour+18&destination_place_id=ChIJp-IIuZVv5kcR7calfqbNz7s",
  "in_lists": [
   {
    "id": "arr-18",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

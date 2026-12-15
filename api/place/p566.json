@@ -1,13 +1,18 @@
 {
  "id": "p566",
- "place_id": "ChIJ0bWKn0Bt5kcRiQ-ONJx2cfc",
  "name": "Döni Berliner Paris",
- "arrondissement": 19,
- "address": "17 Av. Secrétan, 75019 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=D%C3%B6ni+Berliner+Paris&query_place_id=ChIJ0bWKn0Bt5kcRiQ-ONJx2cfc",
+ "arr": 19,
+ "addr": "17 Av. Secrétan, 75019",
+ "lat": 48.88199,
+ "lng": 2.37178,
+ "metro": "Jaurès (2,5,7bis) ~90 m",
+ "pid": "ChIJ0bWKn0Bt5kcRiQ-ONJx2cfc",
+ "cl": "arr-19",
+ "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%B6ni+Berliner+Paris&query_place_id=ChIJ0bWKn0Bt5kcRiQ-ONJx2cfc",
+ "lists": [
+  "arr-19"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Döni+Berliner+Paris&destination_place_id=ChIJ0bWKn0Bt5kcRiQ-ONJx2cfc",
  "in_lists": [
   {
    "id": "arr-19",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

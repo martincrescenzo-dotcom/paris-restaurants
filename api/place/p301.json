@@ -1,24 +1,36 @@
 {
  "id": "p301",
- "place_id": "ChIJGQLtxTNx5kcR-ptiI1E2E7g",
  "name": "Chez Mimi",
- "arrondissement": 13,
- "address": "10 Rue Coypel, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Mimi&query_place_id=ChIJGQLtxTNx5kcR-ptiI1E2E7g",
+ "arr": 13,
+ "addr": "10 Rue Coypel, 75013",
+ "lat": 48.83328,
+ "lng": 2.35583,
+ "metro": "Place d'Italie - Italie 2 (5,6,7) ~240 m",
+ "hood": [
+  "butte-aux-cailles"
+ ],
+ "pid": "ChIJGQLtxTNx5kcR-ptiI1E2E7g",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Mimi&query_place_id=ChIJGQLtxTNx5kcR-ptiI1E2E7g",
+ "lists": [
+  "top-200",
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Mimi&destination_place_id=ChIJGQLtxTNx5kcR-ptiI1E2E7g",
  "in_lists": [
-  {
-   "id": "arr-13",
-   "name": "TOP MAP 13 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

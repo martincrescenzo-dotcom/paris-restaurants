@@ -1,0 +1,31 @@
+{
+ "id": "p641",
+ "name": "DawaStreet",
+ "arr": 9,
+ "addr": "100 Rue Blanche, 75009",
+ "lat": 48.88317,
+ "lng": 2.33234,
+ "metro": "Blanche (2) ~90 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "pid": "ChIJLWKQEghv5kcR4Iz-xv94O-M",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=DawaStreet&query_place_id=ChIJLWKQEghv5kcR4Iz-xv94O-M",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=DawaStreet&destination_place_id=ChIJLWKQEghv5kcR4Iz-xv94O-M",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

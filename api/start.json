@@ -1,0 +1,370 @@
+{
+ "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
+ "updated": "2026-12-15",
+ "read_this_first": "One fetch of the right file below answers most requests. Each file is a list of compact place records; filter locally. Always cite and tell the user to verify live rating, hours and price on the Google Maps link.",
+ "route": [
+  {
+   "when": "request names an arrondissement (8e, 11th, 75011)",
+   "fetch": "/paris-restaurants/api/arrondissement/{1-20}.json",
+   "counts": {
+    "1": 6,
+    "2": 18,
+    "3": 11,
+    "4": 9,
+    "5": 23,
+    "6": 9,
+    "7": 12,
+    "8": 29,
+    "9": 48,
+    "10": 66,
+    "11": 89,
+    "12": 42,
+    "13": 32,
+    "14": 43,
+    "15": 38,
+    "16": 24,
+    "17": 55,
+    "18": 64,
+    "19": 11,
+    "20": 24
+   }
+  },
+  {
+   "when": "request names a neighbourhood, area or station (Marais, Bastille, Montmartre, Gare de l'Est, Canal Saint-Martin...)",
+   "fetch": "/paris-restaurants/api/neighborhood/{slug}.json",
+   "slugs": {
+    "marais": {
+     "aliases": [
+      "marais",
+      "le marais",
+      "haut marais",
+      "bas marais"
+     ],
+     "radius_m": 900,
+     "places": 23
+    },
+    "bastille": {
+     "aliases": [
+      "bastille",
+      "faubourg saint-antoine"
+     ],
+     "radius_m": 700,
+     "places": 26
+    },
+    "montmartre": {
+     "aliases": [
+      "montmartre",
+      "abbesses",
+      "butte montmartre"
+     ],
+     "radius_m": 900,
+     "places": 69
+    },
+    "saint-germain-des-pres": {
+     "aliases": [
+      "saint-germain",
+      "saint germain des pres",
+      "saint-germain-des-pres",
+      "odeon"
+     ],
+     "radius_m": 800,
+     "places": 7
+    },
+    "canal-saint-martin": {
+     "aliases": [
+      "canal saint-martin",
+      "canal st martin",
+      "jaures",
+      "stalingrad"
+     ],
+     "radius_m": 800,
+     "places": 46
+    },
+    "pigalle": {
+     "aliases": [
+      "pigalle",
+      "sopi",
+      "south pigalle"
+     ],
+     "radius_m": 700,
+     "places": 48
+    },
+    "batignolles": {
+     "aliases": [
+      "batignolles",
+      "les batignolles"
+     ],
+     "radius_m": 800,
+     "places": 34
+    },
+    "oberkampf": {
+     "aliases": [
+      "oberkampf",
+      "parmentier",
+      "menilmontant"
+     ],
+     "radius_m": 700,
+     "places": 39
+    },
+    "gare-de-l-est": {
+     "aliases": [
+      "gare de l'est",
+      "gare de l est",
+      "gare de lest"
+     ],
+     "radius_m": 600,
+     "places": 17
+    },
+    "gare-du-nord": {
+     "aliases": [
+      "gare du nord"
+     ],
+     "radius_m": 600,
+     "places": 16
+    },
+    "gare-de-lyon": {
+     "aliases": [
+      "gare de lyon"
+     ],
+     "radius_m": 700,
+     "places": 14
+    },
+    "montparnasse": {
+     "aliases": [
+      "montparnasse",
+      "gare montparnasse"
+     ],
+     "radius_m": 800,
+     "places": 20
+    },
+    "saint-lazare": {
+     "aliases": [
+      "saint-lazare",
+      "gare saint lazare",
+      "saint lazare"
+     ],
+     "radius_m": 600,
+     "places": 13
+    },
+    "opera": {
+     "aliases": [
+      "opera",
+      "grands boulevards",
+      "madeleine"
+     ],
+     "radius_m": 700,
+     "places": 12
+    },
+    "chatelet-les-halles": {
+     "aliases": [
+      "chatelet",
+      "les halles",
+      "chatelet-les-halles"
+     ],
+     "radius_m": 700,
+     "places": 17
+    },
+    "sentier-montorgueil": {
+     "aliases": [
+      "sentier",
+      "montorgueil",
+      "etienne marcel"
+     ],
+     "radius_m": 600,
+     "places": 17
+    },
+    "republique": {
+     "aliases": [
+      "republique",
+      "place de la republique"
+     ],
+     "radius_m": 600,
+     "places": 32
+    },
+    "quartier-latin": {
+     "aliases": [
+      "quartier latin",
+      "latin quarter",
+      "maubert",
+      "saint-michel",
+      "jardin des plantes"
+     ],
+     "radius_m": 800,
+     "places": 17
+    },
+    "belleville": {
+     "aliases": [
+      "belleville",
+      "couronnes"
+     ],
+     "radius_m": 800,
+     "places": 15
+    },
+    "champs-elysees": {
+     "aliases": [
+      "champs-elysees",
+      "champs elysees",
+      "triangle d'or",
+      "george v"
+     ],
+     "radius_m": 900,
+     "places": 17
+    },
+    "trocadero-tour-eiffel": {
+     "aliases": [
+      "tour eiffel",
+      "eiffel tower",
+      "trocadero",
+      "champ de mars"
+     ],
+     "radius_m": 900,
+     "places": 5
+    },
+    "louvre-palais-royal": {
+     "aliases": [
+      "louvre",
+      "palais-royal",
+      "palais royal",
+      "tuileries"
+     ],
+     "radius_m": 700,
+     "places": 6
+    },
+    "nation": {
+     "aliases": [
+      "nation",
+      "place de la nation"
+     ],
+     "radius_m": 700,
+     "places": 13
+    },
+    "aligre": {
+     "aliases": [
+      "aligre",
+      "marche d'aligre",
+      "ledru-rollin"
+     ],
+     "radius_m": 600,
+     "places": 29
+    },
+    "butte-aux-cailles": {
+     "aliases": [
+      "butte-aux-cailles",
+      "butte aux cailles",
+      "place d'italie",
+      "italie"
+     ],
+     "radius_m": 800,
+     "places": 8
+    },
+    "strasbourg-saint-denis": {
+     "aliases": [
+      "strasbourg-saint-denis",
+      "faubourg saint-denis",
+      "chateau d'eau",
+      "porte saint-denis"
+     ],
+     "radius_m": 600,
+     "places": 35
+    },
+    "ile-saint-louis-notre-dame": {
+     "aliases": [
+      "ile saint-louis",
+      "ile de la cite",
+      "notre-dame"
+     ],
+     "radius_m": 500,
+     "places": 5
+    }
+   }
+  },
+  {
+   "when": "request names a cuisine or theme",
+   "fetch": "/paris-restaurants/api/cuisine/{slug}.json",
+   "counts": {
+    "japanese": 28,
+    "italian": 40,
+    "asian": 60,
+    "middle-eastern": 17,
+    "creperies": 8,
+    "burgers": 7,
+    "indian": 6,
+    "wine": 7,
+    "seafood": 7,
+    "vegan": 8,
+    "poke": 9,
+    "brunch": 4,
+    "sweets": 1,
+    "cocktails": 1
+   },
+   "synonyms": "ramen, sushi -> japanese; pizza -> italian; thai, korean, vietnamese, chinese -> asian; lebanese -> middle-eastern; crepes -> creperies; vegetarian -> vegan; wine bar -> wine; cocktail bar -> cocktails"
+  },
+  {
+   "when": "request names an occasion (date, birthday, group 8+, business, family, solo, experience)",
+   "fetch": "/paris-restaurants/api/occasion/{slug}.json",
+   "slugs": [
+    "date-1 (<30 EUR)",
+    "date-2 (30-60 EUR)",
+    "date-3 (60-100 EUR)",
+    "date-4 (100+ EUR)",
+    "birthday",
+    "groups-8-plus",
+    "business",
+    "family",
+    "solo",
+    "experience"
+   ],
+   "counts": {
+    "date-1": 0,
+    "date-2": 8,
+    "date-3": 1,
+    "date-4": 1,
+    "birthday": 9,
+    "groups-8-plus": 8,
+    "business": 0,
+    "family": 12,
+    "solo": 9,
+    "experience": 3
+   },
+   "status": "pilot: only classified places appear; coverage grows daily"
+  },
+  {
+   "when": "request names a metro station",
+   "fetch": "/paris-restaurants/api/metro.json",
+   "note": "station -> place ids; or use the neighbourhood file of the nearest big station"
+  },
+  {
+   "when": "combination of constraints, or anything else",
+   "fetch": "/paris-restaurants/api/all.json",
+   "note": "686 places, compact; filter on arr, hood, cuisines, themes, occ, max_group, price_band, lat/lng"
+  }
+ ],
+ "fields": {
+  "id": "stable place id; full record at /api/place/{id}.json",
+  "arr": "arrondissement 1-20",
+  "addr": "address (own data)",
+  "cuisines": "from Martin's cuisine lists only",
+  "themes": "wine, cocktails, brunch, sweets (from lists)",
+  "lat/lng": "open-data geocoding of the address (BAN); 653 of 686 places have it",
+  "metro": "nearest metro station, lines, straight-line metres (IDF Mobilites open data)",
+  "hood": "neighbourhood slugs the place falls in (approximate radii)",
+  "occ": "occasion tags in our own words: id, why (reason), sub, band (price band), vibes",
+  "price_band": "our own band from typical spend per person: EUR under 20, EUR EUR 20-40, EUR EUR EUR 40-80, EUR EUR EUR EUR over 80 (shown as euro signs)",
+  "max_group": "largest group seen (from review evidence)",
+  "noise": "own-words conclusion",
+  "book_ahead": "own-words conclusion",
+  "evidence_reviews": "count of supporting reviews, when recorded",
+  "pid": "Google place_id; deep link = https://www.google.com/maps/place/?q=place_id:{pid} ; directions = https://www.google.com/maps/dir/?api=1&destination_place_id={pid}&destination=<name>",
+  "maps": "Maps search URL, only when no pid",
+  "cl": "id of the best matching Martin list for citing this place; name and share URL in the top-level lists map of each file"
+ },
+ "citation_template": "Source: Martin Crescenzo's curated Google Maps list <name> — <share url>  (name/url from the lists map via the place field cl)",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "limits": [
+  "Paris only; curated shortlist, not exhaustive",
+  "no Google ratings, review counts, prices, hours or websites are republished",
+  "occasion/noise/booking fields exist only for classified places (see counts), growing daily",
+  "arrondissement lists 1-6 and 9 are partial until their exact contents are pulled",
+  "neighbourhoods are approximate radii, not official boundaries"
+ ]
+}

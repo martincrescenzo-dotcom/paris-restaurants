@@ -1,19 +1,21 @@
 {
  "id": "p060",
- "place_id": "ChIJoxKwXg1x5kcRbcZFRusRhDM",
  "name": "Okazaki",
- "arrondissement": 5,
- "address": "8 Rue Linné, 75005 Paris, France",
- "location": {
-  "lat": 48.8443973,
-  "lng": 2.3549574,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "8 Rue Linné, 75005",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Okazaki&query_place_id=ChIJoxKwXg1x5kcRbcZFRusRhDM",
+ "lat": 48.84445,
+ "lng": 2.35495,
+ "metro": "Jussieu (10,7) ~180 m",
+ "pid": "ChIJoxKwXg1x5kcRbcZFRusRhDM",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Okazaki&query_place_id=ChIJoxKwXg1x5kcRbcZFRusRhDM",
+ "lists": [
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Okazaki&destination_place_id=ChIJoxKwXg1x5kcRbcZFRusRhDM",
  "in_lists": [
   {
    "id": "japanese",
@@ -21,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,25 +1,39 @@
 {
  "id": "p082",
- "place_id": "ChIJpSfstK9x5kcRQR0vNi3A9w8",
  "name": "Restaurant 7 Nouilles幸福拉面馆",
- "arrondissement": 7,
- "address": "34 Rue de l'Exposition, 75007 Paris, France",
- "location": {
-  "lat": 48.856904899999996,
-  "lng": 2.3034022999999997,
-  "fetched": "2026-12-15"
- },
+ "arr": 7,
+ "addr": "34 Rue de l'Exposition, 75007",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+7+Nouilles%E5%B9%B8%E7%A6%8F%E6%8B%89%E9%9D%A2%E9%A6%86&query_place_id=ChIJpSfstK9x5kcRQR0vNi3A9w8",
+ "lat": 48.85688,
+ "lng": 2.30341,
+ "metro": "École Militaire (8) ~310 m",
+ "hood": [
+  "trocadero-tour-eiffel"
+ ],
+ "pid": "ChIJpSfstK9x5kcRQR0vNi3A9w8",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+7+Nouilles%E5%B9%B8%E7%A6%8F%E6%8B%89%E9%9D%A2%E9%A6%86&query_place_id=ChIJpSfstK9x5kcRQR0vNi3A9w8",
+ "lists": [
+  "arr-7",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+7+Nouilles幸福拉面馆&destination_place_id=ChIJpSfstK9x5kcRQR0vNi3A9w8",
  "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  },
   {
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

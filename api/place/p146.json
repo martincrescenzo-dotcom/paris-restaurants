@@ -1,21 +1,41 @@
 {
  "id": "p146",
- "place_id": "ChIJN-w445Vv5kcRUZzUX6OTbjw",
  "name": "Le daily syrien veggie",
- "arrondissement": 10,
- "address": "72 Rue du Faubourg Saint-Denis, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "72 Rue du Faubourg Saint-Denis, 75010",
  "cuisines": [
   "middle-eastern"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+daily+syrien+veggie&query_place_id=ChIJN-w445Vv5kcRUZzUX6OTbjw",
+ "lat": 48.87298,
+ "lng": 2.35464,
+ "metro": "Château d'Eau / Mairie du 10e (4) ~120 m",
+ "hood": [
+  "canal-saint-martin",
+  "gare-de-l-est",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJN-w445Vv5kcRUZzUX6OTbjw",
+ "cl": "middle-eastern",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+daily+syrien+veggie&query_place_id=ChIJN-w445Vv5kcRUZzUX6OTbjw",
+ "lists": [
+  "arr-10",
+  "middle-eastern"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+daily+syrien+veggie&destination_place_id=ChIJN-w445Vv5kcRUZzUX6OTbjw",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "middle-eastern",
    "name": "TOP MAP MOYEN-ORIENT",
    "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

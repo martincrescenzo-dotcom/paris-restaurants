@@ -1,19 +1,24 @@
 {
  "id": "p067",
- "place_id": "ChIJT9_IBi1x5kcROcbP9D-mUyY",
  "name": "Toscanino",
- "arrondissement": 5,
- "address": "4 Rue Mouffetard, 75005 Paris, France",
- "location": {
-  "lat": 48.844819099999995,
-  "lng": 2.3491058,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "4 Rue Mouffetard, 75005",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Toscanino&query_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
+ "lat": 48.84479,
+ "lng": 2.3491,
+ "metro": "Cardinal Lemoine (10) ~280 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJT9_IBi1x5kcROcbP9D-mUyY",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Toscanino&query_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Toscanino&destination_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
  "in_lists": [
   {
    "id": "italian",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

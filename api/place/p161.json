@@ -1,21 +1,40 @@
 {
  "id": "p161",
- "place_id": "ChIJRY2Ul_Bv5kcRo7scdh43SRM",
  "name": "SUPERBAO PARIS 10",
- "arrondissement": 10,
- "address": "3 Rue Yves Toudic, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "3 Rue Yves Toudic, 75010",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SUPERBAO+PARIS+10&query_place_id=ChIJRY2Ul_Bv5kcRo7scdh43SRM",
+ "lat": 48.86937,
+ "lng": 2.36406,
+ "metro": "République (11,3,5,8,9) ~190 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "pid": "ChIJRY2Ul_Bv5kcRo7scdh43SRM",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=SUPERBAO+PARIS+10&query_place_id=ChIJRY2Ul_Bv5kcRo7scdh43SRM",
+ "lists": [
+  "arr-10",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=SUPERBAO+PARIS+10&destination_place_id=ChIJRY2Ul_Bv5kcRo7scdh43SRM",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

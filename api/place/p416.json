@@ -1,13 +1,18 @@
 {
  "id": "p416",
- "place_id": "ChIJy9kbhldl5kcRw6saeXEhaNQ",
  "name": "Café Harcourt",
- "arrondissement": 16,
- "address": "6 Rue de Lota, 75116 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Harcourt&query_place_id=ChIJy9kbhldl5kcRw6saeXEhaNQ",
+ "arr": 16,
+ "addr": "6 Rue de Lota, 75116",
+ "lat": 48.86737,
+ "lng": 2.27599,
+ "metro": "Rue de la Pompe (9) ~420 m",
+ "pid": "ChIJy9kbhldl5kcRw6saeXEhaNQ",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Harcourt&query_place_id=ChIJy9kbhldl5kcRw6saeXEhaNQ",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Café+Harcourt&destination_place_id=ChIJy9kbhldl5kcRw6saeXEhaNQ",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

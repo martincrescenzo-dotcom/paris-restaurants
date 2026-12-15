@@ -1,19 +1,37 @@
 {
  "id": "p556",
- "place_id": "ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
  "name": "Signature",
- "arrondissement": 18,
- "address": "12 Rue des Trois Frères, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Signature&query_place_id=ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
+ "arr": 18,
+ "addr": "12 Rue des Trois Frères, 75018",
+ "lat": 48.88442,
+ "lng": 2.3413,
+ "metro": "Abbesses (12) ~250 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "pid": "ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Signature&query_place_id=ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
+ "lists": [
+  "top-200",
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Signature&destination_place_id=ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
  "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

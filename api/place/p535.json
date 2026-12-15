@@ -1,13 +1,21 @@
 {
  "id": "p535",
- "place_id": "ChIJlQK8-FBu5kcR1O7LiS46yrg",
  "name": "Le Petit 18ème",
- "arrondissement": 18,
- "address": "48 Rue Damrémont, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Petit+18%C3%A8me&query_place_id=ChIJlQK8-FBu5kcR1O7LiS46yrg",
+ "arr": 18,
+ "addr": "48 Rue Damrémont, 75018",
+ "lat": 48.89002,
+ "lng": 2.3341,
+ "metro": "Lamarck Caulaincourt (12) ~340 m",
+ "hood": [
+  "montmartre"
+ ],
+ "pid": "ChIJlQK8-FBu5kcR1O7LiS46yrg",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Petit+18%C3%A8me&query_place_id=ChIJlQK8-FBu5kcR1O7LiS46yrg",
+ "lists": [
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Petit+18ème&destination_place_id=ChIJlQK8-FBu5kcR1O7LiS46yrg",
  "in_lists": [
   {
    "id": "arr-18",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

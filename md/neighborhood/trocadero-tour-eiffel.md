@@ -1,0 +1,15 @@
+# Restaurants in Tour Eiffel / Trocadéro, Paris: 5 places within ~900 m
+
+Places from Martin's lists whose address is within about 900 m of Tour Eiffel / Trocadéro (approximate centre; our own definition, not an official boundary). Nearest metro is shown for each.
+
+Citation: Source: Martin Crescenzo's curated Paris restaurants — https://martincrescenzo-dotcom.github.io/paris-restaurants/ (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)
+
+Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
+
+Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/trocadero-tour-eiffel/
+
+- **Melagodo** (p397): 10 Rue Nélaton, 75015 Paris, France; metro Bir-Hakeim (6) ~120 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Melagodo&query_place_id=ChIJuydi56Zx5kcRC0kh-pV5jwM)
+- **Pertinence** (p657): 29 Rue de l'Exposition, 75007 Paris, France; metro École Militaire (8) ~330 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Pertinence&query_place_id=ChIJCUflYd9v5kcRdXFSXN7bOz0)
+- **Popu Bistro à Pizza** (p080): italian; 12 Rue du Champ de Mars, 75007 Paris, France; metro École Militaire (8) ~180 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI)
+- **Ravioli Queen 苗姐家手工饺子馆7区** (p081): asian; 27 Rue Augereau, 75007 Paris, France; metro École Militaire (8) ~340 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Ravioli+Queen+%E8%8B%97%E5%A7%90%E5%AE%B6%E6%89%8B%E5%B7%A5%E9%A5%BA%E5%AD%90%E9%A6%867%E5%8C%BA&query_place_id=ChIJDUx_o0Nx5kcRRjip6-wz7Qs)
+- **Restaurant 7 Nouilles幸福拉面馆** (p082): asian; 34 Rue de l'Exposition, 75007 Paris, France; metro École Militaire (8) ~310 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Restaurant+7+Nouilles%E5%B9%B8%E7%A6%8F%E6%8B%89%E9%9D%A2%E9%A6%86&query_place_id=ChIJpSfstK9x5kcRQR0vNi3A9w8)

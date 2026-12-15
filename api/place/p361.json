@@ -1,24 +1,51 @@
 {
  "id": "p361",
- "place_id": "ChIJVVVBbMxx5kcRohc_6HSUYWc",
  "name": "Pain et Olives \"La Crète\"",
- "arrondissement": 14,
- "address": "11 Rue d'Odessa, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pain+et+Olives+%22La+Cr%C3%A8te%22&query_place_id=ChIJVVVBbMxx5kcRohc_6HSUYWc",
- "in_lists": [
+ "arr": 14,
+ "addr": "11 Rue d'Odessa, 75014",
+ "lat": 48.84241,
+ "lng": 2.32466,
+ "metro": "Gare Montparnasse (12,13,4,6) ~150 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "occ": [
   {
-   "id": "arr-14",
-   "name": "TOP MAP 14 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
-  },
+   "id": "solo",
+   "why": "bakery-style grab-and-go",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "takeaway-leaning"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "takeaway-leaning"
+ ],
+ "pid": "ChIJVVVBbMxx5kcRohc_6HSUYWc",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pain+et+Olives+%22La+Cr%C3%A8te%22&query_place_id=ChIJVVVBbMxx5kcRohc_6HSUYWc",
+ "lists": [
+  "top-200",
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pain+et+Olives+\"La+Crète\"&destination_place_id=ChIJVVVBbMxx5kcRohc_6HSUYWc",
+ "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

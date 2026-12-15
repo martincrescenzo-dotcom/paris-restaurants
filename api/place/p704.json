@@ -1,0 +1,30 @@
+{
+ "id": "p704",
+ "name": "Jumbo Express",
+ "arr": 10,
+ "addr": "25 Rue Eugène Varlin, 75010",
+ "lat": 48.87893,
+ "lng": 2.36336,
+ "metro": "Château Landon (7) ~120 m",
+ "hood": [
+  "gare-de-l-est"
+ ],
+ "pid": "ChIJVa3ieHRu5kcR2ES89mHlwAU",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Jumbo+Express&query_place_id=ChIJVa3ieHRu5kcR2ES89mHlwAU",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Jumbo+Express&destination_place_id=ChIJVa3ieHRu5kcR2ES89mHlwAU",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

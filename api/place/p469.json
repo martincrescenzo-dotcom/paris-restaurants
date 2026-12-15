@@ -1,13 +1,21 @@
 {
  "id": "p469",
- "place_id": "ChIJ-5A0x9Vv5kcRkHkE8Du_hw4",
  "name": "Mova",
- "arrondissement": 17,
- "address": "39 Rue des Dames, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mova&query_place_id=ChIJ-5A0x9Vv5kcRkHkE8Du_hw4",
+ "arr": 17,
+ "addr": "39 Rue des Dames, 75017",
+ "lat": 48.88415,
+ "lng": 2.32329,
+ "metro": "Rome (2) ~230 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJ-5A0x9Vv5kcRkHkE8Du_hw4",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mova&query_place_id=ChIJ-5A0x9Vv5kcRkHkE8Du_hw4",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mova&destination_place_id=ChIJ-5A0x9Vv5kcRkHkE8Du_hw4",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

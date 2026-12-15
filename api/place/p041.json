@@ -1,19 +1,25 @@
 {
  "id": "p041",
- "place_id": "ChIJM99S_v9t5kcRj02d6p01blw",
  "name": "DICE Caffè",
- "arrondissement": 4,
- "address": "11 Rue du Pas de la Mule, 75004 Paris, France",
- "location": {
-  "lat": 48.8559262,
-  "lng": 2.3670624,
-  "fetched": "2026-12-15"
- },
+ "arr": 4,
+ "addr": "11 Rue du Pas de la Mule, 75004",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DICE+Caff%C3%A8&query_place_id=ChIJM99S_v9t5kcRj02d6p01blw",
+ "lat": 48.85592,
+ "lng": 2.36708,
+ "metro": "Chemin Vert (8) ~150 m",
+ "hood": [
+  "marais",
+  "bastille"
+ ],
+ "pid": "ChIJM99S_v9t5kcRj02d6p01blw",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=DICE+Caff%C3%A8&query_place_id=ChIJM99S_v9t5kcRj02d6p01blw",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=DICE+Caffè&destination_place_id=ChIJM99S_v9t5kcRj02d6p01blw",
  "in_lists": [
   {
    "id": "italian",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

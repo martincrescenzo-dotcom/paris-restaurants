@@ -1,0 +1,30 @@
+{
+ "id": "p633",
+ "name": "Haïnan chicken rice",
+ "arr": 2,
+ "addr": "6 Rue de Port-Mahon, 75002",
+ "lat": 48.86936,
+ "lng": 2.33417,
+ "metro": "Quatre Septembre (3) ~150 m",
+ "hood": [
+  "opera"
+ ],
+ "pid": "ChIJ6TJW64Zv5kcRX0x1tbXBzPo",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Ha%C3%AFnan+chicken+rice&query_place_id=ChIJ6TJW64Zv5kcRX0x1tbXBzPo",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Haïnan+chicken+rice&destination_place_id=ChIJ6TJW64Zv5kcRX0x1tbXBzPo",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

@@ -1,16 +1,29 @@
 {
  "id": "p582",
- "place_id": "ChIJuzyeTIht5kcRj7lUnG_P_Gs",
  "name": "Del Totorino la pizza au feu de bois",
- "arrondissement": 20,
- "address": "36 Rue de Bagnolet, 75020 Paris, France",
- "location": null,
+ "arr": 20,
+ "addr": "36 Rue de Bagnolet, 75020",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Del+Totorino+la+pizza+au+feu+de+bois&query_place_id=ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+ "lat": 48.8569,
+ "lng": 2.39789,
+ "metro": "Alexandre Dumas (2) ~250 m",
+ "pid": "ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Del+Totorino+la+pizza+au+feu+de+bois&query_place_id=ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+ "lists": [
+  "top-100",
+  "arr-20",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Del+Totorino+la+pizza+au+feu+de+bois&destination_place_id=ChIJuzyeTIht5kcRj7lUnG_P_Gs",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-20",
    "name": "TOP MAP 20 ARRT",
@@ -22,5 +35,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

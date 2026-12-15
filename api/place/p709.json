@@ -1,0 +1,31 @@
+{
+ "id": "p709",
+ "name": "Mangioni",
+ "arr": 10,
+ "addr": "23 Rue Saint-Vincent de Paul, 75010",
+ "lat": 48.88157,
+ "lng": 2.35254,
+ "metro": "Barbès Rochechouart (2,4) ~290 m",
+ "hood": [
+  "montmartre",
+  "gare-du-nord"
+ ],
+ "pid": "ChIJV33dQ4Zv5kcRmrFg2-Tf8I8",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mangioni&query_place_id=ChIJV33dQ4Zv5kcRmrFg2-Tf8I8",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mangioni&destination_place_id=ChIJV33dQ4Zv5kcRmrFg2-Tf8I8",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

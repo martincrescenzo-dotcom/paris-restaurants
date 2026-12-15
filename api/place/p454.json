@@ -1,24 +1,53 @@
 {
  "id": "p454",
- "place_id": "ChIJDw65z6Rv5kcRUcYNSnmvdPA",
  "name": "La maison du couscous 🇩🇿",
- "arrondissement": 17,
- "address": "28 Rue Vernier, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+maison+du+couscous+%F0%9F%87%A9%F0%9F%87%BF&query_place_id=ChIJDw65z6Rv5kcRUcYNSnmvdPA",
- "in_lists": [
+ "arr": 17,
+ "addr": "28 Rue Vernier, 75017",
+ "lat": 48.88439,
+ "lng": 2.29101,
+ "metro": "Porte de Champerret (3) ~260 m",
+ "occ": [
   {
-   "id": "arr-17",
-   "name": "TOP MAP 17 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+   "id": "groups-8-plus",
+   "why": "regularly seats tables of 10 to 15",
+   "band": "€€"
   },
+  {
+   "id": "family",
+   "why": "couscous house that works for family meals",
+   "band": "€€"
+  }
+ ],
+ "price_band": "€€",
+ "max_group": 15,
+ "pid": "ChIJDw65z6Rv5kcRUcYNSnmvdPA",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+maison+du+couscous+%F0%9F%87%A9%F0%9F%87%BF&query_place_id=ChIJDw65z6Rv5kcRUcYNSnmvdPA",
+ "lists": [
+  "top-200",
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+maison+du+couscous+🇩🇿&destination_place_id=ChIJDw65z6Rv5kcRUcYNSnmvdPA",
+ "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "groups of 10 to 15 seen",
+   "supporting_reviews": null
+  }
+ ],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

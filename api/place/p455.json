@@ -1,13 +1,18 @@
 {
  "id": "p455",
- "place_id": "ChIJL1LPwS1v5kcRI4WXRvcsQKE",
  "name": "Lala's kitchen and restaurant",
- "arrondissement": 17,
- "address": "12 Rue Léon Cogniet, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lala%27s+kitchen+and+restaurant&query_place_id=ChIJL1LPwS1v5kcRI4WXRvcsQKE",
+ "arr": 17,
+ "addr": "12 Rue Léon Cogniet, 75017",
+ "lat": 48.8814,
+ "lng": 2.30259,
+ "metro": "Courcelles (2) ~250 m",
+ "pid": "ChIJL1LPwS1v5kcRI4WXRvcsQKE",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Lala%27s+kitchen+and+restaurant&query_place_id=ChIJL1LPwS1v5kcRI4WXRvcsQKE",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Lala's+kitchen+and+restaurant&destination_place_id=ChIJL1LPwS1v5kcRI4WXRvcsQKE",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

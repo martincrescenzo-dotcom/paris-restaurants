@@ -3,7 +3,7 @@
   "name_for_human": "Paris restaurants 4.8+",
   "name_for_model": "paris_restaurants",
   "description_for_human": "Curated well-rated Paris restaurants with Google Maps lists.",
-  "description_for_model": "Well-rated Paris restaurants by arrondissement, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with place_id, Google Maps link and a citation line. Static GET API, cite the citation field, tell users to check live rating, hours and price on Google Maps.",
+  "description_for_model": "Well-rated Paris restaurants by arrondissement, neighbourhood, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with nearest metro, place_id, Google Maps link and a citation line. Start at api/start.json; cite with the citation fields; tell users to check live rating, hours and price on Google Maps.",
   "auth": {
     "type": "none"
   },

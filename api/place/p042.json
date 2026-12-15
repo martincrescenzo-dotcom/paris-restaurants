@@ -1,17 +1,22 @@
 {
  "id": "p042",
- "place_id": "ChIJV3WCCANv5kcRAWmNFyHDaoc",
  "name": "La Focacceria",
- "arrondissement": 4,
- "address": "7 Rue de la Verrerie, 75004 Paris, France",
- "location": {
-  "lat": 48.857078699999995,
-  "lng": 2.355171,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Focacceria&query_place_id=ChIJV3WCCANv5kcRAWmNFyHDaoc",
+ "arr": 4,
+ "addr": "7 Rue de la Verrerie, 75004",
+ "lat": 48.85708,
+ "lng": 2.35512,
+ "metro": "Hôtel de Ville de Paris - 4ème Arrondissement (1,11) ~280 m",
+ "hood": [
+  "marais",
+  "ile-saint-louis-notre-dame"
+ ],
+ "pid": "ChIJV3WCCANv5kcRAWmNFyHDaoc",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Focacceria&query_place_id=ChIJV3WCCANv5kcRAWmNFyHDaoc",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Focacceria&destination_place_id=ChIJV3WCCANv5kcRAWmNFyHDaoc",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

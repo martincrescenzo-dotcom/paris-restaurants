@@ -1,13 +1,21 @@
 {
  "id": "p358",
- "place_id": "ChIJZf2wJx9x5kcRTD2DAPk3rP0",
  "name": "Mosuke par Mory Sacko",
- "arrondissement": 14,
- "address": "11 Rue Raymond Losserand, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosuke+par+Mory+Sacko&query_place_id=ChIJZf2wJx9x5kcRTD2DAPk3rP0",
+ "arr": 14,
+ "addr": "11 Rue Raymond Losserand, 75014",
+ "lat": 48.83627,
+ "lng": 2.32243,
+ "metro": "Gaîté (13) ~260 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJZf2wJx9x5kcRTD2DAPk3rP0",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mosuke+par+Mory+Sacko&query_place_id=ChIJZf2wJx9x5kcRTD2DAPk3rP0",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mosuke+par+Mory+Sacko&destination_place_id=ChIJZf2wJx9x5kcRTD2DAPk3rP0",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

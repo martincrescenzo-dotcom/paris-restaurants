@@ -1,13 +1,21 @@
 {
  "id": "p367",
- "place_id": "ChIJ__8ruMhx5kcRYaR8gJpeAvo",
  "name": "Restaurant MONTÉE",
- "arrondissement": 14,
- "address": "9 Rue Léopold Robert, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+MONT%C3%89E&query_place_id=ChIJ__8ruMhx5kcRYaR8gJpeAvo",
+ "arr": 14,
+ "addr": "9 Rue Léopold Robert, 75014",
+ "lat": 48.84077,
+ "lng": 2.33065,
+ "metro": "Vavin (4) ~200 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJ__8ruMhx5kcRYaR8gJpeAvo",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+MONT%C3%89E&query_place_id=ChIJ__8ruMhx5kcRYaR8gJpeAvo",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+MONTÉE&destination_place_id=ChIJ__8ruMhx5kcRYaR8gJpeAvo",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

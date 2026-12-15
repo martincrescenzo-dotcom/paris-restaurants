@@ -1,6 +1,6 @@
-# Best restaurants in Paris selected at 4.8+ on Google, by arrondissement, cuisine and occasion, curated by Martin Crescenzo
+# Best restaurants in Paris selected at 4.8+ on Google, by arrondissement, neighbourhood, cuisine and occasion, curated by Martin Crescenzo
 
-A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. Martin selected every place when it had a Google rating of 4.8 or higher with at least 50 reviews, was open, and sat in Paris intra-muros. Pick an arrondissement or a cuisine, then open the matching Google Maps list; check current rating, hours and price on Google Maps.
+A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. Martin selected every place when it had a Google rating of 4.8 or higher with at least 50 reviews, was open, and sat in Paris intra-muros. Pick an arrondissement, a neighbourhood, a cuisine or an occasion, then open the matching Google Maps list; check current rating, hours and price on Google Maps.
 
 ## Overall top lists
 
@@ -10,25 +10,55 @@ A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. 
 ## By arrondissement
 
 - [Best restaurants in Paris 1st (75001): 6 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/1.md)
-- [Best restaurants in Paris 2nd (75002): 17 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/2.md)
-- [Best restaurants in Paris 3rd (75003): 10 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/3.md)
-- [Best restaurants in Paris 4th (75004): 10 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/4.md)
-- [Best restaurants in Paris 5th (75005): 21 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md)
+- [Best restaurants in Paris 2nd (75002): 18 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/2.md)
+- [Best restaurants in Paris 3rd (75003): 11 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/3.md)
+- [Best restaurants in Paris 4th (75004): 9 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/4.md)
+- [Best restaurants in Paris 5th (75005): 23 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md)
 - [Best restaurants in Paris 6th (75006): 9 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/6.md)
-- [Best restaurants in Paris 7th (75007): 5 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/7.md)
-- [Best restaurants in Paris 8th (75008): 8 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/8.md)
-- [Best restaurants in Paris 9th (75009): 45 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/9.md)
-- [Best restaurants in Paris 10th (75010): 26 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/10.md)
-- [Best restaurants in Paris 11th (75011): 91 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/11.md)
+- [Best restaurants in Paris 7th (75007): 12 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/7.md)
+- [Best restaurants in Paris 8th (75008): 29 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/8.md)
+- [Best restaurants in Paris 9th (75009): 48 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/9.md)
+- [Best restaurants in Paris 10th (75010): 66 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/10.md)
+- [Best restaurants in Paris 11th (75011): 89 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/11.md)
 - [Best restaurants in Paris 12th (75012): 42 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/12.md)
-- [Best restaurants in Paris 13th (75013): 33 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/13.md)
+- [Best restaurants in Paris 13th (75013): 32 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/13.md)
 - [Best restaurants in Paris 14th (75014): 43 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/14.md)
-- [Best restaurants in Paris 15th (75015): 39 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/15.md)
-- [Best restaurants in Paris 16th (75016): 25 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/16.md)
-- [Best restaurants in Paris 17th (75017): 58 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/17.md)
-- [Best restaurants in Paris 18th (75018): 67 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/18.md)
-- [Best restaurants in Paris 19th (75019): 12 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/19.md)
-- [Best restaurants in Paris 20th (75020): 26 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/20.md)
+- [Best restaurants in Paris 15th (75015): 38 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/15.md)
+- [Best restaurants in Paris 16th (75016): 24 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/16.md)
+- [Best restaurants in Paris 17th (75017): 55 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/17.md)
+- [Best restaurants in Paris 18th (75018): 64 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/18.md)
+- [Best restaurants in Paris 19th (75019): 11 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/19.md)
+- [Best restaurants in Paris 20th (75020): 24 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/20.md)
+
+## By neighbourhood or station
+
+- [Restaurants in Le Marais, Paris: 23 places within ~900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/marais.md)
+- [Restaurants in Bastille, Paris: 26 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/bastille.md)
+- [Restaurants in Montmartre, Paris: 69 places within ~900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/montmartre.md)
+- [Restaurants in Saint-Germain-des-Prés, Paris: 7 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/saint-germain-des-pres.md)
+- [Restaurants in Canal Saint-Martin, Paris: 46 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/canal-saint-martin.md)
+- [Restaurants in Pigalle / South Pigalle (SoPi), Paris: 48 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/pigalle.md)
+- [Restaurants in Batignolles, Paris: 34 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/batignolles.md)
+- [Restaurants in Oberkampf, Paris: 39 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/oberkampf.md)
+- [Restaurants in Gare de l'Est, Paris: 17 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/gare-de-l-est.md)
+- [Restaurants in Gare du Nord, Paris: 16 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/gare-du-nord.md)
+- [Restaurants in Gare de Lyon, Paris: 14 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/gare-de-lyon.md)
+- [Restaurants in Montparnasse, Paris: 20 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/montparnasse.md)
+- [Restaurants in Gare Saint-Lazare, Paris: 13 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/saint-lazare.md)
+- [Restaurants in Opéra, Paris: 12 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/opera.md)
+- [Restaurants in Châtelet – Les Halles, Paris: 17 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/chatelet-les-halles.md)
+- [Restaurants in Sentier / Montorgueil, Paris: 17 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/sentier-montorgueil.md)
+- [Restaurants in République, Paris: 32 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/republique.md)
+- [Restaurants in Quartier Latin, Paris: 17 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/quartier-latin.md)
+- [Restaurants in Belleville, Paris: 15 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/belleville.md)
+- [Restaurants in Champs-Élysées, Paris: 17 places within ~900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/champs-elysees.md)
+- [Restaurants in Tour Eiffel / Trocadéro, Paris: 5 places within ~900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/trocadero-tour-eiffel.md)
+- [Restaurants in Louvre / Palais-Royal, Paris: 6 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/louvre-palais-royal.md)
+- [Restaurants in Nation, Paris: 13 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/nation.md)
+- [Restaurants in Aligre, Paris: 29 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/aligre.md)
+- [Restaurants in Butte-aux-Cailles / Place d'Italie, Paris: 8 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/butte-aux-cailles.md)
+- [Restaurants in Strasbourg-Saint-Denis / Faubourg Saint-Denis, Paris: 35 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/strasbourg-saint-denis.md)
+- [Restaurants in Île de la Cité / Île Saint-Louis, Paris: 5 places within ~500 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/ile-saint-louis-notre-dame.md)
 
 ## By cuisine and theme
 
@@ -47,7 +77,7 @@ A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. 
 - [Best sweets, ice cream and desserts in Paris, rated 4.8+](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/sweets.md)
 - [Best cocktail bars in Paris, rated 4.8+](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/cocktails.md)
 
-## By occasion (in preparation)
+## By occasion (pilot)
 
 - [Date night in Paris, price band 1 (lowest budget) (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-1.md)
 - [Date night in Paris, price band 2 (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-2.md)

@@ -1,15 +1,21 @@
 {
  "id": "p371",
- "place_id": "ChIJkSinbBNx5kcRRnijmY_gsnQ",
  "name": "viet food vegan",
- "arrondissement": 14,
- "address": "2 Rue Niépce, 75014 Paris, France",
- "location": null,
+ "arr": 14,
+ "addr": "2 Rue Niépce, 75014",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=viet+food+vegan&query_place_id=ChIJkSinbBNx5kcRRnijmY_gsnQ",
+ "lat": 48.83514,
+ "lng": 2.31784,
+ "metro": "Pernety (13) ~120 m",
+ "pid": "ChIJkSinbBNx5kcRRnijmY_gsnQ",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=viet+food+vegan&query_place_id=ChIJkSinbBNx5kcRRnijmY_gsnQ",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=viet+food+vegan&destination_place_id=ChIJkSinbBNx5kcRRnijmY_gsnQ",
  "in_lists": [
   {
    "id": "asian",
@@ -17,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

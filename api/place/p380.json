@@ -1,13 +1,18 @@
 {
  "id": "p380",
- "place_id": "ChIJT3-ogTlw5kcRFX7OhEWMn9c",
  "name": "Habesha",
- "arrondissement": 15,
- "address": "19 Rue Copreaux, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Habesha&query_place_id=ChIJT3-ogTlw5kcRFX7OhEWMn9c",
+ "arr": 15,
+ "addr": "19 Rue Copreaux, 75015",
+ "lat": 48.84173,
+ "lng": 2.30695,
+ "metro": "Volontaires (12) ~80 m",
+ "pid": "ChIJT3-ogTlw5kcRFX7OhEWMn9c",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Habesha&query_place_id=ChIJT3-ogTlw5kcRFX7OhEWMn9c",
+ "lists": [
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Habesha&destination_place_id=ChIJT3-ogTlw5kcRFX7OhEWMn9c",
  "in_lists": [
   {
    "id": "arr-15",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

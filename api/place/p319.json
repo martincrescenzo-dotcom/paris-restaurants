@@ -1,13 +1,18 @@
 {
  "id": "p319",
- "place_id": "ChIJi9NEzCFy5kcRudrBw-vu8zw",
  "name": "Là-haut",
- "arrondissement": 13,
- "address": "69 Bd Vincent Auriol, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%C3%A0-haut&query_place_id=ChIJi9NEzCFy5kcRudrBw-vu8zw",
+ "arr": 13,
+ "addr": "69 Bd Vincent Auriol, 75013",
+ "lat": 48.8348,
+ "lng": 2.36832,
+ "metro": "Chevaleret (6) ~20 m",
+ "pid": "ChIJi9NEzCFy5kcRudrBw-vu8zw",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A0-haut&query_place_id=ChIJi9NEzCFy5kcRudrBw-vu8zw",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Là-haut&destination_place_id=ChIJi9NEzCFy5kcRudrBw-vu8zw",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,21 @@
 {
  "id": "p495",
- "place_id": "ChIJdaT8gmVv5kcRWVzHe4AyyBo",
  "name": "ADN Montmartre",
- "arrondissement": 18,
- "address": "14 Rue Muller, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo",
+ "arr": 18,
+ "addr": "14 Rue Muller, 75018",
+ "lat": 48.88673,
+ "lng": 2.34642,
+ "metro": "Château Rouge (4) ~230 m",
+ "hood": [
+  "montmartre"
+ ],
+ "pid": "ChIJdaT8gmVv5kcRWVzHe4AyyBo",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo",
+ "lists": [
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=ADN+Montmartre&destination_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo",
  "in_lists": [
   {
    "id": "arr-18",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

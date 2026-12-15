@@ -1,16 +1,29 @@
 {
  "id": "p282",
- "place_id": "ChIJawqJk_1z5kcRoUkcW63jC_E",
  "name": "MAISON DU NAAN",
- "arrondissement": 12,
- "address": "6 Rue de Bercy, 75012 Paris, France",
- "location": null,
+ "arr": 12,
+ "addr": "6 Rue de Bercy, 75012",
  "cuisines": [
   "indian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MAISON+DU+NAAN&query_place_id=ChIJawqJk_1z5kcRoUkcW63jC_E",
+ "lat": 48.83603,
+ "lng": 2.38569,
+ "metro": "Cour Saint-Emilion (14) ~310 m",
+ "pid": "ChIJawqJk_1z5kcRoUkcW63jC_E",
+ "cl": "indian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=MAISON+DU+NAAN&query_place_id=ChIJawqJk_1z5kcRoUkcW63jC_E",
+ "lists": [
+  "top-100",
+  "arr-12",
+  "indian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=MAISON+DU+NAAN&destination_place_id=ChIJawqJk_1z5kcRoUkcW63jC_E",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-12",
    "name": "TOP MAP 12 ARRT",
@@ -22,5 +35,8 @@
    "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

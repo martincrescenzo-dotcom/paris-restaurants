@@ -1,0 +1,30 @@
+{
+ "id": "p666",
+ "name": "Gioia e Gusto",
+ "arr": 8,
+ "addr": "49 Rue de Laborde, 75008",
+ "lat": 48.87546,
+ "lng": 2.31757,
+ "metro": "Miromesnil (13,9) ~290 m",
+ "hood": [
+  "saint-lazare"
+ ],
+ "pid": "ChIJodG21D9v5kcRY3MShxiVTOY",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Gioia+e+Gusto&query_place_id=ChIJodG21D9v5kcRY3MShxiVTOY",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Gioia+e+Gusto&destination_place_id=ChIJodG21D9v5kcRY3MShxiVTOY",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

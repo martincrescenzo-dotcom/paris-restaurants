@@ -1,19 +1,25 @@
 {
  "id": "p074",
- "place_id": "ChIJBYerLPlx5kcR4HbxZasUEwY",
  "name": "O-Komé - Onigiri Saké Mochi - Epicerie Japonaise",
- "arrondissement": 6,
- "address": "34 Rue Dauphine, 75006 Paris, France",
- "location": {
-  "lat": 48.854527,
-  "lng": 2.3391051,
-  "fetched": "2026-12-15"
- },
+ "arr": 6,
+ "addr": "34 Rue Dauphine, 75006",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O-Kom%C3%A9+-+Onigiri+Sak%C3%A9+Mochi+-+Epicerie+Japonaise&query_place_id=ChIJBYerLPlx5kcR4HbxZasUEwY",
+ "lat": 48.85452,
+ "lng": 2.33908,
+ "metro": "Odéon (10,4) ~280 m",
+ "hood": [
+  "saint-germain-des-pres",
+  "quartier-latin"
+ ],
+ "pid": "ChIJBYerLPlx5kcR4HbxZasUEwY",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=O-Kom%C3%A9+-+Onigiri+Sak%C3%A9+Mochi+-+Epicerie+Japonaise&query_place_id=ChIJBYerLPlx5kcR4HbxZasUEwY",
+ "lists": [
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=O-Komé+-+Onigiri+Saké+Mochi+-+Epicerie+Japonaise&destination_place_id=ChIJBYerLPlx5kcR4HbxZasUEwY",
  "in_lists": [
   {
    "id": "japanese",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

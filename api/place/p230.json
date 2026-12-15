@@ -1,19 +1,36 @@
 {
  "id": "p230",
- "place_id": "ChIJhxHqao1z5kcRdF7eo8JDff8",
  "name": "OAHU Restaurant sushi poke bowl bubble tea",
- "arrondissement": 11,
- "address": "1 Rue Léon Frot, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OAHU+Restaurant+sushi+poke+bowl+bubble+tea&query_place_id=ChIJhxHqao1z5kcRdF7eo8JDff8",
+ "arr": 11,
+ "addr": "1 Rue Léon Frot, 75011",
+ "cuisines": [
+  "poke"
+ ],
+ "lat": 48.85333,
+ "lng": 2.38815,
+ "metro": "Rue des Boulets (9) ~170 m",
+ "pid": "ChIJhxHqao1z5kcRdF7eo8JDff8",
+ "cl": "poke",
+ "maps": "https://www.google.com/maps/search/?api=1&query=OAHU+Restaurant+sushi+poke+bowl+bubble+tea&query_place_id=ChIJhxHqao1z5kcRdF7eo8JDff8",
+ "lists": [
+  "arr-11",
+  "poke"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=OAHU+Restaurant+sushi+poke+bowl+bubble+tea&destination_place_id=ChIJhxHqao1z5kcRdF7eo8JDff8",
  "in_lists": [
   {
    "id": "arr-11",
    "name": "TOP MAP 11 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "poke",
+   "name": "TOP MAP POKE",
+   "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

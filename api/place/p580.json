@@ -1,13 +1,21 @@
 {
  "id": "p580",
- "place_id": "ChIJnx0x1hFt5kcRIFLI-_K4Y98",
  "name": "Comme Chez Toi",
- "arrondissement": 20,
- "address": "337 Rue des Pyrénées, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Comme+Chez+Toi&query_place_id=ChIJnx0x1hFt5kcRIFLI-_K4Y98",
+ "arr": 20,
+ "addr": "337 Rue des Pyrénées, 75020",
+ "lat": 48.87132,
+ "lng": 2.39254,
+ "metro": "Jourdain (11) ~480 m",
+ "hood": [
+  "belleville"
+ ],
+ "pid": "ChIJnx0x1hFt5kcRIFLI-_K4Y98",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Comme+Chez+Toi&query_place_id=ChIJnx0x1hFt5kcRIFLI-_K4Y98",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Comme+Chez+Toi&destination_place_id=ChIJnx0x1hFt5kcRIFLI-_K4Y98",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

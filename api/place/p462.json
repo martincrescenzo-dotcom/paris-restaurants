@@ -1,13 +1,21 @@
 {
  "id": "p462",
- "place_id": "ChIJPft6gVZv5kcRtz0SWHW4VeU",
  "name": "Les Paresseux",
- "arrondissement": 17,
- "address": "41 Rue des Dames, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Paresseux&query_place_id=ChIJPft6gVZv5kcRtz0SWHW4VeU",
+ "arr": 17,
+ "addr": "41 Rue des Dames, 75017",
+ "lat": 48.88412,
+ "lng": 2.32315,
+ "metro": "Rome (2) ~220 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJPft6gVZv5kcRtz0SWHW4VeU",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Les+Paresseux&query_place_id=ChIJPft6gVZv5kcRtz0SWHW4VeU",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Les+Paresseux&destination_place_id=ChIJPft6gVZv5kcRtz0SWHW4VeU",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

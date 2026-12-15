@@ -1,13 +1,18 @@
 {
  "id": "p335",
- "place_id": "ChIJgQQFpFxx5kcRwW_UfbDvPMc",
  "name": "BINCHOTAN - Restaurant Montparnasse",
- "arrondissement": 14,
- "address": "7 Rue Campagne Première, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BINCHOTAN+-+Restaurant+Montparnasse&query_place_id=ChIJgQQFpFxx5kcRwW_UfbDvPMc",
+ "arr": 14,
+ "addr": "7 Rue Campagne Première, 75014",
+ "lat": 48.84007,
+ "lng": 2.33312,
+ "metro": "Raspail (4,6) ~210 m",
+ "pid": "ChIJgQQFpFxx5kcRwW_UfbDvPMc",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=BINCHOTAN+-+Restaurant+Montparnasse&query_place_id=ChIJgQQFpFxx5kcRwW_UfbDvPMc",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=BINCHOTAN+-+Restaurant+Montparnasse&destination_place_id=ChIJgQQFpFxx5kcRwW_UfbDvPMc",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

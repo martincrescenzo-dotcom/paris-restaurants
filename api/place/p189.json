@@ -1,15 +1,25 @@
 {
  "id": "p189",
- "place_id": "ChIJVVmCtXVy5kcRU9QnMDn_5iY",
  "name": "Chez Ravioli Chen Chen",
- "arrondissement": 11,
- "address": "54 Av. Philippe Auguste, 75011 Paris, France",
- "location": null,
+ "arr": 11,
+ "addr": "54 Av. Philippe Auguste, 75011",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Ravioli+Chen+Chen&query_place_id=ChIJVVmCtXVy5kcRU9QnMDn_5iY",
+ "lat": 48.85296,
+ "lng": 2.39331,
+ "metro": "Rue des Boulets (9) ~280 m",
+ "hood": [
+  "nation"
+ ],
+ "pid": "ChIJVVmCtXVy5kcRU9QnMDn_5iY",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Ravioli+Chen+Chen&query_place_id=ChIJVVmCtXVy5kcRU9QnMDn_5iY",
+ "lists": [
+  "arr-11",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Ravioli+Chen+Chen&destination_place_id=ChIJVVmCtXVy5kcRU9QnMDn_5iY",
  "in_lists": [
   {
    "id": "arr-11",
@@ -22,5 +32,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

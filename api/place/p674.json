@@ -1,0 +1,30 @@
+{
+ "id": "p674",
+ "name": "Le Sauvage",
+ "arr": 8,
+ "addr": "7 Rue Roy, 75008",
+ "lat": 48.87523,
+ "lng": 2.31834,
+ "metro": "Saint-Augustin (9) ~280 m",
+ "hood": [
+  "saint-lazare"
+ ],
+ "pid": "ChIJFZO1xcdv5kcRyNpw4OkJGVM",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Sauvage&query_place_id=ChIJFZO1xcdv5kcRyNpw4OkJGVM",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Sauvage&destination_place_id=ChIJFZO1xcdv5kcRyNpw4OkJGVM",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

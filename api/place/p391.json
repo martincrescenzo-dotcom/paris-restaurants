@@ -1,13 +1,18 @@
 {
  "id": "p391",
- "place_id": "ChIJ6SBm4wlx5kcR0L-t9IQUIs8",
  "name": "Le Borobudur",
- "arrondissement": 15,
- "address": "364 Bis Rue de Vaugirard, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Borobudur&query_place_id=ChIJ6SBm4wlx5kcR0L-t9IQUIs8",
+ "arr": 15,
+ "addr": "364 Bis Rue de Vaugirard, 75015",
+ "lat": 48.83485,
+ "lng": 2.29148,
+ "metro": "Porte de Versailles (12) ~370 m",
+ "pid": "ChIJ6SBm4wlx5kcR0L-t9IQUIs8",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Borobudur&query_place_id=ChIJ6SBm4wlx5kcR0L-t9IQUIs8",
+ "lists": [
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Borobudur&destination_place_id=ChIJ6SBm4wlx5kcR0L-t9IQUIs8",
  "in_lists": [
   {
    "id": "arr-15",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

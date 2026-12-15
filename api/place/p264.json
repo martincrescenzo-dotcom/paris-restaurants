@@ -1,15 +1,22 @@
 {
  "id": "p264",
- "place_id": "ChIJ-XKDO2py5kcRxG6BDXyjqQg",
  "name": "Bánh Mi Sàigòn",
- "arrondissement": 12,
- "address": "8 Rue de Wattignies, 75012 Paris, France",
- "location": null,
+ "arr": 12,
+ "addr": "8 Rue de Wattignies, 75012",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mi+S%C3%A0ig%C3%B2n&query_place_id=ChIJ-XKDO2py5kcRxG6BDXyjqQg",
+ "lat": 48.83669,
+ "lng": 2.39262,
+ "metro": "Dugommier (6) ~340 m",
+ "pid": "ChIJ-XKDO2py5kcRxG6BDXyjqQg",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mi+S%C3%A0ig%C3%B2n&query_place_id=ChIJ-XKDO2py5kcRxG6BDXyjqQg",
+ "lists": [
+  "arr-12",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bánh+Mi+Sàigòn&destination_place_id=ChIJ-XKDO2py5kcRxG6BDXyjqQg",
  "in_lists": [
   {
    "id": "arr-12",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

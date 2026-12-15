@@ -1,0 +1,30 @@
+{
+ "id": "p668",
+ "name": "Sphère",
+ "arr": 8,
+ "addr": "18 Rue La Boétie, 75008",
+ "lat": 48.8742,
+ "lng": 2.31692,
+ "metro": "Miromesnil (13,9) ~180 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJR4kFR0xv5kcR-x6duNRh3uE",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Sph%C3%A8re&query_place_id=ChIJR4kFR0xv5kcR-x6duNRh3uE",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Sphère&destination_place_id=ChIJR4kFR0xv5kcR-x6duNRh3uE",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

@@ -1,19 +1,25 @@
 {
  "id": "p008",
- "place_id": "ChIJPQLFz2Rv5kcR086L4im0nHo",
  "name": "CARIN'O PIZZA",
- "arrondissement": 2,
- "address": "6 Rue Chénier, 75002 Paris, France",
- "location": {
-  "lat": 48.8692652,
-  "lng": 2.3515705,
-  "fetched": "2026-12-15"
- },
+ "arr": 2,
+ "addr": "6 Rue Chénier, 75002",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CARIN%27O+PIZZA&query_place_id=ChIJPQLFz2Rv5kcR086L4im0nHo",
+ "lat": 48.86924,
+ "lng": 2.35157,
+ "metro": "Strasbourg - Saint-Denis (4,8,9) ~180 m",
+ "hood": [
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJPQLFz2Rv5kcR086L4im0nHo",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=CARIN%27O+PIZZA&query_place_id=ChIJPQLFz2Rv5kcR086L4im0nHo",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=CARIN'O+PIZZA&destination_place_id=ChIJPQLFz2Rv5kcR086L4im0nHo",
  "in_lists": [
   {
    "id": "italian",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

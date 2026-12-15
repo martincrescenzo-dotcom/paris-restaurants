@@ -1,0 +1,32 @@
+{
+ "id": "p698",
+ "name": "restaurant al assil",
+ "arr": 10,
+ "addr": "50 Bd de Magenta, 75010",
+ "lat": 48.87296,
+ "lng": 2.35929,
+ "metro": "Château d'Eau / Mairie du 10e (4) ~230 m",
+ "hood": [
+  "canal-saint-martin",
+  "gare-de-l-est",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJ0aYajh1v5kcRyKhxLImmJKc",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=restaurant+al+assil&query_place_id=ChIJ0aYajh1v5kcRyKhxLImmJKc",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=restaurant+al+assil&destination_place_id=ChIJ0aYajh1v5kcRyKhxLImmJKc",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

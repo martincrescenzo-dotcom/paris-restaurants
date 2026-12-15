@@ -1,0 +1,33 @@
+{
+ "id": "p729",
+ "name": "Poké gourmand",
+ "arr": 5,
+ "addr": "184 Rue Saint-Jacques, 75005",
+ "cuisines": [
+  "poke"
+ ],
+ "lat": 48.84624,
+ "lng": 2.34297,
+ "metro": "Cluny - La Sorbonne (10) ~540 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJOVPMAApx5kcR7mhpciMpp1A",
+ "cl": "poke",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pok%C3%A9+gourmand&query_place_id=ChIJOVPMAApx5kcR7mhpciMpp1A",
+ "lists": [
+  "poke"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Poké+gourmand&destination_place_id=ChIJOVPMAApx5kcR7mhpciMpp1A",
+ "in_lists": [
+  {
+   "id": "poke",
+   "name": "TOP MAP POKE",
+   "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

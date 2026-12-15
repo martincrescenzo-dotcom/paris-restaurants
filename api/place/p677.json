@@ -1,0 +1,31 @@
+{
+ "id": "p677",
+ "name": "Néféli Traiteur Grec",
+ "arr": 8,
+ "addr": "15 Rue de Moscou, 75008",
+ "lat": 48.88079,
+ "lng": 2.32429,
+ "metro": "Liège (13) ~240 m",
+ "hood": [
+  "batignolles",
+  "saint-lazare"
+ ],
+ "pid": "ChIJexL5Sktu5kcRQlzBNwVrSyg",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=N%C3%A9f%C3%A9li+Traiteur+Grec&query_place_id=ChIJexL5Sktu5kcRQlzBNwVrSyg",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Néféli+Traiteur+Grec&destination_place_id=ChIJexL5Sktu5kcRQlzBNwVrSyg",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

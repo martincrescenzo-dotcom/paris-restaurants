@@ -1,13 +1,21 @@
 {
  "id": "p527",
- "place_id": "ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
  "name": "La Fa Brïk",
- "arrondissement": 18,
- "address": "49 Rue Ordener, 75018 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Fa+Br%C3%AFk&query_place_id=ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
+ "arr": 18,
+ "addr": "49 Rue Ordener, 75018",
+ "lat": 48.89096,
+ "lng": 2.35231,
+ "metro": "Marcadet Poissonniers (12,4) ~200 m",
+ "hood": [
+  "montmartre"
+ ],
+ "pid": "ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
+ "cl": "arr-18",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Fa+Br%C3%AFk&query_place_id=ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
+ "lists": [
+  "arr-18"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Fa+Brïk&destination_place_id=ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
  "in_lists": [
   {
    "id": "arr-18",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

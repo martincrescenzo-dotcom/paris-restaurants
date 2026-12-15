@@ -1,15 +1,22 @@
 {
  "id": "p458",
- "place_id": "ChIJl78IQZJv5kcRbkA_CLQflPM",
  "name": "Lebon Bento",
- "arrondissement": 17,
- "address": "11 Rue Lebon, 75017 Paris, France",
- "location": null,
+ "arr": 17,
+ "addr": "11 Rue Lebon, 75017",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lebon+Bento&query_place_id=ChIJl78IQZJv5kcRbkA_CLQflPM",
+ "lat": 48.88096,
+ "lng": 2.29194,
+ "metro": "Ternes (2) ~570 m",
+ "pid": "ChIJl78IQZJv5kcRbkA_CLQflPM",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Lebon+Bento&query_place_id=ChIJl78IQZJv5kcRbkA_CLQflPM",
+ "lists": [
+  "arr-17",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Lebon+Bento&destination_place_id=ChIJl78IQZJv5kcRbkA_CLQflPM",
  "in_lists": [
   {
    "id": "arr-17",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

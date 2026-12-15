@@ -1,0 +1,31 @@
+{
+ "id": "p694",
+ "name": "Jungle Palace Restaurant - Ephemera",
+ "arr": 10,
+ "addr": "12 Rue de la Fidélité, 75010",
+ "lat": 48.87465,
+ "lng": 2.35674,
+ "metro": "Gare de l'Est (4,5,7) ~190 m",
+ "hood": [
+  "canal-saint-martin",
+  "gare-de-l-est"
+ ],
+ "pid": "ChIJqSmqRVdv5kcRWn3NXEJnXIg",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Jungle+Palace+Restaurant+-+Ephemera&query_place_id=ChIJqSmqRVdv5kcRWn3NXEJnXIg",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Jungle+Palace+Restaurant+-+Ephemera&destination_place_id=ChIJqSmqRVdv5kcRWn3NXEJnXIg",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

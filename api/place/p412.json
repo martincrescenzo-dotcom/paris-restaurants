@@ -1,19 +1,33 @@
 {
  "id": "p412",
- "place_id": "ChIJO9utbgB75kcRgzc5E2mdknI",
  "name": "Alegria",
- "arrondissement": 16,
- "address": "98 Rue Boileau, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alegria&query_place_id=ChIJO9utbgB75kcRgzc5E2mdknI",
+ "arr": 16,
+ "addr": "98 Rue Boileau, 75016",
+ "lat": 48.83987,
+ "lng": 2.26166,
+ "metro": "Exelmans (9) ~320 m",
+ "pid": "ChIJO9utbgB75kcRgzc5E2mdknI",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Alegria&query_place_id=ChIJO9utbgB75kcRgzc5E2mdknI",
+ "lists": [
+  "top-100",
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Alegria&destination_place_id=ChIJO9utbgB75kcRgzc5E2mdknI",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-16",
    "name": "TOP MAP 16 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

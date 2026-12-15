@@ -1,13 +1,21 @@
 {
  "id": "p420",
- "place_id": "ChIJSylwvh5v5kcRVn4SkjX1K44",
  "name": "DÉLIT.",
- "arrondissement": 16,
- "address": "55 Av. Marceau, 75116 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=D%C3%89LIT.&query_place_id=ChIJSylwvh5v5kcRVn4SkjX1K44",
+ "arr": 16,
+ "addr": "55 Av. Marceau, 75116",
+ "lat": 48.86968,
+ "lng": 2.29794,
+ "metro": "George V (1) ~320 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJSylwvh5v5kcRVn4SkjX1K44",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%89LIT.&query_place_id=ChIJSylwvh5v5kcRVn4SkjX1K44",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=DÉLIT.&destination_place_id=ChIJSylwvh5v5kcRVn4SkjX1K44",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

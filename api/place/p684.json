@@ -1,0 +1,43 @@
+{
+ "id": "p684",
+ "name": "Faste - Croque monsieur Paris",
+ "arr": 10,
+ "addr": "52 Rue du Faubourg Saint-Martin, 75010",
+ "lat": 48.87087,
+ "lng": 2.35681,
+ "metro": "Château d'Eau / Mairie du 10e (4) ~200 m",
+ "hood": [
+  "canal-saint-martin",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJCWBW_J5v5kcR2RT_opzQi34",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Faste+-+Croque+monsieur+Paris&query_place_id=ChIJCWBW_J5v5kcR2RT_opzQi34",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Faste+-+Croque+monsieur+Paris&destination_place_id=ChIJCWBW_J5v5kcR2RT_opzQi34",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

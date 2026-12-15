@@ -1,0 +1,30 @@
+{
+ "id": "p675",
+ "name": "Galanga par Monsieur George",
+ "arr": 8,
+ "addr": "17 Rue Washington, 75008",
+ "lat": 48.87293,
+ "lng": 2.30257,
+ "metro": "George V (1) ~180 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJS4mhxwhv5kcR6nPiuO1DG6M",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Galanga+par+Monsieur+George&query_place_id=ChIJS4mhxwhv5kcR6nPiuO1DG6M",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Galanga+par+Monsieur+George&destination_place_id=ChIJS4mhxwhv5kcR6nPiuO1DG6M",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

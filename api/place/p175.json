@@ -1,15 +1,22 @@
 {
  "id": "p175",
- "place_id": "ChIJiWtVEApy5kcRGNWeyGlkJ4c",
  "name": "Bistrot Beyrouth",
- "arrondissement": 11,
- "address": "103 Rue de Charonne, 75011 Paris, France",
- "location": null,
+ "arr": 11,
+ "addr": "103 Rue de Charonne, 75011",
  "cuisines": [
   "middle-eastern"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Beyrouth&query_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c",
+ "lat": 48.85459,
+ "lng": 2.38455,
+ "metro": "Charonne (9) ~60 m",
+ "pid": "ChIJiWtVEApy5kcRGNWeyGlkJ4c",
+ "cl": "middle-eastern",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+Beyrouth&query_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c",
+ "lists": [
+  "arr-11",
+  "middle-eastern"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bistrot+Beyrouth&destination_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c",
  "in_lists": [
   {
    "id": "arr-11",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

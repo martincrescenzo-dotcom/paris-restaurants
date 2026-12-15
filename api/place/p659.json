@@ -1,0 +1,30 @@
+{
+ "id": "p659",
+ "name": "A Table !",
+ "arr": 7,
+ "addr": "28 Rue du Général Bertrand, 75007",
+ "lat": 48.84658,
+ "lng": 2.31382,
+ "metro": "Duroc (10,13) ~220 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJfc2eoT1x5kcRAU_o-0uqeHk",
+ "cl": "arr-7",
+ "maps": "https://www.google.com/maps/search/?api=1&query=A+Table+%21&query_place_id=ChIJfc2eoT1x5kcRAU_o-0uqeHk",
+ "lists": [
+  "arr-7"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=A+Table+!&destination_place_id=ChIJfc2eoT1x5kcRAU_o-0uqeHk",
+ "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

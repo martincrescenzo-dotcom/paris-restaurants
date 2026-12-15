@@ -1,13 +1,18 @@
 {
  "id": "p413",
- "place_id": "ChIJDSlptjt75kcRR4CJJUJDpGs",
  "name": "BISTROT DU MARCHÉ",
- "arrondissement": 16,
- "address": "7 Rue le Marois, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BISTROT+DU+MARCH%C3%89&query_place_id=ChIJDSlptjt75kcRR4CJJUJDpGs",
+ "arr": 16,
+ "addr": "7 Rue le Marois, 75016",
+ "lat": 48.83918,
+ "lng": 2.26218,
+ "metro": "Porte de Saint-Cloud (9) ~390 m",
+ "pid": "ChIJDSlptjt75kcRR4CJJUJDpGs",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=BISTROT+DU+MARCH%C3%89&query_place_id=ChIJDSlptjt75kcRR4CJJUJDpGs",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=BISTROT+DU+MARCHÉ&destination_place_id=ChIJDSlptjt75kcRR4CJJUJDpGs",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

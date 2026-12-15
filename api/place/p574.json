@@ -1,15 +1,22 @@
 {
  "id": "p574",
- "place_id": "ChIJx3g6o4xt5kcRcjy4wOzbDlE",
  "name": "AHO • cucina moderna",
- "arrondissement": 20,
- "address": "67 Rue des Vignoles, 75020 Paris, France",
- "location": null,
+ "arr": 20,
+ "addr": "67 Rue des Vignoles, 75020",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AHO+%E2%80%A2+cucina+moderna&query_place_id=ChIJx3g6o4xt5kcRcjy4wOzbDlE",
+ "lat": 48.85538,
+ "lng": 2.40155,
+ "metro": "Buzenval / Avron (2,9) ~400 m",
+ "pid": "ChIJx3g6o4xt5kcRcjy4wOzbDlE",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=AHO+%E2%80%A2+cucina+moderna&query_place_id=ChIJx3g6o4xt5kcRcjy4wOzbDlE",
+ "lists": [
+  "arr-20",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=AHO+•+cucina+moderna&destination_place_id=ChIJx3g6o4xt5kcRcjy4wOzbDlE",
  "in_lists": [
   {
    "id": "arr-20",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

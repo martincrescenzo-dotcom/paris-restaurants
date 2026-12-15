@@ -1,13 +1,21 @@
 {
  "id": "p115",
- "place_id": "ChIJe1X3kQlv5kcR_TZlCBakvMo",
  "name": "Le Comptoir Boutary",
- "arrondissement": 9,
- "address": "32 Rue Catherine de la Rochefoucauld, 75009 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+Boutary&query_place_id=ChIJe1X3kQlv5kcR_TZlCBakvMo",
+ "arr": 9,
+ "addr": "32 Rue Catherine de la Rochefoucauld, 75009",
+ "lat": 48.87917,
+ "lng": 2.33484,
+ "metro": "Saint-Georges (12) ~250 m",
+ "hood": [
+  "pigalle"
+ ],
+ "pid": "ChIJe1X3kQlv5kcR_TZlCBakvMo",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+Boutary&query_place_id=ChIJe1X3kQlv5kcR_TZlCBakvMo",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Comptoir+Boutary&destination_place_id=ChIJe1X3kQlv5kcR_TZlCBakvMo",
  "in_lists": [
   {
    "id": "top-200",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

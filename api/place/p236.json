@@ -1,13 +1,21 @@
 {
  "id": "p236",
- "place_id": "ChIJjal8_NRt5kcRM8fK9eYf3WA",
  "name": "Project Sausage",
- "arrondissement": 11,
- "address": "57 Rue du Chemin Vert, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Project+Sausage&query_place_id=ChIJjal8_NRt5kcRM8fK9eYf3WA",
+ "arr": 11,
+ "addr": "57 Rue du Chemin Vert, 75011",
+ "lat": 48.85968,
+ "lng": 2.37643,
+ "metro": "Saint-Ambroise (9) ~270 m",
+ "hood": [
+  "oberkampf"
+ ],
+ "pid": "ChIJjal8_NRt5kcRM8fK9eYf3WA",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Project+Sausage&query_place_id=ChIJjal8_NRt5kcRM8fK9eYf3WA",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Project+Sausage&destination_place_id=ChIJjal8_NRt5kcRM8fK9eYf3WA",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

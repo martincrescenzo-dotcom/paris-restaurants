@@ -1,15 +1,22 @@
 {
  "id": "p399",
- "place_id": "ChIJ_3r4iD9w5kcRha0NrSWqIbw",
  "name": "Nouilles Danseuses",
- "arrondissement": 15,
- "address": "12 Rue Marmontel, 75015 Paris, France",
- "location": null,
+ "arr": 15,
+ "addr": "12 Rue Marmontel, 75015",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nouilles+Danseuses&query_place_id=ChIJ_3r4iD9w5kcRha0NrSWqIbw",
+ "lat": 48.83712,
+ "lng": 2.29991,
+ "metro": "Convention (12) ~270 m",
+ "pid": "ChIJ_3r4iD9w5kcRha0NrSWqIbw",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Nouilles+Danseuses&query_place_id=ChIJ_3r4iD9w5kcRha0NrSWqIbw",
+ "lists": [
+  "arr-15",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Nouilles+Danseuses&destination_place_id=ChIJ_3r4iD9w5kcRha0NrSWqIbw",
  "in_lists": [
   {
    "id": "arr-15",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

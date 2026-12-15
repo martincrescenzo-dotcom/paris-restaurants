@@ -1,16 +1,35 @@
 {
  "id": "p400",
- "place_id": "ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
  "name": "Nouilles maison Zambalha restaurant tibétain",
- "arrondissement": 15,
- "address": "159 Rue de la Convention, 75015 Paris, France",
- "location": null,
+ "arr": 15,
+ "addr": "159 Rue de la Convention, 75015",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nouilles+maison+Zambalha+restaurant+tib%C3%A9tain&query_place_id=ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
+ "lat": 48.83877,
+ "lng": 2.29329,
+ "metro": "Convention (12) ~280 m",
+ "pid": "ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Nouilles+maison+Zambalha+restaurant+tib%C3%A9tain&query_place_id=ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-15",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Nouilles+maison+Zambalha+restaurant+tibétain&destination_place_id=ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-15",
    "name": "TOP MAP 15 ARRT",
@@ -22,5 +41,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

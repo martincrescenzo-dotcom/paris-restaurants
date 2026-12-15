@@ -1,19 +1,39 @@
 {
  "id": "p436",
- "place_id": "ChIJTS6OjwN75kcRqsBUgwInJQ0",
  "name": "Talai Lamo Restaurant",
- "arrondissement": 16,
- "address": "18 Boulevard Exelmans, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Talai+Lamo+Restaurant&query_place_id=ChIJTS6OjwN75kcRqsBUgwInJQ0",
+ "arr": 16,
+ "addr": "18 Boulevard Exelmans, 75016",
+ "lat": 48.84074,
+ "lng": 2.266,
+ "metro": "Chardon Lagache (10) ~500 m",
+ "pid": "ChIJTS6OjwN75kcRqsBUgwInJQ0",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Talai+Lamo+Restaurant&query_place_id=ChIJTS6OjwN75kcRqsBUgwInJQ0",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Talai+Lamo+Restaurant&destination_place_id=ChIJTS6OjwN75kcRqsBUgwInJQ0",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-16",
    "name": "TOP MAP 16 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

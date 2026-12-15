@@ -1,15 +1,25 @@
 {
  "id": "p194",
- "place_id": "ChIJ71BHeAhu5kcRpX3Vy39RsUo",
  "name": "Cô Ba Saigon",
- "arrondissement": 11,
- "address": "48 Bd du Temple, 75011 Paris, France",
- "location": null,
+ "arr": 11,
+ "addr": "48 Bd du Temple, 75011",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%B4+Ba+Saigon&query_place_id=ChIJ71BHeAhu5kcRpX3Vy39RsUo",
+ "lat": 48.86595,
+ "lng": 2.36556,
+ "metro": "Oberkampf (5,9) ~210 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "pid": "ChIJ71BHeAhu5kcRpX3Vy39RsUo",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=C%C3%B4+Ba+Saigon&query_place_id=ChIJ71BHeAhu5kcRpX3Vy39RsUo",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Cô+Ba+Saigon&destination_place_id=ChIJ71BHeAhu5kcRpX3Vy39RsUo",
  "in_lists": [
   {
    "id": "asian",
@@ -17,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

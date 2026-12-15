@@ -1,15 +1,25 @@
 {
  "id": "p561",
- "place_id": "ChIJ5REfqVhv5kcRIe4neZ5dNLo",
  "name": "Urban Greener",
- "arrondissement": 18,
- "address": "30 Rue Muller, 75018 Paris, France",
- "location": null,
+ "arr": 18,
+ "addr": "30 Rue Muller, 75018",
  "cuisines": [
   "vegan"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Urban+Greener&query_place_id=ChIJ5REfqVhv5kcRIe4neZ5dNLo",
+ "lat": 48.88654,
+ "lng": 2.3455,
+ "metro": "Château Rouge (4) ~300 m",
+ "hood": [
+  "montmartre"
+ ],
+ "pid": "ChIJ5REfqVhv5kcRIe4neZ5dNLo",
+ "cl": "vegan",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Urban+Greener&query_place_id=ChIJ5REfqVhv5kcRIe4neZ5dNLo",
+ "lists": [
+  "arr-18",
+  "vegan"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Urban+Greener&destination_place_id=ChIJ5REfqVhv5kcRIe4neZ5dNLo",
  "in_lists": [
   {
    "id": "arr-18",
@@ -22,5 +32,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

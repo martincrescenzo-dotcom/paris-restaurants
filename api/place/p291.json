@@ -1,15 +1,27 @@
 {
  "id": "p291",
- "place_id": "ChIJubzXkvZz5kcRYTPcgHiqHp0",
  "name": "Touk Thai",
- "arrondissement": 12,
- "address": "34 Rue Traversière, 75012 Paris, France",
- "location": null,
+ "arr": 12,
+ "addr": "34 Rue Traversière, 75012",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Touk+Thai&query_place_id=ChIJubzXkvZz5kcRYTPcgHiqHp0",
+ "lat": 48.84857,
+ "lng": 2.37436,
+ "metro": "Ledru Rollin (8) ~330 m",
+ "hood": [
+  "bastille",
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "pid": "ChIJubzXkvZz5kcRYTPcgHiqHp0",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Touk+Thai&query_place_id=ChIJubzXkvZz5kcRYTPcgHiqHp0",
+ "lists": [
+  "arr-12",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Touk+Thai&destination_place_id=ChIJubzXkvZz5kcRYTPcgHiqHp0",
  "in_lists": [
   {
    "id": "arr-12",
@@ -22,5 +34,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

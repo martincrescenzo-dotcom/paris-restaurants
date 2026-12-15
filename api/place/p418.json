@@ -1,13 +1,18 @@
 {
  "id": "p418",
- "place_id": "ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
  "name": "Chez ma Poule",
- "arrondissement": 16,
- "address": "7 Rue Gros, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+ma+Poule&query_place_id=ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
+ "arr": 16,
+ "addr": "7 Rue Gros, 75016",
+ "lat": 48.85127,
+ "lng": 2.27736,
+ "metro": "Mirabeau (10) ~570 m",
+ "pid": "ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+ma+Poule&query_place_id=ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+ma+Poule&destination_place_id=ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

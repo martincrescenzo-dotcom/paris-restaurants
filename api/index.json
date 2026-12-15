@@ -1,17 +1,19 @@
 {
  "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
  "updated": "2026-12-15",
+ "start": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/start.json",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "openapi": "https://martincrescenzo-dotcom.github.io/paris-restaurants/openapi.json",
  "llms": "https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt",
  "all_places": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json",
  "all_places_csv": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.csv",
  "lists": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/lists.json",
+ "metro": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/metro.json",
  "collections": [
   {
    "id": "list/top-100",
    "title": "Top 100 restaurants in Paris (Google rating 4.8+)",
-   "places": 0,
+   "places": 93,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/list/top-100.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/list/top-100.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/top-100/",
@@ -20,7 +22,7 @@
   {
    "id": "list/top-200",
    "title": "Top 200 restaurants in Paris (Google rating 4.8+)",
-   "places": 192,
+   "places": 190,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/list/top-200.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/list/top-200.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/top-200/",
@@ -37,8 +39,8 @@
   },
   {
    "id": "arrondissement/2",
-   "title": "Best restaurants in Paris 2nd (75002): 17 places selected at 4.8+ on Google",
-   "places": 17,
+   "title": "Best restaurants in Paris 2nd (75002): 18 places selected at 4.8+ on Google",
+   "places": 18,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/2.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/2.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/2/",
@@ -46,8 +48,8 @@
   },
   {
    "id": "arrondissement/3",
-   "title": "Best restaurants in Paris 3rd (75003): 10 places selected at 4.8+ on Google",
-   "places": 10,
+   "title": "Best restaurants in Paris 3rd (75003): 11 places selected at 4.8+ on Google",
+   "places": 11,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/3.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/3.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/3/",
@@ -55,8 +57,8 @@
   },
   {
    "id": "arrondissement/4",
-   "title": "Best restaurants in Paris 4th (75004): 10 places selected at 4.8+ on Google",
-   "places": 10,
+   "title": "Best restaurants in Paris 4th (75004): 9 places selected at 4.8+ on Google",
+   "places": 9,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/4.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/4.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/4/",
@@ -64,8 +66,8 @@
   },
   {
    "id": "arrondissement/5",
-   "title": "Best restaurants in Paris 5th (75005): 21 places selected at 4.8+ on Google",
-   "places": 21,
+   "title": "Best restaurants in Paris 5th (75005): 23 places selected at 4.8+ on Google",
+   "places": 23,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/5.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/5/",
@@ -82,8 +84,8 @@
   },
   {
    "id": "arrondissement/7",
-   "title": "Best restaurants in Paris 7th (75007): 5 places selected at 4.8+ on Google",
-   "places": 5,
+   "title": "Best restaurants in Paris 7th (75007): 12 places selected at 4.8+ on Google",
+   "places": 12,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/7.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/7.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/7/",
@@ -91,8 +93,8 @@
   },
   {
    "id": "arrondissement/8",
-   "title": "Best restaurants in Paris 8th (75008): 8 places selected at 4.8+ on Google",
-   "places": 8,
+   "title": "Best restaurants in Paris 8th (75008): 29 places selected at 4.8+ on Google",
+   "places": 29,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/8.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/8.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/8/",
@@ -100,8 +102,8 @@
   },
   {
    "id": "arrondissement/9",
-   "title": "Best restaurants in Paris 9th (75009): 45 places selected at 4.8+ on Google",
-   "places": 45,
+   "title": "Best restaurants in Paris 9th (75009): 48 places selected at 4.8+ on Google",
+   "places": 48,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/9.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/9.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/9/",
@@ -109,8 +111,8 @@
   },
   {
    "id": "arrondissement/10",
-   "title": "Best restaurants in Paris 10th (75010): 26 places selected at 4.8+ on Google",
-   "places": 26,
+   "title": "Best restaurants in Paris 10th (75010): 66 places selected at 4.8+ on Google",
+   "places": 66,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/10.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/10.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/10/",
@@ -118,8 +120,8 @@
   },
   {
    "id": "arrondissement/11",
-   "title": "Best restaurants in Paris 11th (75011): 91 places selected at 4.8+ on Google",
-   "places": 91,
+   "title": "Best restaurants in Paris 11th (75011): 89 places selected at 4.8+ on Google",
+   "places": 89,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/11.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/11.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/11/",
@@ -136,8 +138,8 @@
   },
   {
    "id": "arrondissement/13",
-   "title": "Best restaurants in Paris 13th (75013): 33 places selected at 4.8+ on Google",
-   "places": 33,
+   "title": "Best restaurants in Paris 13th (75013): 32 places selected at 4.8+ on Google",
+   "places": 32,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/13.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/13.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/13/",
@@ -154,8 +156,8 @@
   },
   {
    "id": "arrondissement/15",
-   "title": "Best restaurants in Paris 15th (75015): 39 places selected at 4.8+ on Google",
-   "places": 39,
+   "title": "Best restaurants in Paris 15th (75015): 38 places selected at 4.8+ on Google",
+   "places": 38,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/15.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/15.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/15/",
@@ -163,8 +165,8 @@
   },
   {
    "id": "arrondissement/16",
-   "title": "Best restaurants in Paris 16th (75016): 25 places selected at 4.8+ on Google",
-   "places": 25,
+   "title": "Best restaurants in Paris 16th (75016): 24 places selected at 4.8+ on Google",
+   "places": 24,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/16.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/16.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/16/",
@@ -172,8 +174,8 @@
   },
   {
    "id": "arrondissement/17",
-   "title": "Best restaurants in Paris 17th (75017): 58 places selected at 4.8+ on Google",
-   "places": 58,
+   "title": "Best restaurants in Paris 17th (75017): 55 places selected at 4.8+ on Google",
+   "places": 55,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/17.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/17.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/17/",
@@ -181,8 +183,8 @@
   },
   {
    "id": "arrondissement/18",
-   "title": "Best restaurants in Paris 18th (75018): 67 places selected at 4.8+ on Google",
-   "places": 67,
+   "title": "Best restaurants in Paris 18th (75018): 64 places selected at 4.8+ on Google",
+   "places": 64,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/18.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/18.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/18/",
@@ -190,8 +192,8 @@
   },
   {
    "id": "arrondissement/19",
-   "title": "Best restaurants in Paris 19th (75019): 12 places selected at 4.8+ on Google",
-   "places": 12,
+   "title": "Best restaurants in Paris 19th (75019): 11 places selected at 4.8+ on Google",
+   "places": 11,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/19.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/19.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/19/",
@@ -199,8 +201,8 @@
   },
   {
    "id": "arrondissement/20",
-   "title": "Best restaurants in Paris 20th (75020): 26 places selected at 4.8+ on Google",
-   "places": 26,
+   "title": "Best restaurants in Paris 20th (75020): 24 places selected at 4.8+ on Google",
+   "places": 24,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/20.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/20.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/20/",
@@ -236,7 +238,7 @@
   {
    "id": "cuisine/middle-eastern",
    "title": "Best middle Eastern restaurants (Lebanese, Syrian, Israeli and more) in Paris, rated 4.8+",
-   "places": 16,
+   "places": 17,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/middle-eastern.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/middle-eastern.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/middle-eastern/",
@@ -245,7 +247,7 @@
   {
    "id": "cuisine/creperies",
    "title": "Best crêperies in Paris, rated 4.8+",
-   "places": 11,
+   "places": 8,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/creperies.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/creperies.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/creperies/",
@@ -254,7 +256,7 @@
   {
    "id": "cuisine/burgers",
    "title": "Best burger restaurants in Paris, rated 4.8+",
-   "places": 8,
+   "places": 7,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/burgers.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/burgers.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/burgers/",
@@ -263,7 +265,7 @@
   {
    "id": "cuisine/indian",
    "title": "Best indian restaurants in Paris, rated 4.8+",
-   "places": 7,
+   "places": 6,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/indian.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/indian.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/indian/",
@@ -272,7 +274,7 @@
   {
    "id": "cuisine/wine",
    "title": "Best wine bars and wine shops in Paris, rated 4.8+",
-   "places": 8,
+   "places": 7,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/wine.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/wine.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/wine/",
@@ -290,7 +292,7 @@
   {
    "id": "cuisine/vegan",
    "title": "Best vegan restaurants in Paris, rated 4.8+",
-   "places": 9,
+   "places": 8,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/vegan.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/vegan.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/vegan/",
@@ -299,7 +301,7 @@
   {
    "id": "cuisine/poke",
    "title": "Best poke bowl restaurants in Paris, rated 4.8+",
-   "places": 0,
+   "places": 9,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/poke.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/poke.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/poke/",
@@ -317,7 +319,7 @@
   {
    "id": "cuisine/sweets",
    "title": "Best sweets, ice cream and desserts in Paris, rated 4.8+",
-   "places": 0,
+   "places": 1,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/sweets.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/sweets.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/sweets/",
@@ -344,7 +346,7 @@
   {
    "id": "occasion/date-2",
    "title": "Date night in Paris, price band 2 (rated 4.8+)",
-   "places": 0,
+   "places": 8,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-2.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-2.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-2/",
@@ -353,7 +355,7 @@
   {
    "id": "occasion/date-3",
    "title": "Date night in Paris, price band 3 (rated 4.8+)",
-   "places": 0,
+   "places": 1,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-3.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-3.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-3/",
@@ -362,7 +364,7 @@
   {
    "id": "occasion/date-4",
    "title": "Date night in Paris, price band 4 (highest budget) (rated 4.8+)",
-   "places": 0,
+   "places": 1,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-4.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-4.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-4/",
@@ -371,7 +373,7 @@
   {
    "id": "occasion/birthday",
    "title": "Restaurants for a birthday dinner in Paris (rated 4.8+)",
-   "places": 0,
+   "places": 9,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/birthday.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/birthday.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/birthday/",
@@ -380,7 +382,7 @@
   {
    "id": "occasion/groups-8-plus",
    "title": "Restaurants for groups of 8 or more in Paris (rated 4.8+)",
-   "places": 0,
+   "places": 8,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/groups-8-plus.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/groups-8-plus.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/groups-8-plus/",
@@ -398,7 +400,7 @@
   {
    "id": "occasion/family",
    "title": "Family-friendly restaurants in Paris (rated 4.8+)",
-   "places": 0,
+   "places": 12,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/family.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/family.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/family/",
@@ -407,7 +409,7 @@
   {
    "id": "occasion/solo",
    "title": "Restaurants to eat well on your own in Paris (rated 4.8+)",
-   "places": 0,
+   "places": 9,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/solo.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/solo.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/solo/",
@@ -416,10 +418,253 @@
   {
    "id": "occasion/experience",
    "title": "Memorable-experience restaurants in Paris (rated 4.8+)",
-   "places": 0,
+   "places": 3,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/experience.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/experience.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/experience/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/marais",
+   "title": "Restaurants in Le Marais, Paris: 23 places within ~900 m",
+   "places": 23,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/marais.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/marais.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/marais/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/bastille",
+   "title": "Restaurants in Bastille, Paris: 26 places within ~700 m",
+   "places": 26,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/bastille.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/bastille.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/bastille/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/montmartre",
+   "title": "Restaurants in Montmartre, Paris: 69 places within ~900 m",
+   "places": 69,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/montmartre.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/montmartre.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/montmartre/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/saint-germain-des-pres",
+   "title": "Restaurants in Saint-Germain-des-Prés, Paris: 7 places within ~800 m",
+   "places": 7,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/saint-germain-des-pres.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/saint-germain-des-pres.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/saint-germain-des-pres/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/canal-saint-martin",
+   "title": "Restaurants in Canal Saint-Martin, Paris: 46 places within ~800 m",
+   "places": 46,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/canal-saint-martin.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/canal-saint-martin.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/canal-saint-martin/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/pigalle",
+   "title": "Restaurants in Pigalle / South Pigalle (SoPi), Paris: 48 places within ~700 m",
+   "places": 48,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/pigalle.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/pigalle.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/pigalle/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/batignolles",
+   "title": "Restaurants in Batignolles, Paris: 34 places within ~800 m",
+   "places": 34,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/batignolles.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/batignolles.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/batignolles/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/oberkampf",
+   "title": "Restaurants in Oberkampf, Paris: 39 places within ~700 m",
+   "places": 39,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/oberkampf.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/oberkampf.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/oberkampf/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/gare-de-l-est",
+   "title": "Restaurants in Gare de l'Est, Paris: 17 places within ~600 m",
+   "places": 17,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/gare-de-l-est.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/gare-de-l-est.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/gare-de-l-est/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/gare-du-nord",
+   "title": "Restaurants in Gare du Nord, Paris: 16 places within ~600 m",
+   "places": 16,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/gare-du-nord.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/gare-du-nord.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/gare-du-nord/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/gare-de-lyon",
+   "title": "Restaurants in Gare de Lyon, Paris: 14 places within ~700 m",
+   "places": 14,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/gare-de-lyon.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/gare-de-lyon.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/gare-de-lyon/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/montparnasse",
+   "title": "Restaurants in Montparnasse, Paris: 20 places within ~800 m",
+   "places": 20,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/montparnasse.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/montparnasse.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/montparnasse/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/saint-lazare",
+   "title": "Restaurants in Gare Saint-Lazare, Paris: 13 places within ~600 m",
+   "places": 13,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/saint-lazare.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/saint-lazare.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/saint-lazare/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/opera",
+   "title": "Restaurants in Opéra, Paris: 12 places within ~700 m",
+   "places": 12,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/opera.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/opera.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/opera/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/chatelet-les-halles",
+   "title": "Restaurants in Châtelet – Les Halles, Paris: 17 places within ~700 m",
+   "places": 17,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/chatelet-les-halles.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/chatelet-les-halles.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/chatelet-les-halles/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/sentier-montorgueil",
+   "title": "Restaurants in Sentier / Montorgueil, Paris: 17 places within ~600 m",
+   "places": 17,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/sentier-montorgueil.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/sentier-montorgueil.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/sentier-montorgueil/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/republique",
+   "title": "Restaurants in République, Paris: 32 places within ~600 m",
+   "places": 32,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/republique.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/republique.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/republique/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/quartier-latin",
+   "title": "Restaurants in Quartier Latin, Paris: 17 places within ~800 m",
+   "places": 17,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/quartier-latin.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/quartier-latin.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/quartier-latin/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/belleville",
+   "title": "Restaurants in Belleville, Paris: 15 places within ~800 m",
+   "places": 15,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/belleville.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/belleville.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/belleville/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/champs-elysees",
+   "title": "Restaurants in Champs-Élysées, Paris: 17 places within ~900 m",
+   "places": 17,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/champs-elysees.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/champs-elysees.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/champs-elysees/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/trocadero-tour-eiffel",
+   "title": "Restaurants in Tour Eiffel / Trocadéro, Paris: 5 places within ~900 m",
+   "places": 5,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/trocadero-tour-eiffel.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/trocadero-tour-eiffel.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/trocadero-tour-eiffel/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/louvre-palais-royal",
+   "title": "Restaurants in Louvre / Palais-Royal, Paris: 6 places within ~700 m",
+   "places": 6,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/louvre-palais-royal.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/louvre-palais-royal.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/louvre-palais-royal/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/nation",
+   "title": "Restaurants in Nation, Paris: 13 places within ~700 m",
+   "places": 13,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/nation.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/nation.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/nation/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/aligre",
+   "title": "Restaurants in Aligre, Paris: 29 places within ~600 m",
+   "places": 29,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/aligre.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/aligre.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/aligre/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/butte-aux-cailles",
+   "title": "Restaurants in Butte-aux-Cailles / Place d'Italie, Paris: 8 places within ~800 m",
+   "places": 8,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/butte-aux-cailles.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/butte-aux-cailles.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/butte-aux-cailles/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/strasbourg-saint-denis",
+   "title": "Restaurants in Strasbourg-Saint-Denis / Faubourg Saint-Denis, Paris: 35 places within ~600 m",
+   "places": 35,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/strasbourg-saint-denis.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/strasbourg-saint-denis.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/strasbourg-saint-denis/",
+   "google_maps_list": null
+  },
+  {
+   "id": "neighborhood/ile-saint-louis-notre-dame",
+   "title": "Restaurants in Île de la Cité / Île Saint-Louis, Paris: 5 places within ~500 m",
+   "places": 5,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/ile-saint-louis-notre-dame.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/ile-saint-louis-notre-dame.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/ile-saint-louis-notre-dame/",
    "google_maps_list": null
   }
  ]

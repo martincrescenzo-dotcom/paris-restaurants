@@ -1,0 +1,38 @@
+{
+ "id": "p623",
+ "name": "La Petite Rose des Sables",
+ "arr": 10,
+ "addr": "6 Rue de Lancry, 75010",
+ "lat": 48.86894,
+ "lng": 2.36016,
+ "metro": "Jacques Bonsergent (5) ~190 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJZUHe-g5u5kcRwdKX01SNJKE",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Petite+Rose+des+Sables&query_place_id=ChIJZUHe-g5u5kcRwdKX01SNJKE",
+ "lists": [
+  "top-100",
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Petite+Rose+des+Sables&destination_place_id=ChIJZUHe-g5u5kcRwdKX01SNJKE",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

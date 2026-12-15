@@ -1,13 +1,18 @@
 {
  "id": "p306",
- "place_id": "ChIJcZ1rzhlz5kcR9U-RQp6Ws7M",
  "name": "I Piccoli",
- "arrondissement": 13,
- "address": "151 Rue du Chevaleret, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=I+Piccoli&query_place_id=ChIJcZ1rzhlz5kcR9U-RQp6Ws7M",
+ "arr": 13,
+ "addr": "151 Rue du Chevaleret, 75013",
+ "lat": 48.83243,
+ "lng": 2.37129,
+ "metro": "Chevaleret (6) ~360 m",
+ "pid": "ChIJcZ1rzhlz5kcR9U-RQp6Ws7M",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=I+Piccoli&query_place_id=ChIJcZ1rzhlz5kcR9U-RQp6Ws7M",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=I+Piccoli&destination_place_id=ChIJcZ1rzhlz5kcR9U-RQp6Ws7M",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

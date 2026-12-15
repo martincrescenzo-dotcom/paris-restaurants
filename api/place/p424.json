@@ -1,15 +1,22 @@
 {
  "id": "p424",
- "place_id": "ChIJs6-Idftv5kcRFSlhGijKP-s",
  "name": "La route de l'huître",
- "arrondissement": 16,
- "address": "77 Rue de Longchamp, 75116 Paris, France",
- "location": null,
+ "arr": 16,
+ "addr": "77 Rue de Longchamp, 75116",
  "cuisines": [
   "seafood"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+route+de+l%27hu%C3%AEtre&query_place_id=ChIJs6-Idftv5kcRFSlhGijKP-s",
+ "lat": 48.86523,
+ "lng": 2.28489,
+ "metro": "Trocadéro (6,9) ~260 m",
+ "pid": "ChIJs6-Idftv5kcRFSlhGijKP-s",
+ "cl": "seafood",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+route+de+l%27hu%C3%AEtre&query_place_id=ChIJs6-Idftv5kcRFSlhGijKP-s",
+ "lists": [
+  "arr-16",
+  "seafood"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+route+de+l'huître&destination_place_id=ChIJs6-Idftv5kcRFSlhGijKP-s",
  "in_lists": [
   {
    "id": "arr-16",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

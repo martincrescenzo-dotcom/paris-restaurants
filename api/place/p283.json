@@ -1,13 +1,22 @@
 {
  "id": "p283",
- "place_id": "ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
  "name": "Mamalee",
- "arrondissement": 12,
- "address": "13 Rue d'Aligre, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mamalee&query_place_id=ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
+ "arr": 12,
+ "addr": "13 Rue d'Aligre, 75012",
+ "lat": 48.8494,
+ "lng": 2.37834,
+ "metro": "Ledru Rollin (8) ~330 m",
+ "hood": [
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "pid": "ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mamalee&query_place_id=ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mamalee&destination_place_id=ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

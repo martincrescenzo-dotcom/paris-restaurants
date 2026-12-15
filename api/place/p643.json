@@ -1,0 +1,27 @@
+{
+ "id": "p643",
+ "name": "Hutong Paris",
+ "arr": 5,
+ "addr": "147 Bd Saint-Michel, 75005",
+ "lat": 48.84095,
+ "lng": 2.33757,
+ "metro": "Raspail (4,6) ~550 m",
+ "pid": "ChIJIePag-tx5kcREVcnf5vU_IY",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Hutong+Paris&query_place_id=ChIJIePag-tx5kcREVcnf5vU_IY",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Hutong+Paris&destination_place_id=ChIJIePag-tx5kcREVcnf5vU_IY",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

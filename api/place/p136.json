@@ -1,15 +1,24 @@
 {
  "id": "p136",
- "place_id": "ChIJk_hmvNpv5kcReca9xRpcXZg",
  "name": "Yum Sakebar",
- "arrondissement": 9,
- "address": "48 Rue Catherine de la Rochefoucauld, 75009 Paris, France",
- "location": null,
+ "arr": 9,
+ "addr": "48 Rue Catherine de la Rochefoucauld, 75009",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yum+Sakebar&query_place_id=ChIJk_hmvNpv5kcReca9xRpcXZg",
+ "lat": 48.87985,
+ "lng": 2.33517,
+ "metro": "Saint-Georges (12) ~270 m",
+ "hood": [
+  "pigalle"
+ ],
+ "pid": "ChIJk_hmvNpv5kcReca9xRpcXZg",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Yum+Sakebar&query_place_id=ChIJk_hmvNpv5kcReca9xRpcXZg",
+ "lists": [
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Yum+Sakebar&destination_place_id=ChIJk_hmvNpv5kcReca9xRpcXZg",
  "in_lists": [
   {
    "id": "japanese",
@@ -17,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

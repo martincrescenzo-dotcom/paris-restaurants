@@ -1,0 +1,32 @@
+{
+ "id": "p720",
+ "name": "Motsuya",
+ "arr": 10,
+ "addr": "9 Cité Riverin, 75010",
+ "lat": 48.87054,
+ "lng": 2.35849,
+ "metro": "Jacques Bonsergent (5) ~210 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJVVBK87pv5kcRHrL4rgZNviM",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Motsuya&query_place_id=ChIJVVBK87pv5kcRHrL4rgZNviM",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Motsuya&destination_place_id=ChIJVVBK87pv5kcRHrL4rgZNviM",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

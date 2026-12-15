@@ -1,20 +1,23 @@
 {
  "id": "p065",
- "place_id": "ChIJ61BlpSFx5kcRuFZt-FhbA8w",
  "name": "Rivières d’himalaya",
- "arrondissement": 5,
- "address": "61 Rue Claude Bernard, 75005 Paris, France",
- "location": {
-  "lat": 48.8406284,
-  "lng": 2.3446841,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "61 Rue Claude Bernard, 75005",
  "cuisines": [
   "asian",
   "indian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rivi%C3%A8res+d%E2%80%99himalaya&query_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
+ "lat": 48.84069,
+ "lng": 2.3447,
+ "metro": "Censier Daubenton (7) ~510 m",
+ "pid": "ChIJ61BlpSFx5kcRuFZt-FhbA8w",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Rivi%C3%A8res+d%E2%80%99himalaya&query_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
+ "lists": [
+  "asian",
+  "indian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Rivières+d’himalaya&destination_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
  "in_lists": [
   {
    "id": "asian",
@@ -27,5 +30,8 @@
    "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

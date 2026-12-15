@@ -1,13 +1,18 @@
 {
  "id": "p587",
- "place_id": "ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
  "name": "La Roche d'Orient",
- "arrondissement": 20,
- "address": "77 Rue d'Avron, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Roche+d%27Orient&query_place_id=ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
+ "arr": 20,
+ "addr": "77 Rue d'Avron, 75020",
+ "lat": 48.85248,
+ "lng": 2.40436,
+ "metro": "Maraîchers (9) ~130 m",
+ "pid": "ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Roche+d%27Orient&query_place_id=ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Roche+d'Orient&destination_place_id=ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

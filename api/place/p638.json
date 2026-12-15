@@ -1,0 +1,31 @@
+{
+ "id": "p638",
+ "name": "Neonato",
+ "arr": 3,
+ "addr": "182 Rue Saint-Martin, 75003",
+ "lat": 48.86267,
+ "lng": 2.3523,
+ "metro": "Rambuteau (11) ~180 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles"
+ ],
+ "pid": "ChIJMbobHLRv5kcRJBj-uZ-Cxts",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Neonato&query_place_id=ChIJMbobHLRv5kcRJBj-uZ-Cxts",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Neonato&destination_place_id=ChIJMbobHLRv5kcRJBj-uZ-Cxts",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

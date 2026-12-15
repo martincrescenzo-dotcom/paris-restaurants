@@ -1,13 +1,21 @@
 {
  "id": "p246",
- "place_id": "ChIJq7xZkN5z5kcRD8ZOUY8QcUQ",
  "name": "Terre Restaurant",
- "arrondissement": 11,
- "address": "23 Rue de Montreuil, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Terre+Restaurant&query_place_id=ChIJq7xZkN5z5kcRD8ZOUY8QcUQ",
+ "arr": 11,
+ "addr": "23 Rue de Montreuil, 75011",
+ "lat": 48.85051,
+ "lng": 2.38523,
+ "metro": "Faidherbe Chaligny (8) ~90 m",
+ "hood": [
+  "aligre"
+ ],
+ "pid": "ChIJq7xZkN5z5kcRD8ZOUY8QcUQ",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Terre+Restaurant&query_place_id=ChIJq7xZkN5z5kcRD8ZOUY8QcUQ",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Terre+Restaurant&destination_place_id=ChIJq7xZkN5z5kcRD8ZOUY8QcUQ",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

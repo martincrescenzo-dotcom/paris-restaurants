@@ -1,13 +1,18 @@
 {
  "id": "p479",
- "place_id": "ChIJA6FPR6Nv5kcRsZaRKh2An3A",
  "name": "Que pour les Gourmands",
- "arrondissement": 17,
- "address": "97 Rue de Tocqueville, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Que+pour+les+Gourmands&query_place_id=ChIJA6FPR6Nv5kcRsZaRKh2An3A",
+ "arr": 17,
+ "addr": "97 Rue de Tocqueville, 75017",
+ "lat": 48.88818,
+ "lng": 2.30647,
+ "metro": "Wagram (3) ~500 m",
+ "pid": "ChIJA6FPR6Nv5kcRsZaRKh2An3A",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Que+pour+les+Gourmands&query_place_id=ChIJA6FPR6Nv5kcRsZaRKh2An3A",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Que+pour+les+Gourmands&destination_place_id=ChIJA6FPR6Nv5kcRsZaRKh2An3A",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

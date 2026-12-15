@@ -1,19 +1,25 @@
 {
  "id": "p045",
- "place_id": "ChIJpe41citv5kcR5-O-UERclxw",
  "name": "PHO SAINT MARTIN",
- "arrondissement": 4,
- "address": "94 Rue Saint-Martin, 75004 Paris, France",
- "location": {
-  "lat": 48.859934499999994,
-  "lng": 2.3509786999999998,
-  "fetched": "2026-12-15"
- },
+ "arr": 4,
+ "addr": "94 Rue Saint-Martin, 75004",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PHO+SAINT+MARTIN&query_place_id=ChIJpe41citv5kcR5-O-UERclxw",
+ "lat": 48.85991,
+ "lng": 2.35086,
+ "metro": "Rambuteau (11) ~240 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles"
+ ],
+ "pid": "ChIJpe41citv5kcR5-O-UERclxw",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=PHO+SAINT+MARTIN&query_place_id=ChIJpe41citv5kcR5-O-UERclxw",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=PHO+SAINT+MARTIN&destination_place_id=ChIJpe41citv5kcR5-O-UERclxw",
  "in_lists": [
   {
    "id": "asian",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

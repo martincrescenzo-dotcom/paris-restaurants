@@ -1,17 +1,40 @@
 {
  "id": "p145",
- "place_id": "ChIJPUVkEFZt5kcRy1I69XqKN7I",
  "name": "La Cuisine de l'Himalaya",
- "arrondissement": 10,
- "address": "44 Rue du Faubourg du Temple, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "44 Rue du Faubourg du Temple, 75010",
  "cuisines": [
   "asian",
   "indian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Cuisine+de+l%27Himalaya&query_place_id=ChIJPUVkEFZt5kcRy1I69XqKN7I",
+ "lat": 48.87001,
+ "lng": 2.37077,
+ "metro": "Goncourt (11) ~20 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "pid": "ChIJPUVkEFZt5kcRy1I69XqKN7I",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Cuisine+de+l%27Himalaya&query_place_id=ChIJPUVkEFZt5kcRy1I69XqKN7I",
+ "lists": [
+  "top-200",
+  "arr-10",
+  "asian",
+  "indian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Cuisine+de+l'Himalaya&destination_place_id=ChIJPUVkEFZt5kcRy1I69XqKN7I",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
@@ -21,12 +44,10 @@
    "id": "indian",
    "name": "TOP MAP INDIEN",
    "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
-  },
-  {
-   "id": "top-200",
-   "name": "BIG MAP TOP 200",
-   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

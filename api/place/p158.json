@@ -1,21 +1,36 @@
 {
  "id": "p158",
- "place_id": "ChIJz7-YjORv5kcRQW3grxzesuU",
  "name": "Restaurant Thaï Manilat",
- "arrondissement": 10,
- "address": "31 Bis Rue Louis Blanc, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "31 Bis Rue Louis Blanc, 75010",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Tha%C3%AF+Manilat&query_place_id=ChIJz7-YjORv5kcRQW3grxzesuU",
+ "lat": 48.88081,
+ "lng": 2.36553,
+ "metro": "Louis Blanc (7,7bis) ~70 m",
+ "pid": "ChIJz7-YjORv5kcRQW3grxzesuU",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Tha%C3%AF+Manilat&query_place_id=ChIJz7-YjORv5kcRQW3grxzesuU",
+ "lists": [
+  "arr-10",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Thaï+Manilat&destination_place_id=ChIJz7-YjORv5kcRQW3grxzesuU",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

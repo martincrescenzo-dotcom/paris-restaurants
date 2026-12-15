@@ -1,17 +1,21 @@
 {
  "id": "p070",
- "place_id": "ChIJ660fev5x5kcRpI1e5zXVhr8",
  "name": "Ambos Restaurant",
- "arrondissement": 6,
- "address": "38 Rue de Vaugirard, 75006 Paris, France",
- "location": {
-  "lat": 48.8493205,
-  "lng": 2.3352239999999997,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ambos+Restaurant&query_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
+ "arr": 6,
+ "addr": "38 Rue de Vaugirard, 75006",
+ "lat": 48.84926,
+ "lng": 2.33523,
+ "metro": "Saint-Sulpice (4) ~390 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "pid": "ChIJ660fev5x5kcRpI1e5zXVhr8",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Ambos+Restaurant&query_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Ambos+Restaurant&destination_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

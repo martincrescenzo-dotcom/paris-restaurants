@@ -1,24 +1,47 @@
 {
  "id": "p239",
- "place_id": "ChIJmzf7HSVv5kcRQm9fjbuImo4",
  "name": "Restaurant TÊT",
- "arrondissement": 11,
- "address": "10 Bd du Temple, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+T%C3%8AT&query_place_id=ChIJmzf7HSVv5kcRQm9fjbuImo4",
- "in_lists": [
+ "arr": 11,
+ "addr": "10 Bd du Temple, 75011",
+ "lat": 48.86408,
+ "lng": 2.36645,
+ "metro": "Filles Du Calvaire (8) ~90 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "occ": [
   {
-   "id": "arr-11",
-   "name": "TOP MAP 11 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+   "id": "date-2",
+   "why": "dinner for two in the 30–60 € range"
   },
+  {
+   "id": "family",
+   "why": "works for family meals"
+  }
+ ],
+ "pid": "ChIJmzf7HSVv5kcRQm9fjbuImo4",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+T%C3%8AT&query_place_id=ChIJmzf7HSVv5kcRQm9fjbuImo4",
+ "lists": [
+  "top-200",
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+TÊT&destination_place_id=ChIJmzf7HSVv5kcRQm9fjbuImo4",
+ "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

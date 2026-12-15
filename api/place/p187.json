@@ -1,13 +1,21 @@
 {
  "id": "p187",
- "place_id": "ChIJu_a4fvJz5kcRea3MMRqih58",
  "name": "Chez Marthe",
- "arrondissement": 11,
- "address": "24 Rue des Taillandiers, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Marthe&query_place_id=ChIJu_a4fvJz5kcRea3MMRqih58",
+ "arr": 11,
+ "addr": "24 Rue des Taillandiers, 75011",
+ "lat": 48.85534,
+ "lng": 2.37481,
+ "metro": "Bréguet-Sabin (5) ~350 m",
+ "hood": [
+  "bastille"
+ ],
+ "pid": "ChIJu_a4fvJz5kcRea3MMRqih58",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Marthe&query_place_id=ChIJu_a4fvJz5kcRea3MMRqih58",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Marthe&destination_place_id=ChIJu_a4fvJz5kcRea3MMRqih58",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

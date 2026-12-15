@@ -1,13 +1,18 @@
 {
  "id": "p354",
- "place_id": "ChIJM04Wm59x5kcRjzoYD3hutkU",
  "name": "Les Délices du Maroc",
- "arrondissement": 14,
- "address": "102 Boulevard Brune, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+D%C3%A9lices+du+Maroc&query_place_id=ChIJM04Wm59x5kcRjzoYD3hutkU",
+ "arr": 14,
+ "addr": "102 Boulevard Brune, 75014",
+ "lat": 48.82471,
+ "lng": 2.31796,
+ "metro": "Porte d'Orléans (4) ~580 m",
+ "pid": "ChIJM04Wm59x5kcRjzoYD3hutkU",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Les+D%C3%A9lices+du+Maroc&query_place_id=ChIJM04Wm59x5kcRjzoYD3hutkU",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Les+Délices+du+Maroc&destination_place_id=ChIJM04Wm59x5kcRjzoYD3hutkU",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,15 +1,22 @@
 {
  "id": "p428",
- "place_id": "ChIJv2SxW4V75kcRDK1UmcmSqLE",
  "name": "MOZART SUSHI",
- "arrondissement": 16,
- "address": "62 Rue de l'Assomption, 75016 Paris, France",
- "location": null,
+ "arr": 16,
+ "addr": "62 Rue de l'Assomption, 75016",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MOZART+SUSHI&query_place_id=ChIJv2SxW4V75kcRDK1UmcmSqLE",
+ "lat": 48.85483,
+ "lng": 2.26904,
+ "metro": "Ranelagh (9) ~110 m",
+ "pid": "ChIJv2SxW4V75kcRDK1UmcmSqLE",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=MOZART+SUSHI&query_place_id=ChIJv2SxW4V75kcRDK1UmcmSqLE",
+ "lists": [
+  "arr-16",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=MOZART+SUSHI&destination_place_id=ChIJv2SxW4V75kcRDK1UmcmSqLE",
  "in_lists": [
   {
    "id": "arr-16",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

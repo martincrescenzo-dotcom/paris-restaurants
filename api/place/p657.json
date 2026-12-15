@@ -1,0 +1,30 @@
+{
+ "id": "p657",
+ "name": "Pertinence",
+ "arr": 7,
+ "addr": "29 Rue de l'Exposition, 75007",
+ "lat": 48.85707,
+ "lng": 2.30344,
+ "metro": "École Militaire (8) ~330 m",
+ "hood": [
+  "trocadero-tour-eiffel"
+ ],
+ "pid": "ChIJCUflYd9v5kcRdXFSXN7bOz0",
+ "cl": "arr-7",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pertinence&query_place_id=ChIJCUflYd9v5kcRdXFSXN7bOz0",
+ "lists": [
+  "arr-7"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pertinence&destination_place_id=ChIJCUflYd9v5kcRdXFSXN7bOz0",
+ "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

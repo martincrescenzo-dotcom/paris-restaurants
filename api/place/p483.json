@@ -1,19 +1,36 @@
 {
  "id": "p483",
- "place_id": "ChIJsz8Sqrpv5kcRm1B61Dpq_t8",
  "name": "Rooster par Frédéric Duca",
- "arrondissement": 17,
- "address": "137 Rue Cardinet, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rooster+par+Fr%C3%A9d%C3%A9ric+Duca&query_place_id=ChIJsz8Sqrpv5kcRm1B61Dpq_t8",
+ "arr": 17,
+ "addr": "137 Rue Cardinet, 75017",
+ "lat": 48.88676,
+ "lng": 2.31315,
+ "metro": "Pont Cardinet (14) ~340 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJsz8Sqrpv5kcRm1B61Dpq_t8",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Rooster+par+Fr%C3%A9d%C3%A9ric+Duca&query_place_id=ChIJsz8Sqrpv5kcRm1B61Dpq_t8",
+ "lists": [
+  "top-100",
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Rooster+par+Frédéric+Duca&destination_place_id=ChIJsz8Sqrpv5kcRm1B61Dpq_t8",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-17",
    "name": "TOP MAP 17 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

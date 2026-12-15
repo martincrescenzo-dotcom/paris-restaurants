@@ -1,13 +1,27 @@
 {
  "id": "p607",
- "place_id": null,
  "name": "Hanoi Pho",
- "arrondissement": null,
- "address": "",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hanoi+Pho+Paris",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "fast noodle-soup stop, easy for one",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "quick lunch"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Hanoi+Pho+Paris",
+ "cl": "top-200",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Hanoi+Pho",
  "in_lists": [
   {
    "id": "top-200",
@@ -15,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": null,
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

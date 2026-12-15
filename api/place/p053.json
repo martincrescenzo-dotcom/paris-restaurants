@@ -1,17 +1,18 @@
 {
  "id": "p053",
- "place_id": "ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
  "name": "Invitez vous chez nous!",
- "arrondissement": 5,
- "address": "7 Rue de l'Épée de Bois, 75005 Paris, France",
- "location": {
-  "lat": 48.841526599999995,
-  "lng": 2.3510272999999997,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Invitez+vous+chez+nous%21&query_place_id=ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
+ "arr": 5,
+ "addr": "7 Rue de l'Épée de Bois, 75005",
+ "lat": 48.84153,
+ "lng": 2.35101,
+ "metro": "Censier Daubenton (7) ~150 m",
+ "pid": "ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Invitez+vous+chez+nous%21&query_place_id=ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Invitez+vous+chez+nous!&destination_place_id=ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

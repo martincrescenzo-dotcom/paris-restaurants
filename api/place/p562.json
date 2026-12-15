@@ -1,13 +1,18 @@
 {
  "id": "p562",
- "place_id": "ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
  "name": "Boolofood",
- "arrondissement": 19,
- "address": "20 Rue de Joinville, 75019 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boolofood&query_place_id=ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
+ "arr": 19,
+ "addr": "20 Rue de Joinville, 75019",
+ "lat": 48.89026,
+ "lng": 2.37942,
+ "metro": "Crimée (7) ~180 m",
+ "pid": "ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
+ "cl": "arr-19",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Boolofood&query_place_id=ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
+ "lists": [
+  "arr-19"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Boolofood&destination_place_id=ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
  "in_lists": [
   {
    "id": "arr-19",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

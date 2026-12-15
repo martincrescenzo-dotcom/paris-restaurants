@@ -1,13 +1,18 @@
 {
  "id": "p586",
- "place_id": "ChIJlyxGWqVt5kcRLbK1uz5h2As",
  "name": "La Margherita Bagnolet",
- "arrondissement": 20,
- "address": "41 Rue de Bagnolet, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Margherita+Bagnolet&query_place_id=ChIJlyxGWqVt5kcRLbK1uz5h2As",
+ "arr": 20,
+ "addr": "41 Rue de Bagnolet, 75020",
+ "lat": 48.85697,
+ "lng": 2.39742,
+ "metro": "Alexandre Dumas (2) ~220 m",
+ "pid": "ChIJlyxGWqVt5kcRLbK1uz5h2As",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Margherita+Bagnolet&query_place_id=ChIJlyxGWqVt5kcRLbK1uz5h2As",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Margherita+Bagnolet&destination_place_id=ChIJlyxGWqVt5kcRLbK1uz5h2As",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

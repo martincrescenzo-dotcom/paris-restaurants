@@ -1,0 +1,31 @@
+{
+ "id": "p696",
+ "name": "Bomaye Burger",
+ "arr": 10,
+ "addr": "16 Rue de Paradis, 75010",
+ "lat": 48.87475,
+ "lng": 2.35382,
+ "metro": "Château d'Eau / Mairie du 10e (4) ~290 m",
+ "hood": [
+  "gare-de-l-est",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJp-lQJMhv5kcR1XpBMSPaaqM",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bomaye+Burger&query_place_id=ChIJp-lQJMhv5kcR1XpBMSPaaqM",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bomaye+Burger&destination_place_id=ChIJp-lQJMhv5kcR1XpBMSPaaqM",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

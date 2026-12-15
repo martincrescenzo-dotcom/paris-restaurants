@@ -1,15 +1,25 @@
 {
  "id": "p491",
- "place_id": "ChIJoRkTTq5v5kcRZHwVxwu-CtM",
  "name": "sushi in sushi",
- "arrondissement": 17,
- "address": "114 Rue Truffaut, 75017 Paris, France",
- "location": null,
+ "arr": 17,
+ "addr": "114 Rue Truffaut, 75017",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=sushi+in+sushi&query_place_id=ChIJoRkTTq5v5kcRZHwVxwu-CtM",
+ "lat": 48.88886,
+ "lng": 2.31668,
+ "metro": "Pont Cardinet (14) ~130 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJoRkTTq5v5kcRZHwVxwu-CtM",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=sushi+in+sushi&query_place_id=ChIJoRkTTq5v5kcRZHwVxwu-CtM",
+ "lists": [
+  "arr-17",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=sushi+in+sushi&destination_place_id=ChIJoRkTTq5v5kcRZHwVxwu-CtM",
  "in_lists": [
   {
    "id": "arr-17",
@@ -22,5 +32,8 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,19 +1,27 @@
 {
  "id": "p036",
- "place_id": "ChIJU_-MsVlv5kcRR6i7seYe0yw",
  "name": "Yansai 3 - Restaurant asiatique",
- "arrondissement": 3,
- "address": "88 Rue des Gravilliers, 75003 Paris, France",
- "location": {
-  "lat": 48.864689999999996,
-  "lng": 2.354006,
-  "fetched": "2026-12-15"
- },
+ "arr": 3,
+ "addr": "88 Rue des Gravilliers, 75003",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yansai+3+-+Restaurant+asiatique&query_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw",
+ "lat": 48.86467,
+ "lng": 2.35393,
+ "metro": "Arts et Métiers (11,3) ~220 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles",
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJU_-MsVlv5kcRR6i7seYe0yw",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Yansai+3+-+Restaurant+asiatique&query_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Yansai+3+-+Restaurant+asiatique&destination_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw",
  "in_lists": [
   {
    "id": "asian",
@@ -21,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

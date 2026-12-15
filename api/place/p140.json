@@ -1,21 +1,39 @@
 {
  "id": "p140",
- "place_id": "ChIJVa31Mmpt5kcRi21C1emid48",
  "name": "Crêperie Armorix",
- "arrondissement": 10,
- "address": "23 Rue Sainte-Marthe, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "23 Rue Sainte-Marthe, 75010",
  "cuisines": [
   "creperie"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Armorix&query_place_id=ChIJVa31Mmpt5kcRi21C1emid48",
+ "lat": 48.87412,
+ "lng": 2.37215,
+ "metro": "Colonel Fabien (2) ~400 m",
+ "hood": [
+  "canal-saint-martin"
+ ],
+ "pid": "ChIJVa31Mmpt5kcRi21C1emid48",
+ "cl": "creperies",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Armorix&query_place_id=ChIJVa31Mmpt5kcRi21C1emid48",
+ "lists": [
+  "arr-10",
+  "creperies"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Crêperie+Armorix&destination_place_id=ChIJVa31Mmpt5kcRi21C1emid48",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "creperies",
    "name": "TOP MAP CREPERIES",
    "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

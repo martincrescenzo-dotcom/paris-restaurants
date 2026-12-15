@@ -1,0 +1,30 @@
+{
+ "id": "p621",
+ "name": "Le Ju'",
+ "arr": 4,
+ "addr": "16 Rue des Archives, 75004",
+ "lat": 48.85772,
+ "lng": 2.35475,
+ "metro": "Hôtel de Ville de Paris - 4ème Arrondissement (1,11) ~250 m",
+ "hood": [
+  "marais"
+ ],
+ "pid": "ChIJ62uOOx1u5kcRhQssBujerII",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Ju%27&query_place_id=ChIJ62uOOx1u5kcRhQssBujerII",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Ju'&destination_place_id=ChIJ62uOOx1u5kcRhQssBujerII",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

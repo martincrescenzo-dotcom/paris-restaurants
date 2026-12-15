@@ -1,0 +1,30 @@
+{
+ "id": "p637",
+ "name": "Le Traiteur de la Bourse/ Couscous a emporter",
+ "arr": 2,
+ "addr": "27 Rue Saint-Marc, 75002",
+ "lat": 48.87047,
+ "lng": 2.33955,
+ "metro": "Richelieu Drouot (8,9) ~180 m",
+ "hood": [
+  "opera"
+ ],
+ "pid": "ChIJ7QBk8Ttu5kcRMXxKf41P8CU",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Traiteur+de+la+Bourse%2F+Couscous+a+emporter&query_place_id=ChIJ7QBk8Ttu5kcRMXxKf41P8CU",
+ "lists": [
+  "top-100"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Traiteur+de+la+Bourse/+Couscous+a+emporter&destination_place_id=ChIJ7QBk8Ttu5kcRMXxKf41P8CU",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

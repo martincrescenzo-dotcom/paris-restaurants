@@ -1,0 +1,27 @@
+{
+ "id": "p673",
+ "name": "Nonos & comestibles",
+ "arr": 8,
+ "addr": "6 Rue Boissy d'Anglas, 75008",
+ "lat": 48.8679,
+ "lng": 2.32134,
+ "metro": "Concorde (1,12,8) ~190 m",
+ "pid": "ChIJPRuPSb9v5kcRCLft1e95YEA",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Nonos+%26+comestibles&query_place_id=ChIJPRuPSb9v5kcRCLft1e95YEA",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Nonos+&+comestibles&destination_place_id=ChIJPRuPSb9v5kcRCLft1e95YEA",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

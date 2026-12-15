@@ -1,13 +1,18 @@
 {
  "id": "p267",
- "place_id": "ChIJxR5yUEhz5kcRfgsX0nbTDp4",
  "name": "Cơm Sàigòn",
- "arrondissement": 12,
- "address": "8 Rue de Wattignies, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m+S%C3%A0ig%C3%B2n&query_place_id=ChIJxR5yUEhz5kcRfgsX0nbTDp4",
+ "arr": 12,
+ "addr": "8 Rue de Wattignies, 75012",
+ "lat": 48.83669,
+ "lng": 2.39262,
+ "metro": "Dugommier (6) ~340 m",
+ "pid": "ChIJxR5yUEhz5kcRfgsX0nbTDp4",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m+S%C3%A0ig%C3%B2n&query_place_id=ChIJxR5yUEhz5kcRfgsX0nbTDp4",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Cơm+Sàigòn&destination_place_id=ChIJxR5yUEhz5kcRfgsX0nbTDp4",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

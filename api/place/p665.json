@@ -1,0 +1,30 @@
+{
+ "id": "p665",
+ "name": "Bamignon",
+ "arr": 8,
+ "addr": "74 Bd Malesherbes, 75008",
+ "lat": 48.87918,
+ "lng": 2.31491,
+ "metro": "Villiers (2,3) ~210 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJFadYFABv5kcRHxJiocCAB-M",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bamignon&query_place_id=ChIJFadYFABv5kcRHxJiocCAB-M",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bamignon&destination_place_id=ChIJFadYFABv5kcRHxJiocCAB-M",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

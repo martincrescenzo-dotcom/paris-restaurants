@@ -1,13 +1,21 @@
 {
  "id": "p286",
- "place_id": "ChIJAeohfq1z5kcRD9_5ZaZ3-MU",
  "name": "Morry's Bagels",
- "arrondissement": 12,
- "address": "246 ter, Rue du Faubourg Saint-Antoine, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Morry%27s+Bagels&query_place_id=ChIJAeohfq1z5kcRD9_5ZaZ3-MU",
+ "arr": 12,
+ "addr": "246 ter, Rue du Faubourg Saint-Antoine, 75012",
+ "lat": 48.84908,
+ "lng": 2.39034,
+ "metro": "Rue des Boulets (9) ~350 m",
+ "hood": [
+  "nation"
+ ],
+ "pid": "ChIJAeohfq1z5kcRD9_5ZaZ3-MU",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Morry%27s+Bagels&query_place_id=ChIJAeohfq1z5kcRD9_5ZaZ3-MU",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Morry's+Bagels&destination_place_id=ChIJAeohfq1z5kcRD9_5ZaZ3-MU",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,0 +1,33 @@
+{
+ "id": "p728",
+ "name": "Yumy Bowl - Poke Bowl & Bubble Tea",
+ "arr": 5,
+ "addr": "19 Rue Linné, 75005",
+ "cuisines": [
+  "poke"
+ ],
+ "lat": 48.84493,
+ "lng": 2.35454,
+ "metro": "Jussieu (10,7) ~130 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJL1iTL3Zx5kcRR8x9DFr5y7w",
+ "cl": "poke",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Yumy+Bowl+-+Poke+Bowl+%26+Bubble+Tea&query_place_id=ChIJL1iTL3Zx5kcRR8x9DFr5y7w",
+ "lists": [
+  "poke"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Yumy+Bowl+-+Poke+Bowl+&+Bubble+Tea&destination_place_id=ChIJL1iTL3Zx5kcRR8x9DFr5y7w",
+ "in_lists": [
+  {
+   "id": "poke",
+   "name": "TOP MAP POKE",
+   "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

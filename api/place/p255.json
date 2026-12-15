@@ -1,13 +1,22 @@
 {
  "id": "p255",
- "place_id": "ChIJtfeleOhz5kcR6uxn9YnLGBI",
  "name": "Atelier Kemia",
- "arrondissement": 12,
- "address": "15 Rue Emilio Castelar, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Atelier+Kemia&query_place_id=ChIJtfeleOhz5kcR6uxn9YnLGBI",
+ "arr": 12,
+ "addr": "15 Rue Emilio Castelar, 75012",
+ "lat": 48.84898,
+ "lng": 2.37711,
+ "metro": "Ledru Rollin (8) ~320 m",
+ "hood": [
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "pid": "ChIJtfeleOhz5kcR6uxn9YnLGBI",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Atelier+Kemia&query_place_id=ChIJtfeleOhz5kcR6uxn9YnLGBI",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Atelier+Kemia&destination_place_id=ChIJtfeleOhz5kcR6uxn9YnLGBI",
  "in_lists": [
   {
    "id": "top-200",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

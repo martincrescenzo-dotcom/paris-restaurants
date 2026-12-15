@@ -1,15 +1,26 @@
 {
  "id": "p269",
- "place_id": "ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
  "name": "Gare Aux Vins",
- "arrondissement": 12,
- "address": "26 Bd Diderot, 75012 Paris, France",
- "location": null,
- "cuisines": [],
+ "arr": 12,
+ "addr": "26 Bd Diderot, 75012",
  "themes": [
   "wine"
  ],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gare+Aux+Vins&query_place_id=ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
+ "lat": 48.84585,
+ "lng": 2.37503,
+ "metro": "Gare de Lyon (1,14) ~160 m",
+ "hood": [
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "pid": "ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
+ "cl": "wine",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Gare+Aux+Vins&query_place_id=ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
+ "lists": [
+  "arr-12",
+  "wine"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Gare+Aux+Vins&destination_place_id=ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
  "in_lists": [
   {
    "id": "arr-12",
@@ -22,5 +33,8 @@
    "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

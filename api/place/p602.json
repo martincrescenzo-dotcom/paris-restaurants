@@ -1,19 +1,27 @@
 {
  "id": "p602",
- "place_id": null,
  "name": "DELTA - Restaurant Paris 6",
- "arrondissement": null,
- "address": "",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DELTA+-+Restaurant+Paris+6+Paris",
+ "maps": "https://www.google.com/maps/search/?api=1&query=DELTA+-+Restaurant+Paris+6+Paris",
+ "cl": "top-100",
+ "lists": [
+  "top-100",
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=DELTA+-+Restaurant+Paris+6",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": null,
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

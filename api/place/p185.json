@@ -1,24 +1,37 @@
 {
  "id": "p185",
- "place_id": "ChIJfbvfGNZt5kcR6EQHEdlV2QI",
  "name": "Chez baya",
- "arrondissement": 11,
- "address": "156 Rue Oberkampf, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+baya&query_place_id=ChIJfbvfGNZt5kcR6EQHEdlV2QI",
+ "arr": 11,
+ "addr": "156 Rue Oberkampf, 75011",
+ "lat": 48.86672,
+ "lng": 2.38209,
+ "metro": "Ménilmontant (2) ~110 m",
+ "hood": [
+  "oberkampf",
+  "belleville"
+ ],
+ "pid": "ChIJfbvfGNZt5kcR6EQHEdlV2QI",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+baya&query_place_id=ChIJfbvfGNZt5kcR6EQHEdlV2QI",
+ "lists": [
+  "top-200",
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+baya&destination_place_id=ChIJfbvfGNZt5kcR6EQHEdlV2QI",
  "in_lists": [
-  {
-   "id": "arr-11",
-   "name": "TOP MAP 11 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

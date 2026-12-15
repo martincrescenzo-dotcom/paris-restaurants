@@ -1,13 +1,18 @@
 {
  "id": "p305",
- "place_id": "ChIJMVDdMGlx5kcR5WAELqVHntY",
  "name": "Encore Un Bol",
- "arrondissement": 13,
- "address": "125 Bd Masséna, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Encore+Un+Bol&query_place_id=ChIJMVDdMGlx5kcR5WAELqVHntY",
+ "arr": 13,
+ "addr": "125 Bd Masséna, 75013",
+ "lat": 48.81915,
+ "lng": 2.3625,
+ "metro": "Porte de Choisy (7) ~170 m",
+ "pid": "ChIJMVDdMGlx5kcR5WAELqVHntY",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Encore+Un+Bol&query_place_id=ChIJMVDdMGlx5kcR5WAELqVHntY",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Encore+Un+Bol&destination_place_id=ChIJMVDdMGlx5kcR5WAELqVHntY",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

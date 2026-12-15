@@ -1,17 +1,23 @@
 {
  "id": "p057",
- "place_id": "ChIJSYqUIpRx5kcRRav_z3ZSZyM",
  "name": "Le Son de la Terre",
- "arrondissement": 5,
- "address": "2 Port Montebello, 75005 Paris, France",
- "location": {
-  "lat": 48.851475099999995,
-  "lng": 2.3511096,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Son+de+la+Terre&query_place_id=ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+ "arr": 5,
+ "addr": "2 Port Montebello, 75005",
+ "lat": 48.8515,
+ "lng": 2.35109,
+ "metro": "Maubert Mutualité (10) ~260 m",
+ "hood": [
+  "marais",
+  "quartier-latin",
+  "ile-saint-louis-notre-dame"
+ ],
+ "pid": "ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Son+de+la+Terre&query_place_id=ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Son+de+la+Terre&destination_place_id=ChIJSYqUIpRx5kcRRav_z3ZSZyM",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +25,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

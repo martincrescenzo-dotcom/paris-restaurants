@@ -1,23 +1,42 @@
 {
  "id": "p086",
- "place_id": "ChIJZ8yNJuhv5kcRAcHrclt49NM",
  "name": "L’Orangerie",
- "arrondissement": 8,
- "address": "31 Av. George V, 75008 Paris, France",
- "location": {
-  "lat": 48.868853099999995,
-  "lng": 2.3006219999999997,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Orangerie&query_place_id=ChIJZ8yNJuhv5kcRAcHrclt49NM",
+ "arr": 8,
+ "addr": "31 Av. George V, 75008",
+ "lat": 48.86879,
+ "lng": 2.30083,
+ "metro": "George V (1) ~360 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJZ8yNJuhv5kcRAcHrclt49NM",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Orangerie&query_place_id=ChIJZ8yNJuhv5kcRAcHrclt49NM",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=L’Orangerie&destination_place_id=ChIJZ8yNJuhv5kcRAcHrclt49NM",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

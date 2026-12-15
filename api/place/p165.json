@@ -1,24 +1,42 @@
 {
  "id": "p165",
- "place_id": "ChIJzztiaENt5kcRcdB70FUQ87E",
  "name": "Acmé",
- "arrondissement": 11,
- "address": "16 Rue de l'Asile Popincourt, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Acm%C3%A9&query_place_id=ChIJzztiaENt5kcRcdB70FUQ87E",
+ "arr": 11,
+ "addr": "16 Rue de l'Asile Popincourt, 75011",
+ "lat": 48.85998,
+ "lng": 2.37527,
+ "metro": "Saint-Ambroise (9) ~190 m",
+ "hood": [
+  "oberkampf"
+ ],
+ "pid": "ChIJzztiaENt5kcRcdB70FUQ87E",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Acm%C3%A9&query_place_id=ChIJzztiaENt5kcRcdB70FUQ87E",
+ "lists": [
+  "top-100",
+  "top-200",
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Acmé&destination_place_id=ChIJzztiaENt5kcRcdB70FUQ87E",
  "in_lists": [
   {
-   "id": "arr-11",
-   "name": "TOP MAP 11 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
   },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

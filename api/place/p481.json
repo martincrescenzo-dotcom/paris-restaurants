@@ -1,13 +1,21 @@
 {
  "id": "p481",
- "place_id": "ChIJDzNPUaxv5kcRDvuzMKRDp50",
  "name": "Restaurant Diren",
- "arrondissement": 17,
- "address": "115 Av. de Clichy, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Diren&query_place_id=ChIJDzNPUaxv5kcRDvuzMKRDp50",
+ "arr": 17,
+ "addr": "115 Av. de Clichy, 75017",
+ "lat": 48.88977,
+ "lng": 2.32136,
+ "metro": "Brochant (13) ~130 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJDzNPUaxv5kcRDvuzMKRDp50",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Diren&query_place_id=ChIJDzNPUaxv5kcRDvuzMKRDp50",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Diren&destination_place_id=ChIJDzNPUaxv5kcRDvuzMKRDp50",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

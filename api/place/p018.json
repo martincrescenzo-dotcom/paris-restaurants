@@ -1,19 +1,24 @@
 {
  "id": "p018",
- "place_id": "ChIJ-WZa4A9v5kcRPgA2aczQBnQ",
  "name": "SUGO pasta fresca",
- "arrondissement": 2,
- "address": "16 Rue Saint-Augustin, 75002 Paris, France",
- "location": {
-  "lat": 48.8690001,
-  "lng": 2.3361959,
-  "fetched": "2026-12-15"
- },
+ "arr": 2,
+ "addr": "16 Rue Saint-Augustin, 75002",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SUGO+pasta+fresca&query_place_id=ChIJ-WZa4A9v5kcRPgA2aczQBnQ",
+ "lat": 48.86893,
+ "lng": 2.33623,
+ "metro": "Quatre Septembre (3) ~80 m",
+ "hood": [
+  "opera"
+ ],
+ "pid": "ChIJ-WZa4A9v5kcRPgA2aczQBnQ",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=SUGO+pasta+fresca&query_place_id=ChIJ-WZa4A9v5kcRPgA2aczQBnQ",
+ "lists": [
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=SUGO+pasta+fresca&destination_place_id=ChIJ-WZa4A9v5kcRPgA2aczQBnQ",
  "in_lists": [
   {
    "id": "italian",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

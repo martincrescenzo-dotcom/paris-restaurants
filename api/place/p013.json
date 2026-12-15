@@ -1,19 +1,25 @@
 {
  "id": "p013",
- "place_id": "ChIJJef8sBBv5kcRhzKCJcoSqFA",
  "name": "Immersion Sentier - Lunch | Everyday Brunch | Coffee",
- "arrondissement": 2,
- "address": "106 Rue Montmartre, 75002 Paris, France",
- "location": {
-  "lat": 48.867542199999995,
-  "lng": 2.344098,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
+ "arr": 2,
+ "addr": "106 Rue Montmartre, 75002",
  "themes": [
   "brunch"
  ],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Immersion+Sentier+-+Lunch+%7C+Everyday+Brunch+%7C+Coffee&query_place_id=ChIJJef8sBBv5kcRhzKCJcoSqFA",
+ "lat": 48.86744,
+ "lng": 2.34405,
+ "metro": "Sentier (3) ~180 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil"
+ ],
+ "pid": "ChIJJef8sBBv5kcRhzKCJcoSqFA",
+ "cl": "brunch",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Immersion+Sentier+-+Lunch+%7C+Everyday+Brunch+%7C+Coffee&query_place_id=ChIJJef8sBBv5kcRhzKCJcoSqFA",
+ "lists": [
+  "brunch"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Immersion+Sentier+-+Lunch+|+Everyday+Brunch+|+Coffee&destination_place_id=ChIJJef8sBBv5kcRhzKCJcoSqFA",
  "in_lists": [
   {
    "id": "brunch",
@@ -21,5 +27,8 @@
    "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

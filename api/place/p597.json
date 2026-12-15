@@ -1,13 +1,18 @@
 {
  "id": "p597",
- "place_id": "ChIJw1QLvolt5kcR1SWBKkF1go8",
  "name": "Wanobi",
- "arrondissement": 20,
- "address": "22 Rue de Bagnolet, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wanobi&query_place_id=ChIJw1QLvolt5kcR1SWBKkF1go8",
+ "arr": 20,
+ "addr": "22 Rue de Bagnolet, 75020",
+ "lat": 48.85671,
+ "lng": 2.39662,
+ "metro": "Alexandre Dumas (2) ~150 m",
+ "pid": "ChIJw1QLvolt5kcR1SWBKkF1go8",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Wanobi&query_place_id=ChIJw1QLvolt5kcR1SWBKkF1go8",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Wanobi&destination_place_id=ChIJw1QLvolt5kcR1SWBKkF1go8",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

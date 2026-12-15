@@ -1,13 +1,18 @@
 {
  "id": "p324",
- "place_id": "ChIJDUOM2Y9x5kcR5CdWXcDfUsU",
  "name": "Restaurant Bistronomique FLORINA",
- "arrondissement": 13,
- "address": "47 Bd de Port-Royal, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Bistronomique+FLORINA&query_place_id=ChIJDUOM2Y9x5kcR5CdWXcDfUsU",
+ "arr": 13,
+ "addr": "47 Bd de Port-Royal, 75013",
+ "lat": 48.83754,
+ "lng": 2.345,
+ "metro": "Censier Daubenton (7) ~570 m",
+ "pid": "ChIJDUOM2Y9x5kcR5CdWXcDfUsU",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Bistronomique+FLORINA&query_place_id=ChIJDUOM2Y9x5kcR5CdWXcDfUsU",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Bistronomique+FLORINA&destination_place_id=ChIJDUOM2Y9x5kcR5CdWXcDfUsU",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

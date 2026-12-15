@@ -1,13 +1,18 @@
 {
  "id": "p571",
- "place_id": "ChIJzcVcdd1t5kcRSa0OAbDppMA",
  "name": "Petit Gangnam",
- "arrondissement": 19,
- "address": "134 Rue de Crimée, 75019 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Petit+Gangnam&query_place_id=ChIJzcVcdd1t5kcRSa0OAbDppMA",
+ "arr": 19,
+ "addr": "134 Rue de Crimée, 75019",
+ "lat": 48.88648,
+ "lng": 2.38169,
+ "metro": "Laumière (5) ~270 m",
+ "pid": "ChIJzcVcdd1t5kcRSa0OAbDppMA",
+ "cl": "arr-19",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Petit+Gangnam&query_place_id=ChIJzcVcdd1t5kcRSa0OAbDppMA",
+ "lists": [
+  "arr-19"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Petit+Gangnam&destination_place_id=ChIJzcVcdd1t5kcRSa0OAbDppMA",
  "in_lists": [
   {
    "id": "arr-19",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

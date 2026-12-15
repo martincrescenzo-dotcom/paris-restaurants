@@ -1,13 +1,21 @@
 {
  "id": "p176",
- "place_id": "ChIJycSQ9xJz5kcRhnEfnvMSxk0",
  "name": "Bistrot Chez Pierrot - Live Musique & Bonne Humeur",
- "arrondissement": 11,
- "address": "215 Rue du Faubourg Saint-Antoine, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Chez+Pierrot+-+Live+Musique+%26+Bonne+Humeur&query_place_id=ChIJycSQ9xJz5kcRhnEfnvMSxk0",
+ "arr": 11,
+ "addr": "215 Rue du Faubourg Saint-Antoine, 75011",
+ "lat": 48.85052,
+ "lng": 2.3833,
+ "metro": "Faidherbe Chaligny (8) ~70 m",
+ "hood": [
+  "aligre"
+ ],
+ "pid": "ChIJycSQ9xJz5kcRhnEfnvMSxk0",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+Chez+Pierrot+-+Live+Musique+%26+Bonne+Humeur&query_place_id=ChIJycSQ9xJz5kcRhnEfnvMSxk0",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bistrot+Chez+Pierrot+-+Live+Musique+&+Bonne+Humeur&destination_place_id=ChIJycSQ9xJz5kcRhnEfnvMSxk0",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

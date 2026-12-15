@@ -1,13 +1,21 @@
 {
  "id": "p212",
- "place_id": "ChIJ__9z7Pxt5kcR-57Dz2SqQ9s",
  "name": "La Cantine Gourmande",
- "arrondissement": 11,
- "address": "49 Rue de la Folie Méricourt, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Cantine+Gourmande&query_place_id=ChIJ__9z7Pxt5kcR-57Dz2SqQ9s",
+ "arr": 11,
+ "addr": "49 Rue de la Folie Méricourt, 75011",
+ "lat": 48.86414,
+ "lng": 2.37163,
+ "metro": "Parmentier (3) ~250 m",
+ "hood": [
+  "oberkampf"
+ ],
+ "pid": "ChIJ__9z7Pxt5kcR-57Dz2SqQ9s",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Cantine+Gourmande&query_place_id=ChIJ__9z7Pxt5kcR-57Dz2SqQ9s",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Cantine+Gourmande&destination_place_id=ChIJ__9z7Pxt5kcR-57Dz2SqQ9s",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

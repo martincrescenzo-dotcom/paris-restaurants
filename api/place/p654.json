@@ -1,0 +1,27 @@
+{
+ "id": "p654",
+ "name": "L'AUTHENTIQUE",
+ "arr": 7,
+ "addr": "45 Rue de Bourgogne, 75007",
+ "lat": 48.85676,
+ "lng": 2.31733,
+ "metro": "Varenne (13) ~170 m",
+ "pid": "ChIJM2mBYK9v5kcRQjSSaMJWkMc",
+ "cl": "arr-7",
+ "maps": "https://www.google.com/maps/search/?api=1&query=L%27AUTHENTIQUE&query_place_id=ChIJM2mBYK9v5kcRQjSSaMJWkMc",
+ "lists": [
+  "arr-7"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=L'AUTHENTIQUE&destination_place_id=ChIJM2mBYK9v5kcRQjSSaMJWkMc",
+ "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

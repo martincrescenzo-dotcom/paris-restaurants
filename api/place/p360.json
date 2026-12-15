@@ -1,16 +1,29 @@
 {
  "id": "p360",
- "place_id": "ChIJH_8AMstx5kcRDS3W59alP0M",
  "name": "Opla - Banh Mi & more",
- "arrondissement": 14,
- "address": "59 Rue Daguerre, 75014 Paris, France",
- "location": null,
+ "arr": 14,
+ "addr": "59 Rue Daguerre, 75014",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Opla+-+Banh+Mi+%26+more&query_place_id=ChIJH_8AMstx5kcRDS3W59alP0M",
+ "lat": 48.83503,
+ "lng": 2.32656,
+ "metro": "Denfert Rochereau (4,6) ~440 m",
+ "pid": "ChIJH_8AMstx5kcRDS3W59alP0M",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Opla+-+Banh+Mi+%26+more&query_place_id=ChIJH_8AMstx5kcRDS3W59alP0M",
+ "lists": [
+  "top-100",
+  "arr-14",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Opla+-+Banh+Mi+&+more&destination_place_id=ChIJH_8AMstx5kcRDS3W59alP0M",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-14",
    "name": "TOP MAP 14 ARRT",
@@ -22,5 +35,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

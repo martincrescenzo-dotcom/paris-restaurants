@@ -1,15 +1,25 @@
 {
  "id": "p249",
- "place_id": "ChIJoQ_olApt5kcRPL3Lhg7BqNo",
  "name": "Tonton Banh Mi Sandwicherie Vietnamienne",
- "arrondissement": 11,
- "address": "53 Rue du Chemin Vert, 75011 Paris, France",
- "location": null,
+ "arr": 11,
+ "addr": "53 Rue du Chemin Vert, 75011",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tonton+Banh+Mi+Sandwicherie+Vietnamienne&query_place_id=ChIJoQ_olApt5kcRPL3Lhg7BqNo",
+ "lat": 48.85956,
+ "lng": 2.37607,
+ "metro": "Saint-Ambroise (9) ~260 m",
+ "hood": [
+  "oberkampf"
+ ],
+ "pid": "ChIJoQ_olApt5kcRPL3Lhg7BqNo",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Tonton+Banh+Mi+Sandwicherie+Vietnamienne&query_place_id=ChIJoQ_olApt5kcRPL3Lhg7BqNo",
+ "lists": [
+  "arr-11",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Tonton+Banh+Mi+Sandwicherie+Vietnamienne&destination_place_id=ChIJoQ_olApt5kcRPL3Lhg7BqNo",
  "in_lists": [
   {
    "id": "arr-11",
@@ -22,5 +32,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

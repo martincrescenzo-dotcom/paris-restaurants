@@ -1,0 +1,27 @@
+{
+ "id": "p656",
+ "name": "Milagro",
+ "arr": 7,
+ "addr": "85 Av. Bosquet, 75007",
+ "lat": 48.85491,
+ "lng": 2.30564,
+ "metro": "École Militaire (8) ~60 m",
+ "pid": "ChIJD00qfklx5kcRjT5AYTaiy_Q",
+ "cl": "arr-7",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Milagro&query_place_id=ChIJD00qfklx5kcRjT5AYTaiy_Q",
+ "lists": [
+  "arr-7"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Milagro&destination_place_id=ChIJD00qfklx5kcRjT5AYTaiy_Q",
+ "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

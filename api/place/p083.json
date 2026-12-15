@@ -1,25 +1,36 @@
 {
  "id": "p083",
- "place_id": "ChIJy_2jF9dx5kcREtxFXvHPLY4",
  "name": "Scugnizzo Pizzeria",
- "arrondissement": 7,
- "address": "20 Rue Pierre Leroux, 75007 Paris, France",
- "location": {
-  "lat": 48.8490956,
-  "lng": 2.3191005,
-  "fetched": "2026-12-15"
- },
+ "arr": 7,
+ "addr": "20 Rue Pierre Leroux, 75007",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Scugnizzo+Pizzeria&query_place_id=ChIJy_2jF9dx5kcREtxFXvHPLY4",
+ "lat": 48.84909,
+ "lng": 2.31914,
+ "metro": "Vaneau (10) ~160 m",
+ "pid": "ChIJy_2jF9dx5kcREtxFXvHPLY4",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Scugnizzo+Pizzeria&query_place_id=ChIJy_2jF9dx5kcREtxFXvHPLY4",
+ "lists": [
+  "arr-7",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Scugnizzo+Pizzeria&destination_place_id=ChIJy_2jF9dx5kcREtxFXvHPLY4",
  "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  },
   {
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

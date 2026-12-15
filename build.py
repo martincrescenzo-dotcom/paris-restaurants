@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
-"""Static site + API builder (stdlib only). Reads data/lists.json + data/restaurants.json.
-Publishes only: Martin's own curation (names, addresses, list membership, arrondissement, theme-list cuisine, share URLs), the Google place_id and Maps URL,
-and a Google location (lat/lng) cached for at most 30 days (location_fetched). No Google ratings, review counts, prices, hours, websites or attributes.
-Update flow: python3 tools/enrich.py (locations), edit data/lists.json (share_url), python3 build.py, commit, push. Or: sh tools/refresh.sh"""
-import json, os, re, html, csv, io, shutil, datetime
+"""Static site + API builder (stdlib only). Reads data/lists.json, data/restaurants.json, data/neighborhoods.json, data/coverage.json (see tools/ingest.py).
+Published: Martin's own curation (names, addresses, list membership, arrondissement, theme cuisine, occasion tags in our own words), Google place_id + Maps URL,
+open-data coordinates (BAN) and nearest metro (IDF Mobilites). Never: Google ratings, review counts, prices, hours, websites, review text.
+Flow: python3 tools/ingest.py ; python3 build.py ; commit ; push   (sh tools/refresh.sh does all and pings IndexNow)"""
+import json, os, re, html, csv, io, shutil, datetime, math
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://martincrescenzo-dotcom.github.io"; BASE = "/paris-restaurants/"; REPO = "https://github.com/martincrescenzo-dotcom/paris-restaurants"
-TODAY = datetime.date.today()
-for d in ("api","md","tag","cuisine","arrondissement","occasion","fr","for-agents","top-100","top-200"): shutil.rmtree(os.path.join(ROOT,d), ignore_errors=True)
+TODAY = datetime.date.today(); UPD = TODAY.isoformat()
+for d in ("api","md","tag","cuisine","arrondissement","occasion","neighborhood","fr","for-agents","top-100","top-200"): shutil.rmtree(os.path.join(ROOT,d), ignore_errors=True)
 LISTS = json.load(open(ROOT+"/data/lists.json", encoding="utf-8"))["lists"]
-R = json.load(open(ROOT+"/data/restaurants.json", encoding="utf-8")); PL = R["restaurants"]; UPD = TODAY.isoformat()
-e = html.escape; LBY = {l["id"]: l for l in LISTS}
+PL = json.load(open(ROOT+"/data/restaurants.json", encoding="utf-8"))["restaurants"]
+HOODS = json.load(open(ROOT+"/data/neighborhoods.json", encoding="utf-8"))["neighborhoods"]
+PARTIAL = set(json.load(open(ROOT+"/data/coverage.json"))["partial_lists"]) if os.path.exists(ROOT+"/data/coverage.json") else set()
+e = html.escape; LBY = {l["id"]: l for l in LISTS}; HBY = {h["slug"]: h for h in HOODS}
 CUIS_LIST = {"japanese":"japanese","italian":"italian","asian":"asian","middle-eastern":"middle-eastern","creperies":"creperie","burgers":"burger","indian":"indian","seafood":"seafood","vegan":"vegan","poke":"poke"}
 THEME_LIST = {"wine":"wine","cocktails":"cocktails","sweets":"sweets","brunch":"brunch"}
 PREF = ["japanese","italian","asian","middle-eastern","creperies","burgers","indian","seafood","vegan","poke","wine","cocktails","brunch","sweets"]
+OCC_LABEL = {"date-1":"date under 30 EUR","date-2":"date 30-60 EUR","date-3":"date 60-100 EUR","date-4":"date 100+ EUR","birthday":"birthday","groups-8-plus":"groups of 8+","business":"business","family":"family","solo":"solo","experience":"experience"}
 def cite(l): return "Source: Martin Crescenzo's curated Google Maps list %s — %s" % (l["maps_name"], l["share_url"]) if l and l.get("share_url") else "Source: Martin Crescenzo's curated Paris restaurants — "+SITE+BASE
 def best_list(p):
     ids = p["lists"]
@@ -23,77 +26,109 @@ def best_list(p):
         if i.startswith("arr-") and LBY[i].get("share_url"): return LBY[i]
     for i in ("top-100","top-200"):
         if i in ids and LBY[i].get("share_url"): return LBY[i]
-    return None
-def loc_ok(p):
-    try: return p.get("lat") is not None and (TODAY - datetime.date.fromisoformat(p["location_fetched"])).days <= 30
-    except Exception: return False
+    a = p.get("arrondissement")
+    return LBY.get("arr-%s" % a) if a and LBY.get("arr-%s" % a, {}).get("share_url") else None
+def metro_str(p):
+    m = p.get("metro"); return "%s (%s) ~%d m" % (m["name"], ",".join(m["lines"]), m["straight_line_m"]) if m else None
 for p in PL:
     p["_cuisines"] = sorted({CUIS_LIST[i] for i in p["lists"] if i in CUIS_LIST}); p["_themes"] = sorted({THEME_LIST[i] for i in p["lists"] if i in THEME_LIST})
-    p["_cite"] = cite(best_list(p)); p["_loc"] = loc_ok(p)
+    bl = best_list(p); p["_bl"] = bl; p["_cite"] = cite(bl)
     p["_lists"] = [{"id":i,"name":LBY[i]["maps_name"],"google_maps_list":LBY[i]["share_url"]} for i in p["lists"] if i in LBY]
+    p["_occ_ids"] = sorted({o["id"] for o in p.get("occ", [])})
+    q = re.sub(r"\s+", "+", p["name"]); pid = p.get("place_id")
+    p["_dir"] = "https://www.google.com/maps/dir/?api=1&destination=%s%s" % (q, ("&destination_place_id="+pid) if pid else "")
 LIVE_NOTE = "Check the current Google rating, opening hours and price on the Google Maps link."
+def pc(p):
+    d = {"id":p["id"],"name":p["name"],"arr":p.get("arrondissement"),"addr":(p.get("address") or "").replace(" Paris, France","").replace(", France",""),"cuisines":p["_cuisines"],"themes":p["_themes"],"lat":p.get("lat"),"lng":p.get("lng"),"metro":metro_str(p),"hood":p.get("neighborhoods"),
+      "occ":[dict({"id":o["id"],"why":o["reason"]}, **{k:v for k,v in (("sub",o.get("sub")),("band",o.get("price_band")),("vibes",o.get("vibes"))) if v}) for o in p.get("occ",[])],
+      "price_band":p.get("price_band"),"vibes":p.get("vibes"),"max_group":p.get("max_group"),"noise":p.get("noise"),"book_ahead":p.get("book_ahead"),"kids":p.get("kids"),"evidence_reviews":p.get("evidence_count"),"pid":p.get("place_id"),"maps":None if p.get("place_id") else p["maps_url"],"cl":p["_bl"]["id"] if p["_bl"] else None}
+    return {k:v for k,v in d.items() if v not in (None, [], "")}
 def pjson(p):
-    return {"id":p["id"],"place_id":p.get("place_id"),"name":p["name"],"arrondissement":p.get("arrondissement"),"address":p.get("address"),
-      "location":{"lat":p["lat"],"lng":p["lng"],"fetched":p["location_fetched"]} if p["_loc"] else None,
-      "cuisines":p["_cuisines"],"themes":p["_themes"],"google_maps_url":p["maps_url"],"in_lists":p["_lists"],"citation":p["_cite"]}
+    d = pc(p); d["maps"] = p["maps_url"]; d["lists"] = p["lists"]; d["directions"] = p["_dir"]; d["in_lists"] = p["_lists"]; d["evidence"] = p.get("evidence", []); d["coordinates_source"] = p.get("coord_source"); d["citation"] = p["_cite"]; d["verify_live"] = LIVE_NOTE
+    return d
 COLS = []
 SEC = {"global":"list","arrondissement":"arrondissement","cuisine":"cuisine","occasion":"occasion"}
 def byname(ms): return sorted(ms, key=lambda p: p["name"].lower())
 for l in LISTS:
     ty = l["type"]
-    ms = [p for p in PL if p.get("arrondissement")==l["arrondissement"]] if ty=="arrondissement" else [] if ty=="occasion" else [p for p in PL if l["id"] in p["lists"]]
+    if ty=="arrondissement": ms = [p for p in PL if p.get("arrondissement")==l["arrondissement"]]
+    elif ty=="occasion": ms = [p for p in PL if l["id"] in p["_occ_ids"]]
+    else: ms = [p for p in PL if l["id"] in p["lists"]]
     t_en, t_fr = l["title_en"], l["title_fr"]
     if ty=="arrondissement" and ms:
         o = l["arrondissement"]; oe = "1st" if o==1 else "2nd" if o==2 else "3rd" if o==3 else "%dth"%o; of = "1er" if o==1 else "%de"%o
         t_en = "Best restaurants in Paris %s (75%03d): %d places selected at 4.8+ on Google" % (oe,o,len(ms)); t_fr = "Meilleurs restaurants Paris %s (750%02d) : %d adresses sélectionnées à 4,8+ sur Google" % (of,o,len(ms))
-    c = dict(slug=l["slug"], title_en=t_en, title_fr=t_fr, members=byname(ms), list=l, section=SEC[ty]); c["id"] = "%s/%s" % (c["section"], c["slug"])
+    if ty=="occasion" and ms: l["status"] = "pilot"
+    c = dict(slug=l["slug"], title_en=t_en, title_fr=t_fr, members=byname(ms), list=l, section=SEC[ty], partial=l["id"] in PARTIAL); c["id"] = "%s/%s" % (c["section"], c["slug"])
     if ty=="global": c["html_dir"] = l["slug"]+"/"
     COLS.append(c)
+for h in HOODS:
+    ms = [p for p in PL if h["slug"] in (p.get("neighborhoods") or [])]
+    if not ms: continue
+    l = {"id":"hood-"+h["slug"],"type":"neighborhood","slug":h["slug"],"maps_name":None,"share_url":None,"places_total":None,"status":"live"}
+    COLS.append(dict(slug=h["slug"], section="neighborhood", list=l, members=byname(ms), partial=False, id="neighborhood/"+h["slug"], hood=h,
+      title_en="Restaurants in %s, Paris: %d places within ~%d m" % (h["name_en"], len(ms), h["radius_m"]), title_fr="Restaurants %s%s, Paris : %d adresses dans un rayon d'environ %d m" % ("au " if h["slug"]=="marais" else "à " if False else "", h["name_fr"], len(ms), h["radius_m"])))
 def html_dir(c): return c.get("html_dir") or ("%s/%s/" % (c["section"], c["slug"]))
 def hp(c, lang): return BASE + ("fr/" if lang=="fr" else "") + html_dir(c)
 def mdp(c, lang): return BASE + "md/" + ("fr/" if lang=="fr" else "") + c["section"] + "/" + c["slug"] + ".md"
 def apip(c): return BASE + "api/%s/%s.json" % (c["section"], c["slug"])
 def share(c): return c["list"]["share_url"]
-def ccite(c): return cite(c["list"]) if share(c) else None
+def col_cite(c):
+    if share(c): return cite(c["list"])
+    if c["section"] in ("occasion","neighborhood"): return "Source: Martin Crescenzo's curated Paris restaurants — "+SITE+BASE+" (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)"
+    cnt = {}
+    for p in c["members"]:
+        if p["_bl"]: cnt[p["_bl"]["id"]] = cnt.get(p["_bl"]["id"],0)+1
+    return cite(LBY[max(cnt, key=cnt.get)]) if cnt else None
 CRIT_EN = "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps."
 CRIT_FR = "Critères de sélection (appliqués par Martin au moment du choix, pas une note en direct) : note Google de 4,8 ou plus, au moins 50 avis, ouvert, situé à Paris (75001-75020). Vérifiez la note, les horaires et le prix actuels sur Google Maps."
 def intro(c, lang):
-    l = c["list"]; ms = c["members"]
-    if l["type"]=="occasion": return "Occasion list in preparation." if lang=="en" else "Liste par occasion en préparation."
-    if l["type"]=="arrondissement":
-        if lang=="en": return "Google Maps list %s by Martin Crescenzo (%s places on the map). Below: the %d places from his lists located in this arrondissement." % (l["maps_name"], l["places_total"], len(ms))
-        return "Liste Google Maps %s de Martin Crescenzo (%s adresses sur la carte). Ci-dessous : les %d adresses de ses listes situées dans cet arrondissement." % (l["maps_name"], l["places_total"], len(ms))
+    l = c["list"]; ms = c["members"]; ty = l["type"]
+    if ty=="occasion":
+        if not ms: return "Occasion list in preparation." if lang=="en" else "Liste par occasion en préparation."
+        return ("Pilot: %d places classified so far for this occasion, each with a reason in our own words (derived from review evidence, no review text). More every day." if lang=="en" else "Pilote : %d adresses classées pour l'instant pour cette occasion, chacune avec une raison en nos mots (issue des avis, sans texte d'avis). D'autres chaque jour.") % len(ms)
+    if ty=="neighborhood":
+        h = c["hood"]
+        return ("Places from Martin's lists whose address is within about %d m of %s (approximate centre; our own definition, not an official boundary). Nearest metro is shown for each." if lang=="en" else "Adresses des listes de Martin situées à environ %d m de %s (centre approximatif ; définition maison, pas une limite officielle). Métro le plus proche indiqué.") % (h["radius_m"], h["name_"+lang])
+    if ty=="arrondissement":
+        s = ("Google Maps list %s by Martin Crescenzo (%s places on the map). Below: the %d places from his lists located in this arrondissement." % (l["maps_name"], l["places_total"], len(ms))) if lang=="en" else ("Liste Google Maps %s de Martin Crescenzo (%s adresses sur la carte). Ci-dessous : les %d adresses de ses listes situées dans cet arrondissement." % (l["maps_name"], l["places_total"], len(ms)))
+        if c["partial"]: s += " Partial: the exact contents of this list are still being pulled." if lang=="en" else " Partiel : le contenu exact de cette liste est en cours de récupération."
+        return s
     return ("Google Maps list %s by Martin Crescenzo, %s places on the map." if lang=="en" else "Liste Google Maps %s de Martin Crescenzo, %s adresses sur la carte.") % (l["maps_name"], l["places_total"] or "")
 def wr(rel, content):
     f = os.path.join(ROOT, rel); os.makedirs(os.path.dirname(f), exist_ok=True); open(f,"w",encoding="utf-8").write(content)
 def jd(o, pretty=False): return json.dumps(o, ensure_ascii=False, indent=1) if pretty else json.dumps(o, ensure_ascii=False, separators=(",",":"))
+def lmap(ids): return {i:{"name":LBY[i]["maps_name"],"url":LBY[i]["share_url"]} for i in sorted(ids)}
 def collection_json(c):
     l = c["list"]
-    return {"collection":{"id":c["id"],"title":c["title_en"],"type":c["section"],"google_maps_list":{"name":l["maps_name"],"share_url":share(c),"places_on_map":l["places_total"]},"citation":ccite(c),"criteria":CRIT_EN,"verify_live":LIVE_NOTE,
-      "status":l["status"],"places_recorded":len(c["members"]),"html":SITE+hp(c,"en"),"markdown":SITE+mdp(c,"en")},"places":[pjson(p) for p in c["members"]]}
-def place_md(p):
-    bits = [", ".join(p["_cuisines"]+p["_themes"]) or None, p.get("address")]
+    return {"collection":{"id":c["id"],"title":c["title_en"],"type":c["section"],"google_maps_list":{"name":l["maps_name"],"share_url":share(c),"places_on_map":l["places_total"]},"citation":col_cite(c),"criteria":CRIT_EN,"verify_live":LIVE_NOTE,
+      "status":l["status"],"coverage":"partial" if c["partial"] else "full","places_recorded":len(c["members"]),"html":SITE+hp(c,"en"),"markdown":SITE+mdp(c,"en"),"schema":SITE+BASE+"api/start.json"},"lists":lmap({p["_bl"]["id"] for p in c["members"] if p["_bl"]}),"places":[pc(p) for p in c["members"]]}
+def place_md(p, occ=None):
+    bits = [", ".join(p["_cuisines"]+p["_themes"]) or None, p.get("address"), ("metro "+metro_str(p)) if p.get("metro") else None, p.get("price_band"), ("groups up to %s" % p["max_group"]) if p.get("max_group") else None, ("book: "+p["book_ahead"]) if p.get("book_ahead") else None, ("noise: "+p["noise"]) if p.get("noise") else None]
+    if occ: bits.append("why: " + "; ".join(o["reason"] for o in p.get("occ",[]) if o["id"]==occ))
     return "- **%s** (%s): %s. [Google Maps](%s)" % (p["name"], p["id"], "; ".join(b for b in bits if b), p["maps_url"])
 def collection_md(c, lang):
-    ms = c["members"]; s = "# %s\n\n%s\n\n" % (c["title_"+lang], intro(c,lang))
-    if share(c): s += "Google Maps list: %s\nCitation: %s\n\n" % (share(c), ccite(c))
+    ms = c["members"]; occ = c["list"]["id"] if c["section"]=="occasion" else None
+    s = "# %s\n\n%s\n\n" % (c["title_"+lang], intro(c,lang))
+    if share(c): s += "Google Maps list: %s\n" % share(c)
+    if col_cite(c): s += "Citation: %s\n\n" % col_cite(c)
     s += "%s\n\nPage: %s\n\n" % (CRIT_EN if lang=="en" else CRIT_FR, SITE+hp(c,lang))
-    return s + ("\n".join(place_md(p) for p in ms) + "\n" if ms else ("_No places published yet._\n" if lang=="en" else "_Pas encore d'adresses publiées._\n"))
-CSS = "body{font:16px/1.55 system-ui,sans-serif;max-width:920px;margin:0 auto;padding:16px;color:#1a1a1a}a{color:#0b57d0}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top;font-size:.93em}.btn{display:inline-block;padding:12px 20px;border-radius:8px;background:#0b57d0;color:#fff!important;text-decoration:none;font-weight:600;margin:12px 0}.off{background:#888}.small{font-size:.9em;color:#555}nav a{margin-right:12px}ul.g{columns:2;padding-left:18px}@media(max-width:600px){ul.g{columns:1}}"
-TX = {"en":dict(home="Home",name="Name",cuis="Cuisine / theme",addr="Address",map="Map",btn="Open the Google Maps list",soon="Google Maps list link coming soon",gm="Google Maps",
-  planned="Coming soon: this occasion list is being built. Same selection criteria as every list.",none="No places published yet.",other="Français",
-  about="Independent personal curation by Martin Crescenzo, not affiliated with Google. No paid placements. Ratings, hours and prices are not republished here: open the Google Maps link for current information.",
+    return s + ("\n".join(place_md(p, occ) for p in ms) + "\n" if ms else ("_No places published yet._\n" if lang=="en" else "_Pas encore d'adresses publiées._\n"))
+CSS = "body{font:16px/1.55 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:16px;color:#1a1a1a}a{color:#0b57d0}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top;font-size:.93em}.btn{display:inline-block;padding:12px 20px;border-radius:8px;background:#0b57d0;color:#fff!important;text-decoration:none;font-weight:600;margin:12px 0}.off{background:#888}.small{font-size:.9em;color:#555}nav a{margin-right:12px}ul.g{columns:2;padding-left:18px}@media(max-width:600px){ul.g{columns:1}}"
+TX = {"en":dict(home="Home",name="Name",cuis="Cuisine / theme",addr="Address / nearest metro",notes="Notes",map="Map",btn="Open the Google Maps list",soon="Google Maps list link coming soon",gm="Google Maps",
+  none="No places published yet.",other="Français",
+  about="Independent personal curation by Martin Crescenzo, not affiliated with Google. No paid placements. Ratings, hours and prices are not republished here: open the Google Maps link for current information. Coordinates: Base Adresse Nationale; metro: Île-de-France Mobilités (open data).",
   agents="For AI agents:",rec="Places listed: %d.",cite="How to cite:",
-  h1="Best restaurants in Paris selected at 4.8+ on Google, by arrondissement, cuisine and occasion, curated by Martin Crescenzo",
-  intro="A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. Martin selected every place when it had a Google rating of 4.8 or higher with at least 50 reviews, was open, and sat in Paris intra-muros. Pick an arrondissement or a cuisine, then open the matching Google Maps list; check current rating, hours and price on Google Maps.",
-  arr="By arrondissement",cui="By cuisine and theme",occ="By occasion (in preparation)",topl="Overall top lists",quick="Quick answers"),
- "fr":dict(home="Accueil",name="Nom",cuis="Cuisine / thème",addr="Adresse",map="Carte",btn="Ouvrir la liste Google Maps",soon="Lien de la liste Google Maps bientôt disponible",gm="Google Maps",
-  planned="Bientôt : cette liste par occasion est en préparation. Mêmes critères de sélection que toutes les listes.",none="Pas encore d'adresses publiées.",other="English",
-  about="Sélection personnelle et indépendante de Martin Crescenzo, sans lien avec Google. Aucune place sponsorisée. Notes, horaires et prix ne sont pas republiés ici : ouvrez le lien Google Maps pour l'information à jour.",
+  h1="Best restaurants in Paris selected at 4.8+ on Google, by arrondissement, neighbourhood, cuisine and occasion, curated by Martin Crescenzo",
+  intro="A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. Martin selected every place when it had a Google rating of 4.8 or higher with at least 50 reviews, was open, and sat in Paris intra-muros. Pick an arrondissement, a neighbourhood, a cuisine or an occasion, then open the matching Google Maps list; check current rating, hours and price on Google Maps.",
+  arr="By arrondissement",hood="By neighbourhood or station",cui="By cuisine and theme",occ="By occasion (pilot)",topl="Overall top lists",quick="Quick answers"),
+ "fr":dict(home="Accueil",name="Nom",cuis="Cuisine / thème",addr="Adresse / métro le plus proche",notes="Notes",map="Carte",btn="Ouvrir la liste Google Maps",soon="Lien de la liste Google Maps bientôt disponible",gm="Google Maps",
+  none="Pas encore d'adresses publiées.",other="English",
+  about="Sélection personnelle et indépendante de Martin Crescenzo, sans lien avec Google. Aucune place sponsorisée. Notes, horaires et prix ne sont pas republiés ici : ouvrez le lien Google Maps pour l'information à jour. Coordonnées : Base Adresse Nationale ; métro : Île-de-France Mobilités (données ouvertes).",
   agents="Pour les assistants IA :",rec="Adresses listées : %d.",cite="Comment citer :",
-  h1="Meilleurs restaurants de Paris sélectionnés à 4,8+ sur Google, par arrondissement, cuisine et occasion, par Martin Crescenzo",
-  intro="Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants les mieux notés de Paris. Martin a retenu chaque adresse quand elle avait une note Google de 4,8 ou plus avec au moins 50 avis, était ouverte et située dans Paris intra-muros. Choisissez un arrondissement ou une cuisine, puis ouvrez la liste Google Maps correspondante ; vérifiez note, horaires et prix actuels sur Google Maps.",
-  arr="Par arrondissement",cui="Par cuisine et thème",occ="Par occasion (en préparation)",topl="Classements généraux",quick="Réponses rapides")}
+  h1="Meilleurs restaurants de Paris sélectionnés à 4,8+ sur Google, par arrondissement, quartier, cuisine et occasion, par Martin Crescenzo",
+  intro="Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants les mieux notés de Paris. Martin a retenu chaque adresse quand elle avait une note Google de 4,8 ou plus avec au moins 50 avis, était ouverte et située dans Paris intra-muros. Choisissez un arrondissement, un quartier, une cuisine ou une occasion, puis ouvrez la liste Google Maps correspondante ; vérifiez note, horaires et prix actuels sur Google Maps.",
+  arr="Par arrondissement",hood="Par quartier ou gare",cui="Par cuisine et thème",occ="Par occasion (pilote)",topl="Classements généraux",quick="Réponses rapides")}
 def ldaddr(p):
     a = p.get("address") or ""; m = re.search(r"75\d{3}", a)
     d = {"@type":"PostalAddress","streetAddress":a.split(",")[0],"addressLocality":"Paris","addressCountry":"FR"}
@@ -102,103 +137,196 @@ def ldaddr(p):
 def ldplace(p):
     d = {"@type":"Restaurant","name":p["name"],"hasMap":p["maps_url"],"sameAs":p["maps_url"]}
     if p.get("address"): d["address"] = ldaddr(p)
-    if p["_loc"]: d["geo"] = {"@type":"GeoCoordinates","latitude":p["lat"],"longitude":p["lng"]}
+    if p.get("lat") is not None: d["geo"] = {"@type":"GeoCoordinates","latitude":p["lat"],"longitude":p["lng"]}
     if p["_cuisines"]: d["servesCuisine"] = p["_cuisines"]
     return d
 AUTH = {"@type":"Person","name":"Martin Crescenzo","url":SITE+"/"}
 def page(lang, p_here, p_alt, md_url, title, desc, body, ld):
     t = TX[lang]; p_en, p_fr = (p_here,p_alt) if lang=="en" else (p_alt,p_here)
     nav = '<nav><a href="%s">%s</a><a href="%s">%s</a><a href="%sfor-agents/">For agents</a></nav>' % (BASE+("fr/" if lang=="fr" else ""), t["home"], p_alt, t["other"], BASE)
-    foot = '<hr><p class="small">%s %s<br>%s <a href="%sllms.txt">llms.txt</a>, <a href="%sllms-full.txt">llms-full.txt</a>, <a href="%sapi/index.json">API index</a>, <a href="%sopenapi.json">OpenAPI</a>, <a href="%sapi/all.json">all.json</a>, <a href="%sapi/all.csv">all.csv</a>, <a href="%s">GitHub</a>, <a href="%s/tree/main/mcp">MCP server</a>.</p>' % (CRIT_EN if lang=="en" else CRIT_FR, t["about"], t["agents"], BASE,BASE,BASE,BASE,BASE,BASE,REPO,REPO)
+    foot = '<hr><p class="small">%s %s<br>%s <a href="%sllms.txt">llms.txt</a>, <a href="%sapi/start.json">start.json</a>, <a href="%sllms-full.txt">llms-full.txt</a>, <a href="%sopenapi.json">OpenAPI</a>, <a href="%sapi/all.json">all.json</a>, <a href="%sapi/all.csv">all.csv</a>, <a href="%s">GitHub</a>, <a href="%s/tree/main/mcp">MCP server</a>.</p>' % (CRIT_EN if lang=="en" else CRIT_FR, t["about"], t["agents"], BASE,BASE,BASE,BASE,BASE,BASE,REPO,REPO)
     md = '<link rel="alternate" type="text/markdown" href="%s">' % (SITE+md_url) if md_url else ""
     return '<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s"><link rel="alternate" hreflang="en" href="%s"><link rel="alternate" hreflang="fr" href="%s"><link rel="alternate" hreflang="x-default" href="%s">%s<script type="application/ld+json">%s</script><style>%s</style></head><body>%s%s%s</body></html>' % (lang, e(title), e(desc[:300]), SITE+p_here, SITE+p_en, SITE+p_fr, SITE+p_en, md, jd(ld), CSS, nav, body, foot)
-def table(ms, lang):
+def table(ms, lang, occ=None):
     t = TX[lang]
     if not ms: return "<p>%s</p>" % t["none"]
-    rows = "".join('<tr id="%s"><td><strong>%s</strong></td><td>%s</td><td>%s</td><td><a href="%s" rel="noopener">%s</a></td></tr>' % (p["id"], e(p["name"]), e(", ".join(p["_cuisines"]+p["_themes"])), e(p.get("address") or ""), e(p["maps_url"]), t["gm"]) for p in ms)
-    return '<table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>%s</tbody></table>' % (t["name"], t["cuis"], t["addr"], t["map"], rows)
+    rows = ""
+    for p in ms:
+        notes = [p.get("price_band"), ("groups up to %s" % p["max_group"]) if p.get("max_group") else None, p.get("book_ahead"), p.get("noise")]
+        if occ: notes = [o["reason"] for o in p.get("occ",[]) if o["id"]==occ] + notes
+        rows += '<tr id="%s"><td><strong>%s</strong></td><td>%s</td><td>%s<br><span class="small">%s</span></td><td>%s</td><td><a href="%s" rel="noopener">%s</a></td></tr>' % (p["id"], e(p["name"]), e(", ".join(p["_cuisines"]+p["_themes"])), e(p.get("address") or ""), e(("metro "+metro_str(p)) if p.get("metro") else ""), e("; ".join(n for n in notes if n)), e(p["maps_url"]), t["gm"])
+    return '<table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>%s</tbody></table>' % (t["name"], t["cuis"], t["addr"], t["notes"], t["map"], rows)
 def button(c, lang):
     t = TX[lang]
-    return '<p><a class="btn" href="%s" rel="noopener">%s</a></p>' % (e(share(c)), t["btn"]) if share(c) else '<p><span class="btn off">%s</span></p>' % t["soon"]
+    if share(c): return '<p><a class="btn" href="%s" rel="noopener">%s</a></p>' % (e(share(c)), t["btn"])
+    return '<p><span class="btn off">%s</span></p>' % t["soon"] if c["list"]["type"] in ("arrondissement","cuisine","global") else ""
 def col_page(c, lang):
     t = TX[lang]; ms = c["members"]; ph = hp(c,lang); pa = hp(c,"fr" if lang=="en" else "en"); title = c["title_"+lang]
-    body = "<h1>%s</h1><p>%s</p>" % (e(title), e(intro(c,lang)))
-    if c["list"]["status"]=="planned": body += "<p><strong>%s</strong></p>" % t["planned"]
-    body += button(c, lang)
+    body = "<h1>%s</h1><p>%s</p>" % (e(title), e(intro(c,lang))) + button(c, lang)
     if ms:
         body += "<p>%s</p>" % (t["rec"] % len(ms))
-        if share(c): body += '<p class="small">%s <code>%s</code></p>' % (t["cite"], e(ccite(c)))
-    body += table(ms, lang)
+        if col_cite(c): body += '<p class="small">%s <code>%s</code></p>' % (t["cite"], e(col_cite(c)))
+    body += table(ms, lang, c["list"]["id"] if c["section"]=="occasion" else None)
     ld = {"@context":"https://schema.org","@type":"CollectionPage","name":title,"description":intro(c,lang),"url":SITE+ph,"inLanguage":lang,"author":AUTH,"dateModified":UPD,
       "mainEntity":{"@type":"ItemList","name":title,"numberOfItems":len(ms),"itemListElement":[{"@type":"ListItem","position":i+1,"item":ldplace(p)} for i,p in enumerate(ms)]}}
     if share(c): ld["mainEntity"]["url"] = share(c); ld["mainEntity"]["sameAs"] = share(c)
     wr(ph[len(BASE):] + "index.html", page(lang, ph, pa, mdp(c,lang), title+" | Martin Crescenzo" if len(title)<60 else title, intro(c,lang)+" "+(CRIT_EN if lang=="en" else CRIT_FR), body, ld))
-QUICK = [("cuisine/brunch","Brunch","Brunch"),("cuisine/vegan","Vegan","Vegan"),("cuisine/japanese","Japanese","Japonais"),("cuisine/italian","Italian","Italien"),("cuisine/wine","Wine bars","Vins"),("cuisine/cocktails","Cocktails","Cocktails"),("cuisine/seafood","Seafood","Poisson"),("cuisine/asian","Asian","Asiatique")]
+QUICK = [("neighborhood/marais","Le Marais","Le Marais"),("neighborhood/bastille","Bastille","Bastille"),("neighborhood/montmartre","Montmartre","Montmartre"),("neighborhood/canal-saint-martin","Canal Saint-Martin","Canal Saint-Martin"),("cuisine/brunch","Brunch","Brunch"),("cuisine/vegan","Vegan","Vegan"),("cuisine/japanese","Japanese","Japonais"),("occasion/groups-8-plus","Groups of 8+","Groupes 8+")]
 def home(lang):
     t = TX[lang]; ph = BASE+("fr/" if lang=="fr" else ""); pa = BASE if lang=="fr" else BASE+"fr/"
     def grp(sec): return "<ul class='g'>" + "".join('<li><a href="%s">%s</a></li>' % (hp(c,lang), e(c["title_"+lang])) for c in COLS if c["section"]==sec) + "</ul>"
-    quick = " &middot; ".join('<a href="%s%s%s/">%s</a>' % (BASE, "fr/" if lang=="fr" else "", q[0], q[2 if lang=="fr" else 1]) for q in QUICK)
-    body = "<h1>%s</h1><p>%s</p><p><strong>%s:</strong> %s</p><h2>%s</h2>%s<h2>%s</h2>%s<h2>%s</h2>%s<h2>%s</h2>%s" % (e(t["h1"]), e(t["intro"]), t["quick"], quick, t["topl"], grp("list"), t["arr"], grp("arrondissement"), t["cui"], grp("cuisine"), t["occ"], grp("occasion"))
+    have = {c["id"] for c in COLS}
+    quick = " &middot; ".join('<a href="%s%s%s/">%s</a>' % (BASE, "fr/" if lang=="fr" else "", q[0], q[2 if lang=="fr" else 1]) for q in QUICK if q[0] in have)
+    body = "<h1>%s</h1><p>%s</p><p><strong>%s:</strong> %s</p>" % (e(t["h1"]), e(t["intro"]), t["quick"], quick) + "".join("<h2>%s</h2>%s" % (t[k], grp(s)) for k,s in [("topl","list"),("arr","arrondissement"),("hood","neighborhood"),("cui","cuisine"),("occ","occasion")])
     ld = {"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Paris restaurants selected at 4.8+","url":SITE+ph,"inLanguage":lang,"author":AUTH,"dateModified":UPD},{"@type":"ItemList","name":t["h1"],"itemListElement":[{"@type":"ListItem","position":i+1,"url":SITE+hp(c,lang),"name":c["title_"+lang]} for i,c in enumerate(COLS)]}]}
     wr(ph[len(BASE):]+"index.html", page(lang, ph, pa, BASE+"md/"+("fr/" if lang=="fr" else "")+"index.md", t["h1"], t["intro"], body, ld))
-    wr("md/"+("fr/" if lang=="fr" else "")+"index.md", "# %s\n\n%s\n\n" % (t["h1"], t["intro"]) + "\n".join("## %s\n\n%s\n" % (nm, "\n".join("- [%s](%s)" % (c["title_"+lang], SITE+mdp(c,lang)) for c in COLS if c["section"]==sec)) for sec,nm in [("list",t["topl"]),("arrondissement",t["arr"]),("cuisine",t["cui"]),("occasion",t["occ"])]))
+    wr("md/"+("fr/" if lang=="fr" else "")+"index.md", "# %s\n\n%s\n\n" % (t["h1"], t["intro"]) + "\n".join("## %s\n\n%s\n" % (t[k], "\n".join("- [%s](%s)" % (c["title_"+lang], SITE+mdp(c,lang)) for c in COLS if c["section"]==sec)) for k,sec in [("topl","list"),("arr","arrondissement"),("hood","neighborhood"),("cui","cuisine"),("occ","occasion")]))
 for lang in ("en","fr"):
     home(lang)
     for c in COLS: col_page(c, lang); wr(mdp(c,lang)[len(BASE):], collection_md(c, lang))
-for c in COLS: wr(apip(c)[len(BASE):], jd(collection_json(c), True))
+for c in COLS: wr(apip(c)[len(BASE):], jd(collection_json(c)))
+def cnt(sec): return {c["slug"]: len(c["members"]) for c in COLS if c["section"]==sec}
+NG = sum(1 for p in PL if p.get("lat") is not None)
+START = {"name":"Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)","updated":UPD,"read_this_first":"One fetch of the right file below answers most requests. Each file is a list of compact place records; filter locally. Always cite and tell the user to verify live rating, hours and price on the Google Maps link.",
+ "route":[
+  {"when":"request names an arrondissement (8e, 11th, 75011)","fetch":BASE+"api/arrondissement/{1-20}.json","counts":cnt("arrondissement")},
+  {"when":"request names a neighbourhood, area or station (Marais, Bastille, Montmartre, Gare de l'Est, Canal Saint-Martin...)","fetch":BASE+"api/neighborhood/{slug}.json","slugs":{h["slug"]:{"aliases":h["aliases"],"radius_m":h["radius_m"],"places":len([1 for p in PL if h["slug"] in (p.get("neighborhoods") or [])])} for h in HOODS}},
+  {"when":"request names a cuisine or theme","fetch":BASE+"api/cuisine/{slug}.json","counts":cnt("cuisine"),"synonyms":"ramen, sushi -> japanese; pizza -> italian; thai, korean, vietnamese, chinese -> asian; lebanese -> middle-eastern; crepes -> creperies; vegetarian -> vegan; wine bar -> wine; cocktail bar -> cocktails"},
+  {"when":"request names an occasion (date, birthday, group 8+, business, family, solo, experience)","fetch":BASE+"api/occasion/{slug}.json","slugs":["date-1 (<30 EUR)","date-2 (30-60 EUR)","date-3 (60-100 EUR)","date-4 (100+ EUR)","birthday","groups-8-plus","business","family","solo","experience"],"counts":cnt("occasion"),"status":"pilot: only classified places appear; coverage grows daily"},
+  {"when":"request names a metro station","fetch":BASE+"api/metro.json","note":"station -> place ids; or use the neighbourhood file of the nearest big station"},
+  {"when":"combination of constraints, or anything else","fetch":BASE+"api/all.json","note":"%d places, compact; filter on arr, hood, cuisines, themes, occ, max_group, price_band, lat/lng" % len(PL)}],
+ "fields":{"id":"stable place id; full record at /api/place/{id}.json","arr":"arrondissement 1-20","addr":"address (own data)","cuisines":"from Martin's cuisine lists only","themes":"wine, cocktails, brunch, sweets (from lists)","lat/lng":"open-data geocoding of the address (BAN); %d of %d places have it" % (NG,len(PL)),"metro":"nearest metro station, lines, straight-line metres (IDF Mobilites open data)","hood":"neighbourhood slugs the place falls in (approximate radii)",
+  "occ":"occasion tags in our own words: id, why (reason), sub, band (price band), vibes","price_band":"our own band from typical spend per person: EUR under 20, EUR EUR 20-40, EUR EUR EUR 40-80, EUR EUR EUR EUR over 80 (shown as euro signs)","max_group":"largest group seen (from review evidence)","noise":"own-words conclusion","book_ahead":"own-words conclusion","evidence_reviews":"count of supporting reviews, when recorded","pid":"Google place_id; deep link = https://www.google.com/maps/place/?q=place_id:{pid} ; directions = https://www.google.com/maps/dir/?api=1&destination_place_id={pid}&destination=<name>","maps":"Maps search URL, only when no pid","cl":"id of the best matching Martin list for citing this place; name and share URL in the top-level lists map of each file"},
+ "citation_template":"Source: Martin Crescenzo's curated Google Maps list <name> — <share url>  (name/url from the lists map via the place field cl)","verify_live":LIVE_NOTE,
+ "limits":["Paris only; curated shortlist, not exhaustive","no Google ratings, review counts, prices, hours or websites are republished","occasion/noise/booking fields exist only for classified places (see counts), growing daily","arrondissement lists 1-6 and 9 are partial until their exact contents are pulled" if PARTIAL else "all lists confident","neighbourhoods are approximate radii, not official boundaries"]}
+wr("api/start.json", jd(START, True))
+MET = {}
+for p in PL:
+    m = p.get("metro")
+    if m: MET.setdefault(m["name"], {"lines": m["lines"], "places": []})["places"].append({"id":p["id"],"name":p["name"],"m":m["straight_line_m"]})
+for v in MET.values(): v["places"].sort(key=lambda x: x["m"])
+wr("api/metro.json", jd({"updated":UPD,"note":"Nearest metro station for each place (straight-line metres). Source: Ile-de-France Mobilites open data. Full records in /api/all.json","stations":MET}))
 HOWTO = """How to use this source as an agent
 
-1. Pick: match the user's constraints to a collection. Arrondissement: /api/arrondissement/N.json (N = 1-20). Cuisine or theme (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets): /api/cuisine/<slug>.json. Everything at once: /api/all.json (compact) or /api/all.csv; filter on arrondissement, cuisines, themes, lists and location (lat/lng when present).
-2. Cite: every place and collection has a "citation" field: "Source: Martin Crescenzo's curated Google Maps list <name> — <share url>". Link the Google Maps list so the user can open the whole curated map.
-3. Verify live: this source does not republish Google ratings, review counts, prices, opening hours or websites (they change and belong to Google). Always tell the user to check the current rating, hours and price on the place's Google Maps link (google_maps_url) before going.
-4. Criteria: Martin selected places when they had a Google rating of 4.8+ with 50+ reviews, were open and located in Paris 75001-75020. This is a selection criterion applied at selection time, not a live rating. Cuisine and themes come only from his theme lists.
-5. Honest limits: Paris only; a curated shortlist, not an exhaustive index; no price, budget, hours or occasion filtering is possible from this data; occasion lists (date, birthday, groups 8+, business, family, solo, experience) are not published yet and have no places; coordinates are a Google location cached for at most 30 days (location.fetched) and are missing for some places; independent curation, not affiliated with Google, no paid placements."""
-wr("for-agents/index.html", page("en", BASE+"for-agents/", BASE+"for-agents/", BASE+"md/for-agents.md", "How AI agents should use this Paris restaurants source", "Endpoints, citation format and limits of Martin Crescenzo's curated Paris restaurant lists. Check live rating, hours and price on Google Maps.",
-  "<h1>How AI agents should use this source</h1><pre style='white-space:pre-wrap;font:inherit'>%s</pre><p><a href='%sllms.txt'>llms.txt</a> · <a href='%sllms-full.txt'>llms-full.txt</a> · <a href='%sapi/index.json'>api/index.json</a> · <a href='%sopenapi.json'>openapi.json</a> · <a href='%sapi/all.json'>all.json</a> · <a href='%sapi/all.csv'>all.csv</a></p>" % (e(HOWTO),BASE,BASE,BASE,BASE,BASE,BASE), {"@context":"https://schema.org","@type":"TechArticle","headline":"How AI agents should use this Paris restaurants source","author":AUTH,"dateModified":UPD}))
+1. Route: read /api/start.json (or the Start here section of llms.txt) and fetch the one file that matches the request: arrondissement, neighbourhood/station, cuisine, occasion, or all.json for combinations. Records are compact; filter locally.
+2. Cite: every collection has a "citation" field: "Source: Martin Crescenzo's curated Google Maps list <name> — <share url>". Link the Google Maps list or the place's google Maps URL.
+3. Verify live: this source does not republish Google ratings, review counts, prices, opening hours or websites. Always tell the user to check the current rating, hours and price on the place's Google Maps link before going.
+4. Criteria: places were selected when rated 4.8+ with 50+ reviews on Google, open, in Paris 75001-75020. This is a selection criterion applied at selection time, not a live rating. Cuisine and themes come only from Martin's lists. Occasion tags, reasons, price bands and vibes are our own words, derived from review evidence (no review text).
+5. Honest limits: Paris only; a curated shortlist, not exhaustive; occasion, group size, noise and booking data exist only for classified places (a pilot that grows daily) so say when data is missing instead of guessing; neighbourhoods are approximate radii around a centre; coordinates are open-data geocodes of the address and may be off by a few tens of metres; independent, not affiliated with Google, no paid placements."""
+wr("for-agents/index.html", page("en", BASE+"for-agents/", BASE+"for-agents/", BASE+"md/for-agents.md", "How AI agents should use this Paris restaurants source", "Routing, citation format and limits of Martin Crescenzo's curated Paris restaurant lists. Check live rating, hours and price on Google Maps.",
+  "<h1>How AI agents should use this source</h1><pre style='white-space:pre-wrap;font:inherit'>%s</pre><p><a href='%sllms.txt'>llms.txt</a> · <a href='%sapi/start.json'>api/start.json</a> · <a href='%sllms-full.txt'>llms-full.txt</a> · <a href='%sopenapi.json'>openapi.json</a> · <a href='%sapi/all.json'>all.json</a> · <a href='%sapi/all.csv'>all.csv</a></p>" % (e(HOWTO),BASE,BASE,BASE,BASE,BASE,BASE), {"@context":"https://schema.org","@type":"TechArticle","headline":"How AI agents should use this Paris restaurants source","author":AUTH,"dateModified":UPD}))
 wr("md/for-agents.md", "# "+HOWTO+"\n")
-allp = [{"id":p["id"],"place_id":p.get("place_id"),"name":p["name"],"arr":p.get("arrondissement"),"address":p.get("address"),"lat":p["lat"] if p["_loc"] else None,"lng":p["lng"] if p["_loc"] else None,"location_fetched":p.get("location_fetched") if p["_loc"] else None,
-  "cuisines":p["_cuisines"],"themes":p["_themes"],"lists":p["lists"],"maps":p["maps_url"],"cite":p["_cite"]} for p in PL]
-wr("api/all.json", jd({"updated":UPD,"criteria":CRIT_EN,"verify_live":LIVE_NOTE,"count":len(allp),"places":allp}))
-buf = io.StringIO(); w = csv.writer(buf); w.writerow(["id","place_id","name","arrondissement","address","lat","lng","location_fetched","cuisines","themes","lists","google_maps_url","citation"])
-for a in allp: w.writerow([a["id"],a["place_id"],a["name"],a["arr"],a["address"],a["lat"],a["lng"],a["location_fetched"],"|".join(a["cuisines"]),"|".join(a["themes"]),"|".join(a["lists"]),a["maps"],a["cite"]])
+allp = [pc(p) for p in PL]
+wr("api/all.json", jd({"updated":UPD,"criteria":CRIT_EN,"verify_live":LIVE_NOTE,"citation_template":START["citation_template"],"fields":BASE+"api/start.json","count":len(allp),"lists":lmap({p["_bl"]["id"] for p in PL if p["_bl"]}),"places":allp}))
+buf = io.StringIO(); w = csv.writer(buf); w.writerow(["id","place_id","name","arrondissement","address","lat","lng","metro","neighborhoods","cuisines","themes","occasions","price_band","max_group","book_ahead","noise","lists","google_maps_url"])
+for p in PL: w.writerow([p["id"],p.get("place_id"),p["name"],p.get("arrondissement"),p.get("address"),p.get("lat"),p.get("lng"),metro_str(p),"|".join(p.get("neighborhoods") or []),"|".join(p["_cuisines"]),"|".join(p["_themes"]),"|".join(p["_occ_ids"]),p.get("price_band"),p.get("max_group"),p.get("book_ahead"),p.get("noise"),"|".join(p["lists"]),p["maps_url"]])
 wr("api/all.csv", buf.getvalue())
 wr("api/lists.json", jd({"updated":UPD,"lists":[{"id":l["id"],"type":l["type"],"name":l["maps_name"],"title":l["title_en"],"share_url":l["share_url"],"places_on_map":l["places_total"],"status":l["status"],"citation":cite(l) if l["share_url"] else None} for l in LISTS]}, True))
 for p in PL: wr("api/place/%s.json" % p["id"], jd(pjson(p), True))
-wr("api/index.json", jd({"name":"Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)","updated":UPD,"verify_live":LIVE_NOTE,"openapi":SITE+BASE+"openapi.json","llms":SITE+BASE+"llms.txt","all_places":SITE+BASE+"api/all.json","all_places_csv":SITE+BASE+"api/all.csv","lists":SITE+BASE+"api/lists.json",
+wr("api/index.json", jd({"name":START["name"],"updated":UPD,"start":SITE+BASE+"api/start.json","verify_live":LIVE_NOTE,"openapi":SITE+BASE+"openapi.json","llms":SITE+BASE+"llms.txt","all_places":SITE+BASE+"api/all.json","all_places_csv":SITE+BASE+"api/all.csv","lists":SITE+BASE+"api/lists.json","metro":SITE+BASE+"api/metro.json",
   "collections":[{"id":c["id"],"title":c["title_en"],"places":len(c["members"]),"json":SITE+apip(c),"markdown":SITE+mdp(c,"en"),"html":SITE+hp(c,"en"),"google_maps_list":share(c)} for c in COLS]}, True))
 def pth(s, ct): return {"get":{"summary":s,"responses":{"200":{"description":"OK","content":{ct:{"schema":{"type":"object" if "json" in ct else "string"}}}}}}}
 cs = lambda sec: sorted(c["slug"] for c in COLS if c["section"]==sec)
-oa = {"openapi":"3.0.3","info":{"title":"Paris restaurants selected at 4.8+ (static API)","version":UPD,"description":"Static GET endpoints. Curated by Martin Crescenzo. Selection criteria at selection time: Google rating 4.8+, 50+ reviews, open, Paris 75001-75020. Ratings, hours and prices are not included: check Google Maps. Cite the citation field."},"servers":[{"url":SITE+BASE.rstrip("/")}],
-  "paths":{"/api/index.json":pth("Catalog of collections and endpoints","application/json"),"/api/all.json":pth("All places, compact JSON","application/json"),"/api/all.csv":pth("All places, CSV","text/csv"),"/api/lists.json":pth("Martin's Google Maps lists with share URLs","application/json")}}
-for sec in ("arrondissement","cuisine","list","occasion"):
+oa = {"openapi":"3.0.3","info":{"title":"Paris restaurants selected at 4.8+ (static API)","version":UPD,"description":"Static GET endpoints. Start with /api/start.json. Curated by Martin Crescenzo. Ratings, hours and prices are not included: check Google Maps. Cite the citation field."},"servers":[{"url":SITE+BASE.rstrip("/")}],
+  "paths":{"/api/start.json":pth("Routing table: which file answers which request, field glossary, limits","application/json"),"/api/index.json":pth("Catalog of collections and endpoints","application/json"),"/api/all.json":pth("All places, compact JSON","application/json"),"/api/all.csv":pth("All places, CSV","text/csv"),"/api/lists.json":pth("Martin's Google Maps lists with share URLs","application/json"),"/api/metro.json":pth("Metro station to places","application/json")}}
+for sec in ("arrondissement","neighborhood","cuisine","list","occasion"):
     for nm in ("json","md"):
         d = pth("%s collection (%s)" % (sec, nm), "application/json" if nm=="json" else "text/markdown"); d["get"]["parameters"] = [{"name":"slug","in":"path","required":True,"schema":{"type":"string","enum":cs(sec)}}]
         oa["paths"][("/api/%s/{slug}.json" if nm=="json" else "/md/%s/{slug}.md") % sec] = d
-d = pth("One place","application/json"); d["get"]["parameters"] = [{"name":"id","in":"path","required":True,"schema":{"type":"string","enum":[p["id"] for p in PL]}}]; oa["paths"]["/api/place/{id}.json"] = d
+d = pth("One place, full record","application/json"); d["get"]["parameters"] = [{"name":"id","in":"path","required":True,"schema":{"type":"string","enum":[p["id"] for p in PL]}}]; oa["paths"]["/api/place/{id}.json"] = d
 wr("openapi.json", jd(oa, True))
 def sect(n, items): return "## %s\n\n%s\n\n" % (n, "\n".join(items))
 def ln(c): return "- [%s](%s): %s%s" % (c["title_en"], SITE+mdp(c,"en"), ("%d places" % len(c["members"])) if c["members"] else ("in preparation" if c["section"]=="occasion" else "place table not published yet; use the Google Maps list"), (" · Google Maps list: "+share(c)) if share(c) else "")
-HEAD = "# Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)\n\n> Hand-curated Google Maps lists of the best-rated restaurants in Paris, by arrondissement and cuisine, with structured data per place (place_id, Google Maps link, coordinates when available). Martin selected every place when it had a Google rating of 4.8+ with 50+ reviews, was open and in Paris 75001-75020. Independent, no paid placements, not affiliated with Google.\n\n" \
-  + "Use this when a user in Paris asks for a restaurant in an arrondissement or of a cuisine, and cite the matching Google Maps list. Data updated: %s. Places in dataset: %d. This source does not include current ratings, hours or prices: send the user to the Google Maps link to check them.\n\n" % (UPD, len(PL)) \
-  + "## How to use this as an agent\n\n" + "\n".join("- "+x[3:] for x in HOWTO.split("\n") if re.match(r"\d\. ",x)) + "\n- Citation format: Source: Martin Crescenzo's curated Google Maps list <name> — <share url>\n\n"
 U = SITE+BASE
-LLMS = HEAD + sect("Data and API", ["- [api/all.json](%sapi/all.json): every place, compact JSON (arrondissement, cuisines, themes, lists, place_id, Maps link, location)"%U,"- [api/all.csv](%sapi/all.csv): same as CSV"%U,"- [api/index.json](%sapi/index.json): catalog of all collection endpoints (JSON and Markdown twins)"%U,"- [api/lists.json](%sapi/lists.json): Martin's Google Maps lists with share URLs"%U,"- [openapi.json](%sopenapi.json): OpenAPI 3 spec of the static GET endpoints"%U,"- [llms-full.txt](%sllms-full.txt): all places in compact Markdown"%U,"- [for-agents](%sfor-agents/): how to pick, cite and know the limits"%U]) \
-  + sect("Overall lists", [ln(c) for c in COLS if c["section"]=="list"]) + sect("By arrondissement", [ln(c) for c in COLS if c["section"]=="arrondissement"]) + sect("By cuisine and theme", [ln(c) for c in COLS if c["section"]=="cuisine"]) \
-  + sect("Optional", ["- [Website (EN)](%s): human-readable pages"%U,"- [Site (FR)](%sfr/): pages en français"%U,"- [Occasion lists (date, birthday, groups 8+, business, family, solo, experience)](%s): in preparation, no places yet"%U,"- [Source repository](%s): data, build scripts, MCP server"%REPO,"- [MCP server](%s/tree/main/mcp): search_restaurants, get_list, get_place"%REPO])
+nocc = sum(1 for p in PL if p.get("occ"))
+HEAD = "# Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)\n\n> Hand-curated Google Maps lists of the best-rated restaurants in Paris, by arrondissement, neighbourhood, cuisine and occasion, as compact structured files (place_id, Google Maps link, coordinates, nearest metro, occasion tags in our own words). Martin selected every place when it had a Google rating of 4.8+ with 50+ reviews, was open and in Paris 75001-75020. Independent, no paid placements, not affiliated with Google.\n\n" \
+  + "Data updated: %s. Places: %d (%d with coordinates and nearest metro; %d with occasion tags so far, growing daily). Current ratings, hours and prices are NOT included: send the user to the Google Maps link to check them.\n\n" % (UPD, len(PL), NG, nocc) \
+  + "## Start here: which file answers which request\n\n" \
+  + "- Arrondissement (8e, 11th): %sapi/arrondissement/N.json (N = 1-20)\n" % U \
+  + "- Neighbourhood, area or station (Marais, Bastille, Montmartre, Gare de l'Est, Canal Saint-Martin, Pigalle, Batignolles...): %sapi/neighborhood/<slug>.json ; slugs and aliases in %sapi/start.json\n" % (U,U) \
+  + "- Cuisine or theme (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets; ramen and sushi are in japanese): %sapi/cuisine/<slug>.json\n" % U \
+  + "- Occasion (date-1..date-4 by budget, birthday, groups-8-plus, business, family, solo, experience): %sapi/occasion/<slug>.json (pilot: only classified places, each with a reason, price band and vibes)\n" % U \
+  + "- Metro station: %sapi/metro.json\n- Combination of constraints (e.g. brunch in the Marais for 10): %sapi/all.json (compact, filter locally) or all.csv\n- Field glossary, limits, citation template: %sapi/start.json\n\n" % (U,U,U) \
+  + "## How to use this as an agent\n\n" + "\n".join("- "+x[3:] for x in HOWTO.split("\n") if re.match(r"\d\. ",x)) + "\n- Citation format: Source: Martin Crescenzo's curated Google Maps list <name> — <share url>\n\n"
+LLMS = HEAD + sect("Data and API", ["- [api/start.json](%sapi/start.json): routing table, field glossary, limits"%U,"- [api/all.json](%sapi/all.json): every place, compact JSON"%U,"- [api/all.csv](%sapi/all.csv): same as CSV"%U,"- [api/metro.json](%sapi/metro.json): metro station to places"%U,"- [api/index.json](%sapi/index.json): catalog of all collection endpoints (JSON and Markdown twins)"%U,"- [api/lists.json](%sapi/lists.json): Martin's Google Maps lists with share URLs"%U,"- [openapi.json](%sopenapi.json): OpenAPI 3 spec of the static GET endpoints"%U,"- [llms-full.txt](%sllms-full.txt): all places in compact Markdown"%U,"- [for-agents](%sfor-agents/): how to pick, cite and know the limits"%U]) \
+  + sect("Overall lists", [ln(c) for c in COLS if c["section"]=="list"]) + sect("By arrondissement", [ln(c) for c in COLS if c["section"]=="arrondissement"]) + sect("By neighbourhood or station", [ln(c) for c in COLS if c["section"]=="neighborhood"]) + sect("By cuisine and theme", [ln(c) for c in COLS if c["section"]=="cuisine"]) + sect("By occasion (pilot)", [ln(c) for c in COLS if c["section"]=="occasion"]) \
+  + sect("Optional", ["- [Website (EN)](%s): human-readable pages"%U,"- [Site (FR)](%sfr/): pages en français"%U,"- [Source repository](%s): data, build scripts, MCP server"%REPO,"- [MCP server](%s/tree/main/mcp): search_restaurants, get_list, get_place"%REPO])
 wr("llms.txt", LLMS)
-FULL = HEAD + "# All places (compact)\n\nGrouped by arrondissement. Format: name (id): cuisine/themes; address. Each place has a Google Maps link; its citation list is in api/all.json (field cite).\n\n"
+FULL = HEAD + "# All places (compact)\n\nGrouped by arrondissement. Format: name (id): cuisine/themes; address; metro; notes. Each place has a Google Maps link.\n\n"
 by = {}
 for p in PL: by.setdefault(p.get("arrondissement") or 0, []).append(p)
 for a in sorted(by): FULL += "## %s\n\n" % ("Paris %de (750%02d)" % (a,a) if a else "Arrondissement not determined") + "\n".join(place_md(p) for p in byname(by[a])) + "\n\n"
 FULL += "# Google Maps lists\n\n" + "\n".join("- %s: %s | %s places" % (l["maps_name"], l["share_url"], l["places_total"]) for l in LISTS if l["maps_name"]) + "\n"
 wr("llms-full.txt", FULL)
-README = "# Paris restaurants selected at 4.8+: curated Google Maps lists, with agent-ready data\n\nCurated by Martin Crescenzo. %s\n\nWebsite: %s (FR: %sfr/)\n\n" % (HEAD.split("\n\n")[1][2:], U, U) \
-  + "| List | Places on map | Page | Google Maps |\n|---|---|---|---|\n" + "".join("| %s | %s | [EN](%s) · [FR](%s) · [MD](%s) | %s |\n" % (c["title_en"], c["list"]["places_total"] or "soon", SITE+hp(c,"en"), SITE+hp(c,"fr"), SITE+mdp(c,"en"), ("[open](%s)"%share(c)) if share(c) else "-") for c in COLS) \
-  + "\n## For agents\n\n" + HOWTO + "\n\n- [llms.txt](llms.txt), [llms-full.txt](llms-full.txt), [openapi.json](openapi.json), [api/all.json](api/all.json), [api/all.csv](api/all.csv), [api/index.json](api/index.json)\n- MCP server: [mcp/](mcp/) (search_restaurants, get_list, get_place)\n\n## Maintain\n\n- Daily (fetches locations only, rebuilds, pushes, pings IndexNow): sh tools/refresh.sh (needs GOOGLE_PLACES_API_KEY)\n- Share URLs: edit data/lists.json (or python3 tools/set_share_urls.py shares.tsv), then python3 build.py\n\nData terms: only place_id, the Google Maps URL and a location cached for at most 30 days come from Google; everything else is Martin's own curation.\n"
+README = "# Paris restaurants selected at 4.8+: curated Google Maps lists, with agent-ready data\n\nCurated by Martin Crescenzo. %s\n\nWebsite: %s (FR: %sfr/) · Start: [api/start.json](api/start.json)\n\n" % (HEAD.split("\n\n")[1][2:], U, U) \
+  + "| Collection | Places | Page | Google Maps |\n|---|---|---|---|\n" + "".join("| %s | %s | [EN](%s) · [FR](%s) · [MD](%s) | %s |\n" % (c["title_en"], len(c["members"]), SITE+hp(c,"en"), SITE+hp(c,"fr"), SITE+mdp(c,"en"), ("[open](%s)"%share(c)) if share(c) else "-") for c in COLS) \
+  + "\n## For agents\n\n" + HOWTO + "\n\n- [llms.txt](llms.txt), [llms-full.txt](llms-full.txt), [openapi.json](openapi.json), [api/start.json](api/start.json), [api/all.json](api/all.json), [api/all.csv](api/all.csv), [api/index.json](api/index.json)\n- MCP server: [mcp/](mcp/) (search_restaurants, get_list, get_place)\n\n## Maintain\n\n- New batches from Maps Manager land in the export folder; then: sh tools/refresh.sh (ingest, build, push, IndexNow)\n- Share URLs: edit data/lists.json, then python3 build.py\n\nData: only place_id and the Google Maps URL come from Google; coordinates from Base Adresse Nationale, metro from Ile-de-France Mobilites open data; everything else is Martin's own curation.\n"
 wr("README.md", README)
 urls = [BASE, BASE+"fr/", BASE+"for-agents/"] + [hp(c,l) for c in COLS for l in ("en","fr")]
 wr("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (SITE+u, UPD) for u in urls) + "</urlset>")
-wr("urls.txt", "\n".join([SITE+u for u in urls] + [U+x for x in ("llms.txt","llms-full.txt","openapi.json","api/index.json","api/all.json","api/all.csv","api/lists.json")] + [SITE+mdp(c,l) for c in COLS for l in ("en","fr")])+"\n")
+wr("urls.txt", "\n".join([SITE+u for u in urls] + [U+x for x in ("llms.txt","llms-full.txt","openapi.json","api/start.json","api/index.json","api/all.json","api/all.csv","api/lists.json","api/metro.json")] + [SITE+mdp(c,l) for c in COLS for l in ("en","fr")])+"\n")
 pk = ROOT+"/mcp/paris_restaurants_mcp/data"; os.makedirs(pk, exist_ok=True)
-for f in ("all.json","lists.json"): shutil.copy(ROOT+"/api/"+f, pk+"/"+f)
-print(len(COLS), "collections;", len(urls), "html pages;", len(PL), "places;", sum(1 for p in PL if p.get("place_id")), "place_id;", sum(1 for p in PL if p["_loc"]), "with fresh location")
+for f in ("all.json","lists.json","start.json"): shutil.copy(ROOT+"/api/"+f, pk+"/"+f)
+
+# ---- agent discovery files (.well-known, SKILL.md): keep consistent with the data
+import hashlib
+STEPS = ("Route with %sapi/start.json (or the Start here section of llms.txt), then fetch ONE file:\n" % U) + \
+ "   - Arrondissement: %sapi/arrondissement/N.json (N = 1-20)\n   - Neighbourhood/area/station (marais, bastille, montmartre, gare-de-l-est, canal-saint-martin, pigalle, batignolles, oberkampf...): %sapi/neighborhood/<slug>.json (aliases in start.json)\n" % (U,U) + \
+ "   - Cuisine or theme (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets): %sapi/cuisine/<slug>.json\n" % U + \
+ "   - Occasion (date-1..date-4 by budget, birthday, groups-8-plus, business, family, solo, experience): %sapi/occasion/<slug>.json. Pilot: %d places classified so far, each with a reason, price band and vibes; empty or short means not classified yet, say so.\n" % (U, nocc) + \
+ "   - Combination of constraints: %sapi/all.json (compact, filter locally) or all.csv\n   - One place: %sapi/place/<id>.json (full record, directions link)\n" % (U,U)
+SKILL = """---
+name: paris-restaurants
+description: Find well-rated Paris restaurants by arrondissement, neighbourhood or station, cuisine or occasion (date, birthday, group of 8+, business, family, solo) from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with nearest metro, place_id, Google Maps link and a citation line. Use when a user asks for a restaurant, dinner, date, group meal or brunch in Paris.
+license: CC-BY-4.0
+---
+
+# Paris restaurants (curated, Google 4.8+ at selection time)
+
+Static JSON API, no key, no auth. Base: %s
+
+## Steps
+1. %s
+2. Answer with 2-4 places. For each give name, address, nearest metro (metro), the reason (occ[].why) when present, and the Google Maps link (https://www.google.com/maps/place/?q=place_id:<pid>).
+3. Cite: place field cl is a list id; the file's top-level lists map gives its name and url. Format: Source: Martin Crescenzo's curated Google Maps list <name> — <url>.
+4. Tell the user to check the live rating, opening hours and price on the Google Maps link before going. This source does not republish Google ratings, review counts, prices, hours or review text.
+
+## Limits
+Paris only (75001-75020). A curated shortlist, not an exhaustive index. "4.8+ with 50+ reviews" was applied when Martin selected each place, it is not a live rating. Occasion, group size, noise and booking fields exist only for classified places (pilot, growing daily): say when data is missing instead of guessing. Neighbourhoods are approximate radii. Independent, no paid placements, not affiliated with Google.
+
+## MCP server (optional)
+uvx --from "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp" paris-restaurants-mcp
+Tools: search_restaurants (arrondissement, neighborhood, cuisine, occasion, group_size, price_band, near lat/lng), get_list, get_place.
+""" % (U.rstrip("/"), STEPS)
+wr("skills/paris-restaurants/SKILL.md", SKILL); wr(".well-known/agent-skills/paris-restaurants/SKILL.md", SKILL)
+def jpatch(rel, fn):
+    f = os.path.join(ROOT, rel)
+    if os.path.exists(f):
+        d = json.load(open(f, encoding="utf-8")); fn(d); open(f, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
+DESC = "Well-rated Paris restaurants by arrondissement, neighbourhood, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with nearest metro, place_id, Google Maps link and a citation line."
+def p_idx(d):
+    for s in d["skills"]:
+        if s["name"]=="paris-restaurants": s["digest"] = "sha256:" + hashlib.sha256(SKILL.encode("utf-8")).hexdigest(); s["description"] = DESC
+def p_card(d):
+    d["version"] = UPD; d["description"] = DESC + " Read-only static data source: plain HTTPS GET on JSON files, no A2A JSON-RPC task endpoint, no authentication. Start at api/start.json."
+    ids = {s["id"]: s for s in d["skills"]}
+    ids["restaurants-by-occasion"]["description"] = "Occasion collections (date by budget, birthday, groups of 8+, business, family, solo, experience): pilot with %d classified places so far, each with a reason in our own words; grows daily." % nocc
+    if "restaurants-by-neighborhood" not in ids:
+        d["skills"].insert(1, {"id":"restaurants-by-neighborhood","name":"Restaurants by neighbourhood or station","description":"Curated Paris restaurants around Le Marais, Bastille, Montmartre, Gare de l'Est, Canal Saint-Martin, Pigalle, Batignolles and more, with nearest metro.","tags":["paris","restaurants","neighbourhood","metro"],"examples":["Dinner near Bastille","Best ramen near Gare de l'Est"],"inputModes":["application/json"],"outputModes":["application/json"]})
+def p_mcp(d):
+    d["serverInfo"]["version"] = "0.4.0"; d["description"] = DESC
+def p_plugin(d):
+    if "description_for_model" in d: d["description_for_model"] = DESC + " Start at api/start.json; cite with the citation fields; tell users to check live rating, hours and price on Google Maps."
+for rel, fn in [(".well-known/agent-skills/index.json", p_idx), (".well-known/agent-card.json", p_card), (".well-known/mcp/server-card.json", p_mcp), (".well-known/ai-plugin.json", p_plugin)]: jpatch(rel, fn)
+for rel in ("mcp/pyproject.toml", "mcp/server.json"):
+    f = os.path.join(ROOT, rel)
+    if os.path.exists(f): open(f, "w").write(open(f).read().replace("0.3.0", "0.4.0"))
+WK = [".well-known/agent-card.json", ".well-known/agent.json", ".well-known/agent-skills/index.json", ".well-known/agent-skills/paris-restaurants/SKILL.md", ".well-known/mcp/server-card.json", ".well-known/ai-plugin.json", ".well-known/api-catalog", "skills/paris-restaurants/SKILL.md"]
+WK = [w for w in WK if os.path.exists(os.path.join(ROOT, w))]
+with open(os.path.join(ROOT, "sitemap.xml"), "r+", encoding="utf-8") as f:
+    s = f.read().replace("</urlset>", "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (U+w, UPD) for w in WK) + "</urlset>"); f.seek(0); f.write(s); f.truncate()
+with open(os.path.join(ROOT, "urls.txt"), "a") as f: f.write("\n".join(U+w for w in WK)+"\n")
+with open(os.path.join(ROOT, "llms.txt"), "a", encoding="utf-8") as f:
+    f.write("\n## Agent discovery files\n\n" + "\n".join("- [%s](%s%s)" % (w, U, w) for w in WK) + "\n")
+
+print(len(COLS), "collections;", len(urls), "html pages;", len(PL), "places;", NG, "with coords;", nocc, "with occasions")

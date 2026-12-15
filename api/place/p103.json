@@ -1,26 +1,78 @@
 {
  "id": "p103",
- "place_id": "ChIJowdIiM1v5kcRg57lTNHp1lw",
  "name": "Fat Bao",
- "arrondissement": 9,
- "address": "10 Rue de la Boule Rouge, 75009 Paris, France",
- "location": null,
+ "arr": 9,
+ "addr": "10 Rue de la Boule Rouge, 75009",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fat+Bao&query_place_id=ChIJowdIiM1v5kcRg57lTNHp1lw",
- "in_lists": [
+ "lat": 48.87377,
+ "lng": 2.34492,
+ "metro": "Cadet (7) ~250 m",
+ "occ": [
   {
-   "id": "asian",
-   "name": "TOP MAP ASIATIQUE",
-   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+   "id": "groups-8-plus",
+   "why": "downstairs room for about 20",
+   "band": "€€",
+   "vibes": [
+    "private room",
+    "sharing plates"
+   ]
   },
+  {
+   "id": "birthday",
+   "why": "downstairs room can be privatised for a celebration",
+   "sub": "private",
+   "band": "€€",
+   "vibes": [
+    "private room",
+    "sharing plates"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "bao and small dishes work for family tables",
+   "band": "€€",
+   "vibes": [
+    "private room",
+    "sharing plates"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "vibes": [
+  "private room",
+  "sharing plates"
+ ],
+ "max_group": 20,
+ "pid": "ChIJowdIiM1v5kcRg57lTNHp1lw",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Fat+Bao&query_place_id=ChIJowdIiM1v5kcRg57lTNHp1lw",
+ "lists": [
+  "top-200",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Fat+Bao&destination_place_id=ChIJowdIiM1v5kcRg57lTNHp1lw",
+ "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "downstairs room for about 20",
+   "supporting_reviews": null
+  }
+ ],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

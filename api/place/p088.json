@@ -1,25 +1,36 @@
 {
  "id": "p088",
- "place_id": "ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
  "name": "Okamé",
- "arrondissement": 8,
- "address": "235 Rue du Faubourg Saint-Honoré, 75008 Paris, France",
- "location": {
-  "lat": 48.8774125,
-  "lng": 2.2988695999999997,
-  "fetched": "2026-12-15"
- },
+ "arr": 8,
+ "addr": "235 Rue du Faubourg Saint-Honoré, 75008",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Okam%C3%A9&query_place_id=ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
+ "lat": 48.87743,
+ "lng": 2.29881,
+ "metro": "Ternes (2) ~70 m",
+ "pid": "ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Okam%C3%A9&query_place_id=ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
+ "lists": [
+  "arr-8",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Okamé&destination_place_id=ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
  "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  },
   {
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

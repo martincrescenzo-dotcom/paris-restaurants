@@ -1,19 +1,24 @@
 {
  "id": "p069",
- "place_id": "ChIJi0KFxzNx5kcR2FsKYZY-IZA",
  "name": "대장 DAEJANG (restaurant coréen)",
- "arrondissement": 5,
- "address": "33 Rue Descartes, 75005 Paris, France",
- "location": {
-  "lat": 48.8456865,
-  "lng": 2.3492721999999997,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "33 Rue Descartes, 75005",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%9E%A5+DAEJANG+%28restaurant+cor%C3%A9en%29&query_place_id=ChIJi0KFxzNx5kcR2FsKYZY-IZA",
+ "lat": 48.84566,
+ "lng": 2.34922,
+ "metro": "Cardinal Lemoine (10) ~210 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJi0KFxzNx5kcR2FsKYZY-IZA",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%9E%A5+DAEJANG+%28restaurant+cor%C3%A9en%29&query_place_id=ChIJi0KFxzNx5kcR2FsKYZY-IZA",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=대장+DAEJANG+(restaurant+coréen)&destination_place_id=ChIJi0KFxzNx5kcR2FsKYZY-IZA",
  "in_lists": [
   {
    "id": "asian",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

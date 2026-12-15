@@ -1,25 +1,39 @@
 {
  "id": "p080",
- "place_id": "ChIJxQbQmSBw5kcR3YXTtqmlziI",
  "name": "Popu Bistro à Pizza",
- "arrondissement": 7,
- "address": "12 Rue du Champ de Mars, 75007 Paris, France",
- "location": {
-  "lat": 48.8565341,
-  "lng": 2.3057319,
-  "fetched": "2026-12-15"
- },
+ "arr": 7,
+ "addr": "12 Rue du Champ de Mars, 75007",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI",
+ "lat": 48.85646,
+ "lng": 2.3056,
+ "metro": "École Militaire (8) ~180 m",
+ "hood": [
+  "trocadero-tour-eiffel"
+ ],
+ "pid": "ChIJxQbQmSBw5kcR3YXTtqmlziI",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI",
+ "lists": [
+  "arr-7",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Popu+Bistro+à+Pizza&destination_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI",
  "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  },
   {
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

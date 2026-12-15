@@ -1,24 +1,37 @@
 {
  "id": "p257",
- "place_id": "ChIJIxE8lWNz5kcRo1QxEWMozy8",
  "name": "Au Cochon Volant",
- "arrondissement": 12,
- "address": "15 Rue Jules César, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+Cochon+Volant&query_place_id=ChIJIxE8lWNz5kcRo1QxEWMozy8",
+ "arr": 12,
+ "addr": "15 Rue Jules César, 75012",
+ "lat": 48.849,
+ "lng": 2.37005,
+ "metro": "Quai de la Rapée (5) ~410 m",
+ "hood": [
+  "bastille",
+  "gare-de-lyon"
+ ],
+ "pid": "ChIJIxE8lWNz5kcRo1QxEWMozy8",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Au+Cochon+Volant&query_place_id=ChIJIxE8lWNz5kcRo1QxEWMozy8",
+ "lists": [
+  "top-200",
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Au+Cochon+Volant&destination_place_id=ChIJIxE8lWNz5kcRo1QxEWMozy8",
  "in_lists": [
-  {
-   "id": "arr-12",
-   "name": "TOP MAP 12 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

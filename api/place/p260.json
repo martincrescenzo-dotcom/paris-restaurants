@@ -1,13 +1,18 @@
 {
  "id": "p260",
- "place_id": "ChIJASIlxEFz5kcR_llGyQ5EvqE",
  "name": "BerbèrHygge",
- "arrondissement": 12,
- "address": "1 Rue de Wattignies, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Berb%C3%A8rHygge&query_place_id=ChIJASIlxEFz5kcR_llGyQ5EvqE",
+ "arr": 12,
+ "addr": "1 Rue de Wattignies, 75012",
+ "lat": 48.83702,
+ "lng": 2.39195,
+ "metro": "Dugommier (6) ~280 m",
+ "pid": "ChIJASIlxEFz5kcR_llGyQ5EvqE",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Berb%C3%A8rHygge&query_place_id=ChIJASIlxEFz5kcR_llGyQ5EvqE",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=BerbèrHygge&destination_place_id=ChIJASIlxEFz5kcR_llGyQ5EvqE",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,15 +1,22 @@
 {
  "id": "p338",
- "place_id": "ChIJEZ8iWLBx5kcRN0CfVM0eULk",
  "name": "Chez An (Au coin du Vietnam)",
- "arrondissement": 14,
- "address": "41 Rue Bezout, 75014 Paris, France",
- "location": null,
+ "arr": 14,
+ "addr": "41 Rue Bezout, 75014",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+An+%28Au+coin+du+Vietnam%29&query_place_id=ChIJEZ8iWLBx5kcRN0CfVM0eULk",
+ "lat": 48.82877,
+ "lng": 2.32883,
+ "metro": "Alésia (4) ~140 m",
+ "pid": "ChIJEZ8iWLBx5kcRN0CfVM0eULk",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+An+%28Au+coin+du+Vietnam%29&query_place_id=ChIJEZ8iWLBx5kcRN0CfVM0eULk",
+ "lists": [
+  "arr-14",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+An+(Au+coin+du+Vietnam)&destination_place_id=ChIJEZ8iWLBx5kcRN0CfVM0eULk",
  "in_lists": [
   {
    "id": "arr-14",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

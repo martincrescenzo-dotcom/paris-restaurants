@@ -1,13 +1,21 @@
 {
  "id": "p390",
- "place_id": "ChIJuaLhi59x5kcRxmIHEvlep74",
  "name": "Le 46",
- "arrondissement": 15,
- "address": "46 Rue Falguière, 75015 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+46&query_place_id=ChIJuaLhi59x5kcRxmIHEvlep74",
+ "arr": 15,
+ "addr": "46 Rue Falguière, 75015",
+ "lat": 48.84201,
+ "lng": 2.31472,
+ "metro": "Pasteur (12,6) ~170 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "pid": "ChIJuaLhi59x5kcRxmIHEvlep74",
+ "cl": "arr-15",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+46&query_place_id=ChIJuaLhi59x5kcRxmIHEvlep74",
+ "lists": [
+  "arr-15"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+46&destination_place_id=ChIJuaLhi59x5kcRxmIHEvlep74",
  "in_lists": [
   {
    "id": "arr-15",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

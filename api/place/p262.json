@@ -1,13 +1,21 @@
 {
  "id": "p262",
- "place_id": "ChIJqb91YeFz5kcRK18cA0IlFz0",
  "name": "Biyo Dürüm",
- "arrondissement": 12,
- "address": "144 Rue du Faubourg Saint-Antoine, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biyo+D%C3%BCr%C3%BCm&query_place_id=ChIJqb91YeFz5kcRK18cA0IlFz0",
+ "arr": 12,
+ "addr": "144 Rue du Faubourg Saint-Antoine, 75012",
+ "lat": 48.85039,
+ "lng": 2.37984,
+ "metro": "Faidherbe Chaligny (8) ~310 m",
+ "hood": [
+  "aligre"
+ ],
+ "pid": "ChIJqb91YeFz5kcRK18cA0IlFz0",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Biyo+D%C3%BCr%C3%BCm&query_place_id=ChIJqb91YeFz5kcRK18cA0IlFz0",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Biyo+Dürüm&destination_place_id=ChIJqb91YeFz5kcRK18cA0IlFz0",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

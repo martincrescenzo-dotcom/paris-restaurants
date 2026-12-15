@@ -1,15 +1,26 @@
 {
  "id": "p025",
- "place_id": "ChIJ2VesSUFv5kcRDRgp2qEKd_U",
  "name": "Banh mi & Bowl by LOAF - Sandwich Vietnamien",
- "arrondissement": 3,
- "address": "4 Rue du Vertbois, 75003 Paris, France",
- "location": null,
+ "arr": 3,
+ "addr": "4 Rue du Vertbois, 75003",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banh+mi+%26+Bowl+by+LOAF+-+Sandwich+Vietnamien&query_place_id=ChIJ2VesSUFv5kcRDRgp2qEKd_U",
+ "lat": 48.86662,
+ "lng": 2.36009,
+ "metro": "Temple (3) ~50 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJ2VesSUFv5kcRDRgp2qEKd_U",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Banh+mi+%26+Bowl+by+LOAF+-+Sandwich+Vietnamien&query_place_id=ChIJ2VesSUFv5kcRDRgp2qEKd_U",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Banh+mi+&+Bowl+by+LOAF+-+Sandwich+Vietnamien&destination_place_id=ChIJ2VesSUFv5kcRDRgp2qEKd_U",
  "in_lists": [
   {
    "id": "asian",
@@ -17,5 +28,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

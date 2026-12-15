@@ -1,13 +1,21 @@
 {
  "id": "p180",
- "place_id": "ChIJNa3Z1ghy5kcRzOrEL3R9qck",
  "name": "Bodega Potxolo",
- "arrondissement": 11,
- "address": "7 Rue de la Forge Royale, 75011 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bodega+Potxolo&query_place_id=ChIJNa3Z1ghy5kcRzOrEL3R9qck",
+ "arr": 11,
+ "addr": "7 Rue de la Forge Royale, 75011",
+ "lat": 48.85095,
+ "lng": 2.38021,
+ "metro": "Faidherbe Chaligny (8) ~300 m",
+ "hood": [
+  "aligre"
+ ],
+ "pid": "ChIJNa3Z1ghy5kcRzOrEL3R9qck",
+ "cl": "arr-11",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bodega+Potxolo&query_place_id=ChIJNa3Z1ghy5kcRzOrEL3R9qck",
+ "lists": [
+  "arr-11"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bodega+Potxolo&destination_place_id=ChIJNa3Z1ghy5kcRzOrEL3R9qck",
  "in_lists": [
   {
    "id": "arr-11",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

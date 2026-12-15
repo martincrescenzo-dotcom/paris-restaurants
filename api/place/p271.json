@@ -1,13 +1,18 @@
 {
  "id": "p271",
- "place_id": "ChIJ-zy7jz9z5kcRq7RYMTFCAfc",
  "name": "JARO Tavola Calda",
- "arrondissement": 12,
- "address": "24 Rue Taine, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=JARO+Tavola+Calda&query_place_id=ChIJ-zy7jz9z5kcRq7RYMTFCAfc",
+ "arr": 12,
+ "addr": "24 Rue Taine, 75012",
+ "lat": 48.83834,
+ "lng": 2.39305,
+ "metro": "Daumesnil (6,8) ~250 m",
+ "pid": "ChIJ-zy7jz9z5kcRq7RYMTFCAfc",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=JARO+Tavola+Calda&query_place_id=ChIJ-zy7jz9z5kcRq7RYMTFCAfc",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=JARO+Tavola+Calda&destination_place_id=ChIJ-zy7jz9z5kcRq7RYMTFCAfc",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,22 @@
 {
  "id": "p585",
- "place_id": "ChIJUyA_gMVt5kcR0PLiuY0rdhY",
  "name": "La cantina",
- "arrondissement": 20,
- "address": "4 Bd de Ménilmontant, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+cantina&query_place_id=ChIJUyA_gMVt5kcR0PLiuY0rdhY",
+ "arr": 20,
+ "addr": "4 Bd de Ménilmontant, 75020",
+ "lat": 48.86717,
+ "lng": 2.38384,
+ "metro": "Ménilmontant (2) ~80 m",
+ "hood": [
+  "oberkampf",
+  "belleville"
+ ],
+ "pid": "ChIJUyA_gMVt5kcR0PLiuY0rdhY",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+cantina&query_place_id=ChIJUyA_gMVt5kcR0PLiuY0rdhY",
+ "lists": [
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+cantina&destination_place_id=ChIJUyA_gMVt5kcR0PLiuY0rdhY",
  "in_lists": [
   {
    "id": "arr-20",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,13 +1,18 @@
 {
  "id": "p321",
- "place_id": "ChIJpRQ1kHhz5kcR1VNW8OIedjE",
  "name": "Milord",
- "arrondissement": 13,
- "address": "12 Rue de Tolbiac, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Milord&query_place_id=ChIJpRQ1kHhz5kcR1VNW8OIedjE",
+ "arr": 13,
+ "addr": "12 Rue de Tolbiac, 75013",
+ "lat": 48.82978,
+ "lng": 2.37507,
+ "metro": "Bibliothèque François Mitterrand Emile Durkheim (14) ~120 m",
+ "pid": "ChIJpRQ1kHhz5kcR1VNW8OIedjE",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Milord&query_place_id=ChIJpRQ1kHhz5kcR1VNW8OIedjE",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Milord&destination_place_id=ChIJpRQ1kHhz5kcR1VNW8OIedjE",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

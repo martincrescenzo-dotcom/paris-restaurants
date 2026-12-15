@@ -1,24 +1,36 @@
 {
  "id": "p594",
- "place_id": "ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
  "name": "ROND - Sarrazin et Calvados -",
- "arrondissement": 20,
- "address": "21 Rue du Transvaal, 75020 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ROND+-+Sarrazin+et+Calvados+-&query_place_id=ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
+ "arr": 20,
+ "addr": "21 Rue du Transvaal, 75020",
+ "lat": 48.87173,
+ "lng": 2.38781,
+ "metro": "Pyrenées (11) ~300 m",
+ "hood": [
+  "belleville"
+ ],
+ "pid": "ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
+ "cl": "arr-20",
+ "maps": "https://www.google.com/maps/search/?api=1&query=ROND+-+Sarrazin+et+Calvados+-&query_place_id=ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
+ "lists": [
+  "top-200",
+  "arr-20"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=ROND+-+Sarrazin+et+Calvados+-&destination_place_id=ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
  "in_lists": [
-  {
-   "id": "arr-20",
-   "name": "TOP MAP 20 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

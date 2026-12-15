@@ -1,0 +1,31 @@
+{
+ "id": "p689",
+ "name": "Zinga",
+ "arr": 10,
+ "addr": "10 R. des Petites Écuries, 75010",
+ "lat": 48.87322,
+ "lng": 2.35332,
+ "metro": "Château d'Eau / Mairie du 10e (4) ~220 m",
+ "hood": [
+  "gare-de-l-est",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJ5ZiYNllv5kcRlaRcQ3cyZ5M",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Zinga&query_place_id=ChIJ5ZiYNllv5kcRlaRcQ3cyZ5M",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Zinga&destination_place_id=ChIJ5ZiYNllv5kcRlaRcQ3cyZ5M",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

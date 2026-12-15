@@ -1,21 +1,42 @@
 {
  "id": "p162",
- "place_id": "ChIJ8Ywdwspv5kcR9u5PWEEl3cE",
  "name": "Sushi Bar",
- "arrondissement": 10,
- "address": "85 Bis Bd de Magenta, 75010 Paris, France",
- "location": null,
+ "arr": 10,
+ "addr": "85 Bis Bd de Magenta, 75010",
  "cuisines": [
   "japanese"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+Bar&query_place_id=ChIJ8Ywdwspv5kcR9u5PWEEl3cE",
+ "lat": 48.87166,
+ "lng": 2.35958,
+ "metro": "Jacques Bonsergent (5) ~190 m",
+ "hood": [
+  "canal-saint-martin",
+  "gare-de-l-est",
+  "republique",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJ8Ywdwspv5kcR9u5PWEEl3cE",
+ "cl": "japanese",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Sushi+Bar&query_place_id=ChIJ8Ywdwspv5kcR9u5PWEEl3cE",
+ "lists": [
+  "arr-10",
+  "japanese"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Sushi+Bar&destination_place_id=ChIJ8Ywdwspv5kcR9u5PWEEl3cE",
  "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
   {
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

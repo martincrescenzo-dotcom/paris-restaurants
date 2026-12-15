@@ -1,25 +1,41 @@
 {
  "id": "p046",
- "place_id": "ChIJER28KPdx5kcRk8EsUWBMr3Q",
  "name": "Poget & De Witte",
- "arrondissement": 4,
- "address": "5 Rue Jean du Bellay, 75004 Paris, France",
- "location": {
-  "lat": 48.8532685,
-  "lng": 2.3537014,
-  "fetched": "2026-12-15"
- },
+ "arr": 4,
+ "addr": "5 Rue Jean du Bellay, 75004",
  "cuisines": [
   "seafood"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Poget+%26+De+Witte&query_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q",
+ "lat": 48.85324,
+ "lng": 2.35367,
+ "metro": "Pont Marie (Cité des Arts) (7) ~260 m",
+ "hood": [
+  "marais",
+  "quartier-latin",
+  "ile-saint-louis-notre-dame"
+ ],
+ "pid": "ChIJER28KPdx5kcRk8EsUWBMr3Q",
+ "cl": "seafood",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Poget+%26+De+Witte&query_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q",
+ "lists": [
+  "top-200",
+  "seafood"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Poget+&+De+Witte&destination_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "seafood",
    "name": "TOP MAP POISSON",
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

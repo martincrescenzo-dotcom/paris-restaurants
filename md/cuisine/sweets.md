@@ -9,4 +9,4 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/sweets/
 
-_No places published yet._
+- **M.A.D Waffles Chicken Burgers** (p281): burger, sweets; 50 Bd de Picpus, 75012 Paris, France; metro Picpus (6) ~390 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=M.A.D+Waffles+Chicken+Burgers&query_place_id=ChIJu6iiJLJz5kcRSBgHjnmPFfA)

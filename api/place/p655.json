@@ -1,0 +1,27 @@
+{
+ "id": "p655",
+ "name": "La villa Reine",
+ "arr": 7,
+ "addr": "23 Av. Duquesne, 75007",
+ "lat": 48.85265,
+ "lng": 2.30901,
+ "metro": "École Militaire (8) ~310 m",
+ "pid": "ChIJF4-QZABx5kcRp4qPekd8dcY",
+ "cl": "arr-7",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+villa+Reine&query_place_id=ChIJF4-QZABx5kcRp4qPekd8dcY",
+ "lists": [
+  "arr-7"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+villa+Reine&destination_place_id=ChIJF4-QZABx5kcRp4qPekd8dcY",
+ "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

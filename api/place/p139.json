@@ -1,19 +1,92 @@
 {
  "id": "p139",
- "place_id": "ChIJa1SnrDNbbaMR1VZpHq9W8aU",
  "name": "COMER parís.méxico",
- "arrondissement": 10,
- "address": "96 Rue d'Hauteville, 75010 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=COMER+par%C3%ADs.m%C3%A9xico&query_place_id=ChIJa1SnrDNbbaMR1VZpHq9W8aU",
+ "arr": 10,
+ "addr": "96 Rue d'Hauteville, 75010",
+ "lat": 48.87735,
+ "lng": 2.35157,
+ "metro": "Poissonnière (7) ~210 m",
+ "hood": [
+  "gare-de-l-est",
+  "gare-du-nord"
+ ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "seats groups up to about 16",
+   "band": "€€€",
+   "vibes": [
+    "private room"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "long-table birthday for roughly 16",
+   "sub": "large",
+   "band": "€€€",
+   "vibes": [
+    "private room"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "whole venue can be bought out for up to about 20",
+   "sub": "private",
+   "band": "€€€",
+   "vibes": [
+    "private room"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "dinner for two in the 30–60 € range",
+   "band": "€€€",
+   "vibes": [
+    "private room"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "distinct concept worth a dedicated outing",
+   "band": "€€€",
+   "vibes": [
+    "private room"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "vibes": [
+  "private room"
+ ],
+ "max_group": 20,
+ "pid": "ChIJa1SnrDNbbaMR1VZpHq9W8aU",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=COMER+par%C3%ADs.m%C3%A9xico&query_place_id=ChIJa1SnrDNbbaMR1VZpHq9W8aU",
+ "lists": [
+  "top-200",
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=COMER+parís.méxico&destination_place_id=ChIJa1SnrDNbbaMR1VZpHq9W8aU",
  "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "groups up to about 16, buyout up to about 20",
+   "supporting_reviews": null
+  }
+ ],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

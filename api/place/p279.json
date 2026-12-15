@@ -1,13 +1,21 @@
 {
  "id": "p279",
- "place_id": "ChIJ9YrRFdJz5kcRj7QToNEo5oY",
  "name": "Le Ferryville",
- "arrondissement": 12,
- "address": "1 Bd Diderot, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Ferryville&query_place_id=ChIJ9YrRFdJz5kcRj7QToNEo5oY",
+ "arr": 12,
+ "addr": "1 Bd Diderot, 75012",
+ "lat": 48.84543,
+ "lng": 2.3686,
+ "metro": "Quai de la Rapée (5) ~230 m",
+ "hood": [
+  "gare-de-lyon"
+ ],
+ "pid": "ChIJ9YrRFdJz5kcRj7QToNEo5oY",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Ferryville&query_place_id=ChIJ9YrRFdJz5kcRj7QToNEo5oY",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Ferryville&destination_place_id=ChIJ9YrRFdJz5kcRj7QToNEo5oY",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,19 +1,37 @@
 {
  "id": "p109",
- "place_id": "ChIJcTa2sO9v5kcR6mPKRPR5BgA",
  "name": "GOSIER",
- "arrondissement": 9,
- "address": "27 Rue Rodier, 75009 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GOSIER&query_place_id=ChIJcTa2sO9v5kcR6mPKRPR5BgA",
+ "arr": 9,
+ "addr": "27 Rue Rodier, 75009",
+ "lat": 48.87898,
+ "lng": 2.34301,
+ "metro": "Cadet (7) ~350 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "pid": "ChIJcTa2sO9v5kcR6mPKRPR5BgA",
+ "cl": "top-100",
+ "maps": "https://www.google.com/maps/search/?api=1&query=GOSIER&query_place_id=ChIJcTa2sO9v5kcR6mPKRPR5BgA",
+ "lists": [
+  "top-100",
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=GOSIER&destination_place_id=ChIJcTa2sO9v5kcR6mPKRPR5BgA",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

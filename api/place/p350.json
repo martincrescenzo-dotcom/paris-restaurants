@@ -1,13 +1,18 @@
 {
  "id": "p350",
- "place_id": "ChIJwXuqqk1w5kcRsKIDTpgRJzA",
  "name": "Le Jéroboam",
- "arrondissement": 14,
- "address": "72 Rue Didot, 75014 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+J%C3%A9roboam&query_place_id=ChIJwXuqqk1w5kcRsKIDTpgRJzA",
+ "arr": 14,
+ "addr": "72 Rue Didot, 75014",
+ "lat": 48.82907,
+ "lng": 2.31694,
+ "metro": "Plaisance / Vercingétorix (13) ~370 m",
+ "pid": "ChIJwXuqqk1w5kcRsKIDTpgRJzA",
+ "cl": "arr-14",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+J%C3%A9roboam&query_place_id=ChIJwXuqqk1w5kcRsKIDTpgRJzA",
+ "lists": [
+  "arr-14"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Jéroboam&destination_place_id=ChIJwXuqqk1w5kcRsKIDTpgRJzA",
  "in_lists": [
   {
    "id": "arr-14",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

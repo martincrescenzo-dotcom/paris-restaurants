@@ -1,13 +1,18 @@
 {
  "id": "p466",
- "place_id": "ChIJV71GLH9v5kcRNtdRxHfJ5Bc",
  "name": "Misa Bulgogi 미사 불고기",
- "arrondissement": 17,
- "address": "24 Rue Brey, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Misa+Bulgogi+%EB%AF%B8%EC%82%AC+%EB%B6%88%EA%B3%A0%EA%B8%B0&query_place_id=ChIJV71GLH9v5kcRNtdRxHfJ5Bc",
+ "arr": 17,
+ "addr": "24 Rue Brey, 75017",
+ "lat": 48.8769,
+ "lng": 2.29535,
+ "metro": "Charles de Gaulle - Etoile (1,2,6) ~220 m",
+ "pid": "ChIJV71GLH9v5kcRNtdRxHfJ5Bc",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Misa+Bulgogi+%EB%AF%B8%EC%82%AC+%EB%B6%88%EA%B3%A0%EA%B8%B0&query_place_id=ChIJV71GLH9v5kcRNtdRxHfJ5Bc",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Misa+Bulgogi+미사+불고기&destination_place_id=ChIJV71GLH9v5kcRNtdRxHfJ5Bc",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

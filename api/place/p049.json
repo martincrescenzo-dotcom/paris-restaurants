@@ -1,19 +1,24 @@
 {
  "id": "p049",
- "place_id": "ChIJxwEBFENx5kcRQr8-al-SrVU",
  "name": "Bobun 210",
- "arrondissement": 5,
- "address": "210 Rue Saint-Jacques, 75005 Paris, France",
- "location": {
-  "lat": 48.8454686,
-  "lng": 2.3425099,
-  "fetched": "2026-12-15"
- },
+ "arr": 5,
+ "addr": "210 Rue Saint-Jacques, 75005",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bobun+210&query_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU",
+ "lat": 48.84543,
+ "lng": 2.34252,
+ "metro": "Cluny - La Sorbonne (10) ~640 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "pid": "ChIJxwEBFENx5kcRQr8-al-SrVU",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bobun+210&query_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bobun+210&destination_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU",
  "in_lists": [
   {
    "id": "asian",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

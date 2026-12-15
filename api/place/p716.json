@@ -1,0 +1,31 @@
+{
+ "id": "p716",
+ "name": "L'amalgame",
+ "arr": 10,
+ "addr": "8 Rue Bichat, 75010",
+ "lat": 48.86989,
+ "lng": 2.36917,
+ "metro": "Goncourt (11) ~140 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique"
+ ],
+ "pid": "ChIJt-A_EeJt5kcRiKRsAikx6D4",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=L%27amalgame&query_place_id=ChIJt-A_EeJt5kcRiKRsAikx6D4",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=L'amalgame&destination_place_id=ChIJt-A_EeJt5kcRiKRsAikx6D4",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

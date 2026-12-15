@@ -1,13 +1,18 @@
 {
  "id": "p450",
- "place_id": "ChIJAw38CpNv5kcRzX6DgIFtrEM",
  "name": "G by Gaspard Ternes",
- "arrondissement": 17,
- "address": "10 Rue Villebois-Mareuil, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=G+by+Gaspard+Ternes&query_place_id=ChIJAw38CpNv5kcRzX6DgIFtrEM",
+ "arr": 17,
+ "addr": "10 Rue Villebois-Mareuil, 75017",
+ "lat": 48.87978,
+ "lng": 2.29427,
+ "metro": "Ternes (2) ~360 m",
+ "pid": "ChIJAw38CpNv5kcRzX6DgIFtrEM",
+ "cl": "arr-17",
+ "maps": "https://www.google.com/maps/search/?api=1&query=G+by+Gaspard+Ternes&query_place_id=ChIJAw38CpNv5kcRzX6DgIFtrEM",
+ "lists": [
+  "arr-17"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=G+by+Gaspard+Ternes&destination_place_id=ChIJAw38CpNv5kcRzX6DgIFtrEM",
  "in_lists": [
   {
    "id": "arr-17",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

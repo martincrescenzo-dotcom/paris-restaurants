@@ -1,15 +1,24 @@
 {
  "id": "p128",
- "place_id": "ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
  "name": "Pho Saint-Georges",
- "arrondissement": 9,
- "address": "35 Rue Notre Dame de Lorette, 75009 Paris, France",
- "location": null,
+ "arr": 9,
+ "addr": "35 Rue Notre Dame de Lorette, 75009",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pho+Saint-Georges&query_place_id=ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
+ "lat": 48.87914,
+ "lng": 2.33653,
+ "metro": "Saint-Georges (12) ~140 m",
+ "hood": [
+  "pigalle"
+ ],
+ "pid": "ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pho+Saint-Georges&query_place_id=ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pho+Saint-Georges&destination_place_id=ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
  "in_lists": [
   {
    "id": "asian",
@@ -17,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,0 +1,30 @@
+{
+ "id": "p672",
+ "name": "Restaurant Bus Toqué Paris",
+ "arr": 8,
+ "addr": "67 Av. des Champs-Élysées, 75008",
+ "lat": 48.87058,
+ "lng": 2.30397,
+ "metro": "George V (1) ~300 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJAQAwKqxx5kcRGTk1z2e7oAI",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Bus+Toqu%C3%A9+Paris&query_place_id=ChIJAQAwKqxx5kcRGTk1z2e7oAI",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Bus+Toqué+Paris&destination_place_id=ChIJAQAwKqxx5kcRGTk1z2e7oAI",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

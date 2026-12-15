@@ -1,15 +1,22 @@
 {
  "id": "p551",
- "place_id": "ChIJyfKT8p1v5kcRgtuFmn-iq1E",
  "name": "Pizzeria La Tipica",
- "arrondissement": 18,
- "address": "117 Rue Damrémont, 75018 Paris, France",
- "location": null,
+ "arr": 18,
+ "addr": "117 Rue Damrémont, 75018",
  "cuisines": [
   "italian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+La+Tipica&query_place_id=ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+ "lat": 48.89584,
+ "lng": 2.33782,
+ "metro": "Porte de Clignancourt (4) ~540 m",
+ "pid": "ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pizzeria+La+Tipica&query_place_id=ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+ "lists": [
+  "arr-18",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pizzeria+La+Tipica&destination_place_id=ChIJyfKT8p1v5kcRgtuFmn-iq1E",
  "in_lists": [
   {
    "id": "arr-18",
@@ -22,5 +29,8 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

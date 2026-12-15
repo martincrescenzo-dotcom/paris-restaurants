@@ -1,24 +1,33 @@
 {
  "id": "p433",
- "place_id": "ChIJaZF2JQ575kcRSbyToMjGPcM",
  "name": "SAPORE",
- "arrondissement": 16,
- "address": "82 Rue Boileau, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SAPORE&query_place_id=ChIJaZF2JQ575kcRSbyToMjGPcM",
+ "arr": 16,
+ "addr": "82 Rue Boileau, 75016",
+ "lat": 48.84102,
+ "lng": 2.26233,
+ "metro": "Exelmans (9) ~250 m",
+ "pid": "ChIJaZF2JQ575kcRSbyToMjGPcM",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=SAPORE&query_place_id=ChIJaZF2JQ575kcRSbyToMjGPcM",
+ "lists": [
+  "top-200",
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=SAPORE&destination_place_id=ChIJaZF2JQ575kcRSbyToMjGPcM",
  "in_lists": [
-  {
-   "id": "arr-16",
-   "name": "TOP MAP 16 ARRT",
-   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
-  },
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,23 +1,36 @@
 {
  "id": "p089",
- "place_id": "ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
  "name": "Origines",
- "arrondissement": 8,
- "address": "6 Rue de Ponthieu, 75008 Paris, France",
- "location": {
-  "lat": 48.8702721,
-  "lng": 2.311283,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Origines&query_place_id=ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
+ "arr": 8,
+ "addr": "6 Rue de Ponthieu, 75008",
+ "lat": 48.87019,
+ "lng": 2.31132,
+ "metro": "Franklin D. Roosevelt (1,9) ~210 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Origines&query_place_id=ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
+ "lists": [
+  "top-200",
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Origines&destination_place_id=ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
  "in_lists": [
   {
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

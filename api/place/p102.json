@@ -1,19 +1,21 @@
 {
  "id": "p102",
- "place_id": "ChIJS9BtH11v5kcRfYcZVfKw3Pg",
  "name": "Face noodles (Hand made) 兰州牛肉面",
- "arrondissement": 9,
- "address": "10 Rue de Châteaudun, 75009 Paris, France",
- "location": {
-  "lat": 48.875981499999995,
-  "lng": 2.3409662,
-  "fetched": "2026-12-15"
- },
+ "arr": 9,
+ "addr": "10 Rue de Châteaudun, 75009",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Face+noodles+%28Hand+made%29+%E5%85%B0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2&query_place_id=ChIJS9BtH11v5kcRfYcZVfKw3Pg",
+ "lat": 48.87593,
+ "lng": 2.34094,
+ "metro": "Le Peletier (7) ~110 m",
+ "pid": "ChIJS9BtH11v5kcRfYcZVfKw3Pg",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Face+noodles+%28Hand+made%29+%E5%85%B0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2&query_place_id=ChIJS9BtH11v5kcRfYcZVfKw3Pg",
+ "lists": [
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Face+noodles+(Hand+made)+兰州牛肉面&destination_place_id=ChIJS9BtH11v5kcRfYcZVfKw3Pg",
  "in_lists": [
   {
    "id": "asian",
@@ -21,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

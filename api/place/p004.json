@@ -1,17 +1,23 @@
 {
  "id": "p004",
- "place_id": "ChIJR7fpoO5v5kcRlFje00R0PpI",
  "name": "Restaurant Omar Dhiab",
- "arrondissement": 1,
- "address": "23 Rue Hérold, 75001 Paris, France",
- "location": {
-  "lat": 48.865179499999996,
-  "lng": 2.3418771,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Omar+Dhiab&query_place_id=ChIJR7fpoO5v5kcRlFje00R0PpI",
+ "arr": 1,
+ "addr": "23 Rue Hérold, 75001",
+ "lat": 48.86515,
+ "lng": 2.34194,
+ "metro": "Bourse (3) ~390 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil",
+  "louvre-palais-royal"
+ ],
+ "pid": "ChIJR7fpoO5v5kcRlFje00R0PpI",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Omar+Dhiab&query_place_id=ChIJR7fpoO5v5kcRlFje00R0PpI",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Omar+Dhiab&destination_place_id=ChIJR7fpoO5v5kcRlFje00R0PpI",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +25,8 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

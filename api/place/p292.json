@@ -1,13 +1,21 @@
 {
  "id": "p292",
- "place_id": "ChIJfe0cOQ9y5kcRa69y4RFpF_s",
  "name": "TOWA Restaurant",
- "arrondissement": 12,
- "address": "75 Rue Crozatier, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TOWA+Restaurant&query_place_id=ChIJfe0cOQ9y5kcRa69y4RFpF_s",
+ "arr": 12,
+ "addr": "75 Rue Crozatier, 75012",
+ "lat": 48.84966,
+ "lng": 2.37924,
+ "metro": "Faidherbe Chaligny (8) ~360 m",
+ "hood": [
+  "aligre"
+ ],
+ "pid": "ChIJfe0cOQ9y5kcRa69y4RFpF_s",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=TOWA+Restaurant&query_place_id=ChIJfe0cOQ9y5kcRa69y4RFpF_s",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=TOWA+Restaurant&destination_place_id=ChIJfe0cOQ9y5kcRa69y4RFpF_s",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +23,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

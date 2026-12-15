@@ -1,0 +1,36 @@
+{
+ "id": "p636",
+ "name": "Midi12 Champs Elysées",
+ "arr": 8,
+ "addr": "56 Rue Galilée, 75008",
+ "lat": 48.87142,
+ "lng": 2.29831,
+ "metro": "George V (1) ~180 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJDc1u3opv5kcRd5FIyWrHTk8",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Midi12+Champs+Elys%C3%A9es&query_place_id=ChIJDc1u3opv5kcRd5FIyWrHTk8",
+ "lists": [
+  "top-100",
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Midi12+Champs+Elysées&destination_place_id=ChIJDc1u3opv5kcRd5FIyWrHTk8",
+ "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

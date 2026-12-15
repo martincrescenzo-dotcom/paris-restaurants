@@ -1,19 +1,26 @@
 {
  "id": "p014",
- "place_id": "ChIJIYlShxdu5kcRsfCuNM60TpM",
  "name": "Johana's Fish & Chips",
- "arrondissement": 2,
- "address": "30 Rue Saint-Sauveur, 75002 Paris, France",
- "location": {
-  "lat": 48.8662943,
-  "lng": 2.3475926,
-  "fetched": "2026-12-15"
- },
+ "arr": 2,
+ "addr": "30 Rue Saint-Sauveur, 75002",
  "cuisines": [
   "seafood"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Johana%27s+Fish+%26+Chips&query_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM",
+ "lat": 48.86629,
+ "lng": 2.3476,
+ "metro": "Sentier (3) ~160 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJIYlShxdu5kcRsfCuNM60TpM",
+ "cl": "seafood",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Johana%27s+Fish+%26+Chips&query_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM",
+ "lists": [
+  "seafood"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Johana's+Fish+&+Chips&destination_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM",
  "in_lists": [
   {
    "id": "seafood",
@@ -21,5 +28,8 @@
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

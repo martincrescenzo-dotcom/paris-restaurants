@@ -1,15 +1,26 @@
 {
  "id": "p275",
- "place_id": "ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
  "name": "La planche libanaise",
- "arrondissement": 12,
- "address": "12 Rue de Cotte, 75012 Paris, France",
- "location": null,
+ "arr": 12,
+ "addr": "12 Rue de Cotte, 75012",
  "cuisines": [
   "middle-eastern"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+planche+libanaise&query_place_id=ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
+ "lat": 48.84957,
+ "lng": 2.37785,
+ "metro": "Ledru Rollin (8) ~300 m",
+ "hood": [
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "pid": "ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
+ "cl": "middle-eastern",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+planche+libanaise&query_place_id=ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
+ "lists": [
+  "arr-12",
+  "middle-eastern"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+planche+libanaise&destination_place_id=ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
  "in_lists": [
   {
    "id": "arr-12",
@@ -22,5 +33,8 @@
    "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

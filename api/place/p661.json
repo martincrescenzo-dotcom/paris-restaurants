@@ -1,0 +1,30 @@
+{
+ "id": "p661",
+ "name": "Ylikis sisters",
+ "arr": 8,
+ "addr": "7 Rue de Miromesnil, 75008",
+ "lat": 48.87171,
+ "lng": 2.31599,
+ "metro": "Miromesnil (13,9) ~250 m",
+ "hood": [
+  "champs-elysees"
+ ],
+ "pid": "ChIJoYez45Zt5kcRx4GqzoTFlBw",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Ylikis+sisters&query_place_id=ChIJoYez45Zt5kcRx4GqzoTFlBw",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Ylikis+sisters&destination_place_id=ChIJoYez45Zt5kcRx4GqzoTFlBw",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

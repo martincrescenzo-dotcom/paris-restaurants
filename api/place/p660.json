@@ -1,0 +1,27 @@
+{
+ "id": "p660",
+ "name": "Chez DO",
+ "arr": 7,
+ "addr": "20 Rue Jean Nicot, 75007",
+ "lat": 48.86029,
+ "lng": 2.30739,
+ "metro": "La Tour Maubourg (8) ~370 m",
+ "pid": "ChIJF5JHENlv5kcRZmLEw9MA10A",
+ "cl": "arr-7",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+DO&query_place_id=ChIJF5JHENlv5kcRZmLEw9MA10A",
+ "lists": [
+  "arr-7"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+DO&destination_place_id=ChIJF5JHENlv5kcRZmLEw9MA10A",
+ "in_lists": [
+  {
+   "id": "arr-7",
+   "name": "TOP MAP 7 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

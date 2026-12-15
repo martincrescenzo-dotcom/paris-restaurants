@@ -1,0 +1,31 @@
+{
+ "id": "p705",
+ "name": "Parenthèse eat & drink",
+ "arr": 10,
+ "addr": "9 Rue de Mazagran, 75010",
+ "lat": 48.8707,
+ "lng": 2.35163,
+ "metro": "Strasbourg - Saint-Denis (4,8,9) ~220 m",
+ "hood": [
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJfyCuzAhv5kcRrB-Hs_7K8fs",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Parenth%C3%A8se+eat+%26+drink&query_place_id=ChIJfyCuzAhv5kcRrB-Hs_7K8fs",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Parenthèse+eat+&+drink&destination_place_id=ChIJfyCuzAhv5kcRrB-Hs_7K8fs",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

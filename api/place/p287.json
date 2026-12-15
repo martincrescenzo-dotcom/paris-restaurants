@@ -1,13 +1,23 @@
 {
  "id": "p287",
- "place_id": "ChIJTd19ygVy5kcRMb8Qf58-86k",
  "name": "O Saveur Bar",
- "arrondissement": 12,
- "address": "44 Rue Traversière, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O+Saveur+Bar&query_place_id=ChIJTd19ygVy5kcRMb8Qf58-86k",
+ "arr": 12,
+ "addr": "44 Rue Traversière, 75012",
+ "lat": 48.84932,
+ "lng": 2.37496,
+ "metro": "Ledru Rollin (8) ~250 m",
+ "hood": [
+  "bastille",
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "pid": "ChIJTd19ygVy5kcRMb8Qf58-86k",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=O+Saveur+Bar&query_place_id=ChIJTd19ygVy5kcRMb8Qf58-86k",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=O+Saveur+Bar&destination_place_id=ChIJTd19ygVy5kcRMb8Qf58-86k",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +25,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

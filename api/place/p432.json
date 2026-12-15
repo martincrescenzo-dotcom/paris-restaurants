@@ -1,13 +1,18 @@
 {
  "id": "p432",
- "place_id": "ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
  "name": "Restaurant Anita",
- "arrondissement": 16,
- "address": "182 Quai Louis Blériot, 75016 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Anita&query_place_id=ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
+ "arr": 16,
+ "addr": "182 Quai Louis Blériot, 75016",
+ "lat": 48.83895,
+ "lng": 2.26635,
+ "metro": "Exelmans (9) ~630 m",
+ "pid": "ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
+ "cl": "arr-16",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Anita&query_place_id=ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
+ "lists": [
+  "arr-16"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Anita&destination_place_id=ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
  "in_lists": [
   {
    "id": "arr-16",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,16 +1,29 @@
 {
  "id": "p323",
- "place_id": "ChIJ51Tp6V1z5kcRDhULul_3lV0",
  "name": "Pho Indochine",
- "arrondissement": 13,
- "address": "31 bis Rue Nationale, 75013 Paris, France",
- "location": null,
+ "arr": 13,
+ "addr": "31 bis Rue Nationale, 75013",
  "cuisines": [
   "asian"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pho+Indochine&query_place_id=ChIJ51Tp6V1z5kcRDhULul_3lV0",
+ "lat": 48.82397,
+ "lng": 2.36801,
+ "metro": "Porte d'Ivry (7) ~310 m",
+ "pid": "ChIJ51Tp6V1z5kcRDhULul_3lV0",
+ "cl": "asian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pho+Indochine&query_place_id=ChIJ51Tp6V1z5kcRDhULul_3lV0",
+ "lists": [
+  "top-100",
+  "arr-13",
+  "asian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pho+Indochine&destination_place_id=ChIJ51Tp6V1z5kcRDhULul_3lV0",
  "in_lists": [
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
   {
    "id": "arr-13",
    "name": "TOP MAP 13 ARRT",
@@ -22,5 +35,8 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

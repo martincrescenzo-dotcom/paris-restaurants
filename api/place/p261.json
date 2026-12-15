@@ -1,13 +1,22 @@
 {
  "id": "p261",
- "place_id": "ChIJBZelTGpz5kcRukAhjolGzIk",
  "name": "Bistro S",
- "arrondissement": 12,
- "address": "7 Rue Saint-Nicolas, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro+S&query_place_id=ChIJBZelTGpz5kcRukAhjolGzIk",
+ "arr": 12,
+ "addr": "7 Rue Saint-Nicolas, 75012",
+ "lat": 48.85083,
+ "lng": 2.37423,
+ "metro": "Ledru Rollin (8) ~100 m",
+ "hood": [
+  "bastille",
+  "aligre"
+ ],
+ "pid": "ChIJBZelTGpz5kcRukAhjolGzIk",
+ "cl": "arr-12",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bistro+S&query_place_id=ChIJBZelTGpz5kcRukAhjolGzIk",
+ "lists": [
+  "arr-12"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bistro+S&destination_place_id=ChIJBZelTGpz5kcRukAhjolGzIk",
  "in_lists": [
   {
    "id": "arr-12",
@@ -15,5 +24,8 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

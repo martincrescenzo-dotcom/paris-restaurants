@@ -1,0 +1,31 @@
+{
+ "id": "p679",
+ "name": "Chez Alex Bento Japonais",
+ "arr": 8,
+ "addr": "17 Rue de Constantinople, 75008",
+ "lat": 48.87996,
+ "lng": 2.32022,
+ "metro": "Europe (3) ~200 m",
+ "hood": [
+  "batignolles",
+  "saint-lazare"
+ ],
+ "pid": "ChIJ2Zl_4GNv5kcRfpuJ1o1hA50",
+ "cl": "arr-8",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Alex+Bento+Japonais&query_place_id=ChIJ2Zl_4GNv5kcRfpuJ1o1hA50",
+ "lists": [
+  "arr-8"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Alex+Bento+Japonais&destination_place_id=ChIJ2Zl_4GNv5kcRfpuJ1o1hA50",
+ "in_lists": [
+  {
+   "id": "arr-8",
+   "name": "TOP MAP 8 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

@@ -1,24 +1,45 @@
 {
  "id": "p477",
- "place_id": "ChIJ7V91Ildv5kcR9QlmCtcVfOg",
  "name": "Prima | Pizza Gourmet",
- "arrondissement": 17,
- "address": "103 Rue des Dames, 75017 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Prima+%7C+Pizza+Gourmet&query_place_id=ChIJ7V91Ildv5kcR9QlmCtcVfOg",
+ "arr": 17,
+ "addr": "103 Rue des Dames, 75017",
+ "cuisines": [
+  "italian"
+ ],
+ "lat": 48.88291,
+ "lng": 2.31798,
+ "metro": "Rome (2) ~290 m",
+ "hood": [
+  "batignolles"
+ ],
+ "pid": "ChIJ7V91Ildv5kcR9QlmCtcVfOg",
+ "cl": "italian",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Prima+%7C+Pizza+Gourmet&query_place_id=ChIJ7V91Ildv5kcR9QlmCtcVfOg",
+ "lists": [
+  "top-200",
+  "arr-17",
+  "italian"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Prima+|+Pizza+Gourmet&destination_place_id=ChIJ7V91Ildv5kcR9QlmCtcVfOg",
  "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
   {
    "id": "arr-17",
    "name": "TOP MAP 17 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   },
   {
-   "id": "top-200",
-   "name": "BIG MAP TOP 200",
-   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

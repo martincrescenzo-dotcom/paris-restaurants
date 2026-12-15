@@ -1,17 +1,37 @@
 {
  "id": "p002",
- "place_id": "ChIJcdQdeONv5kcRkBbsstAd38w",
  "name": "GuLi",
- "arrondissement": 1,
- "address": "34 Rue du Mont Thabor, 75001 Paris, France",
- "location": {
-  "lat": 48.8663958,
-  "lng": 2.3266753,
-  "fetched": "2026-12-15"
- },
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GuLi&query_place_id=ChIJcdQdeONv5kcRkBbsstAd38w",
+ "arr": 1,
+ "addr": "34 Rue du Mont Thabor, 75001",
+ "lat": 48.8664,
+ "lng": 2.32664,
+ "metro": "Concorde (1,12,8) ~290 m",
+ "hood": [
+  "opera"
+ ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small spot for a quick solo meal",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "quick lunch"
+ ],
+ "book_ahead": "small, book ahead",
+ "pid": "ChIJcdQdeONv5kcRkBbsstAd38w",
+ "cl": "top-200",
+ "maps": "https://www.google.com/maps/search/?api=1&query=GuLi&query_place_id=ChIJcdQdeONv5kcRkBbsstAd38w",
+ "lists": [
+  "top-200"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=GuLi&destination_place_id=ChIJcdQdeONv5kcRkBbsstAd38w",
  "in_lists": [
   {
    "id": "top-200",
@@ -19,5 +39,14 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+ "evidence": [
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "small, book ahead",
+   "supporting_reviews": null
+  }
+ ],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

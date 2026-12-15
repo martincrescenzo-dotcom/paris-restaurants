@@ -1,19 +1,36 @@
 {
  "id": "p327",
- "place_id": "ChIJvY3SgI9x5kcRNIxYyMKooAs",
  "name": "SÜPER DÖNER - Néo Kebab",
- "arrondissement": 13,
- "address": "101 Bd de l'Hôpital, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=S%C3%9CPER+D%C3%96NER+-+N%C3%A9o+Kebab&query_place_id=ChIJvY3SgI9x5kcRNIxYyMKooAs",
+ "arr": 13,
+ "addr": "101 Bd de l'Hôpital, 75013",
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "lat": 48.83723,
+ "lng": 2.36012,
+ "metro": "Saint-Marcel (5) ~150 m",
+ "pid": "ChIJvY3SgI9x5kcRNIxYyMKooAs",
+ "cl": "middle-eastern",
+ "maps": "https://www.google.com/maps/search/?api=1&query=S%C3%9CPER+D%C3%96NER+-+N%C3%A9o+Kebab&query_place_id=ChIJvY3SgI9x5kcRNIxYyMKooAs",
+ "lists": [
+  "arr-13",
+  "middle-eastern"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=SÜPER+DÖNER+-+Néo+Kebab&destination_place_id=ChIJvY3SgI9x5kcRNIxYyMKooAs",
  "in_lists": [
   {
    "id": "arr-13",
    "name": "TOP MAP 13 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

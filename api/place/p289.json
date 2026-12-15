@@ -1,19 +1,41 @@
 {
  "id": "p289",
- "place_id": "ChIJm07X17tz5kcRxtEORTyDFJE",
  "name": "Poke Star《healthy food》",
- "arrondissement": 12,
- "address": "26 Av. Daumesnil, 75012 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Poke+Star%E3%80%8Ahealthy+food%E3%80%8B&query_place_id=ChIJm07X17tz5kcRxtEORTyDFJE",
+ "arr": 12,
+ "addr": "26 Av. Daumesnil, 75012",
+ "cuisines": [
+  "poke"
+ ],
+ "lat": 48.84795,
+ "lng": 2.37359,
+ "metro": "Gare de Lyon (1,14) ~360 m",
+ "hood": [
+  "bastille",
+  "gare-de-lyon",
+  "aligre"
+ ],
+ "pid": "ChIJm07X17tz5kcRxtEORTyDFJE",
+ "cl": "poke",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Poke+Star%E3%80%8Ahealthy+food%E3%80%8B&query_place_id=ChIJm07X17tz5kcRxtEORTyDFJE",
+ "lists": [
+  "arr-12",
+  "poke"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Poke+Star《healthy+food》&destination_place_id=ChIJm07X17tz5kcRxtEORTyDFJE",
  "in_lists": [
   {
    "id": "arr-12",
    "name": "TOP MAP 12 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "poke",
+   "name": "TOP MAP POKE",
+   "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

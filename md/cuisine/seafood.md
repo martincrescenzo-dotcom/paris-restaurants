@@ -9,10 +9,10 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/seafood/
 
-- **HSP La Table - Huîtres et Saumons de Passy** (p422): seafood; 17 Rue de l'Annonciation, 75016 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=HSP+La+Table+-+Hu%C3%AEtres+et+Saumons+de+Passy&query_place_id=ChIJ0_xzNQBw5kcRQhkYhT536L0)
-- **Johana's Fish & Chips** (p014): seafood; 30 Rue Saint-Sauveur, 75002 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Johana%27s+Fish+%26+Chips&query_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM)
-- **La route de l'huître** (p424): seafood; 77 Rue de Longchamp, 75116 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+route+de+l%27hu%C3%AEtre&query_place_id=ChIJs6-Idftv5kcRFSlhGijKP-s)
-- **Le Coqui** (p278): seafood; 44 Rue de Charenton, 75012 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Coqui&query_place_id=ChIJ-76oE0Zz5kcRwtx23dBdnjo)
-- **Le vent d'Armor** (p058): seafood; 25 Quai de la Tournelle, 75005 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+vent+d%27Armor&query_place_id=ChIJWzCgvuRx5kcR_y2t62_hwl0)
-- **Poget & De Witte** (p046): seafood; 5 Rue Jean du Bellay, 75004 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Poget+%26+De+Witte&query_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q)
-- **Poissonnerie Viot** (p077): seafood; 6 Rue Lobineau, 75006 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Poissonnerie+Viot&query_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY)
+- **HSP La Table - Huîtres et Saumons de Passy** (p422): seafood; 17 Rue de l'Annonciation, 75016 Paris, France; metro La Muette (9) ~450 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=HSP+La+Table+-+Hu%C3%AEtres+et+Saumons+de+Passy&query_place_id=ChIJ0_xzNQBw5kcRQhkYhT536L0)
+- **Johana's Fish & Chips** (p014): seafood; 30 Rue Saint-Sauveur, 75002 Paris, France; metro Sentier (3) ~160 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Johana%27s+Fish+%26+Chips&query_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM)
+- **La route de l'huître** (p424): seafood; 77 Rue de Longchamp, 75116 Paris, France; metro Trocadéro (6,9) ~260 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+route+de+l%27hu%C3%AEtre&query_place_id=ChIJs6-Idftv5kcRFSlhGijKP-s)
+- **Le Coqui** (p278): seafood; 44 Rue de Charenton, 75012 Paris, France; metro Ledru Rollin (8) ~190 m; €€€. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Coqui&query_place_id=ChIJ-76oE0Zz5kcRwtx23dBdnjo)
+- **Le vent d'Armor** (p058): seafood; 25 Quai de la Tournelle, 75005 Paris, France; metro Cardinal Lemoine (10) ~430 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+vent+d%27Armor&query_place_id=ChIJWzCgvuRx5kcR_y2t62_hwl0)
+- **Poget & De Witte** (p046): seafood; 5 Rue Jean du Bellay, 75004 Paris, France; metro Pont Marie (Cité des Arts) (7) ~260 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Poget+%26+De+Witte&query_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q)
+- **Poissonnerie Viot** (p077): seafood; 6 Rue Lobineau, 75006 Paris, France; metro Mabillon (10) ~150 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Poissonnerie+Viot&query_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY)

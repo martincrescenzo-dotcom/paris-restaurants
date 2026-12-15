@@ -1,19 +1,24 @@
 {
  "id": "p077",
- "place_id": "ChIJxU_Ahelx5kcRjHgSF7ySCsY",
  "name": "Poissonnerie Viot",
- "arrondissement": 6,
- "address": "6 Rue Lobineau, 75006 Paris, France",
- "location": {
-  "lat": 48.851881999999996,
-  "lng": 2.3362286,
-  "fetched": "2026-12-15"
- },
+ "arr": 6,
+ "addr": "6 Rue Lobineau, 75006",
  "cuisines": [
   "seafood"
  ],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Poissonnerie+Viot&query_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY",
+ "lat": 48.8518,
+ "lng": 2.33631,
+ "metro": "Mabillon (10) ~150 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "pid": "ChIJxU_Ahelx5kcRjHgSF7ySCsY",
+ "cl": "seafood",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Poissonnerie+Viot&query_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY",
+ "lists": [
+  "seafood"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Poissonnerie+Viot&destination_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY",
  "in_lists": [
   {
    "id": "seafood",
@@ -21,5 +26,8 @@
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

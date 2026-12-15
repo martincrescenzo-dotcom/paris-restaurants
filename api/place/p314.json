@@ -1,13 +1,18 @@
 {
  "id": "p314",
- "place_id": "ChIJgcYDC1pz5kcR4X5TFvYPhYQ",
  "name": "Le Bus Savane & Mousson",
- "arrondissement": 13,
- "address": "128 Av. de France, 75013 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Bus+Savane+%26+Mousson&query_place_id=ChIJgcYDC1pz5kcR4X5TFvYPhYQ",
+ "arr": 13,
+ "addr": "128 Av. de France, 75013",
+ "lat": 48.83165,
+ "lng": 2.37602,
+ "metro": "Bibliothèque François Mitterrand Emile Durkheim (14) ~200 m",
+ "pid": "ChIJgcYDC1pz5kcR4X5TFvYPhYQ",
+ "cl": "arr-13",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Bus+Savane+%26+Mousson&query_place_id=ChIJgcYDC1pz5kcR4X5TFvYPhYQ",
+ "lists": [
+  "arr-13"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Bus+Savane+&+Mousson&destination_place_id=ChIJgcYDC1pz5kcR4X5TFvYPhYQ",
  "in_lists": [
   {
    "id": "arr-13",
@@ -15,5 +20,8 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

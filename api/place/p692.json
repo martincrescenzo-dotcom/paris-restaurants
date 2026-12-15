@@ -1,0 +1,32 @@
+{
+ "id": "p692",
+ "name": "Le Comptoir des Résistants",
+ "arr": 10,
+ "addr": "18 Rue du Château d'Eau, 75010",
+ "lat": 48.87006,
+ "lng": 2.36052,
+ "metro": "Jacques Bonsergent (5) ~70 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique",
+  "strasbourg-saint-denis"
+ ],
+ "pid": "ChIJLx6HlUNv5kcRk-ZtS3bpJZ8",
+ "cl": "arr-10",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+des+R%C3%A9sistants&query_place_id=ChIJLx6HlUNv5kcRk-ZtS3bpJZ8",
+ "lists": [
+  "arr-10"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Comptoir+des+Résistants&destination_place_id=ChIJLx6HlUNv5kcRk-ZtS3bpJZ8",
+ "in_lists": [
+  {
+   "id": "arr-10",
+   "name": "TOP MAP 10 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

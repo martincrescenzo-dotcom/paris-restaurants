@@ -1,19 +1,36 @@
 {
  "id": "p572",
- "place_id": "ChIJ_bH19fZt5kcR6WYnnEXGo-0",
  "name": "Poké Go",
- "arrondissement": 19,
- "address": "24 Rue Eugène Jumin, 75019 Paris, France",
- "location": null,
- "cuisines": [],
- "themes": [],
- "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pok%C3%A9+Go&query_place_id=ChIJ_bH19fZt5kcR6WYnnEXGo-0",
+ "arr": 19,
+ "addr": "24 Rue Eugène Jumin, 75019",
+ "cuisines": [
+  "poke"
+ ],
+ "lat": 48.8878,
+ "lng": 2.39233,
+ "metro": "Porte de Pantin (5) ~80 m",
+ "pid": "ChIJ_bH19fZt5kcR6WYnnEXGo-0",
+ "cl": "poke",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pok%C3%A9+Go&query_place_id=ChIJ_bH19fZt5kcR6WYnnEXGo-0",
+ "lists": [
+  "arr-19",
+  "poke"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Poké+Go&destination_place_id=ChIJ_bH19fZt5kcR6WYnnEXGo-0",
  "in_lists": [
   {
    "id": "arr-19",
    "name": "TOP MAP 19 ARRT",
    "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  },
+  {
+   "id": "poke",
+   "name": "TOP MAP POKE",
+   "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
   }
  ],
- "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

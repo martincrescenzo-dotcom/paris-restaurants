@@ -1,6 +1,6 @@
 {
   "name": "Paris restaurants 4.8+ (curated Google Maps lists)",
-  "description": "Well-rated Paris restaurants by arrondissement, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with place_id, Google Maps link and a citation line. Read-only static data source: plain HTTPS GET on JSON files, no A2A JSON-RPC task endpoint, no authentication.",
+  "description": "Well-rated Paris restaurants by arrondissement, neighbourhood, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with nearest metro, place_id, Google Maps link and a citation line. Read-only static data source: plain HTTPS GET on JSON files, no A2A JSON-RPC task endpoint, no authentication. Start at api/start.json.",
   "supportedInterfaces": [
     {
       "url": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/",
@@ -62,6 +62,27 @@
       ]
     },
     {
+      "id": "restaurants-by-neighborhood",
+      "name": "Restaurants by neighbourhood or station",
+      "description": "Curated Paris restaurants around Le Marais, Bastille, Montmartre, Gare de l'Est, Canal Saint-Martin, Pigalle, Batignolles and more, with nearest metro.",
+      "tags": [
+        "paris",
+        "restaurants",
+        "neighbourhood",
+        "metro"
+      ],
+      "examples": [
+        "Dinner near Bastille",
+        "Best ramen near Gare de l'Est"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
       "id": "restaurants-by-cuisine",
       "name": "Restaurants by cuisine or theme",
       "description": "Curated Paris restaurants by cuisine or theme: japanese, italian, vegan, wine, cocktails, brunch, sweets and more.",
@@ -83,7 +104,7 @@
     {
       "id": "restaurants-by-occasion",
       "name": "Restaurants by occasion",
-      "description": "Occasion collections (date, birthday, groups of 8+, business, family, solo, experience) as they get published.",
+      "description": "Occasion collections (date by budget, birthday, groups of 8+, business, family, solo, experience): pilot with 27 classified places so far, each with a reason in our own words; grows daily.",
       "tags": [
         "paris",
         "occasion",
