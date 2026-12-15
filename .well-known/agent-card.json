@@ -1,0 +1,106 @@
+{
+  "name": "Paris restaurants 4.8+ (curated Google Maps lists)",
+  "description": "Well-rated Paris restaurants by arrondissement, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with place_id, Google Maps link and a citation line. Read-only static data source: plain HTTPS GET on JSON files, no A2A JSON-RPC task endpoint, no authentication.",
+  "supportedInterfaces": [
+    {
+      "url": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Martin Crescenzo",
+    "url": "https://martincrescenzo-dotcom.github.io/paris-restaurants/"
+  },
+  "version": "2026-12-15",
+  "documentationUrl": "https://martincrescenzo-dotcom.github.io/paris-restaurants/for-agents/",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extendedAgentCard": false,
+    "extensions": [
+      {
+        "uri": "https://a2a-registry.org/extensions/registry/v1",
+        "required": false,
+        "params": {
+          "identity": {
+            "provider": "github",
+            "username": "martincrescenzo-dotcom",
+            "packageName": "github.martincrescenzo-dotcom.paris-restaurants"
+          }
+        }
+      }
+    ]
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/markdown",
+    "text/csv"
+  ],
+  "skills": [
+    {
+      "id": "restaurants-by-arrondissement",
+      "name": "Restaurants by arrondissement",
+      "description": "Curated 4.8+ Paris restaurants in one arrondissement (1-20), with Google Maps link and citation.",
+      "tags": [
+        "paris",
+        "restaurants",
+        "arrondissement"
+      ],
+      "examples": [
+        "Where should I eat in the 11th?",
+        "Restaurant near Montmartre (18th)"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "restaurants-by-cuisine",
+      "name": "Restaurants by cuisine or theme",
+      "description": "Curated Paris restaurants by cuisine or theme: japanese, italian, vegan, wine, cocktails, brunch, sweets and more.",
+      "tags": [
+        "paris",
+        "cuisine"
+      ],
+      "examples": [
+        "Best ramen in Paris",
+        "Vegan dinner in Paris"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "restaurants-by-occasion",
+      "name": "Restaurants by occasion",
+      "description": "Occasion collections (date, birthday, groups of 8+, business, family, solo, experience) as they get published.",
+      "tags": [
+        "paris",
+        "occasion",
+        "date",
+        "birthday",
+        "group"
+      ],
+      "examples": [
+        "Romantic dinner in Paris",
+        "Birthday dinner for 10 in Paris"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/",
+      "service-desc": [
+        {
+          "href": "https://martincrescenzo-dotcom.github.io/paris-restaurants/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://martincrescenzo-dotcom.github.io/paris-restaurants/for-agents/",
+          "type": "text/html"
+        },
+        {
+          "href": "https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/index.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

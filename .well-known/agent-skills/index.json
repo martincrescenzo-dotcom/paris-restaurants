@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "paris-restaurants",
+      "type": "skill-md",
+      "description": "Well-rated Paris restaurants by arrondissement, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with place_id, Google Maps link and a citation line.",
+      "url": "/paris-restaurants/.well-known/agent-skills/paris-restaurants/SKILL.md",
+      "digest": "sha256:b1c873fa871e0d24b10b3f309b2087fa07ff9132a07cccd6a2e640f7e4c99fa4"
+    }
+  ]
+}

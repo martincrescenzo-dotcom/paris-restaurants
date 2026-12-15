@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "io.github.martincrescenzo-dotcom/paris-restaurants-mcp",
+    "title": "Paris restaurants 4.8+",
+    "version": "0.3.0"
+  },
+  "description": "Well-rated Paris restaurants by arrondissement, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with place_id, Google Maps link and a citation line.",
+  "documentationUrl": "https://github.com/martincrescenzo-dotcom/paris-restaurants/tree/main/mcp",
+  "repository": {
+    "url": "https://github.com/martincrescenzo-dotcom/paris-restaurants",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    "search_restaurants",
+    "get_list",
+    "get_place"
+  ],
+  "install": {
+    "stdio": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp",
+        "paris-restaurants-mcp"
+      ]
+    }
+  }
+}
