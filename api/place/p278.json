@@ -1,0 +1,31 @@
+{
+ "id": "p278",
+ "place_id": "ChIJ-76oE0Zz5kcRwtx23dBdnjo",
+ "name": "Le Coqui",
+ "arrondissement": 12,
+ "address": "44 Rue de Charenton, 75012 Paris, France",
+ "location": null,
+ "cuisines": [
+  "seafood"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Coqui&query_place_id=ChIJ-76oE0Zz5kcRwtx23dBdnjo",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "seafood",
+   "name": "TOP MAP POISSON",
+   "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+}

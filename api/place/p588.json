@@ -1,0 +1,19 @@
+{
+ "id": "p588",
+ "place_id": "ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
+ "name": "Le rouge aux lèvres",
+ "arrondissement": 20,
+ "address": "71 Rue des Grands Champs, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+rouge+aux+l%C3%A8vres&query_place_id=ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "p357",
+ "place_id": "ChIJQYumFj5v5kcRbt8FrR2wnrk",
+ "name": "Maison Sūkoon Vegan",
+ "arrondissement": 14,
+ "address": "142 Av. du Maine, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison+S%C5%ABkoon+100%25+V%C3%A9g%C3%A9tal+-+Coffee-Shop++Restaurant+%26+Traiteur+Vegan&query_place_id=ChIJQYumFj5v5kcRbt8FrR2wnrk",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

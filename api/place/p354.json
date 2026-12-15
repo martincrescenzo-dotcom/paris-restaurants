@@ -1,0 +1,19 @@
+{
+ "id": "p354",
+ "place_id": "ChIJM04Wm59x5kcRjzoYD3hutkU",
+ "name": "Les Délices du Maroc",
+ "arrondissement": 14,
+ "address": "102 Boulevard Brune, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+D%C3%A9lices+du+Maroc&query_place_id=ChIJM04Wm59x5kcRjzoYD3hutkU",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

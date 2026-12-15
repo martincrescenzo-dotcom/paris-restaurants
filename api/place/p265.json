@@ -1,0 +1,31 @@
+{
+ "id": "p265",
+ "place_id": "ChIJCXVTXilz5kcRkxKPfrCBznE",
+ "name": "Crêperie Le Goéland d'Aligre",
+ "arrondissement": 12,
+ "address": "10 Pl. d'Aligre, 75012 Paris, France",
+ "location": null,
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Le+Go%C3%A9land+d%27Aligre&query_place_id=ChIJCXVTXilz5kcRkxKPfrCBznE",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

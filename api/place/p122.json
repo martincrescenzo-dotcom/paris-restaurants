@@ -1,0 +1,21 @@
+{
+ "id": "p122",
+ "place_id": "ChIJyz9bvQxv5kcRLKNttXs0Avo",
+ "name": "Muto Donburi - Restaurant Japonais Paris 9",
+ "arrondissement": 9,
+ "address": "70 Rue Blanche, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Muto+Donburi+-+Restaurant+Japonais+Paris+9&query_place_id=ChIJyz9bvQxv5kcRLKNttXs0Avo",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

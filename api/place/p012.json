@@ -1,0 +1,23 @@
+{
+ "id": "p012",
+ "place_id": "ChIJqR4IWfhv5kcRBjDWfNBn3ak",
+ "name": "Hawaiian poké",
+ "arrondissement": 2,
+ "address": "152 Rue Montmartre, 75002 Paris, France",
+ "location": {
+  "lat": 48.8695916,
+  "lng": 2.3431517,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

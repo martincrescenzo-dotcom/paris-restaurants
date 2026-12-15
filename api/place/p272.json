@@ -1,0 +1,19 @@
+{
+ "id": "p272",
+ "place_id": "ChIJO-S4gnFz5kcRwWJ7LgNnPWM",
+ "name": "KALY",
+ "arrondissement": 12,
+ "address": "47 bis Rue Jacques Hillairet, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KALY&query_place_id=ChIJO-S4gnFz5kcRwWJ7LgNnPWM",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p587",
+ "place_id": "ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
+ "name": "La Roche d'Orient",
+ "arrondissement": 20,
+ "address": "77 Rue d'Avron, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Roche+d%27Orient&query_place_id=ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

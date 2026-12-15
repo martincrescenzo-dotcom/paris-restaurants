@@ -1,0 +1,26 @@
+{
+ "id": "p561",
+ "place_id": "ChIJ5REfqVhv5kcRIe4neZ5dNLo",
+ "name": "Urban Greener",
+ "arrondissement": 18,
+ "address": "30 Rue Muller, 75018 Paris, France",
+ "location": null,
+ "cuisines": [
+  "vegan"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Urban+Greener&query_place_id=ChIJ5REfqVhv5kcRIe4neZ5dNLo",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "vegan",
+   "name": "TOP MAP VEGAN",
+   "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+}

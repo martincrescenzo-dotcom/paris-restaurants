@@ -1,0 +1,31 @@
+{
+ "id": "p569",
+ "place_id": "ChIJ5Q5JX1ht5kcRAFu8zYOxU98",
+ "name": "Hélou - Sushi House Scandinave",
+ "arrondissement": 19,
+ "address": "33 Rue de la Villette, 75019 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=H%C3%A9lou+-+Sushi+House+Scandinave&query_place_id=ChIJ5Q5JX1ht5kcRAFu8zYOxU98",
+ "in_lists": [
+  {
+   "id": "arr-19",
+   "name": "TOP MAP 19 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  },
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

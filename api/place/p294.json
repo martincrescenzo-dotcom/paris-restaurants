@@ -1,0 +1,24 @@
+{
+ "id": "p294",
+ "place_id": "ChIJ9cxIebxz5kcRlKFpuVusEZg",
+ "name": "Wakanda factory Paris nation",
+ "arrondissement": 12,
+ "address": "23 Rue Claude Tillier, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wakanda+factory+Paris+nation&query_place_id=ChIJ9cxIebxz5kcRlKFpuVusEZg",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "p575",
+ "place_id": "ChIJpxx4NHdt5kcRfHxXE4wks4M",
+ "name": "Annali",
+ "arrondissement": 20,
+ "address": "74 Rue Belgrand, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Annali&query_place_id=ChIJpxx4NHdt5kcRfHxXE4wks4M",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

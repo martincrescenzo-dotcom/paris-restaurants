@@ -1,0 +1,26 @@
+{
+ "id": "p359",
+ "place_id": "ChIJwfKScqBx5kcRnVAP20FzxKA",
+ "name": "O'Bella Ciao",
+ "arrondissement": 14,
+ "address": "147 Av. du Maine, 75014 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Bella+Ciao&query_place_id=ChIJwfKScqBx5kcRnVAP20FzxKA",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

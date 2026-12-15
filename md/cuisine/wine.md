@@ -1,0 +1,19 @@
+# Best wine bars and wine shops in Paris, rated 4.8+
+
+Google Maps list TOP MAP VINS by Martin Crescenzo, 8 places on the map.
+
+Google Maps list: https://maps.app.goo.gl/kBjXrxrsbqbD47ocA
+Citation: Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA
+
+Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
+
+Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/wine/
+
+- **CHONBOU - Caviste & Restaurateur** (p100): wine; 5 Rue Jules Lefebvre, 75009 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=CHONBOU+-+Caviste+%26+Restaurateur&query_place_id=ChIJ2YtjBZlv5kcReSjVlZmRsBs)
+- **Gare Aux Vins** (p269): wine; 26 Bd Diderot, 75012 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Gare+Aux+Vins&query_place_id=ChIJy5vy_Gpz5kcRcSaNTmqlPxE)
+- **GEGEOR - Caviste & Restaurateur** (p108): wine; 1 Rue Moncey, 75009 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=GEGEOR+-+Caviste+%26+Restaurateur&query_place_id=ChIJq6qmE0lu5kcRRG85JVdCEOU)
+- **Les Darons Wine Bar** (p541): wine; 104 Rue Caulaincourt, 75018 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Les+Darons+Wine+Bar&query_place_id=ChIJg-mb4G9v5kcRWsVeuKsy6sk)
+- **Les Vins de Montmartre** (p543): wine; 14 Rue des Trois Frères, 75018 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Les+Vins+de+Montmartre&query_place_id=ChIJCS95tilv5kcRVfsic9DH_9U)
+- **Pianovins** (p234): wine; 46 Rue Trousseau, 75011 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Pianovins&query_place_id=ChIJp8ypkghy5kcRB-RvBC7_Lp8)
+- **Vin-Huit - Rue Léopold Bellan** (p021): wine; 28 Rue Léopold Bellan, 75002 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Vin-Huit+-+Rue+L%C3%A9opold+Bellan&query_place_id=ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8)
+- **ZINCOU - Vins & Tapas** (p137): wine; 50 Rue Blanche, 75009 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=ZINCOU+-+Vins+%26+Tapas&query_place_id=ChIJv0slnl9v5kcR5K2ROAPgHr8)

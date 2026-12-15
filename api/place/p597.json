@@ -1,0 +1,19 @@
+{
+ "id": "p597",
+ "place_id": "ChIJw1QLvolt5kcR1SWBKkF1go8",
+ "name": "Wanobi",
+ "arrondissement": 20,
+ "address": "22 Rue de Bagnolet, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wanobi&query_place_id=ChIJw1QLvolt5kcR1SWBKkF1go8",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

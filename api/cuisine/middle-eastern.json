@@ -1,0 +1,445 @@
+{
+ "collection": {
+  "id": "cuisine/middle-eastern",
+  "title": "Best middle Eastern restaurants (Lebanese, Syrian, Israeli and more) in Paris, rated 4.8+",
+  "type": "cuisine",
+  "google_maps_list": {
+   "name": "TOP MAP MOYEN-ORIENT",
+   "share_url": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+   "places_on_map": 17
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 16,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/middle-eastern/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/middle-eastern.md"
+ },
+ "places": [
+  {
+   "id": "p175",
+   "place_id": "ChIJiWtVEApy5kcRGNWeyGlkJ4c",
+   "name": "Bistrot Beyrouth",
+   "arrondissement": 11,
+   "address": "103 Rue de Charonne, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Beyrouth&query_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p099",
+   "place_id": "ChIJH_OSwL1v5kcRL0Rqeu1C0Gs",
+   "name": "Chez Cleopatre. (Kebab - Burger)",
+   "arrondissement": 9,
+   "address": "46 Rue Condorcet, 75009 Paris, France",
+   "location": {
+    "lat": 48.880249799999994,
+    "lng": 2.3436916,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "burger",
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Cleopatre.+%28Kebab+-+Burger%29&query_place_id=ChIJH_OSwL1v5kcRL0Rqeu1C0Gs",
+   "in_lists": [
+    {
+     "id": "burgers",
+     "name": "TOP MAP BURGERS",
+     "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p051",
+   "place_id": "ChIJ___rV_Jx5kcRlrQiFlMz37Q",
+   "name": "EV Brochettes & Mezzés",
+   "arrondissement": 5,
+   "address": "54 Bd Saint-Marcel, 75005 Paris, France",
+   "location": {
+    "lat": 48.8384242,
+    "lng": 2.3563956999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=EV+Brochettes+%26+Mezz%C3%A9s&query_place_id=ChIJ___rV_Jx5kcRlrQiFlMz37Q",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p011",
+   "place_id": "ChIJefdti7xv5kcRgz6Tvah0-Xw",
+   "name": "Hawa Beirut",
+   "arrondissement": 2,
+   "address": "49 Rue Saint-Sauveur, 75002 Paris, France",
+   "location": {
+    "lat": 48.8661755,
+    "lng": 2.34781,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p343",
+   "place_id": "ChIJccZfjtJx5kcRuGUNmbZGHJU",
+   "name": "Iris du liban",
+   "arrondissement": 14,
+   "address": "14 Rue Mouton-Duvernet, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Iris+du+liban&query_place_id=ChIJccZfjtJx5kcRuGUNmbZGHJU",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p523",
+   "place_id": "ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+   "name": "Jalaloh Falafel Égyptien",
+   "arrondissement": 18,
+   "address": "85 Rue du Ruisseau, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jalaloh+Falafel+%C3%89gyptien&query_place_id=ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p275",
+   "place_id": "ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
+   "name": "La planche libanaise",
+   "arrondissement": 12,
+   "address": "12 Rue de Cotte, 75012 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+planche+libanaise&query_place_id=ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p056",
+   "place_id": "ChIJ_2DTyuhx5kcRU223k4_UePM",
+   "name": "Le Cèdre",
+   "arrondissement": 5,
+   "address": "6 Rue Mouffetard, 75005 Paris, France",
+   "location": {
+    "lat": 48.8447415,
+    "lng": 2.3491192,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+C%C3%A8dre&query_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p146",
+   "place_id": "ChIJN-w445Vv5kcRUZzUX6OTbjw",
+   "name": "Le daily syrien veggie",
+   "arrondissement": 10,
+   "address": "72 Rue du Faubourg Saint-Denis, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+daily+syrien+veggie&query_place_id=ChIJN-w445Vv5kcRUZzUX6OTbjw",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p059",
+   "place_id": "ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+   "name": "L’Instant Libanais",
+   "arrondissement": 5,
+   "address": "45 Rue Descartes, 75005 Paris, France",
+   "location": {
+    "lat": 48.845256199999994,
+    "lng": 2.3491873,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Instant+Libanais&query_place_id=ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p044",
+   "place_id": "ChIJ1Y0mLg5x5kcRG-8IvGJDHIM",
+   "name": "Mezz’amour",
+   "arrondissement": 4,
+   "address": "6 Rue Malher, 75004 Paris, France",
+   "location": {
+    "lat": 48.855743499999996,
+    "lng": 2.3613920999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mezz%E2%80%99amour&query_place_id=ChIJ1Y0mLg5x5kcRG-8IvGJDHIM",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p123",
+   "place_id": "ChIJTwF3j0Rv5kcRBitqIAqFIp4",
+   "name": "Namak - Restaurant Perse",
+   "arrondissement": 9,
+   "address": "18 Rue Saint-Lazare, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Namak+-+Restaurant+Perse&query_place_id=ChIJTwF3j0Rv5kcRBitqIAqFIp4",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p553",
+   "place_id": "ChIJo_yNjp9v5kcR0pIKwdk-EOE",
+   "name": "RANNOUCH EXPRESS - SNACK LIBANAIS",
+   "arrondissement": 18,
+   "address": "54 bis Rue Ordener, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RANNOUCH+EXPRESS+-+SNACK+LIBANAIS&query_place_id=ChIJo_yNjp9v5kcR0pIKwdk-EOE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p157",
+   "place_id": "ChIJHVApmw5u5kcRFxz4fuR4sWQ",
+   "name": "Restaurant Assanabel République: Cuisine libanaise",
+   "arrondissement": 10,
+   "address": "6 Rue Pierre Chausson, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Assanabel+R%C3%A9publique%3A+Cuisine+libanaise&query_place_id=ChIJHVApmw5u5kcRFxz4fuR4sWQ",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p064",
+   "place_id": "ChIJO1zRe31x5kcRp1SrbxehAK4",
+   "name": "Restaurant LiBeyrouth",
+   "arrondissement": 5,
+   "address": "72 Rue Mouffetard, 75005 Paris, France",
+   "location": {
+    "lat": 48.842550700000004,
+    "lng": 2.3493843,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+LiBeyrouth&query_place_id=ChIJO1zRe31x5kcRp1SrbxehAK4",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p066",
+   "place_id": "ChIJf8M-gExx5kcRQhE3-sG2wac",
+   "name": "Sama Loubnane",
+   "arrondissement": 5,
+   "address": "83 Bd Saint-Michel, 75005 Paris, France",
+   "location": {
+    "lat": 48.8454914,
+    "lng": 2.3401424,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sama+Loubnane&query_place_id=ChIJf8M-gExx5kcRQhE3-sG2wac",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  }
+ ]
+}

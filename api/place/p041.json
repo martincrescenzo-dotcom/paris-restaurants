@@ -1,0 +1,25 @@
+{
+ "id": "p041",
+ "place_id": "ChIJM99S_v9t5kcRj02d6p01blw",
+ "name": "DICE Caffè",
+ "arrondissement": 4,
+ "address": "11 Rue du Pas de la Mule, 75004 Paris, France",
+ "location": {
+  "lat": 48.8559262,
+  "lng": 2.3670624,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DICE+Caff%C3%A8&query_place_id=ChIJM99S_v9t5kcRj02d6p01blw",
+ "in_lists": [
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

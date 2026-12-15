@@ -1,0 +1,19 @@
+{
+ "id": "p167",
+ "place_id": "ChIJPxGQOx9t5kcRmczlkAOj3Ps",
+ "name": "Alluma",
+ "arrondissement": 11,
+ "address": "151 Rue Saint-Maur, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alluma&query_place_id=ChIJPxGQOx9t5kcRmczlkAOj3Ps",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

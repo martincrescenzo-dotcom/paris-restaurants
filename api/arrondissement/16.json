@@ -1,0 +1,534 @@
+{
+ "collection": {
+  "id": "arrondissement/16",
+  "title": "Best restaurants in Paris 16th (75016): 25 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 16 ARRT",
+   "share_url": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+   "places_on_map": 25
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 25,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/16/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/16.md"
+ },
+ "places": [
+  {
+   "id": "p412",
+   "place_id": "ChIJO9utbgB75kcRgzc5E2mdknI",
+   "name": "Alegria",
+   "arrondissement": 16,
+   "address": "98 Rue Boileau, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alegria&query_place_id=ChIJO9utbgB75kcRgzc5E2mdknI",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p413",
+   "place_id": "ChIJDSlptjt75kcRR4CJJUJDpGs",
+   "name": "BISTROT DU MARCHÉ",
+   "arrondissement": 16,
+   "address": "7 Rue le Marois, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BISTROT+DU+MARCH%C3%89&query_place_id=ChIJDSlptjt75kcRR4CJJUJDpGs",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p414",
+   "place_id": "ChIJD9Q6Oe9v5kcRtF0fJv7Mc4c",
+   "name": "Brasserie Hector",
+   "arrondissement": 16,
+   "address": "21 Rue Galilée, 75116 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brasserie+Hector&query_place_id=ChIJD9Q6Oe9v5kcRtF0fJv7Mc4c",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p415",
+   "place_id": "ChIJYVhH66Rv5kcR7BH8q6HHUKs",
+   "name": "burger 47",
+   "arrondissement": 16,
+   "address": "47 Av. Raymond Poincaré, 75116 Paris, France",
+   "location": null,
+   "cuisines": [
+    "burger"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=burger+47&query_place_id=ChIJYVhH66Rv5kcR7BH8q6HHUKs",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    },
+    {
+     "id": "burgers",
+     "name": "TOP MAP BURGERS",
+     "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "p416",
+   "place_id": "ChIJy9kbhldl5kcRw6saeXEhaNQ",
+   "name": "Café Harcourt",
+   "arrondissement": 16,
+   "address": "6 Rue de Lota, 75116 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Harcourt&query_place_id=ChIJy9kbhldl5kcRw6saeXEhaNQ",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p417",
+   "place_id": "ChIJZcCsrr975kcRnjrrevS3JeU",
+   "name": "Chez Achille",
+   "arrondissement": 16,
+   "address": "137 Av. de Versailles, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Achille&query_place_id=ChIJZcCsrr975kcRnjrrevS3JeU",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p418",
+   "place_id": "ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
+   "name": "Chez ma Poule",
+   "arrondissement": 16,
+   "address": "7 Rue Gros, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+ma+Poule&query_place_id=ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p419",
+   "place_id": "ChIJETBo1K565kcROMm-q_ENPHY",
+   "name": "Chez Nelly",
+   "arrondissement": 16,
+   "address": "39 Rue Jean de la Fontaine, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Nelly&query_place_id=ChIJETBo1K565kcROMm-q_ENPHY",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p420",
+   "place_id": "ChIJSylwvh5v5kcRVn4SkjX1K44",
+   "name": "DÉLIT.",
+   "arrondissement": 16,
+   "address": "55 Av. Marceau, 75116 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=D%C3%89LIT.&query_place_id=ChIJSylwvh5v5kcRVn4SkjX1K44",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p421",
+   "place_id": "ChIJbdGQnLh75kcRdkteVK7-xlI",
+   "name": "Eat Meat",
+   "arrondissement": 16,
+   "address": "39 Rue Molitor, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eat+Meat&query_place_id=ChIJbdGQnLh75kcRdkteVK7-xlI",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p422",
+   "place_id": "ChIJ0_xzNQBw5kcRQhkYhT536L0",
+   "name": "HSP La Table - Huîtres et Saumons de Passy",
+   "arrondissement": 16,
+   "address": "17 Rue de l'Annonciation, 75016 Paris, France",
+   "location": null,
+   "cuisines": [
+    "seafood"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HSP+La+Table+-+Hu%C3%AEtres+et+Saumons+de+Passy&query_place_id=ChIJ0_xzNQBw5kcRQhkYhT536L0",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    },
+    {
+     "id": "seafood",
+     "name": "TOP MAP POISSON",
+     "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "p423",
+   "place_id": "ChIJJ1DtHaFv5kcR4xrOV1DcpwI",
+   "name": "L'Étoile Longchamp",
+   "arrondissement": 16,
+   "address": "19 Rue de Longchamp, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27%C3%89toile+Longchamp&query_place_id=ChIJJ1DtHaFv5kcR4xrOV1DcpwI",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p424",
+   "place_id": "ChIJs6-Idftv5kcRFSlhGijKP-s",
+   "name": "La route de l'huître",
+   "arrondissement": 16,
+   "address": "77 Rue de Longchamp, 75116 Paris, France",
+   "location": null,
+   "cuisines": [
+    "seafood"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+route+de+l%27hu%C3%AEtre&query_place_id=ChIJs6-Idftv5kcRFSlhGijKP-s",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    },
+    {
+     "id": "seafood",
+     "name": "TOP MAP POISSON",
+     "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "p425",
+   "place_id": "ChIJCWnXP7h75kcRihRhVGiUUVg",
+   "name": "La Table de Martine",
+   "arrondissement": 16,
+   "address": "3 Av. Théophile Gautier, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Table+de+Martine&query_place_id=ChIJCWnXP7h75kcRihRhVGiUUVg",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p426",
+   "place_id": "ChIJcY0ObQBw5kcRfMpiOEBQnQc",
+   "name": "Langousta",
+   "arrondissement": 16,
+   "address": "20 Rue Singer, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Langousta&query_place_id=ChIJcY0ObQBw5kcRfMpiOEBQnQc",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p427",
+   "place_id": "ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
+   "name": "Le Jean Michel Breizh",
+   "arrondissement": 16,
+   "address": "7 Rue Gros, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Jean+Michel+Breizh&query_place_id=ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p428",
+   "place_id": "ChIJv2SxW4V75kcRDK1UmcmSqLE",
+   "name": "MOZART SUSHI",
+   "arrondissement": 16,
+   "address": "62 Rue de l'Assomption, 75016 Paris, France",
+   "location": null,
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MOZART+SUSHI&query_place_id=ChIJv2SxW4V75kcRDK1UmcmSqLE",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    },
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p429",
+   "place_id": "ChIJZfr-QuVv5kcRITHD9K4CzqA",
+   "name": "Nina's Bagel & Salade",
+   "arrondissement": 16,
+   "address": "33 Rue Boissière, 75116 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nina%27s+Bagel+%26+Salade&query_place_id=ChIJZfr-QuVv5kcRITHD9K4CzqA",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p430",
+   "place_id": "ChIJNxXvacZv5kcR1O7dbHgSnd8",
+   "name": "Oscar",
+   "arrondissement": 16,
+   "address": "6 Rue de Chaillot 16e, 75116 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oscar&query_place_id=ChIJNxXvacZv5kcR1O7dbHgSnd8",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p431",
+   "place_id": "ChIJW_uHie5v5kcRxSkJ0_OHC7k",
+   "name": "Restaurant Alan Geaam",
+   "arrondissement": 16,
+   "address": "19 Rue Lauriston, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Alan+Geaam&query_place_id=ChIJW_uHie5v5kcRxSkJ0_OHC7k",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p432",
+   "place_id": "ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
+   "name": "Restaurant Anita",
+   "arrondissement": 16,
+   "address": "182 Quai Louis Blériot, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Anita&query_place_id=ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p433",
+   "place_id": "ChIJaZF2JQ575kcRSbyToMjGPcM",
+   "name": "SAPORE",
+   "arrondissement": 16,
+   "address": "82 Rue Boileau, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SAPORE&query_place_id=ChIJaZF2JQ575kcRSbyToMjGPcM",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p434",
+   "place_id": "ChIJRaRwLadv5kcRvB58Lez1MNI",
+   "name": "SOGNO PARIS",
+   "arrondissement": 16,
+   "address": "42 Rue de l'Amiral Hamelin, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOGNO+PARIS&query_place_id=ChIJRaRwLadv5kcRvB58Lez1MNI",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p435",
+   "place_id": "ChIJW33tePpv5kcRKhqjoHEQg5U",
+   "name": "Soluxe Paris Restaurant",
+   "arrondissement": 16,
+   "address": "59 Av. Raymond Poincaré, 75116 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Soluxe+Paris+Restaurant&query_place_id=ChIJW33tePpv5kcRKhqjoHEQg5U",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p436",
+   "place_id": "ChIJTS6OjwN75kcRqsBUgwInJQ0",
+   "name": "Talai Lamo Restaurant",
+   "arrondissement": 16,
+   "address": "18 Boulevard Exelmans, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Talai+Lamo+Restaurant&query_place_id=ChIJTS6OjwN75kcRqsBUgwInJQ0",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p412",
+ "place_id": "ChIJO9utbgB75kcRgzc5E2mdknI",
+ "name": "Alegria",
+ "arrondissement": 16,
+ "address": "98 Rue Boileau, 75016 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alegria&query_place_id=ChIJO9utbgB75kcRgzc5E2mdknI",
+ "in_lists": [
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+}

@@ -1,0 +1,270 @@
+{
+ "collection": {
+  "id": "arrondissement/3",
+  "title": "Best restaurants in Paris 3rd (75003): 10 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 3 ARRT",
+   "share_url": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+   "places_on_map": 19
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 10,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/3/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/3.md"
+ },
+ "places": [
+  {
+   "id": "p025",
+   "place_id": "ChIJ2VesSUFv5kcRDRgp2qEKd_U",
+   "name": "Banh mi & Bowl by LOAF - Sandwich Vietnamien",
+   "arrondissement": 3,
+   "address": "4 Rue du Vertbois, 75003 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banh+mi+%26+Bowl+by+LOAF+-+Sandwich+Vietnamien&query_place_id=ChIJ2VesSUFv5kcRDRgp2qEKd_U",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p026",
+   "place_id": "ChIJzX94Mqpv5kcR789tzbYvWzc",
+   "name": "Bistrot Instinct",
+   "arrondissement": 3,
+   "address": "19 Rue de Picardie, 75003 Paris, France",
+   "location": {
+    "lat": 48.8637192,
+    "lng": 2.3625889,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Instinct&query_place_id=ChIJzX94Mqpv5kcR789tzbYvWzc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p027",
+   "place_id": "ChIJjyA79Hdz5kcRNbvI7ozbKFE",
+   "name": "BOUKAN CARIBBEAN SMOKEHOUSE",
+   "arrondissement": 3,
+   "address": "16 Rue Dupetit-Thouars, 75003 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BOUKAN+CARIBBEAN+SMOKEHOUSE&query_place_id=ChIJjyA79Hdz5kcRNbvI7ozbKFE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p028",
+   "place_id": "ChIJS7juq3dv5kcRnPpYcboCQp8",
+   "name": "Chez Eating",
+   "arrondissement": 3,
+   "address": "45 Rue Volta, 75003 Paris, France",
+   "location": {
+    "lat": 48.8668257,
+    "lng": 2.3580525999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Eating&query_place_id=ChIJS7juq3dv5kcRnPpYcboCQp8",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p029",
+   "place_id": "ChIJgbiM9oFv5kcR9ndAP3bqrIg",
+   "name": "Da Melo Cucina Italiana",
+   "arrondissement": 3,
+   "address": "73 Rue des Archives, 75003 Paris, France",
+   "location": {
+    "lat": 48.8627964,
+    "lng": 2.3599323,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Melo+Cucina+Italiana&query_place_id=ChIJgbiM9oFv5kcR9ndAP3bqrIg",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p030",
+   "place_id": "ChIJMerciHZv5kcRqR9sjSRR00s",
+   "name": "Joon \"Restaurant Népalais\"",
+   "arrondissement": 3,
+   "address": "13 Rue Commines, 75003 Paris, France",
+   "location": {
+    "lat": 48.8621061,
+    "lng": 2.3658316999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Joon+%22Restaurant+N%C3%A9palais%22&query_place_id=ChIJMerciHZv5kcRqR9sjSRR00s",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p032",
+   "place_id": "ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
+   "name": "Le Reflet",
+   "arrondissement": 3,
+   "address": "11 Rue de Braque, 75003 Paris, France",
+   "location": {
+    "lat": 48.8611253,
+    "lng": 2.3562227,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Reflet&query_place_id=ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p034",
+   "place_id": "ChIJUa6tZAZu5kcRHSTFAFdgheo",
+   "name": "Pizzeria Maria",
+   "arrondissement": 3,
+   "address": "21 Rue de Picardie, 75003 Paris, France",
+   "location": {
+    "lat": 48.8637543,
+    "lng": 2.3626674,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Maria&query_place_id=ChIJUa6tZAZu5kcRHSTFAFdgheo",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p035",
+   "place_id": "ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
+   "name": "Sorrento Pizzeria Napoletana",
+   "arrondissement": 3,
+   "address": "110 Bd de Sébastopol, 75003 Paris, France",
+   "location": {
+    "lat": 48.868595199999994,
+    "lng": 2.3540928000000005,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sorrento+Pizzeria+Napoletana&query_place_id=ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p036",
+   "place_id": "ChIJU_-MsVlv5kcRR6i7seYe0yw",
+   "name": "Yansai 3 - Restaurant asiatique",
+   "arrondissement": 3,
+   "address": "88 Rue des Gravilliers, 75003 Paris, France",
+   "location": {
+    "lat": 48.864689999999996,
+    "lng": 2.354006,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yansai+3+-+Restaurant+asiatique&query_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ]
+}

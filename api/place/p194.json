@@ -1,0 +1,21 @@
+{
+ "id": "p194",
+ "place_id": "ChIJ71BHeAhu5kcRpX3Vy39RsUo",
+ "name": "Cô Ba Saigon",
+ "arrondissement": 11,
+ "address": "48 Bd du Temple, 75011 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%B4+Ba+Saigon&query_place_id=ChIJ71BHeAhu5kcRpX3Vy39RsUo",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

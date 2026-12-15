@@ -1,0 +1,19 @@
+{
+ "id": "p271",
+ "place_id": "ChIJ-zy7jz9z5kcRq7RYMTFCAfc",
+ "name": "JARO Tavola Calda",
+ "arrondissement": 12,
+ "address": "24 Rue Taine, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=JARO+Tavola+Calda&query_place_id=ChIJ-zy7jz9z5kcRq7RYMTFCAfc",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

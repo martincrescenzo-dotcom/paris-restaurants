@@ -1,0 +1,243 @@
+{
+ "collection": {
+  "id": "arrondissement/6",
+  "title": "Best restaurants in Paris 6th (75006): 9 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 6 ARRT",
+   "share_url": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+   "places_on_map": 28
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 9,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/6/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/6.md"
+ },
+ "places": [
+  {
+   "id": "p070",
+   "place_id": "ChIJ660fev5x5kcRpI1e5zXVhr8",
+   "name": "Ambos Restaurant",
+   "arrondissement": 6,
+   "address": "38 Rue de Vaugirard, 75006 Paris, France",
+   "location": {
+    "lat": 48.8493205,
+    "lng": 2.3352239999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ambos+Restaurant&query_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p071",
+   "place_id": "ChIJr--gFwpx5kcR44dmAvbn8xM",
+   "name": "Banh Mi vietnam",
+   "arrondissement": 6,
+   "address": "33 Rue de Vaugirard, 75006 Paris, France",
+   "location": {
+    "lat": 48.848045199999994,
+    "lng": 2.3306256999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+vietnam&query_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p072",
+   "place_id": "ChIJl8oH3fRx5kcRMP4vN_R09FM",
+   "name": "HANDO Parisian Handroll",
+   "arrondissement": 6,
+   "address": "89 Rue de Sèvres, 75006 Paris, France",
+   "location": {
+    "lat": 48.8491426,
+    "lng": 2.3222587,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HANDO+Parisian+Handroll&query_place_id=ChIJl8oH3fRx5kcRMP4vN_R09FM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p073",
+   "place_id": "ChIJEZfXAcVx5kcRHQGcF21SLyw",
+   "name": "Kanpai Paris",
+   "arrondissement": 6,
+   "address": "19 Rue Bréa, 75006 Paris, France",
+   "location": {
+    "lat": 48.842895299999995,
+    "lng": 2.3300335999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kanpai+Paris&query_place_id=ChIJEZfXAcVx5kcRHQGcF21SLyw",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p074",
+   "place_id": "ChIJBYerLPlx5kcR4HbxZasUEwY",
+   "name": "O-Komé - Onigiri Saké Mochi - Epicerie Japonaise",
+   "arrondissement": 6,
+   "address": "34 Rue Dauphine, 75006 Paris, France",
+   "location": {
+    "lat": 48.854527,
+    "lng": 2.3391051,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O-Kom%C3%A9+-+Onigiri+Sak%C3%A9+Mochi+-+Epicerie+Japonaise&query_place_id=ChIJBYerLPlx5kcR4HbxZasUEwY",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p075",
+   "place_id": "ChIJwXl0r1Zx5kcROBburF1IhKA",
+   "name": "Osteria del Sesto",
+   "arrondissement": 6,
+   "address": "11 Rue de la Grande Chaumière, 75006 Paris, France",
+   "location": {
+    "lat": 48.8422128,
+    "lng": 2.3306850999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Osteria+del+Sesto&query_place_id=ChIJwXl0r1Zx5kcROBburF1IhKA",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p076",
+   "place_id": "ChIJuUZp_8hx5kcRyCp8FxiplBE",
+   "name": "Patang",
+   "arrondissement": 6,
+   "address": "15 Rue Gît-le-Cœur, 75006 Paris, France",
+   "location": {
+    "lat": 48.8535799,
+    "lng": 2.3426408,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Patang&query_place_id=ChIJuUZp_8hx5kcRyCp8FxiplBE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p077",
+   "place_id": "ChIJxU_Ahelx5kcRjHgSF7ySCsY",
+   "name": "Poissonnerie Viot",
+   "arrondissement": 6,
+   "address": "6 Rue Lobineau, 75006 Paris, France",
+   "location": {
+    "lat": 48.851881999999996,
+    "lng": 2.3362286,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "seafood"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Poissonnerie+Viot&query_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY",
+   "in_lists": [
+    {
+     "id": "seafood",
+     "name": "TOP MAP POISSON",
+     "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "p078",
+   "place_id": "ChIJb24EIZ9x5kcRA7m-T6iSJTg",
+   "name": "Taiyaki Oden",
+   "arrondissement": 6,
+   "address": "58 Rue Mazarine, 75006 Paris, France",
+   "location": {
+    "lat": 48.854772499999996,
+    "lng": 2.3378928,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Taiyaki+Oden&query_place_id=ChIJb24EIZ9x5kcRA7m-T6iSJTg",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ]
+}

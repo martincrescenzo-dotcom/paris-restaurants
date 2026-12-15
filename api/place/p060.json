@@ -1,0 +1,25 @@
+{
+ "id": "p060",
+ "place_id": "ChIJoxKwXg1x5kcRbcZFRusRhDM",
+ "name": "Okazaki",
+ "arrondissement": 5,
+ "address": "8 Rue Linné, 75005 Paris, France",
+ "location": {
+  "lat": 48.8443973,
+  "lng": 2.3549574,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Okazaki&query_place_id=ChIJoxKwXg1x5kcRbcZFRusRhDM",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

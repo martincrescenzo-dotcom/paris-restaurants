@@ -1,0 +1,19 @@
+{
+ "id": "p521",
+ "place_id": "ChIJs_t5wdVv5kcR2THNbZTrO9k",
+ "name": "HIRU Paris Montmartre",
+ "arrondissement": 18,
+ "address": "14 Rue Duc, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HIRU+Paris+Montmartre&query_place_id=ChIJs_t5wdVv5kcR2THNbZTrO9k",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

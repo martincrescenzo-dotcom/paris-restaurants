@@ -1,0 +1,21 @@
+{
+ "id": "p136",
+ "place_id": "ChIJk_hmvNpv5kcReca9xRpcXZg",
+ "name": "Yum Sakebar",
+ "arrondissement": 9,
+ "address": "48 Rue Catherine de la Rochefoucauld, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yum+Sakebar&query_place_id=ChIJk_hmvNpv5kcReca9xRpcXZg",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

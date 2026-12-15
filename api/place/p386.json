@@ -1,0 +1,31 @@
+{
+ "id": "p386",
+ "place_id": "ChIJndTz8Alx5kcRt5DrDywfyuU",
+ "name": "La Delizia, restaurant & traiteur Italien - Paris 15",
+ "arrondissement": 15,
+ "address": "174 Rue Lecourbe, 75015 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Delizia%2C+restaurant+%26+traiteur+Italien+-+Paris+15&query_place_id=ChIJndTz8Alx5kcRt5DrDywfyuU",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

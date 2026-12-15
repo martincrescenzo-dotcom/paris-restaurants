@@ -1,0 +1,26 @@
+{
+ "id": "p332",
+ "place_id": "ChIJe57iZgRx5kcRjNemUi7zaXQ",
+ "name": "avec amour - le burger Montparnasse",
+ "arrondissement": 14,
+ "address": "100 Rue du Château, 75014 Paris, France",
+ "location": null,
+ "cuisines": [
+  "burger"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=avec+amour+-+le+burger+Montparnasse&query_place_id=ChIJe57iZgRx5kcRjNemUi7zaXQ",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "burgers",
+   "name": "TOP MAP BURGERS",
+   "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+}

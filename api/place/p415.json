@@ -1,0 +1,31 @@
+{
+ "id": "p415",
+ "place_id": "ChIJYVhH66Rv5kcR7BH8q6HHUKs",
+ "name": "burger 47",
+ "arrondissement": 16,
+ "address": "47 Av. Raymond Poincaré, 75116 Paris, France",
+ "location": null,
+ "cuisines": [
+  "burger"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=burger+47&query_place_id=ChIJYVhH66Rv5kcR7BH8q6HHUKs",
+ "in_lists": [
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "burgers",
+   "name": "TOP MAP BURGERS",
+   "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+}

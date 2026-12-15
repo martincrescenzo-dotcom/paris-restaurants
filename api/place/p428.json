@@ -1,0 +1,26 @@
+{
+ "id": "p428",
+ "place_id": "ChIJv2SxW4V75kcRDK1UmcmSqLE",
+ "name": "MOZART SUSHI",
+ "arrondissement": 16,
+ "address": "62 Rue de l'Assomption, 75016 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MOZART+SUSHI&query_place_id=ChIJv2SxW4V75kcRDK1UmcmSqLE",
+ "in_lists": [
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

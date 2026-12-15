@@ -1,0 +1,21 @@
+{
+ "id": "p146",
+ "place_id": "ChIJN-w445Vv5kcRUZzUX6OTbjw",
+ "name": "Le daily syrien veggie",
+ "arrondissement": 10,
+ "address": "72 Rue du Faubourg Saint-Denis, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+daily+syrien+veggie&query_place_id=ChIJN-w445Vv5kcRUZzUX6OTbjw",
+ "in_lists": [
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

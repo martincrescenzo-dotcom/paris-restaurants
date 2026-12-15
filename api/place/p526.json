@@ -1,0 +1,19 @@
+{
+ "id": "p526",
+ "place_id": "ChIJ81kUTaBv5kcR7Mzti2YZang",
+ "name": "La Fa Brick",
+ "arrondissement": 18,
+ "address": "20 Rue Myrha, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Fa+Brick&query_place_id=ChIJ81kUTaBv5kcR7Mzti2YZang",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p324",
+ "place_id": "ChIJDUOM2Y9x5kcR5CdWXcDfUsU",
+ "name": "Restaurant Bistronomique FLORINA",
+ "arrondissement": 13,
+ "address": "47 Bd de Port-Royal, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Bistronomique+FLORINA&query_place_id=ChIJDUOM2Y9x5kcR5CdWXcDfUsU",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

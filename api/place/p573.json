@@ -1,0 +1,24 @@
+{
+ "id": "p573",
+ "place_id": "ChIJjxflC9Ft5kcR5CiAYe-Vrgw",
+ "name": "Spiceboard",
+ "arrondissement": 19,
+ "address": "1 Rue Henri Ribière, 75019 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Spiceboard&query_place_id=ChIJjxflC9Ft5kcR5CiAYe-Vrgw",
+ "in_lists": [
+  {
+   "id": "arr-19",
+   "name": "TOP MAP 19 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+}

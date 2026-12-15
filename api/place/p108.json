@@ -1,0 +1,21 @@
+{
+ "id": "p108",
+ "place_id": "ChIJq6qmE0lu5kcRRG85JVdCEOU",
+ "name": "GEGEOR - Caviste & Restaurateur",
+ "arrondissement": 9,
+ "address": "1 Rue Moncey, 75009 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [
+  "wine"
+ ],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GEGEOR+-+Caviste+%26+Restaurateur&query_place_id=ChIJq6qmE0lu5kcRRG85JVdCEOU",
+ "in_lists": [
+  {
+   "id": "wine",
+   "name": "TOP MAP VINS",
+   "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+}

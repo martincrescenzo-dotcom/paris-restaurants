@@ -1,0 +1,20 @@
+{
+ "collection": {
+  "id": "occasion/date-4",
+  "title": "Date night in Paris, price band 4 (highest budget) (rated 4.8+)",
+  "type": "occasion",
+  "google_maps_list": {
+   "name": null,
+   "share_url": null,
+   "places_on_map": null
+  },
+  "citation": null,
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "planned",
+  "places_recorded": 0,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-4/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-4.md"
+ },
+ "places": []
+}

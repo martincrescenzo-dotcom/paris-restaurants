@@ -1,0 +1,1523 @@
+{
+ "collection": {
+  "id": "cuisine/asian",
+  "title": "Best asian restaurants (Thai, Korean, Cambodian, Chinese, Vietnamese and more) in Paris, rated 4.8+",
+  "type": "cuisine",
+  "google_maps_list": {
+   "name": "TOP MAP ASIATIQUE",
+   "share_url": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+   "places_on_map": 61
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 60,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/asian/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/asian.md"
+ },
+ "places": [
+  {
+   "id": "p047",
+   "place_id": "ChIJGc69W7xx5kcRAvAv71gj8Zs",
+   "name": "An An Restaurant Vietnamien",
+   "arrondissement": 5,
+   "address": "185 Rue Saint-Jacques, 75005 Paris, France",
+   "location": {
+    "lat": 48.8453388,
+    "lng": 2.3426703,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p503",
+   "place_id": "ChIJra2X6Odv5kcRtHTwsnPcvME",
+   "name": "Asian cantine",
+   "arrondissement": 18,
+   "address": "34 Av. de Saint-Ouen, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Asian+cantine&query_place_id=ChIJra2X6Odv5kcRtHTwsnPcvME",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p331",
+   "place_id": "ChIJ0cnBCg9x5kcRXhOs9lQJO_E",
+   "name": "AU VIEUX HANOI",
+   "arrondissement": 14,
+   "address": "41 Rue Bezout, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AU+VIEUX+HANOI&query_place_id=ChIJ0cnBCg9x5kcRXhOs9lQJO_E",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p334",
+   "place_id": "ChIJ34l5Hdlx5kcRuasEH7SoqgI",
+   "name": "BANAK CUISINE DU TIBET",
+   "arrondissement": 14,
+   "address": "3 Rue Pierre Larousse, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BANAK+CUISINE+DU+TIBET&query_place_id=ChIJ34l5Hdlx5kcRuasEH7SoqgI",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p025",
+   "place_id": "ChIJ2VesSUFv5kcRDRgp2qEKd_U",
+   "name": "Banh mi & Bowl by LOAF - Sandwich Vietnamien",
+   "arrondissement": 3,
+   "address": "4 Rue du Vertbois, 75003 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banh+mi+%26+Bowl+by+LOAF+-+Sandwich+Vietnamien&query_place_id=ChIJ2VesSUFv5kcRDRgp2qEKd_U",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p071",
+   "place_id": "ChIJr--gFwpx5kcR44dmAvbn8xM",
+   "name": "Banh Mi vietnam",
+   "arrondissement": 6,
+   "address": "33 Rue de Vaugirard, 75006 Paris, France",
+   "location": {
+    "lat": 48.848045199999994,
+    "lng": 2.3306256999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+vietnam&query_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p439",
+   "place_id": "ChIJNSz5AO9v5kcRvdtDjeAe5wA",
+   "name": "Banhmila",
+   "arrondissement": 17,
+   "address": "24 Rue Biot, 75017 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banhmila&query_place_id=ChIJNSz5AO9v5kcRvdtDjeAe5wA",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p049",
+   "place_id": "ChIJxwEBFENx5kcRQr8-al-SrVU",
+   "name": "Bobun 210",
+   "arrondissement": 5,
+   "address": "210 Rue Saint-Jacques, 75005 Paris, France",
+   "location": {
+    "lat": 48.8454686,
+    "lng": 2.3425099,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bobun+210&query_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p264",
+   "place_id": "ChIJ-XKDO2py5kcRxG6BDXyjqQg",
+   "name": "Bánh Mi Sàigòn",
+   "arrondissement": 12,
+   "address": "8 Rue de Wattignies, 75012 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mi+S%C3%A0ig%C3%B2n&query_place_id=ChIJ-XKDO2py5kcRxG6BDXyjqQg",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p007",
+   "place_id": "ChIJX8M8ys1v5kcRPQhEarEQj5M",
+   "name": "Bánh mì Kim Linh",
+   "arrondissement": 2,
+   "address": "9 Rue Tiquetonne, 75002 Paris, France",
+   "location": {
+    "lat": 48.864373099999995,
+    "lng": 2.3494143,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+m%C3%AC+Kim+Linh&query_place_id=ChIJX8M8ys1v5kcRPQhEarEQj5M",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p338",
+   "place_id": "ChIJEZ8iWLBx5kcRN0CfVM0eULk",
+   "name": "Chez An (Au coin du Vietnam)",
+   "arrondissement": 14,
+   "address": "41 Rue Bezout, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+An+%28Au+coin+du+Vietnam%29&query_place_id=ChIJEZ8iWLBx5kcRN0CfVM0eULk",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p189",
+   "place_id": "ChIJVVmCtXVy5kcRU9QnMDn_5iY",
+   "name": "Chez Ravioli Chen Chen",
+   "arrondissement": 11,
+   "address": "54 Av. Philippe Auguste, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Ravioli+Chen+Chen&query_place_id=ChIJVVmCtXVy5kcRU9QnMDn_5iY",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p563",
+   "place_id": "ChIJB9dboVJt5kcROhiWq_mqbEU",
+   "name": "Chi's Vietfood",
+   "arrondissement": 19,
+   "address": "13 Rue Pradier, 75019 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chi%27s+Vietfood&query_place_id=ChIJB9dboVJt5kcROhiWq_mqbEU",
+   "in_lists": [
+    {
+     "id": "arr-19",
+     "name": "TOP MAP 19 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p194",
+   "place_id": "ChIJ71BHeAhu5kcRpX3Vy39RsUo",
+   "name": "Cô Ba Saigon",
+   "arrondissement": 11,
+   "address": "48 Bd du Temple, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%B4+Ba+Saigon&query_place_id=ChIJ71BHeAhu5kcRpX3Vy39RsUo",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p102",
+   "place_id": "ChIJS9BtH11v5kcRfYcZVfKw3Pg",
+   "name": "Face noodles (Hand made) 兰州牛肉面",
+   "arrondissement": 9,
+   "address": "10 Rue de Châteaudun, 75009 Paris, France",
+   "location": {
+    "lat": 48.875981499999995,
+    "lng": 2.3409662,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Face+noodles+%28Hand+made%29+%E5%85%B0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2&query_place_id=ChIJS9BtH11v5kcRfYcZVfKw3Pg",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p103",
+   "place_id": "ChIJowdIiM1v5kcRg57lTNHp1lw",
+   "name": "Fat Bao",
+   "arrondissement": 9,
+   "address": "10 Rue de la Boule Rouge, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fat+Bao&query_place_id=ChIJowdIiM1v5kcRg57lTNHp1lw",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p568",
+   "place_id": "ChIJaxJt4olt5kcRpP7gZsOrZ0A",
+   "name": "Flying Noodles Paris",
+   "arrondissement": 19,
+   "address": "2 Rue de Palestine, 75019 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Flying+Noodles+Paris&query_place_id=ChIJaxJt4olt5kcRpP7gZsOrZ0A",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p030",
+   "place_id": "ChIJMerciHZv5kcRqR9sjSRR00s",
+   "name": "Joon \"Restaurant Népalais\"",
+   "arrondissement": 3,
+   "address": "13 Rue Commines, 75003 Paris, France",
+   "location": {
+    "lat": 48.8621061,
+    "lng": 2.3658316999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Joon+%22Restaurant+N%C3%A9palais%22&query_place_id=ChIJMerciHZv5kcRqR9sjSRR00s",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p054",
+   "place_id": "ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+   "name": "Khonkaen Udon Thaï蕉叶泰餐",
+   "arrondissement": 5,
+   "address": "4 Bd de Port-Royal, 75005 Paris, France",
+   "location": {
+    "lat": 48.8370864,
+    "lng": 2.350968,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Khonkaen+Udon+Tha%C3%AF%E8%95%89%E5%8F%B6%E6%B3%B0%E9%A4%90&query_place_id=ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p273",
+   "place_id": "ChIJZ_4OEFpz5kcRaB4-2RBg9Qw",
+   "name": "Kimchi Street",
+   "arrondissement": 12,
+   "address": "11 Rue du Dr Goujon, 75012 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kimchi+Street&query_place_id=ChIJZ_4OEFpz5kcRaB4-2RBg9Qw",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p205",
+   "place_id": "ChIJkWrquqZt5kcR1a76-YQCaP8",
+   "name": "KOW Paris - Restaurant Cambodgien",
+   "arrondissement": 11,
+   "address": "53 Rue Basfroi, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KOW+Paris+-+Restaurant+Cambodgien&query_place_id=ChIJkWrquqZt5kcR1a76-YQCaP8",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p145",
+   "place_id": "ChIJPUVkEFZt5kcRy1I69XqKN7I",
+   "name": "La Cuisine de l'Himalaya",
+   "arrondissement": 10,
+   "address": "44 Rue du Faubourg du Temple, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian",
+    "indian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Cuisine+de+l%27Himalaya&query_place_id=ChIJPUVkEFZt5kcRy1I69XqKN7I",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "indian",
+     "name": "TOP MAP INDIEN",
+     "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p114",
+   "place_id": "ChIJaa-M5Rxv5kcRBYiWHORrV_4",
+   "name": "LAO Pigalle",
+   "arrondissement": 9,
+   "address": "7 Rue de Douai, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LAO+Pigalle&query_place_id=ChIJaa-M5Rxv5kcRBYiWHORrV_4",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p349",
+   "place_id": "ChIJi7hSpSNx5kcRq8tY0fFyPVk",
+   "name": "Le Florissant - Restaurant Asiatique Paris 14",
+   "arrondissement": 14,
+   "address": "3 Rue Bezout, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Florissant+-+Restaurant+Asiatique+Paris+14&query_place_id=ChIJi7hSpSNx5kcRq8tY0fFyPVk",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p317",
+   "place_id": "ChIJbUv6gF9x5kcR4D6_z44YS8E",
+   "name": "Le WokCafe Paris",
+   "arrondissement": 13,
+   "address": "33 Rue Pascal, 75013 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+WokCafe+Paris&query_place_id=ChIJbUv6gF9x5kcR4D6_z44YS8E",
+   "in_lists": [
+    {
+     "id": "arr-13",
+     "name": "TOP MAP 13 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p224",
+   "place_id": "ChIJQ09Xcw5t5kcRo3ZRD4M16WA",
+   "name": "Maison My - Banh mi",
+   "arrondissement": 11,
+   "address": "68 Rue du Chemin Vert, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison+My+-+Banh+mi&query_place_id=ChIJQ09Xcw5t5kcRo3ZRD4M16WA",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p153",
+   "place_id": "ChIJ8cy192Zv5kcR8QxsLhcMITo",
+   "name": "NAMDO - Cuisine Coréenne",
+   "arrondissement": 10,
+   "address": "43 Rue de Chabrol, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=NAMDO+-+Cuisine+Cor%C3%A9enne&query_place_id=ChIJ8cy192Zv5kcR8QxsLhcMITo",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p399",
+   "place_id": "ChIJ_3r4iD9w5kcRha0NrSWqIbw",
+   "name": "Nouilles Danseuses",
+   "arrondissement": 15,
+   "address": "12 Rue Marmontel, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nouilles+Danseuses&query_place_id=ChIJ_3r4iD9w5kcRha0NrSWqIbw",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p400",
+   "place_id": "ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
+   "name": "Nouilles maison Zambalha restaurant tibétain",
+   "arrondissement": 15,
+   "address": "159 Rue de la Convention, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nouilles+maison+Zambalha+restaurant+tib%C3%A9tain&query_place_id=ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p360",
+   "place_id": "ChIJH_8AMstx5kcRDS3W59alP0M",
+   "name": "Opla - Banh Mi & more",
+   "arrondissement": 14,
+   "address": "59 Rue Daguerre, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Opla+-+Banh+Mi+%26+more&query_place_id=ChIJH_8AMstx5kcRDS3W59alP0M",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p124",
+   "place_id": "ChIJ73Ru-rZv5kcRc1XUU92SGgo",
+   "name": "Pause Corée",
+   "arrondissement": 9,
+   "address": "2 Rue Drouot, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pause+Cor%C3%A9e&query_place_id=ChIJ73Ru-rZv5kcRc1XUU92SGgo",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p127",
+   "place_id": "ChIJ1U5m4SZv5kcRYbLWKso6dwQ",
+   "name": "Pho 29",
+   "arrondissement": 9,
+   "address": "29 Rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pho+29&query_place_id=ChIJ1U5m4SZv5kcRYbLWKso6dwQ",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p323",
+   "place_id": "ChIJ51Tp6V1z5kcRDhULul_3lV0",
+   "name": "Pho Indochine",
+   "arrondissement": 13,
+   "address": "31 bis Rue Nationale, 75013 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pho+Indochine&query_place_id=ChIJ51Tp6V1z5kcRDhULul_3lV0",
+   "in_lists": [
+    {
+     "id": "arr-13",
+     "name": "TOP MAP 13 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p045",
+   "place_id": "ChIJpe41citv5kcR5-O-UERclxw",
+   "name": "PHO SAINT MARTIN",
+   "arrondissement": 4,
+   "address": "94 Rue Saint-Martin, 75004 Paris, France",
+   "location": {
+    "lat": 48.859934499999994,
+    "lng": 2.3509786999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PHO+SAINT+MARTIN&query_place_id=ChIJpe41citv5kcR5-O-UERclxw",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p128",
+   "place_id": "ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
+   "name": "Pho Saint-Georges",
+   "arrondissement": 9,
+   "address": "35 Rue Notre Dame de Lorette, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pho+Saint-Georges&query_place_id=ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p403",
+   "place_id": "ChIJ84EA5f1x5kcRfWaW2MOtPSc",
+   "name": "POPOT' Bubble tea & Asian food",
+   "arrondissement": 15,
+   "address": "4 Rue Lacretelle, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=POPOT%27+Bubble+tea+%26+Asian+food&query_place_id=ChIJ84EA5f1x5kcRfWaW2MOtPSc",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p081",
+   "place_id": "ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
+   "name": "Ravioli Queen 苗姐家手工饺子馆7区",
+   "arrondissement": 7,
+   "address": "27 Rue Augereau, 75007 Paris, France",
+   "location": {
+    "lat": 48.8566392,
+    "lng": 2.3026706,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ravioli+Queen+%E8%8B%97%E5%A7%90%E5%AE%B6%E6%89%8B%E5%B7%A5%E9%A5%BA%E5%AD%90%E9%A6%867%E5%8C%BA&query_place_id=ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p082",
+   "place_id": "ChIJpSfstK9x5kcRQR0vNi3A9w8",
+   "name": "Restaurant 7 Nouilles幸福拉面馆",
+   "arrondissement": 7,
+   "address": "34 Rue de l'Exposition, 75007 Paris, France",
+   "location": {
+    "lat": 48.856904899999996,
+    "lng": 2.3034022999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+7+Nouilles%E5%B9%B8%E7%A6%8F%E6%8B%89%E9%9D%A2%E9%A6%86&query_place_id=ChIJpSfstK9x5kcRQR0vNi3A9w8",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p130",
+   "place_id": "ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+   "name": "Restaurant Chefs à Table",
+   "arrondissement": 9,
+   "address": "15 Rue Manuel, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Chefs+%C3%A0+Table&query_place_id=ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p158",
+   "place_id": "ChIJz7-YjORv5kcRQW3grxzesuU",
+   "name": "Restaurant Thaï Manilat",
+   "arrondissement": 10,
+   "address": "31 Bis Rue Louis Blanc, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Tha%C3%AF+Manilat&query_place_id=ChIJz7-YjORv5kcRQW3grxzesuU",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p065",
+   "place_id": "ChIJ61BlpSFx5kcRuFZt-FhbA8w",
+   "name": "Rivières d’himalaya",
+   "arrondissement": 5,
+   "address": "61 Rue Claude Bernard, 75005 Paris, France",
+   "location": {
+    "lat": 48.8406284,
+    "lng": 2.3446841,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian",
+    "indian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rivi%C3%A8res+d%E2%80%99himalaya&query_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "indian",
+     "name": "TOP MAP INDIEN",
+     "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p131",
+   "place_id": "ChIJn1dJFWVv5kcREL50dRpav8c",
+   "name": "So Noodles",
+   "arrondissement": 9,
+   "address": "46 bis Rue de Clichy, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=So+Noodles&query_place_id=ChIJn1dJFWVv5kcREL50dRpav8c",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p488",
+   "place_id": "ChIJUfJf04hx5kcRJmrbk6m3xyM",
+   "name": "Soleil Hanoi",
+   "arrondissement": 17,
+   "address": "38 Rue Laugier, 75017 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Soleil+Hanoi&query_place_id=ChIJUfJf04hx5kcRJmrbk6m3xyM",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p132",
+   "place_id": "ChIJx0sYPMlv5kcRaOMIK8caQNY",
+   "name": "SOYUM - Poulet frit Coréen",
+   "arrondissement": 9,
+   "address": "12 Rue de Clichy, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOYUM+-+Poulet+frit+Cor%C3%A9en&query_place_id=ChIJx0sYPMlv5kcRaOMIK8caQNY",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p161",
+   "place_id": "ChIJRY2Ul_Bv5kcRo7scdh43SRM",
+   "name": "SUPERBAO PARIS 10",
+   "arrondissement": 10,
+   "address": "3 Rue Yves Toudic, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SUPERBAO+PARIS+10&query_place_id=ChIJRY2Ul_Bv5kcRo7scdh43SRM",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p020",
+   "place_id": "ChIJbwxpp2Rv5kcR-ZdfkFTWxxE",
+   "name": "Sweet Raviolis",
+   "arrondissement": 2,
+   "address": "178 Rue Montmartre, 75002 Paris, France",
+   "location": {
+    "lat": 48.8711677,
+    "lng": 2.343075,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sweet+Raviolis&query_place_id=ChIJbwxpp2Rv5kcR-ZdfkFTWxxE",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p328",
+   "place_id": "ChIJC71VNjdx5kcRAveqhwzdEWI",
+   "name": "Tasty Saigon",
+   "arrondissement": 13,
+   "address": "101 Bd de l'Hôpital, 75013 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tasty+Saigon&query_place_id=ChIJC71VNjdx5kcRAveqhwzdEWI",
+   "in_lists": [
+    {
+     "id": "arr-13",
+     "name": "TOP MAP 13 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p133",
+   "place_id": "ChIJ7e_1-cJv5kcR9dTiLd6K_18",
+   "name": "The Ugly Wok",
+   "arrondissement": 9,
+   "address": "34 Rue de la Victoire, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Ugly+Wok&query_place_id=ChIJ7e_1-cJv5kcR9dTiLd6K_18",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p559",
+   "place_id": "ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+   "name": "TIBET CORNER",
+   "arrondissement": 18,
+   "address": "30 Bd de la Chapelle, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TIBET+CORNER&query_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p249",
+   "place_id": "ChIJoQ_olApt5kcRPL3Lhg7BqNo",
+   "name": "Tonton Banh Mi Sandwicherie Vietnamienne",
+   "arrondissement": 11,
+   "address": "53 Rue du Chemin Vert, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tonton+Banh+Mi+Sandwicherie+Vietnamienne&query_place_id=ChIJoQ_olApt5kcRPL3Lhg7BqNo",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p291",
+   "place_id": "ChIJubzXkvZz5kcRYTPcgHiqHp0",
+   "name": "Touk Thai",
+   "arrondissement": 12,
+   "address": "34 Rue Traversière, 75012 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Touk+Thai&query_place_id=ChIJubzXkvZz5kcRYTPcgHiqHp0",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p371",
+   "place_id": "ChIJkSinbBNx5kcRRnijmY_gsnQ",
+   "name": "viet food vegan",
+   "arrondissement": 14,
+   "address": "2 Rue Niépce, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=viet+food+vegan&query_place_id=ChIJkSinbBNx5kcRRnijmY_gsnQ",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p493",
+   "place_id": "ChIJeZZVljFv5kcRpBESgH0uNNg",
+   "name": "Vu’s Hanoi Restaurant",
+   "arrondissement": 17,
+   "address": "22 Rue Lebouteux, 75017 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vu%E2%80%99s+Hanoi+Restaurant&query_place_id=ChIJeZZVljFv5kcRpBESgH0uNNg",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p036",
+   "place_id": "ChIJU_-MsVlv5kcRR6i7seYe0yw",
+   "name": "Yansai 3 - Restaurant asiatique",
+   "arrondissement": 3,
+   "address": "88 Rue des Gravilliers, 75003 Paris, France",
+   "location": {
+    "lat": 48.864689999999996,
+    "lng": 2.354006,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yansai+3+-+Restaurant+asiatique&query_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p372",
+   "place_id": "ChIJ1SSq7Fpx5kcRMTDSfH9zN9k",
+   "name": "Yummy Noodles 渔米酸菜鱼 川菜",
+   "arrondissement": 14,
+   "address": "17B Rue Campagne Première, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yummy+Noodles+%E6%B8%94%E7%B1%B3%E9%85%B8%E8%8F%9C%E9%B1%BC+%E5%B7%9D%E8%8F%9C&query_place_id=ChIJ1SSq7Fpx5kcRMTDSfH9zN9k",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p254",
+   "place_id": "ChIJl_5Lo-Zz5kcRm21c2fsA5NE",
+   "name": "Yup Thaï",
+   "arrondissement": 11,
+   "address": "13 Rue Léon Frot, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yup+Tha%C3%AF&query_place_id=ChIJl_5Lo-Zz5kcRm21c2fsA5NE",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p022",
+   "place_id": "ChIJh8nudgBv5kcR20AH5csyKBQ",
+   "name": "YUXIANGTING-buffet à volonté 御香亭旋转自助火锅",
+   "arrondissement": 2,
+   "address": "2 Rue du Ponceau, 75002 Paris, France",
+   "location": {
+    "lat": 48.8668395,
+    "lng": 2.3519813,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=YUXIANGTING-buffet+%C3%A0+volont%C3%A9+%E5%BE%A1%E9%A6%99%E4%BA%AD%E6%97%8B%E8%BD%AC%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85&query_place_id=ChIJh8nudgBv5kcR20AH5csyKBQ",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p599",
+   "place_id": "ChIJtzBKAblt5kcRlb2icS8aMPc",
+   "name": "流口水火锅小面20区liukoushui hot pot nouilles",
+   "arrondissement": 20,
+   "address": "40 Rue de Belleville, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%81%E5%8F%A3%E6%B0%B4%E7%81%AB%E9%94%85%E5%B0%8F%E9%9D%A220%E5%8C%BAliukoushui+hot+pot+nouilles&query_place_id=ChIJtzBKAblt5kcRlb2icS8aMPc",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p069",
+   "place_id": "ChIJi0KFxzNx5kcR2FsKYZY-IZA",
+   "name": "대장 DAEJANG (restaurant coréen)",
+   "arrondissement": 5,
+   "address": "33 Rue Descartes, 75005 Paris, France",
+   "location": {
+    "lat": 48.8456865,
+    "lng": 2.3492721999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%9E%A5+DAEJANG+%28restaurant+cor%C3%A9en%29&query_place_id=ChIJi0KFxzNx5kcR2FsKYZY-IZA",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p329",
+   "place_id": "ChIJxXOBs4lx5kcRjDibl43LW9c",
+   "name": "아빠 키친 - Appa Kitchen - Restaurant coréen - Salon de thé",
+   "arrondissement": 13,
+   "address": "69 Rue Broca, 75013 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EB%B9%A0+%ED%82%A4%EC%B9%9C+-+Appa+Kitchen+-+Restaurant+cor%C3%A9en+-+Salon+de+th%C3%A9&query_place_id=ChIJxXOBs4lx5kcRjDibl43LW9c",
+   "in_lists": [
+    {
+     "id": "arr-13",
+     "name": "TOP MAP 13 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ]
+}

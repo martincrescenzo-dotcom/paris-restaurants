@@ -1,0 +1,23 @@
+{
+ "id": "p057",
+ "place_id": "ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+ "name": "Le Son de la Terre",
+ "arrondissement": 5,
+ "address": "2 Port Montebello, 75005 Paris, France",
+ "location": {
+  "lat": 48.851475099999995,
+  "lng": 2.3511096,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Son+de+la+Terre&query_place_id=ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

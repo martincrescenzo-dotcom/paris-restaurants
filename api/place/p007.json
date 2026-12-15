@@ -1,0 +1,25 @@
+{
+ "id": "p007",
+ "place_id": "ChIJX8M8ys1v5kcRPQhEarEQj5M",
+ "name": "Bánh mì Kim Linh",
+ "arrondissement": 2,
+ "address": "9 Rue Tiquetonne, 75002 Paris, France",
+ "location": {
+  "lat": 48.864373099999995,
+  "lng": 2.3494143,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+m%C3%AC+Kim+Linh&query_place_id=ChIJX8M8ys1v5kcRPQhEarEQj5M",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "p112",
+ "place_id": "ChIJzWpVB-pv5kcRMuKD-Q8QzZM",
+ "name": "La Padellina - Restaurant Italien Paris 9",
+ "arrondissement": 9,
+ "address": "1 Rue Chaptal, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Padellina+-+Restaurant+Italien+Paris+9&query_place_id=ChIJzWpVB-pv5kcRMuKD-Q8QzZM",
+ "in_lists": [
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

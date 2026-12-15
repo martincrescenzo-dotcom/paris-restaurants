@@ -1,0 +1,30 @@
+{
+ "id": "p011",
+ "place_id": "ChIJefdti7xv5kcRgz6Tvah0-Xw",
+ "name": "Hawa Beirut",
+ "arrondissement": 2,
+ "address": "49 Rue Saint-Sauveur, 75002 Paris, France",
+ "location": {
+  "lat": 48.8661755,
+  "lng": 2.34781,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw",
+ "in_lists": [
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

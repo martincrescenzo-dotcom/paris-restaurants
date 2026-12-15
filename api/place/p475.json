@@ -1,0 +1,26 @@
+{
+ "id": "p475",
+ "place_id": "ChIJWz74pbNv5kcRs8cbSEFBB0s",
+ "name": "Pizzeria - Via Roma 17e",
+ "arrondissement": 17,
+ "address": "56 Rue des Dames, 75017 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+-+Via+Roma+17e&query_place_id=ChIJWz74pbNv5kcRs8cbSEFBB0s",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

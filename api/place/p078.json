@@ -1,0 +1,30 @@
+{
+ "id": "p078",
+ "place_id": "ChIJb24EIZ9x5kcRA7m-T6iSJTg",
+ "name": "Taiyaki Oden",
+ "arrondissement": 6,
+ "address": "58 Rue Mazarine, 75006 Paris, France",
+ "location": {
+  "lat": 48.854772499999996,
+  "lng": 2.3378928,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Taiyaki+Oden&query_place_id=ChIJb24EIZ9x5kcRA7m-T6iSJTg",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

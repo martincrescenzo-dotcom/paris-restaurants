@@ -1,0 +1,19 @@
+{
+ "id": "p283",
+ "place_id": "ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
+ "name": "Mamalee",
+ "arrondissement": 12,
+ "address": "13 Rue d'Aligre, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mamalee&query_place_id=ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

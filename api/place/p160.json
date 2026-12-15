@@ -1,0 +1,19 @@
+{
+ "id": "p160",
+ "place_id": "ChIJodWmNz9t5kcRocfBPD8BH_I",
+ "name": "Sezono",
+ "arrondissement": 10,
+ "address": "13 Rue Jacques Louvel-Tessier, 75010 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sezono&query_place_id=ChIJodWmNz9t5kcRocfBPD8BH_I",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

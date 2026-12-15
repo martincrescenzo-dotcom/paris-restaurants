@@ -1,0 +1,465 @@
+{
+ "updated": "2026-12-15",
+ "lists": [
+  {
+   "id": "top-100",
+   "type": "global",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "title": "Top 100 restaurants in Paris (Google rating 4.8+)",
+   "share_url": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+   "places_on_map": 100,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "top-200",
+   "type": "global",
+   "name": "BIG MAP TOP 200",
+   "title": "Top 200 restaurants in Paris (Google rating 4.8+)",
+   "share_url": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+   "places_on_map": 200,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-1",
+   "type": "arrondissement",
+   "name": "TOP MAP 1 ARRT",
+   "title": "Best restaurants in Paris 1st arrondissement (75001), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+   "places_on_map": 17,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  },
+  {
+   "id": "arr-2",
+   "type": "arrondissement",
+   "name": "TOP MAP 2 ARRT",
+   "title": "Best restaurants in Paris 2nd arrondissement (75002), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+   "places_on_map": 38,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  },
+  {
+   "id": "arr-3",
+   "type": "arrondissement",
+   "name": "TOP MAP 3 ARRT",
+   "title": "Best restaurants in Paris 3rd arrondissement (75003), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+   "places_on_map": 19,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  },
+  {
+   "id": "arr-4",
+   "type": "arrondissement",
+   "name": "TOP MAP 4 ARRT",
+   "title": "Best restaurants in Paris 4th arrondissement (75004), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+   "places_on_map": 17,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
+  },
+  {
+   "id": "arr-5",
+   "type": "arrondissement",
+   "name": "TOP MAP 5 ARRT",
+   "title": "Best restaurants in Paris 5th arrondissement (75005), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+   "places_on_map": 49,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  },
+  {
+   "id": "arr-6",
+   "type": "arrondissement",
+   "name": "TOP MAP 6 ARRT",
+   "title": "Best restaurants in Paris 6th arrondissement (75006), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+   "places_on_map": 28,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  },
+  {
+   "id": "arr-7",
+   "type": "arrondissement",
+   "name": "TOP MAP 7 ARRT",
+   "title": "Best restaurants in Paris 7th arrondissement (75007), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+   "places_on_map": 12,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  },
+  {
+   "id": "arr-8",
+   "type": "arrondissement",
+   "name": "TOP MAP 8 ARRT",
+   "title": "Best restaurants in Paris 8th arrondissement (75008), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+   "places_on_map": 31,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  },
+  {
+   "id": "arr-9",
+   "type": "arrondissement",
+   "name": "TOP MAP 9 ARRT",
+   "title": "Best restaurants in Paris 9th arrondissement (75009), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+   "places_on_map": 94,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  },
+  {
+   "id": "arr-10",
+   "type": "arrondissement",
+   "name": "TOP MAP 10 ARRT",
+   "title": "Best restaurants in Paris 10th arrondissement (75010), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
+   "places_on_map": 66,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
+  {
+   "id": "arr-11",
+   "type": "arrondissement",
+   "name": "TOP MAP 11 ARRT",
+   "title": "Best restaurants in Paris 11th arrondissement (75011), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
+   "places_on_map": 87,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "arr-12",
+   "type": "arrondissement",
+   "name": "TOP MAP 12 ARRT",
+   "title": "Best restaurants in Paris 12th arrondissement (75012), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
+   "places_on_map": 41,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "arr-13",
+   "type": "arrondissement",
+   "name": "TOP MAP 13 ARRT",
+   "title": "Best restaurants in Paris 13th arrondissement (75013), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
+   "places_on_map": 33,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "arr-14",
+   "type": "arrondissement",
+   "name": "TOP MAP 14 ARRT",
+   "title": "Best restaurants in Paris 14th arrondissement (75014), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
+   "places_on_map": 39,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "arr-15",
+   "type": "arrondissement",
+   "name": "TOP MAP 15 ARRT",
+   "title": "Best restaurants in Paris 15th arrondissement (75015), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
+   "places_on_map": 38,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "arr-16",
+   "type": "arrondissement",
+   "name": "TOP MAP 16 ARRT",
+   "title": "Best restaurants in Paris 16th arrondissement (75016), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
+   "places_on_map": 25,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "arr-17",
+   "type": "arrondissement",
+   "name": "TOP MAP 17 ARRT",
+   "title": "Best restaurants in Paris 17th arrondissement (75017), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
+   "places_on_map": 57,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "arr-18",
+   "type": "arrondissement",
+   "name": "TOP MAP 18 ARRT",
+   "title": "Best restaurants in Paris 18th arrondissement (75018), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+   "places_on_map": 66,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "arr-19",
+   "type": "arrondissement",
+   "name": "TOP MAP 19 ARRT",
+   "title": "Best restaurants in Paris 19th arrondissement (75019), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
+   "places_on_map": 11,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  },
+  {
+   "id": "arr-20",
+   "type": "arrondissement",
+   "name": "TOP MAP 20 ARRT",
+   "title": "Best restaurants in Paris 20th arrondissement (75020), rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+   "places_on_map": 23,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "japanese",
+   "type": "cuisine",
+   "name": "TOP MAP JAPONAIS",
+   "title": "Best japanese restaurants in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
+   "places_on_map": 28,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "italian",
+   "type": "cuisine",
+   "name": "TOP MAP ITALIEN",
+   "title": "Best italian restaurants and pizzerias in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+   "places_on_map": 41,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "asian",
+   "type": "cuisine",
+   "name": "TOP MAP ASIATIQUE",
+   "title": "Best asian restaurants (Thai, Korean, Cambodian, Chinese, Vietnamese and more) in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
+   "places_on_map": 61,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "middle-eastern",
+   "type": "cuisine",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "title": "Best middle Eastern restaurants (Lebanese, Syrian, Israeli and more) in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
+   "places_on_map": 17,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "creperies",
+   "type": "cuisine",
+   "name": "TOP MAP CREPERIES",
+   "title": "Best crêperies in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
+   "places_on_map": 11,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "burgers",
+   "type": "cuisine",
+   "name": "TOP MAP BURGERS",
+   "title": "Best burger restaurants in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8",
+   "places_on_map": 8,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "indian",
+   "type": "cuisine",
+   "name": "TOP MAP INDIEN",
+   "title": "Best indian restaurants in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
+   "places_on_map": 7,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  },
+  {
+   "id": "wine",
+   "type": "cuisine",
+   "name": "TOP MAP VINS",
+   "title": "Best wine bars and wine shops in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
+   "places_on_map": 8,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  },
+  {
+   "id": "seafood",
+   "type": "cuisine",
+   "name": "TOP MAP POISSON",
+   "title": "Best fish and seafood restaurants in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
+   "places_on_map": 7,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "vegan",
+   "type": "cuisine",
+   "name": "TOP MAP VEGAN",
+   "title": "Best vegan restaurants in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
+   "places_on_map": 9,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "poke",
+   "type": "cuisine",
+   "name": "TOP MAP POKE",
+   "title": "Best poke bowl restaurants in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
+   "places_on_map": 12,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  },
+  {
+   "id": "brunch",
+   "type": "cuisine",
+   "name": "TOP MAP BRUNCH",
+   "title": "Best brunch spots in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8",
+   "places_on_map": 4,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+  },
+  {
+   "id": "sweets",
+   "type": "cuisine",
+   "name": "TOP MAP SWEETS",
+   "title": "Best sweets, ice cream and desserts in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/pLBrCxi853uGdRZk7",
+   "places_on_map": 3,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP SWEETS — https://maps.app.goo.gl/pLBrCxi853uGdRZk7"
+  },
+  {
+   "id": "cocktails",
+   "type": "cuisine",
+   "name": "TOP MAP COCKTAILS",
+   "title": "Best cocktail bars in Paris, rated 4.8+",
+   "share_url": "https://maps.app.goo.gl/acfDxqD7VhH7PQNf6",
+   "places_on_map": 1,
+   "status": "live",
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP COCKTAILS — https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+  },
+  {
+   "id": "date-1",
+   "type": "occasion",
+   "name": null,
+   "title": "Date night in Paris, price band 1 (lowest budget) (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "date-2",
+   "type": "occasion",
+   "name": null,
+   "title": "Date night in Paris, price band 2 (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "date-3",
+   "type": "occasion",
+   "name": null,
+   "title": "Date night in Paris, price band 3 (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "date-4",
+   "type": "occasion",
+   "name": null,
+   "title": "Date night in Paris, price band 4 (highest budget) (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "birthday",
+   "type": "occasion",
+   "name": null,
+   "title": "Restaurants for a birthday dinner in Paris (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "groups-8-plus",
+   "type": "occasion",
+   "name": null,
+   "title": "Restaurants for groups of 8 or more in Paris (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "business",
+   "type": "occasion",
+   "name": null,
+   "title": "Business lunch and dinner restaurants in Paris (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "family",
+   "type": "occasion",
+   "name": null,
+   "title": "Family-friendly restaurants in Paris (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "solo",
+   "type": "occasion",
+   "name": null,
+   "title": "Restaurants to eat well on your own in Paris (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  },
+  {
+   "id": "experience",
+   "type": "occasion",
+   "name": null,
+   "title": "Memorable-experience restaurants in Paris (rated 4.8+)",
+   "share_url": null,
+   "places_on_map": null,
+   "status": "planned",
+   "citation": null
+  }
+ ]
+}

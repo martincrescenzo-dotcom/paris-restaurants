@@ -1,0 +1,26 @@
+{
+ "id": "p461",
+ "place_id": "ChIJTSY4lhhv5kcRSw7ZfUxlGN4",
+ "name": "Les Frérots Burger bistrot",
+ "arrondissement": 17,
+ "address": "117 Rue des Dames, 75017 Paris, France",
+ "location": null,
+ "cuisines": [
+  "burger"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Fr%C3%A9rots+Burger++bistrot&query_place_id=ChIJTSY4lhhv5kcRSw7ZfUxlGN4",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "burgers",
+   "name": "TOP MAP BURGERS",
+   "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+}

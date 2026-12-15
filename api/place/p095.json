@@ -1,0 +1,23 @@
+{
+ "id": "p095",
+ "place_id": "ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
+ "name": "Bacini",
+ "arrondissement": 9,
+ "address": "27 Rue de Douai, 75009 Paris, France",
+ "location": {
+  "lat": 48.882362099999995,
+  "lng": 2.3328895999999997,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bacini&query_place_id=ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

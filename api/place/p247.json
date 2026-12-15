@@ -1,0 +1,31 @@
+{
+ "id": "p247",
+ "place_id": "ChIJS_Uzo9Vt5kcRw8j6to6AC14",
+ "name": "the friendly kitchen",
+ "arrondissement": 11,
+ "address": "8 Rue Popincourt, 75011 Paris, France",
+ "location": null,
+ "cuisines": [
+  "vegan"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=the+friendly+kitchen&query_place_id=ChIJS_Uzo9Vt5kcRw8j6to6AC14",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "vegan",
+   "name": "TOP MAP VEGAN",
+   "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+}

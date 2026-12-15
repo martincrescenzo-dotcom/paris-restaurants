@@ -1,0 +1,24 @@
+{
+ "id": "p342",
+ "place_id": "ChIJ3zQTbSFx5kcRx4Ev2wLkhOA",
+ "name": "Hkook",
+ "arrondissement": 14,
+ "address": "11 Rue Jonquoy, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hkook&query_place_id=ChIJ3zQTbSFx5kcRx4Ev2wLkhOA",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

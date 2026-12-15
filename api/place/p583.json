@@ -1,0 +1,19 @@
+{
+ "id": "p583",
+ "place_id": "ChIJ5038LTZt5kcR5kLU-mm74sc",
+ "name": "Grazia Maria",
+ "arrondissement": 20,
+ "address": "13 bis Rue du Borrégo, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grazia+Maria&query_place_id=ChIJ5038LTZt5kcR5kLU-mm74sc",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "p077",
+ "place_id": "ChIJxU_Ahelx5kcRjHgSF7ySCsY",
+ "name": "Poissonnerie Viot",
+ "arrondissement": 6,
+ "address": "6 Rue Lobineau, 75006 Paris, France",
+ "location": {
+  "lat": 48.851881999999996,
+  "lng": 2.3362286,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "seafood"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Poissonnerie+Viot&query_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY",
+ "in_lists": [
+  {
+   "id": "seafood",
+   "name": "TOP MAP POISSON",
+   "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+}

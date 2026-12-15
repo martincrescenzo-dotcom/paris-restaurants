@@ -1,0 +1,19 @@
+{
+ "id": "p259",
+ "place_id": "ChIJg7m9UW9y5kcRbKduMsUbyN0",
+ "name": "Aux Regals",
+ "arrondissement": 12,
+ "address": "17 Rue du Dr Goujon, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aux+Regals&query_place_id=ChIJg7m9UW9y5kcRbKduMsUbyN0",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

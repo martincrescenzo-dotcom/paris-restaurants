@@ -1,0 +1,31 @@
+{
+ "id": "p164",
+ "place_id": "ChIJpQC1MmVt5kcROSolTViv2TQ",
+ "name": "A Smorfia Pizzeria",
+ "arrondissement": 11,
+ "address": "158 Rue Saint-Maur, 75011 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=A+Smorfia+Pizzeria&query_place_id=ChIJpQC1MmVt5kcROSolTViv2TQ",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p511",
+ "place_id": "ChIJEZks1Qpv5kcRSb8fy4BsAqQ",
+ "name": "Chez Pitou",
+ "arrondissement": 18,
+ "address": "28 Rue Tholozé, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Pitou&query_place_id=ChIJEZks1Qpv5kcRSb8fy4BsAqQ",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

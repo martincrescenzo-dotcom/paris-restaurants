@@ -1,0 +1,19 @@
+{
+ "id": "p492",
+ "place_id": "ChIJMW_jOgqS40IRVzUnwQ5SJVA",
+ "name": "Very French Beans | Café • Kitchen • British Deli",
+ "arrondissement": 17,
+ "address": "18 Rue Boursault, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Very+French+Beans+%7C+Caf%C3%A9+%E2%80%A2+Kitchen+%E2%80%A2+British+Deli&query_place_id=ChIJMW_jOgqS40IRVzUnwQ5SJVA",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

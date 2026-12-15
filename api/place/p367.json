@@ -1,0 +1,19 @@
+{
+ "id": "p367",
+ "place_id": "ChIJ__8ruMhx5kcRYaR8gJpeAvo",
+ "name": "Restaurant MONTÉE",
+ "arrondissement": 14,
+ "address": "9 Rue Léopold Robert, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+MONT%C3%89E&query_place_id=ChIJ__8ruMhx5kcRYaR8gJpeAvo",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

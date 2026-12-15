@@ -1,0 +1,26 @@
+{
+ "id": "p111",
+ "place_id": "ChIJ-9EC0-xv5kcR-kti5w4dnoE",
+ "name": "La cantine de Sam",
+ "arrondissement": 9,
+ "address": "50 Rue Catherine de la Rochefoucauld, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "vegan"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+cantine+de+Sam&query_place_id=ChIJ-9EC0-xv5kcR-kti5w4dnoE",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "vegan",
+   "name": "TOP MAP VEGAN",
+   "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+}

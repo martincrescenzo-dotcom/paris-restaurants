@@ -1,0 +1,19 @@
+{
+ "id": "p515",
+ "place_id": "ChIJEZd5BLZv5kcRGNhxIwpck10",
+ "name": "DEVOTIONS Café",
+ "arrondissement": 18,
+ "address": "5 Rue Ramey, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DEVOTIONS+Caf%C3%A9&query_place_id=ChIJEZd5BLZv5kcRGNhxIwpck10",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

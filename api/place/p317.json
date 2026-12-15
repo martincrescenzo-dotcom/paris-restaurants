@@ -1,0 +1,26 @@
+{
+ "id": "p317",
+ "place_id": "ChIJbUv6gF9x5kcR4D6_z44YS8E",
+ "name": "Le WokCafe Paris",
+ "arrondissement": 13,
+ "address": "33 Rue Pascal, 75013 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+WokCafe+Paris&query_place_id=ChIJbUv6gF9x5kcR4D6_z44YS8E",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

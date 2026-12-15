@@ -1,0 +1,31 @@
+{
+ "id": "p449",
+ "place_id": "ChIJA5VNrZVv5kcRzIAWFA25Clk",
+ "name": "FUSI SUSHI",
+ "arrondissement": 17,
+ "address": "24 Rue Poncelet, 75017 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=FUSI+SUSHI&query_place_id=ChIJA5VNrZVv5kcRzIAWFA25Clk",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "p081",
+ "place_id": "ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
+ "name": "Ravioli Queen 苗姐家手工饺子馆7区",
+ "arrondissement": 7,
+ "address": "27 Rue Augereau, 75007 Paris, France",
+ "location": {
+  "lat": 48.8566392,
+  "lng": 2.3026706,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ravioli+Queen+%E8%8B%97%E5%A7%90%E5%AE%B6%E6%89%8B%E5%B7%A5%E9%A5%BA%E5%AD%90%E9%A6%867%E5%8C%BA&query_place_id=ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

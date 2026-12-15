@@ -1,0 +1,19 @@
+{
+ "id": "p117",
+ "place_id": null,
+ "name": "Les Invisibles",
+ "arrondissement": 9,
+ "address": "18 Cité Bergère,, 75009 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps?cid=13303421125804945842",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

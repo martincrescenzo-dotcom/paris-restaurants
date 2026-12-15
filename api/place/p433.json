@@ -1,0 +1,24 @@
+{
+ "id": "p433",
+ "place_id": "ChIJaZF2JQ575kcRSbyToMjGPcM",
+ "name": "SAPORE",
+ "arrondissement": 16,
+ "address": "82 Rue Boileau, 75016 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SAPORE&query_place_id=ChIJaZF2JQ575kcRSbyToMjGPcM",
+ "in_lists": [
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+}

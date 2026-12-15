@@ -1,0 +1,25 @@
+{
+ "id": "p001",
+ "place_id": "ChIJadj6W_tv5kcRXkz_rc9ZreU",
+ "name": "Café Courtial la Crêpe",
+ "arrondissement": 1,
+ "address": "2 Rue Sauval, 75001 Paris, France",
+ "location": {
+  "lat": 48.8615925,
+  "lng": 2.3424419999999997,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Courtial++la+Cr%C3%AApe&query_place_id=ChIJadj6W_tv5kcRXkz_rc9ZreU",
+ "in_lists": [
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

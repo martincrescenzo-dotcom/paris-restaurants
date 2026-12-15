@@ -1,0 +1,24 @@
+{
+ "id": "p202",
+ "place_id": "ChIJwXqkdfdt5kcRyCmG8vJG0BE",
+ "name": "JJ Beaumarchais",
+ "arrondissement": 11,
+ "address": "92 Bd Beaumarchais, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=JJ+Beaumarchais&query_place_id=ChIJwXqkdfdt5kcRyCmG8vJG0BE",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

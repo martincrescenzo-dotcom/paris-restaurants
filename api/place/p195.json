@@ -1,0 +1,26 @@
+{
+ "id": "p195",
+ "place_id": "ChIJG6qb9Udt5kcR_i-B42z72So",
+ "name": "Delhi Bazaar",
+ "arrondissement": 11,
+ "address": "71 Rue Servan, 75011 Paris, France",
+ "location": null,
+ "cuisines": [
+  "indian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Delhi+Bazaar&query_place_id=ChIJG6qb9Udt5kcR_i-B42z72So",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "indian",
+   "name": "TOP MAP INDIEN",
+   "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p326",
+ "place_id": "ChIJc4qHJyVx5kcR-aVo1GRDJy4",
+ "name": "SOCOA - Bar a Tapas",
+ "arrondissement": 13,
+ "address": "112 Av. d'Ivry, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOCOA+-+Bar+a+Tapas&query_place_id=ChIJc4qHJyVx5kcR-aVo1GRDJy4",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

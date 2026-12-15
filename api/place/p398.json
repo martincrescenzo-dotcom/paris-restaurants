@@ -1,0 +1,19 @@
+{
+ "id": "p398",
+ "place_id": "ChIJY1H6RkFx5kcRhq8G3Rso-rE",
+ "name": "Misu",
+ "arrondissement": 15,
+ "address": "8 bis Rue Falguière, 75015 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Misu&query_place_id=ChIJY1H6RkFx5kcRhq8G3Rso-rE",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+}

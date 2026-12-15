@@ -1,0 +1,19 @@
+{
+ "id": "p374",
+ "place_id": "ChIJ1aA85VJx5kcRH_Jo6mIkLhY",
+ "name": "Bistrot 15",
+ "arrondissement": 15,
+ "address": "1 Rue Aristide Maillol, 99 Rue Falguière, 75015 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+15&query_place_id=ChIJ1aA85VJx5kcRH_Jo6mIkLhY",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+}

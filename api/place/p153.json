@@ -1,0 +1,21 @@
+{
+ "id": "p153",
+ "place_id": "ChIJ8cy192Zv5kcR8QxsLhcMITo",
+ "name": "NAMDO - Cuisine Coréenne",
+ "arrondissement": 10,
+ "address": "43 Rue de Chabrol, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=NAMDO+-+Cuisine+Cor%C3%A9enne&query_place_id=ChIJ8cy192Zv5kcR8QxsLhcMITo",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

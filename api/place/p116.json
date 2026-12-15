@@ -1,0 +1,19 @@
+{
+ "id": "p116",
+ "place_id": "ChIJ5_osjmBv5kcRVlSvFyui9oM",
+ "name": "Les Confrères",
+ "arrondissement": 9,
+ "address": "57 Rue Rodier, 75009 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Confr%C3%A8res&query_place_id=ChIJ5_osjmBv5kcRVlSvFyui9oM",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

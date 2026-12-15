@@ -1,0 +1,21 @@
+{
+ "id": "p157",
+ "place_id": "ChIJHVApmw5u5kcRFxz4fuR4sWQ",
+ "name": "Restaurant Assanabel République: Cuisine libanaise",
+ "arrondissement": 10,
+ "address": "6 Rue Pierre Chausson, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Assanabel+R%C3%A9publique%3A+Cuisine+libanaise&query_place_id=ChIJHVApmw5u5kcRFxz4fuR4sWQ",
+ "in_lists": [
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

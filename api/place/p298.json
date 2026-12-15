@@ -1,0 +1,26 @@
+{
+ "id": "p298",
+ "place_id": "ChIJB4j4dERx5kcRTCKWCbIMQyU",
+ "name": "Buja Végétarien",
+ "arrondissement": 13,
+ "address": "19 Rue du Père Guérin, 75013 Paris, France",
+ "location": null,
+ "cuisines": [
+  "vegan"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Buja+V%C3%A9g%C3%A9tarien&query_place_id=ChIJB4j4dERx5kcRTCKWCbIMQyU",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "vegan",
+   "name": "TOP MAP VEGAN",
+   "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+}

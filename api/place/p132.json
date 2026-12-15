@@ -1,0 +1,21 @@
+{
+ "id": "p132",
+ "place_id": "ChIJx0sYPMlv5kcRaOMIK8caQNY",
+ "name": "SOYUM - Poulet frit Coréen",
+ "arrondissement": 9,
+ "address": "12 Rue de Clichy, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOYUM+-+Poulet+frit+Cor%C3%A9en&query_place_id=ChIJx0sYPMlv5kcRaOMIK8caQNY",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

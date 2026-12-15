@@ -1,0 +1,25 @@
+{
+ "id": "p085",
+ "place_id": "ChIJ3V68g8Zv5kcRviazXz56y2g",
+ "name": "Komatsubaki Paris",
+ "arrondissement": 8,
+ "address": "3 Rue d'Artois, 75008 Paris, France",
+ "location": {
+  "lat": 48.872240999999995,
+  "lng": 2.3086949999999997,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Komatsubaki+Paris&query_place_id=ChIJ3V68g8Zv5kcRviazXz56y2g",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

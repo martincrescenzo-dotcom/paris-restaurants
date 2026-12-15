@@ -1,0 +1,24 @@
+{
+ "id": "p593",
+ "place_id": "ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+ "name": "Restaurant Enat",
+ "arrondissement": 20,
+ "address": "312 Rue des Pyrénées, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Enat&query_place_id=ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

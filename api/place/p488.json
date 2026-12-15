@@ -1,0 +1,26 @@
+{
+ "id": "p488",
+ "place_id": "ChIJUfJf04hx5kcRJmrbk6m3xyM",
+ "name": "Soleil Hanoi",
+ "arrondissement": 17,
+ "address": "38 Rue Laugier, 75017 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Soleil+Hanoi&query_place_id=ChIJUfJf04hx5kcRJmrbk6m3xyM",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p217",
+ "place_id": "ChIJjUm8ePVt5kcRw2gFkfQAtD4",
+ "name": "La réserve",
+ "arrondissement": 11,
+ "address": "44 Rue Léon Frot, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+r%C3%A9serve&query_place_id=ChIJjUm8ePVt5kcRw2gFkfQAtD4",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

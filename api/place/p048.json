@@ -1,0 +1,23 @@
+{
+ "id": "p048",
+ "place_id": "ChIJI7jEef5x5kcRkWRFsJD96So",
+ "name": "Bistro des Lettres",
+ "arrondissement": 5,
+ "address": "52 Bd Saint-Germain, 75005 Paris, France",
+ "location": {
+  "lat": 48.85000050000001,
+  "lng": 2.3497224,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

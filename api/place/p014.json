@@ -1,0 +1,25 @@
+{
+ "id": "p014",
+ "place_id": "ChIJIYlShxdu5kcRsfCuNM60TpM",
+ "name": "Johana's Fish & Chips",
+ "arrondissement": 2,
+ "address": "30 Rue Saint-Sauveur, 75002 Paris, France",
+ "location": {
+  "lat": 48.8662943,
+  "lng": 2.3475926,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "seafood"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Johana%27s+Fish+%26+Chips&query_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM",
+ "in_lists": [
+  {
+   "id": "seafood",
+   "name": "TOP MAP POISSON",
+   "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+}

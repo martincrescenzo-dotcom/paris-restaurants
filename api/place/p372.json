@@ -1,0 +1,26 @@
+{
+ "id": "p372",
+ "place_id": "ChIJ1SSq7Fpx5kcRMTDSfH9zN9k",
+ "name": "Yummy Noodles 渔米酸菜鱼 川菜",
+ "arrondissement": 14,
+ "address": "17B Rue Campagne Première, 75014 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yummy+Noodles+%E6%B8%94%E7%B1%B3%E9%85%B8%E8%8F%9C%E9%B1%BC+%E5%B7%9D%E8%8F%9C&query_place_id=ChIJ1SSq7Fpx5kcRMTDSfH9zN9k",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

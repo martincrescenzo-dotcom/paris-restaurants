@@ -1,0 +1,19 @@
+{
+ "id": "p180",
+ "place_id": "ChIJNa3Z1ghy5kcRzOrEL3R9qck",
+ "name": "Bodega Potxolo",
+ "arrondissement": 11,
+ "address": "7 Rue de la Forge Royale, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bodega+Potxolo&query_place_id=ChIJNa3Z1ghy5kcRzOrEL3R9qck",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "p379",
+ "place_id": "ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
+ "name": "Fratelli Castellano",
+ "arrondissement": 15,
+ "address": "43 Rue Fondary, 75015 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fratelli+Castellano&query_place_id=ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

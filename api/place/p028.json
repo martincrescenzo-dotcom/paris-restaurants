@@ -1,0 +1,23 @@
+{
+ "id": "p028",
+ "place_id": "ChIJS7juq3dv5kcRnPpYcboCQp8",
+ "name": "Chez Eating",
+ "arrondissement": 3,
+ "address": "45 Rue Volta, 75003 Paris, France",
+ "location": {
+  "lat": 48.8668257,
+  "lng": 2.3580525999999997,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Eating&query_place_id=ChIJS7juq3dv5kcRnPpYcboCQp8",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

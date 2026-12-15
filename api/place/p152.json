@@ -1,0 +1,21 @@
+{
+ "id": "p152",
+ "place_id": "ChIJy4ZPFOJt5kcRxxE6jOjnxE4",
+ "name": "Marcus Pizze Amore",
+ "arrondissement": 10,
+ "address": "4 Rue Bichat, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marcus+Pizze+Amore&query_place_id=ChIJy4ZPFOJt5kcRxxE6jOjnxE4",
+ "in_lists": [
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

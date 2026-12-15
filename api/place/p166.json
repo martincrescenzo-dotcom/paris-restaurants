@@ -1,0 +1,19 @@
+{
+ "id": "p166",
+ "place_id": "ChIJy1sily9z5kcRH0Fqx8I1ssg",
+ "name": "Agria Coffee-Shop",
+ "arrondissement": 11,
+ "address": "171 Bd Voltaire, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Agria+Coffee-Shop&query_place_id=ChIJy1sily9z5kcRH0Fqx8I1ssg",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

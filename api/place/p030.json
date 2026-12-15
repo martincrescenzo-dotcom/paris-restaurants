@@ -1,0 +1,25 @@
+{
+ "id": "p030",
+ "place_id": "ChIJMerciHZv5kcRqR9sjSRR00s",
+ "name": "Joon \"Restaurant Népalais\"",
+ "arrondissement": 3,
+ "address": "13 Rue Commines, 75003 Paris, France",
+ "location": {
+  "lat": 48.8621061,
+  "lng": 2.3658316999999998,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Joon+%22Restaurant+N%C3%A9palais%22&query_place_id=ChIJMerciHZv5kcRqR9sjSRR00s",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

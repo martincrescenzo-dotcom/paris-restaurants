@@ -1,0 +1,19 @@
+{
+ "id": "p580",
+ "place_id": "ChIJnx0x1hFt5kcRIFLI-_K4Y98",
+ "name": "Comme Chez Toi",
+ "arrondissement": 20,
+ "address": "337 Rue des Pyrénées, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Comme+Chez+Toi&query_place_id=ChIJnx0x1hFt5kcRIFLI-_K4Y98",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

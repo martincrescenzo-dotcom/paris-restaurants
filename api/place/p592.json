@@ -1,0 +1,19 @@
+{
+ "id": "p592",
+ "place_id": "ChIJmeD9hC9t5kcRw-MdIK-P9eo",
+ "name": "Pavillon aux Pivoines",
+ "arrondissement": 20,
+ "address": "21 Rue des Couronnes, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pavillon+aux+Pivoines&query_place_id=ChIJmeD9hC9t5kcRw-MdIK-P9eo",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

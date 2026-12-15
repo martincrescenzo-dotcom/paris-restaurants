@@ -1,0 +1,23 @@
+{
+ "id": "p093",
+ "place_id": "ChIJ75_tDgBv5kcRXaaFdvxh4Ac",
+ "name": "Atelier Malatang",
+ "arrondissement": 9,
+ "address": "3 Rue Richer, 75009 Paris, France",
+ "location": {
+  "lat": 48.8739705,
+  "lng": 2.3475082,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Atelier+Malatang&query_place_id=ChIJ75_tDgBv5kcRXaaFdvxh4Ac",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

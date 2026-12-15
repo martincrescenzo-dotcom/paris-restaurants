@@ -1,0 +1,19 @@
+{
+ "id": "p527",
+ "place_id": "ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
+ "name": "La Fa Brïk",
+ "arrondissement": 18,
+ "address": "49 Rue Ordener, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Fa+Br%C3%AFk&query_place_id=ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

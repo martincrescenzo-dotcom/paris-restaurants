@@ -1,0 +1,23 @@
+{
+ "id": "p002",
+ "place_id": "ChIJcdQdeONv5kcRkBbsstAd38w",
+ "name": "GuLi",
+ "arrondissement": 1,
+ "address": "34 Rue du Mont Thabor, 75001 Paris, France",
+ "location": {
+  "lat": 48.8663958,
+  "lng": 2.3266753,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GuLi&query_place_id=ChIJcdQdeONv5kcRkBbsstAd38w",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

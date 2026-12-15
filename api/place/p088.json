@@ -1,0 +1,25 @@
+{
+ "id": "p088",
+ "place_id": "ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
+ "name": "Okamé",
+ "arrondissement": 8,
+ "address": "235 Rue du Faubourg Saint-Honoré, 75008 Paris, France",
+ "location": {
+  "lat": 48.8774125,
+  "lng": 2.2988695999999997,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Okam%C3%A9&query_place_id=ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

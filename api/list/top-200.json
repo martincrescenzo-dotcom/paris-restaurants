@@ -1,0 +1,4523 @@
+{
+ "collection": {
+  "id": "list/top-200",
+  "title": "Top 200 restaurants in Paris (Google rating 4.8+)",
+  "type": "list",
+  "google_maps_list": {
+   "name": "BIG MAP TOP 200",
+   "share_url": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+   "places_on_map": 200
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 192,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/top-200/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/list/top-200.md"
+ },
+ "places": [
+  {
+   "id": "p164",
+   "place_id": "ChIJpQC1MmVt5kcROSolTViv2TQ",
+   "name": "A Smorfia Pizzeria",
+   "arrondissement": 11,
+   "address": "158 Rue Saint-Maur, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=A+Smorfia+Pizzeria&query_place_id=ChIJpQC1MmVt5kcROSolTViv2TQ",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p165",
+   "place_id": "ChIJzztiaENt5kcRcdB70FUQ87E",
+   "name": "Acmé",
+   "arrondissement": 11,
+   "address": "16 Rue de l'Asile Popincourt, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Acm%C3%A9&query_place_id=ChIJzztiaENt5kcRcdB70FUQ87E",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p496",
+   "place_id": "ChIJ81Z3EIhv5kcR-eurCHPgU14",
+   "name": "adraba",
+   "arrondissement": 18,
+   "address": "40 Rue Véron, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=adraba&query_place_id=ChIJ81Z3EIhv5kcR-eurCHPgU14",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p079",
+   "place_id": "ChIJW0ICZg5v5kcRvyEFYPJKYxo",
+   "name": "Akabeko - Restaurant fusion franco japonais",
+   "arrondissement": 7,
+   "address": "40 Rue de l'Université, 75007 Paris, France",
+   "location": {
+    "lat": 48.8576715,
+    "lng": 2.3283996,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Akabeko+-+Restaurant+fusion+franco+japonais&query_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p138",
+   "place_id": "ChIJnfs7r4Jv5kcRUCy2uu3yi8w",
+   "name": "Almydan - Restaurant libanais Paris 10",
+   "arrondissement": 10,
+   "address": "160 Rue du Faubourg Poissonnière, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Almydan+-+Restaurant+libanais+Paris+10&query_place_id=ChIJnfs7r4Jv5kcRUCy2uu3yi8w",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p499",
+   "place_id": "ChIJkT3sLqhv5kcRPfbrX2E5u18",
+   "name": "Aléa",
+   "arrondissement": 18,
+   "address": "39 Rue Lamarck, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Al%C3%A9a&query_place_id=ChIJkT3sLqhv5kcRPfbrX2E5u18",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p070",
+   "place_id": "ChIJ660fev5x5kcRpI1e5zXVhr8",
+   "name": "Ambos Restaurant",
+   "arrondissement": 6,
+   "address": "38 Rue de Vaugirard, 75006 Paris, France",
+   "location": {
+    "lat": 48.8493205,
+    "lng": 2.3352239999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ambos+Restaurant&query_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p575",
+   "place_id": "ChIJpxx4NHdt5kcRfHxXE4wks4M",
+   "name": "Annali",
+   "arrondissement": 20,
+   "address": "74 Rue Belgrand, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Annali&query_place_id=ChIJpxx4NHdt5kcRfHxXE4wks4M",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p502",
+   "place_id": "ChIJT12Ozq9v5kcRFRGAf-22aq8",
+   "name": "Ardi Concept Store",
+   "arrondissement": 18,
+   "address": "10-12 All. Lydia Becker, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ardi+Concept+Store&query_place_id=ChIJT12Ozq9v5kcRFRGAf-22aq8",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p255",
+   "place_id": "ChIJtfeleOhz5kcR6uxn9YnLGBI",
+   "name": "Atelier Kemia",
+   "arrondissement": 12,
+   "address": "15 Rue Emilio Castelar, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Atelier+Kemia&query_place_id=ChIJtfeleOhz5kcR6uxn9YnLGBI",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p093",
+   "place_id": "ChIJ75_tDgBv5kcRXaaFdvxh4Ac",
+   "name": "Atelier Malatang",
+   "arrondissement": 9,
+   "address": "3 Rue Richer, 75009 Paris, France",
+   "location": {
+    "lat": 48.8739705,
+    "lng": 2.3475082,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Atelier+Malatang&query_place_id=ChIJ75_tDgBv5kcRXaaFdvxh4Ac",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p094",
+   "place_id": "ChIJpxj5jLNv5kcRuynGpt5td0I",
+   "name": "Au 88 bar à salades & patates au four garnies",
+   "arrondissement": 9,
+   "address": "88 Rue Blanche, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+88+bar+%C3%A0+salades+%26+patates+au+four+garnies&query_place_id=ChIJpxj5jLNv5kcRuynGpt5td0I",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p257",
+   "place_id": "ChIJIxE8lWNz5kcRo1QxEWMozy8",
+   "name": "Au Cochon Volant",
+   "arrondissement": 12,
+   "address": "15 Rue Jules César, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+Cochon+Volant&query_place_id=ChIJIxE8lWNz5kcRo1QxEWMozy8",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "p170",
+   "place_id": "ChIJM9-35zlt5kcRllSr_L4eSKg",
+   "name": "Ayahuma Restaurant",
+   "arrondissement": 11,
+   "address": "74 Rue Léon Frot, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ayahuma+Restaurant&query_place_id=ChIJM9-35zlt5kcRllSr_L4eSKg",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p037",
+   "place_id": "ChIJXafW7Bpx5kcRLCOtDXT-7SE",
+   "name": "B.Better",
+   "arrondissement": 4,
+   "address": "26 Rue Beautreillis, 75004 Paris, France",
+   "location": {
+    "lat": 48.853589299999996,
+    "lng": 2.3644487,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "vegan"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B.Better&query_place_id=ChIJXafW7Bpx5kcRLCOtDXT-7SE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    },
+    {
+     "id": "vegan",
+     "name": "TOP MAP VEGAN",
+     "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "p095",
+   "place_id": "ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
+   "name": "Bacini",
+   "arrondissement": 9,
+   "address": "27 Rue de Douai, 75009 Paris, France",
+   "location": {
+    "lat": 48.882362099999995,
+    "lng": 2.3328895999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bacini&query_place_id=ChIJ-ZwivRZv5kcRp7SNNBl-dPw",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p505",
+   "place_id": "ChIJCcbgU1Zv5kcR5J-niMIEA4g",
+   "name": "Bicoques",
+   "arrondissement": 18,
+   "address": "29 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bicoques&query_place_id=ChIJCcbgU1Zv5kcR5J-niMIEA4g",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p048",
+   "place_id": "ChIJI7jEef5x5kcRkWRFsJD96So",
+   "name": "Bistro des Lettres",
+   "arrondissement": 5,
+   "address": "52 Bd Saint-Germain, 75005 Paris, France",
+   "location": {
+    "lat": 48.85000050000001,
+    "lng": 2.3497224,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p442",
+   "place_id": "ChIJ9fbfObFv5kcRcV5IBTyol9Y",
+   "name": "Bistro Djougo",
+   "arrondissement": 17,
+   "address": "15 Rue d'Armaillé, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro+Djougo&query_place_id=ChIJ9fbfObFv5kcRcV5IBTyol9Y",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p336",
+   "place_id": "ChIJw1zvYgxx5kcR9PVaG9WbDEE",
+   "name": "Bistrot Basilic",
+   "arrondissement": 14,
+   "address": "34 Rue Pierre Larousse, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Basilic&query_place_id=ChIJw1zvYgxx5kcR9PVaG9WbDEE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p026",
+   "place_id": "ChIJzX94Mqpv5kcR789tzbYvWzc",
+   "name": "Bistrot Instinct",
+   "arrondissement": 3,
+   "address": "19 Rue de Picardie, 75003 Paris, France",
+   "location": {
+    "lat": 48.8637192,
+    "lng": 2.3625889,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Instinct&query_place_id=ChIJzX94Mqpv5kcR789tzbYvWzc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p096",
+   "place_id": "ChIJOw-KKP9v5kcRi1QDm5ojkXI",
+   "name": "BISTROT KINZO",
+   "arrondissement": 9,
+   "address": "13 Rue Rougemont, 75009 Paris, France",
+   "location": {
+    "lat": 48.8720575,
+    "lng": 2.3459016,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BISTROT+KINZO&query_place_id=ChIJOw-KKP9v5kcRi1QDm5ojkXI",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p177",
+   "place_id": "ChIJN4EGozVz5kcRcL9OSHhiPWE",
+   "name": "Blanca Restaurant",
+   "arrondissement": 11,
+   "address": "34 Rue Keller, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Blanca+Restaurant&query_place_id=ChIJN4EGozVz5kcRcL9OSHhiPWE",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p600",
+   "place_id": null,
+   "name": "Bombance",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bombance+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p027",
+   "place_id": "ChIJjyA79Hdz5kcRNbvI7ozbKFE",
+   "name": "BOUKAN CARIBBEAN SMOKEHOUSE",
+   "arrondissement": 3,
+   "address": "16 Rue Dupetit-Thouars, 75003 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BOUKAN+CARIBBEAN+SMOKEHOUSE&query_place_id=ChIJjyA79Hdz5kcRNbvI7ozbKFE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p508",
+   "place_id": "ChIJjQFmrDBv5kcRpJBfAM6t1UQ",
+   "name": "Breton",
+   "arrondissement": 18,
+   "address": "11 Rue Joseph Dijon, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Breton&query_place_id=ChIJjQFmrDBv5kcRpJBfAM6t1UQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p097",
+   "place_id": "ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
+   "name": "Brocart",
+   "arrondissement": 9,
+   "address": "1 Rue de Maubeuge, 75009 Paris, France",
+   "location": {
+    "lat": 48.8762725,
+    "lng": 2.34048,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brocart&query_place_id=ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p415",
+   "place_id": "ChIJYVhH66Rv5kcR7BH8q6HHUKs",
+   "name": "burger 47",
+   "arrondissement": 16,
+   "address": "47 Av. Raymond Poincaré, 75116 Paris, France",
+   "location": null,
+   "cuisines": [
+    "burger"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=burger+47&query_place_id=ChIJYVhH66Rv5kcR7BH8q6HHUKs",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    },
+    {
+     "id": "burgers",
+     "name": "TOP MAP BURGERS",
+     "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "p443",
+   "place_id": "ChIJjfZdPk1u5kcRqfJsyU_jrgw",
+   "name": "Buzkashi Restaurant",
+   "arrondissement": 17,
+   "address": "7 Rue des Dames, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Buzkashi+Restaurant&query_place_id=ChIJjfZdPk1u5kcRqfJsyU_jrgw",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p183",
+   "place_id": "ChIJ-6DSZf1t5kcRecR2VfaJ28c",
+   "name": "Cellar",
+   "arrondissement": 11,
+   "address": "9 Rue de Crussol, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cellar&query_place_id=ChIJ-6DSZf1t5kcRecR2VfaJ28c",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p579",
+   "place_id": "ChIJa4-n065t5kcRgxwR9_dH1xQ",
+   "name": "Cendrillon",
+   "arrondissement": 20,
+   "address": "50 Rue Piat, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cendrillon&query_place_id=ChIJa4-n065t5kcRgxwR9_dH1xQ",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p601",
+   "place_id": null,
+   "name": "Champotes restaurant Porte de Champerret Paris 17",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Champotes+restaurant+Porte+de+Champerret+Paris+17+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p098",
+   "place_id": "ChIJ__vwIoZv5kcRyW3IkqnaT68",
+   "name": "Chenapan",
+   "arrondissement": 9,
+   "address": "28 Rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris, France",
+   "location": {
+    "lat": 48.879290999999995,
+    "lng": 2.3434312,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chenapan&query_place_id=ChIJ__vwIoZv5kcRyW3IkqnaT68",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p185",
+   "place_id": "ChIJfbvfGNZt5kcR6EQHEdlV2QI",
+   "name": "Chez baya",
+   "arrondissement": 11,
+   "address": "156 Rue Oberkampf, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+baya&query_place_id=ChIJfbvfGNZt5kcR6EQHEdlV2QI",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p028",
+   "place_id": "ChIJS7juq3dv5kcRnPpYcboCQp8",
+   "name": "Chez Eating",
+   "arrondissement": 3,
+   "address": "45 Rue Volta, 75003 Paris, France",
+   "location": {
+    "lat": 48.8668257,
+    "lng": 2.3580525999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Eating&query_place_id=ChIJS7juq3dv5kcRnPpYcboCQp8",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p301",
+   "place_id": "ChIJGQLtxTNx5kcR-ptiI1E2E7g",
+   "name": "Chez Mimi",
+   "arrondissement": 13,
+   "address": "10 Rue Coypel, 75013 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Mimi&query_place_id=ChIJGQLtxTNx5kcR-ptiI1E2E7g",
+   "in_lists": [
+    {
+     "id": "arr-13",
+     "name": "TOP MAP 13 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "p188",
+   "place_id": "ChIJNw5V4Ypt5kcRYR3wsK3hZ6A",
+   "name": "Chez Pradel Bastille",
+   "arrondissement": 11,
+   "address": "3 Rue du Pasteur Wagner, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Pradel+Bastille&query_place_id=ChIJNw5V4Ypt5kcRYR3wsK3hZ6A",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p512",
+   "place_id": "ChIJdwVx3ARv5kcReirFuIQaF3w",
+   "name": "Cocotte et Tire-Bouchon",
+   "arrondissement": 18,
+   "address": "184 Rue Marcadet, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cocotte+et+Tire-Bouchon&query_place_id=ChIJdwVx3ARv5kcReirFuIQaF3w",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p139",
+   "place_id": "ChIJa1SnrDNbbaMR1VZpHq9W8aU",
+   "name": "COMER parís.méxico",
+   "arrondissement": 10,
+   "address": "96 Rue d'Hauteville, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=COMER+par%C3%ADs.m%C3%A9xico&query_place_id=ChIJa1SnrDNbbaMR1VZpHq9W8aU",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p514",
+   "place_id": "ChIJlzZ5eiFv5kcRTu7djqaJZUw",
+   "name": "Creme Restaurant",
+   "arrondissement": 18,
+   "address": "18 Rue Eugène Sue, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Creme+Restaurant&query_place_id=ChIJlzZ5eiFv5kcRTu7djqaJZUw",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p265",
+   "place_id": "ChIJCXVTXilz5kcRkxKPfrCBznE",
+   "name": "Crêperie Le Goéland d'Aligre",
+   "arrondissement": 12,
+   "address": "10 Pl. d'Aligre, 75012 Paris, France",
+   "location": null,
+   "cuisines": [
+    "creperie"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Le+Go%C3%A9land+d%27Aligre&query_place_id=ChIJCXVTXilz5kcRkxKPfrCBznE",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "creperies",
+     "name": "TOP MAP CREPERIES",
+     "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "p142",
+   "place_id": "ChIJiTNEKXFv5kcRH4eirU6dugI",
+   "name": "CUT - Streetfood | Paris 10",
+   "arrondissement": 10,
+   "address": "33 Rue du Faubourg Saint-Martin, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CUT+-+Streetfood+%7C+Paris+10&query_place_id=ChIJiTNEKXFv5kcRH4eirU6dugI",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p084",
+   "place_id": "ChIJj1WdBq5v5kcRy1lYbUDxEkE",
+   "name": "Côté Orient",
+   "arrondissement": 8,
+   "address": "45 Rue de Berri, 75008 Paris, France",
+   "location": {
+    "lat": 48.8745142,
+    "lng": 2.3076564999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%B4t%C3%A9+Orient&query_place_id=ChIJj1WdBq5v5kcRy1lYbUDxEkE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p040",
+   "place_id": "ChIJk6d8saxv5kcR2COb5BoXYpo",
+   "name": "C’est Comme À La Maison - CCALM",
+   "arrondissement": 4,
+   "address": "6 Rue Geoffroy l'Angevin, 75004 Paris, France",
+   "location": {
+    "lat": 48.8606187,
+    "lng": 2.3544723,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=C%E2%80%99est+Comme+%C3%80+La+Maison+-+CCALM&query_place_id=ChIJk6d8saxv5kcR2COb5BoXYpo",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p029",
+   "place_id": "ChIJgbiM9oFv5kcR9ndAP3bqrIg",
+   "name": "Da Melo Cucina Italiana",
+   "arrondissement": 3,
+   "address": "73 Rue des Archives, 75003 Paris, France",
+   "location": {
+    "lat": 48.8627964,
+    "lng": 2.3599323,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Melo+Cucina+Italiana&query_place_id=ChIJgbiM9oFv5kcR9ndAP3bqrIg",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p101",
+   "place_id": "ChIJQ4ip7b1v5kcRPPk2wOrtPwU",
+   "name": "Daqi Daia",
+   "arrondissement": 9,
+   "address": "37 Rue de Maubeuge, 75009 Paris, France",
+   "location": {
+    "lat": 48.8787625,
+    "lng": 2.3460006,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Daqi+Daia&query_place_id=ChIJQ4ip7b1v5kcRPPk2wOrtPwU",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p448",
+   "place_id": "ChIJtW_8hC9v5kcRlGx4rnBVVOw",
+   "name": "Dar Dhiafa",
+   "arrondissement": 17,
+   "address": "44 Rue Guy Môquet, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dar+Dhiafa&query_place_id=ChIJtW_8hC9v5kcRlGx4rnBVVOw",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p602",
+   "place_id": null,
+   "name": "DELTA - Restaurant Paris 6",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DELTA+-+Restaurant+Paris+6+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p516",
+   "place_id": "ChIJGz626YNv5kcRRdj3PBCsdFg",
+   "name": "Dicha",
+   "arrondissement": 18,
+   "address": "1 Rue Letort, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dicha&query_place_id=ChIJGz626YNv5kcRRdj3PBCsdFg",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p517",
+   "place_id": "ChIJ3d-K_tZv5kcRcltqnQwVRAY",
+   "name": "Eat africa - Restaurant africain",
+   "arrondissement": 18,
+   "address": "13 Rue de Suez, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eat+africa+-+Restaurant+africain&query_place_id=ChIJ3d-K_tZv5kcRcltqnQwVRAY",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p518",
+   "place_id": "ChIJ8yVn5XBv5kcRbvVnMiqeUKE",
+   "name": "Ecru Kitchen",
+   "arrondissement": 18,
+   "address": "4 Rue Audran, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ecru+Kitchen&query_place_id=ChIJ8yVn5XBv5kcRbvVnMiqeUKE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p603",
+   "place_id": null,
+   "name": "El Lechón",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=El+Lech%C3%B3n+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p604",
+   "place_id": null,
+   "name": "ELENI (TZEFERAKOS)",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ELENI+%28TZEFERAKOS%29+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p605",
+   "place_id": null,
+   "name": "Faste",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Faste+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p103",
+   "place_id": "ChIJowdIiM1v5kcRg57lTNHp1lw",
+   "name": "Fat Bao",
+   "arrondissement": 9,
+   "address": "10 Rue de la Boule Rouge, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fat+Bao&query_place_id=ChIJowdIiM1v5kcRg57lTNHp1lw",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p606",
+   "place_id": null,
+   "name": "Ficelle",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ficelle+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p104",
+   "place_id": "ChIJVyS6_vJv5kcRczHAlkqvutE",
+   "name": "Fimmina - Pizzeria Paris 9",
+   "arrondissement": 9,
+   "address": "43 Rue Laffitte, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fimmina+-+Pizzeria+Paris+9&query_place_id=ChIJVyS6_vJv5kcRczHAlkqvutE",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p105",
+   "place_id": "ChIJN1c3neFv5kcR_0IR9Oed93s",
+   "name": "Focaccia Mia",
+   "arrondissement": 9,
+   "address": "23 Rue d'Abbeville, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Focaccia+Mia&query_place_id=ChIJN1c3neFv5kcR_0IR9Oed93s",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p341",
+   "place_id": "ChIJeWjT-U9x5kcRynxhHffBBBE",
+   "name": "FOGATA LATINA",
+   "arrondissement": 14,
+   "address": "2 Rue Thibaud, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=FOGATA+LATINA&query_place_id=ChIJeWjT-U9x5kcRynxhHffBBBE",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "p449",
+   "place_id": "ChIJA5VNrZVv5kcRzIAWFA25Clk",
+   "name": "FUSI SUSHI",
+   "arrondissement": 17,
+   "address": "24 Rue Poncelet, 75017 Paris, France",
+   "location": null,
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=FUSI+SUSHI&query_place_id=ChIJA5VNrZVv5kcRzIAWFA25Clk",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p200",
+   "place_id": "ChIJpTNIDGBz5kcRz0M6SsHKzms",
+   "name": "GIAGIA",
+   "arrondissement": 11,
+   "address": "10 Rue St Sabin, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GIAGIA&query_place_id=ChIJpTNIDGBz5kcRz0M6SsHKzms",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p520",
+   "place_id": "ChIJc_I-z3Vv5kcRag4LfRJNpKg",
+   "name": "Gomawo",
+   "arrondissement": 18,
+   "address": "18 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gomawo&query_place_id=ChIJc_I-z3Vv5kcRag4LfRJNpKg",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p109",
+   "place_id": "ChIJcTa2sO9v5kcR6mPKRPR5BgA",
+   "name": "GOSIER",
+   "arrondissement": 9,
+   "address": "27 Rue Rodier, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GOSIER&query_place_id=ChIJcTa2sO9v5kcR6mPKRPR5BgA",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p002",
+   "place_id": "ChIJcdQdeONv5kcRkBbsstAd38w",
+   "name": "GuLi",
+   "arrondissement": 1,
+   "address": "34 Rue du Mont Thabor, 75001 Paris, France",
+   "location": {
+    "lat": 48.8663958,
+    "lng": 2.3266753,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GuLi&query_place_id=ChIJcdQdeONv5kcRkBbsstAd38w",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p072",
+   "place_id": "ChIJl8oH3fRx5kcRMP4vN_R09FM",
+   "name": "HANDO Parisian Handroll",
+   "arrondissement": 6,
+   "address": "89 Rue de Sèvres, 75006 Paris, France",
+   "location": {
+    "lat": 48.8491426,
+    "lng": 2.3222587,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HANDO+Parisian+Handroll&query_place_id=ChIJl8oH3fRx5kcRMP4vN_R09FM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p607",
+   "place_id": null,
+   "name": "Hanoi Pho",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hanoi+Pho+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p011",
+   "place_id": "ChIJefdti7xv5kcRgz6Tvah0-Xw",
+   "name": "Hawa Beirut",
+   "arrondissement": 2,
+   "address": "49 Rue Saint-Sauveur, 75002 Paris, France",
+   "location": {
+    "lat": 48.8661755,
+    "lng": 2.34781,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p012",
+   "place_id": "ChIJqR4IWfhv5kcRBjDWfNBn3ak",
+   "name": "Hawaiian poké",
+   "arrondissement": 2,
+   "address": "152 Rue Montmartre, 75002 Paris, France",
+   "location": {
+    "lat": 48.8695916,
+    "lng": 2.3431517,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p342",
+   "place_id": "ChIJ3zQTbSFx5kcRx4Ev2wLkhOA",
+   "name": "Hkook",
+   "arrondissement": 14,
+   "address": "11 Rue Jonquoy, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hkook&query_place_id=ChIJ3zQTbSFx5kcRx4Ev2wLkhOA",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "p270",
+   "place_id": "ChIJcxnwAjpz5kcRwBq06XXVJ0M",
+   "name": "HuThoPi",
+   "arrondissement": 12,
+   "address": "53 Rue de Charenton, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HuThoPi&query_place_id=ChIJcxnwAjpz5kcRwBq06XXVJ0M",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "p608",
+   "place_id": null,
+   "name": "Huîtrerie Poget & De Witte",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hu%C3%AEtrerie+Poget+%26+De+Witte+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p569",
+   "place_id": "ChIJ5Q5JX1ht5kcRAFu8zYOxU98",
+   "name": "Hélou - Sushi House Scandinave",
+   "arrondissement": 19,
+   "address": "33 Rue de la Villette, 75019 Paris, France",
+   "location": null,
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=H%C3%A9lou+-+Sushi+House+Scandinave&query_place_id=ChIJ5Q5JX1ht5kcRAFu8zYOxU98",
+   "in_lists": [
+    {
+     "id": "arr-19",
+     "name": "TOP MAP 19 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+    },
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p053",
+   "place_id": "ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
+   "name": "Invitez vous chez nous!",
+   "arrondissement": 5,
+   "address": "7 Rue de l'Épée de Bois, 75005 Paris, France",
+   "location": {
+    "lat": 48.841526599999995,
+    "lng": 2.3510272999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Invitez+vous+chez+nous%21&query_place_id=ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p343",
+   "place_id": "ChIJccZfjtJx5kcRuGUNmbZGHJU",
+   "name": "Iris du liban",
+   "arrondissement": 14,
+   "address": "14 Rue Mouton-Duvernet, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Iris+du+liban&query_place_id=ChIJccZfjtJx5kcRuGUNmbZGHJU",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p523",
+   "place_id": "ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+   "name": "Jalaloh Falafel Égyptien",
+   "arrondissement": 18,
+   "address": "85 Rue du Ruisseau, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jalaloh+Falafel+%C3%89gyptien&query_place_id=ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p202",
+   "place_id": "ChIJwXqkdfdt5kcRyCmG8vJG0BE",
+   "name": "JJ Beaumarchais",
+   "arrondissement": 11,
+   "address": "92 Bd Beaumarchais, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=JJ+Beaumarchais&query_place_id=ChIJwXqkdfdt5kcRyCmG8vJG0BE",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p584",
+   "place_id": "ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
+   "name": "KALANK",
+   "arrondissement": 20,
+   "address": "52 Boulevard de Charonne, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KALANK&query_place_id=ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p073",
+   "place_id": "ChIJEZfXAcVx5kcRHQGcF21SLyw",
+   "name": "Kanpai Paris",
+   "arrondissement": 6,
+   "address": "19 Rue Bréa, 75006 Paris, France",
+   "location": {
+    "lat": 48.842895299999995,
+    "lng": 2.3300335999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kanpai+Paris&query_place_id=ChIJEZfXAcVx5kcRHQGcF21SLyw",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p204",
+   "place_id": "ChIJmYUioPht5kcR1dD1xrRTDJs",
+   "name": "Kawamoto",
+   "arrondissement": 11,
+   "address": "43 Rue de la Roquette, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kawamoto&query_place_id=ChIJmYUioPht5kcR1dD1xrRTDJs",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p054",
+   "place_id": "ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+   "name": "Khonkaen Udon Thaï蕉叶泰餐",
+   "arrondissement": 5,
+   "address": "4 Bd de Port-Royal, 75005 Paris, France",
+   "location": {
+    "lat": 48.8370864,
+    "lng": 2.350968,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Khonkaen+Udon+Tha%C3%AF%E8%95%89%E5%8F%B6%E6%B3%B0%E9%A4%90&query_place_id=ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p382",
+   "place_id": "ChIJW-QyTyVx5kcRd9cdDCG59IY",
+   "name": "Kochi 꼬치 串",
+   "arrondissement": 15,
+   "address": "45 Rue de la Convention, 75015 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kochi+%EA%BC%AC%EC%B9%98+%E4%B8%B2&query_place_id=ChIJW-QyTyVx5kcRd9cdDCG59IY",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "p609",
+   "place_id": null,
+   "name": "Kémia Paris",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=K%C3%A9mia+Paris+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p451",
+   "place_id": "ChIJ9cIrW-dv5kcRrK3GfE8hQsw",
+   "name": "L'étoile du Maroc",
+   "arrondissement": 17,
+   "address": "8 bis Rue Lebon, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27%C3%A9toile+du+Maroc&query_place_id=ChIJ9cIrW-dv5kcRrK3GfE8hQsw",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p111",
+   "place_id": "ChIJ-9EC0-xv5kcR-kti5w4dnoE",
+   "name": "La cantine de Sam",
+   "arrondissement": 9,
+   "address": "50 Rue Catherine de la Rochefoucauld, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "vegan"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+cantine+de+Sam&query_place_id=ChIJ-9EC0-xv5kcR-kti5w4dnoE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    },
+    {
+     "id": "vegan",
+     "name": "TOP MAP VEGAN",
+     "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "p524",
+   "place_id": "ChIJt9g4Dm9v5kcRYLT0JlW5V_g",
+   "name": "La Chaise Haute",
+   "arrondissement": 18,
+   "address": "42 Rue Véron, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Chaise+Haute&query_place_id=ChIJt9g4Dm9v5kcRYLT0JlW5V_g",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p145",
+   "place_id": "ChIJPUVkEFZt5kcRy1I69XqKN7I",
+   "name": "La Cuisine de l'Himalaya",
+   "arrondissement": 10,
+   "address": "44 Rue du Faubourg du Temple, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian",
+    "indian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Cuisine+de+l%27Himalaya&query_place_id=ChIJPUVkEFZt5kcRy1I69XqKN7I",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "indian",
+     "name": "TOP MAP INDIEN",
+     "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p386",
+   "place_id": "ChIJndTz8Alx5kcRt5DrDywfyuU",
+   "name": "La Delizia, restaurant & traiteur Italien - Paris 15",
+   "arrondissement": 15,
+   "address": "174 Rue Lecourbe, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Delizia%2C+restaurant+%26+traiteur+Italien+-+Paris+15&query_place_id=ChIJndTz8Alx5kcRt5DrDywfyuU",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p042",
+   "place_id": "ChIJV3WCCANv5kcRAWmNFyHDaoc",
+   "name": "La Focacceria",
+   "arrondissement": 4,
+   "address": "7 Rue de la Verrerie, 75004 Paris, France",
+   "location": {
+    "lat": 48.857078699999995,
+    "lng": 2.355171,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Focacceria&query_place_id=ChIJV3WCCANv5kcRAWmNFyHDaoc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p454",
+   "place_id": "ChIJDw65z6Rv5kcRUcYNSnmvdPA",
+   "name": "La maison du couscous 🇩🇿",
+   "arrondissement": 17,
+   "address": "28 Rue Vernier, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+maison+du+couscous+%F0%9F%87%A9%F0%9F%87%BF&query_place_id=ChIJDw65z6Rv5kcRUcYNSnmvdPA",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p113",
+   "place_id": "ChIJmTLD0aBv5kcRwGg1p-kuLD0",
+   "name": "La Sajerie",
+   "arrondissement": 9,
+   "address": "20 Rue d'Abbeville, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Sajerie&query_place_id=ChIJmTLD0aBv5kcRwGg1p-kuLD0",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p276",
+   "place_id": "ChIJbz1dsQBz5kcRCXX_mRMBRT8",
+   "name": "LA SORBONNE",
+   "arrondissement": 12,
+   "address": "78 Av. du Dr Arnold Netter, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LA+SORBONNE&query_place_id=ChIJbz1dsQBz5kcRCXX_mRMBRT8",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "p347",
+   "place_id": "ChIJD2dXMgBx5kcRMjuA2gE3Ar0",
+   "name": "La Table du Prince",
+   "arrondissement": 14,
+   "address": "8 Rue Mouton-Duvernet, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Table+du+Prince&query_place_id=ChIJD2dXMgBx5kcRMjuA2gE3Ar0",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p530",
+   "place_id": "ChIJazNCk_9v5kcRcfsTrE_reek",
+   "name": "La Travesía",
+   "arrondissement": 18,
+   "address": "19 Rue Muller, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Traves%C3%ADa&query_place_id=ChIJazNCk_9v5kcRcfsTrE_reek",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p610",
+   "place_id": null,
+   "name": "Le 17.45 Paris Chemin Vert - Planches à composer",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+17.45+Paris+Chemin+Vert+-+Planches+%C3%A0+composer+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p115",
+   "place_id": "ChIJe1X3kQlv5kcR_TZlCBakvMo",
+   "name": "Le Comptoir Boutary",
+   "arrondissement": 9,
+   "address": "32 Rue Catherine de la Rochefoucauld, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+Boutary&query_place_id=ChIJe1X3kQlv5kcR_TZlCBakvMo",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p611",
+   "place_id": null,
+   "name": "Le Coq et l’ Elephant",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Coq+et+l%E2%80%99+Elephant+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p278",
+   "place_id": "ChIJ-76oE0Zz5kcRwtx23dBdnjo",
+   "name": "Le Coqui",
+   "arrondissement": 12,
+   "address": "44 Rue de Charenton, 75012 Paris, France",
+   "location": null,
+   "cuisines": [
+    "seafood"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Coqui&query_place_id=ChIJ-76oE0Zz5kcRwtx23dBdnjo",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "seafood",
+     "name": "TOP MAP POISSON",
+     "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "p316",
+   "place_id": "ChIJu8enqfBz5kcR-G8Kz53-VDE",
+   "name": "LE PETIT SFAX",
+   "arrondissement": 13,
+   "address": "46 Rue de Tolbiac, 75013 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LE+PETIT+SFAX&query_place_id=ChIJu8enqfBz5kcR-G8Kz53-VDE",
+   "in_lists": [
+    {
+     "id": "arr-13",
+     "name": "TOP MAP 13 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "p032",
+   "place_id": "ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
+   "name": "Le Reflet",
+   "arrondissement": 3,
+   "address": "11 Rue de Braque, 75003 Paris, France",
+   "location": {
+    "lat": 48.8611253,
+    "lng": 2.3562227,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Reflet&query_place_id=ChIJWU0Iy6pv5kcRjP0qFPXIXBY",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p057",
+   "place_id": "ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+   "name": "Le Son de la Terre",
+   "arrondissement": 5,
+   "address": "2 Port Montebello, 75005 Paris, France",
+   "location": {
+    "lat": 48.851475099999995,
+    "lng": 2.3511096,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Son+de+la+Terre&query_place_id=ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p148",
+   "place_id": "ChIJkUHWQPZt5kcR4pfe3uHvAKQ",
+   "name": "Les Acolytes",
+   "arrondissement": 10,
+   "address": "195 rue de Saint Maur, 40 Rue Jacques Louvel-Tessier, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Acolytes&query_place_id=ChIJkUHWQPZt5kcR4pfe3uHvAKQ",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p393",
+   "place_id": "ChIJjWQrEoJx5kcRAWHy5u8oILA",
+   "name": "Les Animés Restaurant",
+   "arrondissement": 15,
+   "address": "74 Rue Olivier de Serres, 75015 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Anim%C3%A9s+Restaurant&query_place_id=ChIJjWQrEoJx5kcRAWHy5u8oILA",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "p116",
+   "place_id": "ChIJ5_osjmBv5kcRVlSvFyui9oM",
+   "name": "Les Confrères",
+   "arrondissement": 9,
+   "address": "57 Rue Rodier, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Confr%C3%A8res&query_place_id=ChIJ5_osjmBv5kcRVlSvFyui9oM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p542",
+   "place_id": "ChIJWXYkPZZv5kcRPFpZOhxNMTc",
+   "name": "Les Inséparables",
+   "arrondissement": 18,
+   "address": "12 Rue Francœur, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Ins%C3%A9parables&query_place_id=ChIJWXYkPZZv5kcRPFpZOhxNMTc",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p117",
+   "place_id": null,
+   "name": "Les Invisibles",
+   "arrondissement": 9,
+   "address": "18 Cité Bergère,, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps?cid=13303421125804945842",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p318",
+   "place_id": "ChIJeSn884dx5kcRwN76tUUbr68",
+   "name": "Les Petites Cantines Paris",
+   "arrondissement": 13,
+   "address": "94 Bd Vincent Auriol, 75013 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Petites+Cantines+Paris&query_place_id=ChIJeSn884dx5kcRwN76tUUbr68",
+   "in_lists": [
+    {
+     "id": "arr-13",
+     "name": "TOP MAP 13 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "p220",
+   "place_id": "ChIJf8OGz6Rt5kcRro3ANGL90l4",
+   "name": "Les petits plats de Maurice",
+   "arrondissement": 11,
+   "address": "17 Imp. Truillot, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+petits+plats+de+Maurice&query_place_id=ChIJf8OGz6Rt5kcRro3ANGL90l4",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p043",
+   "place_id": "ChIJJ8_NC-xz5kcRBx8rxqKLQ2s",
+   "name": "Les Saveurs de Marrakech",
+   "arrondissement": 4,
+   "address": "11 Rue Jacques Cœur, 75004 Paris, France",
+   "location": {
+    "lat": 48.853045699999996,
+    "lng": 2.3673387999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Saveurs+de+Marrakech&query_place_id=ChIJJ8_NC-xz5kcRBx8rxqKLQ2s",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p463",
+   "place_id": "ChIJi-Lau4pv5kcRE_-CIIbwaYY",
+   "name": "Little Capri",
+   "arrondissement": 17,
+   "address": "3 Sq. Paul Paray, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Little+Capri&query_place_id=ChIJi-Lau4pv5kcRE_-CIIbwaYY",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p395",
+   "place_id": "ChIJr0et6O9x5kcR8BtpUPM1FGE",
+   "name": "Lylee",
+   "arrondissement": 15,
+   "address": "4 Rue Beaugrenelle, 75015 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lylee&query_place_id=ChIJr0et6O9x5kcR8BtpUPM1FGE",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "p150",
+   "place_id": "ChIJr0jMLhhv5kcRJE6na2CDGFk",
+   "name": "L’angelus du canal",
+   "arrondissement": 10,
+   "address": "12 Av. Richerand, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99angelus+du+canal&query_place_id=ChIJr0jMLhhv5kcRJE6na2CDGFk",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p059",
+   "place_id": "ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+   "name": "L’Instant Libanais",
+   "arrondissement": 5,
+   "address": "45 Rue Descartes, 75005 Paris, France",
+   "location": {
+    "lat": 48.845256199999994,
+    "lng": 2.3491873,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Instant+Libanais&query_place_id=ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p086",
+   "place_id": "ChIJZ8yNJuhv5kcRAcHrclt49NM",
+   "name": "L’Orangerie",
+   "arrondissement": 8,
+   "address": "31 Av. George V, 75008 Paris, France",
+   "location": {
+    "lat": 48.868853099999995,
+    "lng": 2.3006219999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Orangerie&query_place_id=ChIJZ8yNJuhv5kcRAcHrclt49NM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p281",
+   "place_id": "ChIJu6iiJLJz5kcRSBgHjnmPFfA",
+   "name": "M.A.D Waffles Chicken Burgers",
+   "arrondissement": 12,
+   "address": "50 Bd de Picpus, 75012 Paris, France",
+   "location": null,
+   "cuisines": [
+    "burger"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=M.A.D+Waffles+Chicken+Burgers&query_place_id=ChIJu6iiJLJz5kcRSBgHjnmPFfA",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "burgers",
+     "name": "TOP MAP BURGERS",
+     "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "p355",
+   "place_id": "ChIJYTAeY6Bx5kcReWyHJOHToR8",
+   "name": "MA-SHI-TA",
+   "arrondissement": 14,
+   "address": "9 Rue Poirier de Narçay, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MA-SHI-TA&query_place_id=ChIJYTAeY6Bx5kcReWyHJOHToR8",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "p356",
+   "place_id": "ChIJvYNmsYdx5kcRIXI7fVLWAO4",
+   "name": "MAISON BINDER",
+   "arrondissement": 14,
+   "address": "43 Rue Hallé, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MAISON+BINDER&query_place_id=ChIJvYNmsYdx5kcRIXI7fVLWAO4",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "p015",
+   "place_id": "ChIJw11_9-5v5kcRqbKiQT4AmpU",
+   "name": "Maison Maudain",
+   "arrondissement": 2,
+   "address": "26 Rue Poissonnière, 75002 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison+Maudain&query_place_id=ChIJw11_9-5v5kcRqbKiQT4AmpU",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p396",
+   "place_id": "ChIJ8-JdtgFx5kcRRMlsUCwBDvg",
+   "name": "Maison Park",
+   "arrondissement": 15,
+   "address": "10 Rue Desnouettes, 75015 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison+Park&query_place_id=ChIJ8-JdtgFx5kcRRMlsUCwBDvg",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "p151",
+   "place_id": "ChIJJTVsdq1v5kcRzlFIQ10Ge3w",
+   "name": "Maison Pinsa Grands Boulevards",
+   "arrondissement": 10,
+   "address": "8 Rue du Faubourg Poissonnière, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison+Pinsa+Grands+Boulevards&query_place_id=ChIJJTVsdq1v5kcRzlFIQ10Ge3w",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p357",
+   "place_id": "ChIJQYumFj5v5kcRbt8FrR2wnrk",
+   "name": "Maison Sūkoon Vegan",
+   "arrondissement": 14,
+   "address": "142 Av. du Maine, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison+S%C5%ABkoon+100%25+V%C3%A9g%C3%A9tal+-+Coffee-Shop++Restaurant+%26+Traiteur+Vegan&query_place_id=ChIJQYumFj5v5kcRbt8FrR2wnrk",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "p612",
+   "place_id": null,
+   "name": "Marie.caphebrocouest",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marie.caphebrocouest+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p285",
+   "place_id": "ChIJG_fgM8Vz5kcRyof2L5hfXLA",
+   "name": "Mazali",
+   "arrondissement": 12,
+   "address": "4 Rue Crozatier, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mazali&query_place_id=ChIJG_fgM8Vz5kcRyof2L5hfXLA",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "p546",
+   "place_id": "ChIJW1QKfnVv5kcRS5PpZeX40HE",
+   "name": "Meha",
+   "arrondissement": 18,
+   "address": "35 Rue Ramey, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Meha&query_place_id=ChIJW1QKfnVv5kcRS5PpZeX40HE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p397",
+   "place_id": "ChIJuydi56Zx5kcRC0kh-pV5jwM",
+   "name": "Melagodo",
+   "arrondissement": 15,
+   "address": "10 Rue Nélaton, 75015 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Melagodo&query_place_id=ChIJuydi56Zx5kcRC0kh-pV5jwM",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "p226",
+   "place_id": "ChIJXcpthIpz5kcRrN8ZEVhdN1c",
+   "name": "Menekse",
+   "arrondissement": 11,
+   "address": "7 Pass. de la Main d'Or, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Menekse&query_place_id=ChIJXcpthIpz5kcRrN8ZEVhdN1c",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p120",
+   "place_id": "ChIJLY2ozCVv5kcROxUUW1cT_zo",
+   "name": "mitao",
+   "arrondissement": 9,
+   "address": "73 Rue Jean-Baptiste Pigalle, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=mitao&query_place_id=ChIJLY2ozCVv5kcROxUUW1cT_zo",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p467",
+   "place_id": "ChIJZyuVIxpv5kcRtkDmqst7tQ4",
+   "name": "MIURA",
+   "arrondissement": 17,
+   "address": "15 Rue de l'Arc de Triomphe, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MIURA&query_place_id=ChIJZyuVIxpv5kcRtkDmqst7tQ4",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p121",
+   "place_id": "ChIJBf3w9hZv5kcRoQWPpk5Xb5w",
+   "name": "Mopa Döner",
+   "arrondissement": 9,
+   "address": "3 Rue Pierre Fontaine, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mopa+D%C3%B6ner&query_place_id=ChIJBf3w9hZv5kcRoQWPpk5Xb5w",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p613",
+   "place_id": null,
+   "name": "Musa Belleville",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Musa+Belleville+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p228",
+   "place_id": "ChIJm7yhp59t5kcR21yQLC3Z7U8",
+   "name": "Musa Oberkampf",
+   "arrondissement": 11,
+   "address": "117 Rue Saint-Maur, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Musa+Oberkampf&query_place_id=ChIJm7yhp59t5kcR21yQLC3Z7U8",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p229",
+   "place_id": "ChIJNYWXlH9t5kcRioY9jaxTXAs",
+   "name": "O'Riz Blanc",
+   "arrondissement": 11,
+   "address": "3 Rue Louis Bonnet 3, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Riz+Blanc&query_place_id=ChIJNYWXlH9t5kcRioY9jaxTXAs",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p089",
+   "place_id": "ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
+   "name": "Origines",
+   "arrondissement": 8,
+   "address": "6 Rue de Ponthieu, 75008 Paris, France",
+   "location": {
+    "lat": 48.8702721,
+    "lng": 2.311283,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Origines&query_place_id=ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p061",
+   "place_id": "ChIJYyvX9_Fx5kcR0TSqrpH6iRc",
+   "name": "Orphée",
+   "arrondissement": 5,
+   "address": "30 Rue Broca, 75005 Paris, France",
+   "location": {
+    "lat": 48.8382395,
+    "lng": 2.3480852,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Orph%C3%A9e&query_place_id=ChIJYyvX9_Fx5kcR0TSqrpH6iRc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p063",
+   "place_id": "ChIJ6YUKZmVx5kcR8wbDeph029E",
+   "name": "Ostra Paris",
+   "arrondissement": 5,
+   "address": "17 Rue du Petit Pont, 75005 Paris, France",
+   "location": {
+    "lat": 48.8522892,
+    "lng": 2.346532,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ostra+Paris&query_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p472",
+   "place_id": "ChIJNaWNlQ1v5kcREfdDUmhdf4M",
+   "name": "OYA",
+   "arrondissement": 17,
+   "address": "80 Rue Lemercier, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OYA&query_place_id=ChIJNaWNlQ1v5kcREfdDUmhdf4M",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p361",
+   "place_id": "ChIJVVVBbMxx5kcRohc_6HSUYWc",
+   "name": "Pain et Olives \"La Crète\"",
+   "arrondissement": 14,
+   "address": "11 Rue d'Odessa, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pain+et+Olives+%22La+Cr%C3%A8te%22&query_place_id=ChIJVVVBbMxx5kcRohc_6HSUYWc",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "p017",
+   "place_id": "ChIJWbsqDbpv5kcRIwXgwCjQQJ8",
+   "name": "PALOMA",
+   "arrondissement": 2,
+   "address": "9 Rue Monsigny, 75002 Paris, France",
+   "location": {
+    "lat": 48.8687566,
+    "lng": 2.3352985,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PALOMA&query_place_id=ChIJWbsqDbpv5kcRIwXgwCjQQJ8",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p402",
+   "place_id": "ChIJV5wZ119x5kcRSHY-JQOHUSA",
+   "name": "Paris Bogota",
+   "arrondissement": 15,
+   "address": "30 Av. du Maine, 75015 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Paris+Bogota&query_place_id=ChIJV5wZ119x5kcRSHY-JQOHUSA",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "p076",
+   "place_id": "ChIJuUZp_8hx5kcRyCp8FxiplBE",
+   "name": "Patang",
+   "arrondissement": 6,
+   "address": "15 Rue Gît-le-Cœur, 75006 Paris, France",
+   "location": {
+    "lat": 48.8535799,
+    "lng": 2.3426408,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Patang&query_place_id=ChIJuUZp_8hx5kcRyCp8FxiplBE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p126",
+   "place_id": "ChIJh0LgEaNv5kcRSr67VO7n0Vc",
+   "name": "Perception",
+   "arrondissement": 9,
+   "address": "53 Rue Blanche, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Perception&query_place_id=ChIJh0LgEaNv5kcRSr67VO7n0Vc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p155",
+   "place_id": "ChIJ__8vM3Zu5kcR9i5rIVKM4j0",
+   "name": "PETIT INDIA",
+   "arrondissement": 10,
+   "address": "270 Rue du Faubourg Saint-Martin, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "indian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PETIT+INDIA&query_place_id=ChIJ__8vM3Zu5kcR9i5rIVKM4j0",
+   "in_lists": [
+    {
+     "id": "indian",
+     "name": "TOP MAP INDIEN",
+     "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  },
+  {
+   "id": "p233",
+   "place_id": "ChIJYTlnkv1t5kcRCRMYO7I03wE",
+   "name": "Petit Nuage Paris",
+   "arrondissement": 11,
+   "address": "51 Rue Basfroi, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Petit+Nuage+Paris&query_place_id=ChIJYTlnkv1t5kcRCRMYO7I03wE",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p363",
+   "place_id": "ChIJLR9z9ftx5kcRA7C3t-0dNTg",
+   "name": "Pizza Angelina - Pizzeria Paris 14",
+   "arrondissement": 14,
+   "address": "197 Rue Raymond Losserand, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza+Angelina+-+Pizzeria+Paris+14&query_place_id=ChIJLR9z9ftx5kcRA7C3t-0dNTg",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p034",
+   "place_id": "ChIJUa6tZAZu5kcRHSTFAFdgheo",
+   "name": "Pizzeria Maria",
+   "arrondissement": 3,
+   "address": "21 Rue de Picardie, 75003 Paris, France",
+   "location": {
+    "lat": 48.8637543,
+    "lng": 2.3626674,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Maria&query_place_id=ChIJUa6tZAZu5kcRHSTFAFdgheo",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p614",
+   "place_id": null,
+   "name": "Plaka",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Plaka+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p477",
+   "place_id": "ChIJ7V91Ildv5kcR9QlmCtcVfOg",
+   "name": "Prima | Pizza Gourmet",
+   "arrondissement": 17,
+   "address": "103 Rue des Dames, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Prima+%7C+Pizza+Gourmet&query_place_id=ChIJ7V91Ildv5kcR9QlmCtcVfOg",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p615",
+   "place_id": null,
+   "name": "PÂTES THAÏ - Restaurant Thaïlandais Place d'Italie",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=P%C3%82TES+THA%C3%8F+-+Restaurant+Tha%C3%AFlandais+Place+d%27Italie+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p478",
+   "place_id": "ChIJzSUx4cZv5kcRz726Rm42vOQ",
+   "name": "Quatre-Vingt-Neuf Batignolles",
+   "arrondissement": 17,
+   "address": "89 Rue Lemercier, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Quatre-Vingt-Neuf+Batignolles&query_place_id=ChIJzSUx4cZv5kcRz726Rm42vOQ",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p237",
+   "place_id": "ChIJMSLepZRt5kcRs6WCcoGDhJE",
+   "name": "RANG",
+   "arrondissement": 11,
+   "address": "50 Rue de la Fontaine au Roi, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RANG&query_place_id=ChIJMSLepZRt5kcRs6WCcoGDhJE",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p130",
+   "place_id": "ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+   "name": "Restaurant Chefs à Table",
+   "arrondissement": 9,
+   "address": "15 Rue Manuel, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Chefs+%C3%A0+Table&query_place_id=ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p366",
+   "place_id": "ChIJRbkdvE1w5kcRSQsmchzUc7A",
+   "name": "Restaurant Crocus Paris",
+   "arrondissement": 14,
+   "address": "107 Rue Didot, 75014 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Crocus+Paris&query_place_id=ChIJRbkdvE1w5kcRSQsmchzUc7A",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "p593",
+   "place_id": "ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+   "name": "Restaurant Enat",
+   "arrondissement": 20,
+   "address": "312 Rue des Pyrénées, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Enat&query_place_id=ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p090",
+   "place_id": "ChIJ9a63lwxv5kcRIP3lPdJFWuc",
+   "name": "Restaurant Le 3V",
+   "arrondissement": 8,
+   "address": "3 Rue de Vienne, 75008 Paris, France",
+   "location": {
+    "lat": 48.8764459,
+    "lng": 2.3211934,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Le+3V&query_place_id=ChIJ9a63lwxv5kcRIP3lPdJFWuc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p004",
+   "place_id": "ChIJR7fpoO5v5kcRlFje00R0PpI",
+   "name": "Restaurant Omar Dhiab",
+   "arrondissement": 1,
+   "address": "23 Rue Hérold, 75001 Paris, France",
+   "location": {
+    "lat": 48.865179499999996,
+    "lng": 2.3418771,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Omar+Dhiab&query_place_id=ChIJR7fpoO5v5kcRlFje00R0PpI",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p616",
+   "place_id": null,
+   "name": "Restaurant Quelque part",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Quelque+part+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p005",
+   "place_id": "ChIJlWVr9v9v5kcR2ecnPPpaWF8",
+   "name": "Restaurant Tracé",
+   "arrondissement": 1,
+   "address": "15 Rue de Richelieu, 75001 Paris, France",
+   "location": {
+    "lat": 48.8642796,
+    "lng": 2.3360529999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Trac%C3%A9&query_place_id=ChIJlWVr9v9v5kcR2ecnPPpaWF8",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p239",
+   "place_id": "ChIJmzf7HSVv5kcRQm9fjbuImo4",
+   "name": "Restaurant TÊT",
+   "arrondissement": 11,
+   "address": "10 Bd du Temple, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+T%C3%8AT&query_place_id=ChIJmzf7HSVv5kcRQm9fjbuImo4",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p406",
+   "place_id": "ChIJdQcker9x5kcRq_7xLQQnsE8",
+   "name": "Ristorante Italiano da Pupetta",
+   "arrondissement": 15,
+   "address": "55 Rue Brancion, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ristorante+Italiano+da+Pupetta&query_place_id=ChIJdQcker9x5kcRq_7xLQQnsE8",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p594",
+   "place_id": "ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
+   "name": "ROND - Sarrazin et Calvados -",
+   "arrondissement": 20,
+   "address": "21 Rue du Transvaal, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ROND+-+Sarrazin+et+Calvados+-&query_place_id=ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p159",
+   "place_id": "ChIJ1zJFBT9t5kcR6uuMstwwLdQ",
+   "name": "Rouge Do",
+   "arrondissement": 10,
+   "address": "3 Rue Sainte-Marthe, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rouge+Do&query_place_id=ChIJ1zJFBT9t5kcR6uuMstwwLdQ",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p484",
+   "place_id": "ChIJJ-UL3mlv5kcReaslcLqAr7A",
+   "name": "Rêve de gosse",
+   "arrondissement": 17,
+   "address": "101 Rue Nollet, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=R%C3%AAve+de+gosse&query_place_id=ChIJJ-UL3mlv5kcReaslcLqAr7A",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p241",
+   "place_id": "ChIJl6w2r3Vt5kcR-l0vevwk7iw",
+   "name": "Rôtisserie Cot Cot Gardette",
+   "arrondissement": 11,
+   "address": "22 Rue Rochebrune, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=R%C3%B4tisserie+Cot+Cot+Gardette&query_place_id=ChIJl6w2r3Vt5kcR-l0vevwk7iw",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p066",
+   "place_id": "ChIJf8M-gExx5kcRQhE3-sG2wac",
+   "name": "Sama Loubnane",
+   "arrondissement": 5,
+   "address": "83 Bd Saint-Michel, 75005 Paris, France",
+   "location": {
+    "lat": 48.8454914,
+    "lng": 2.3401424,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sama+Loubnane&query_place_id=ChIJf8M-gExx5kcRQhE3-sG2wac",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p433",
+   "place_id": "ChIJaZF2JQ575kcRSbyToMjGPcM",
+   "name": "SAPORE",
+   "arrondissement": 16,
+   "address": "82 Rue Boileau, 75016 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SAPORE&query_place_id=ChIJaZF2JQ575kcRSbyToMjGPcM",
+   "in_lists": [
+    {
+     "id": "arr-16",
+     "name": "TOP MAP 16 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "p595",
+   "place_id": "ChIJAba3GExt5kcRkAhEcRaOXog",
+   "name": "Savy Savy",
+   "arrondissement": 20,
+   "address": "22 Bd de Ménilmontant, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Savy+Savy&query_place_id=ChIJAba3GExt5kcRkAhEcRaOXog",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p596",
+   "place_id": "ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+   "name": "Semola Pizzeria - Pizza à emporter Paris 20",
+   "arrondissement": 20,
+   "address": "7 Rue de Lagny, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Semola+Pizzeria+-+Pizza+%C3%A0+emporter+Paris+20&query_place_id=ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p617",
+   "place_id": null,
+   "name": "Senso - Pizzeria PARIS 15 eme",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Senso+-+Pizzeria+PARIS+15+eme+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p242",
+   "place_id": "ChIJV4R4MzNt5kcRVvSZjL-7Gck",
+   "name": "SEOUL LAB",
+   "arrondissement": 11,
+   "address": "91 Rue Amelot, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SEOUL+LAB&query_place_id=ChIJV4R4MzNt5kcRVvSZjL-7Gck",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "p486",
+   "place_id": "ChIJKdULAVBv5kcRicmEEmQDF9I",
+   "name": "Seoul Toque",
+   "arrondissement": 17,
+   "address": "54 Rue Laugier, 75017 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seoul+Toque&query_place_id=ChIJKdULAVBv5kcRicmEEmQDF9I",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "p160",
+   "place_id": "ChIJodWmNz9t5kcRocfBPD8BH_I",
+   "name": "Sezono",
+   "arrondissement": 10,
+   "address": "13 Rue Jacques Louvel-Tessier, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sezono&query_place_id=ChIJodWmNz9t5kcRocfBPD8BH_I",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p556",
+   "place_id": "ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
+   "name": "Signature",
+   "arrondissement": 18,
+   "address": "12 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Signature&query_place_id=ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p035",
+   "place_id": "ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
+   "name": "Sorrento Pizzeria Napoletana",
+   "arrondissement": 3,
+   "address": "110 Bd de Sébastopol, 75003 Paris, France",
+   "location": {
+    "lat": 48.868595199999994,
+    "lng": 2.3540928000000005,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sorrento+Pizzeria+Napoletana&query_place_id=ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p557",
+   "place_id": "ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
+   "name": "Sosso Restaurant",
+   "arrondissement": 18,
+   "address": "36 Rue Ramey, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sosso+Restaurant&query_place_id=ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p290",
+   "place_id": "ChIJnbd2JzZz5kcR-g6WNM9ZNsw",
+   "name": "SOURIRE TROUSSEAU tapas françaises",
+   "arrondissement": 12,
+   "address": "12 Rue Théophile Roussel, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOURIRE+TROUSSEAU+tapas+fran%C3%A7aises&query_place_id=ChIJnbd2JzZz5kcR-g6WNM9ZNsw",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "p573",
+   "place_id": "ChIJjxflC9Ft5kcR5CiAYe-Vrgw",
+   "name": "Spiceboard",
+   "arrondissement": 19,
+   "address": "1 Rue Henri Ribière, 75019 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Spiceboard&query_place_id=ChIJjxflC9Ft5kcR5CiAYe-Vrgw",
+   "in_lists": [
+    {
+     "id": "arr-19",
+     "name": "TOP MAP 19 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  },
+  {
+   "id": "p020",
+   "place_id": "ChIJbwxpp2Rv5kcR-ZdfkFTWxxE",
+   "name": "Sweet Raviolis",
+   "arrondissement": 2,
+   "address": "178 Rue Montmartre, 75002 Paris, France",
+   "location": {
+    "lat": 48.8711677,
+    "lng": 2.343075,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sweet+Raviolis&query_place_id=ChIJbwxpp2Rv5kcR-ZdfkFTWxxE",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p078",
+   "place_id": "ChIJb24EIZ9x5kcRA7m-T6iSJTg",
+   "name": "Taiyaki Oden",
+   "arrondissement": 6,
+   "address": "58 Rue Mazarine, 75006 Paris, France",
+   "location": {
+    "lat": 48.854772499999996,
+    "lng": 2.3378928,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Taiyaki+Oden&query_place_id=ChIJb24EIZ9x5kcRA7m-T6iSJTg",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p618",
+   "place_id": null,
+   "name": "Talai Lamo",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Talai+Lamo+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p163",
+   "place_id": "ChIJETeoPUNv5kcRGEyZMQzdh8k",
+   "name": "Tanguy",
+   "arrondissement": 10,
+   "address": "15 Rue de l'Échiquier, 75010 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tanguy&query_place_id=ChIJETeoPUNv5kcRGEyZMQzdh8k",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p247",
+   "place_id": "ChIJS_Uzo9Vt5kcRw8j6to6AC14",
+   "name": "the friendly kitchen",
+   "arrondissement": 11,
+   "address": "8 Rue Popincourt, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "vegan"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=the+friendly+kitchen&query_place_id=ChIJS_Uzo9Vt5kcRw8j6to6AC14",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    },
+    {
+     "id": "vegan",
+     "name": "TOP MAP VEGAN",
+     "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "p410",
+   "place_id": "ChIJa5gHDBpw5kcRxO9VFrbA2KA",
+   "name": "Tiam - Chez Darius",
+   "arrondissement": 15,
+   "address": "81 Rue du Théâtre, 75015 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tiam+-+Chez+Darius&query_place_id=ChIJa5gHDBpw5kcRxO9VFrbA2KA",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "p559",
+   "place_id": "ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+   "name": "TIBET CORNER",
+   "arrondissement": 18,
+   "address": "30 Bd de la Chapelle, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TIBET+CORNER&query_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p619",
+   "place_id": null,
+   "name": "Tolia",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tolia+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p251",
+   "place_id": null,
+   "name": "TRÂM 130",
+   "arrondissement": 11,
+   "address": "130 Rue Saint-Maur,, 75011 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TR%C3%82M+130+130+Rue+Saint-Maur%2C+75011+Paris%2C+France",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p370",
+   "place_id": "ChIJMTVoVZNx5kcRsEdlOaWBfKI",
+   "name": "Uno Italian Pizza",
+   "arrondissement": 14,
+   "address": "6 Rue Montbrun, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Uno+Italian+Pizza&query_place_id=ChIJMTVoVZNx5kcRsEdlOaWBfKI",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p134",
+   "place_id": "ChIJmeao7e9v5kcRa1pBOn1fk8w",
+   "name": "Vale&Ale Restaurant - Pinseria",
+   "arrondissement": 9,
+   "address": "7 Rue Geoffroy-Marie, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vale%26Ale+Restaurant+-+Pinseria&query_place_id=ChIJmeao7e9v5kcRa1pBOn1fk8w",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p135",
+   "place_id": "ChIJYYjjKUZu5kcRMtEm8JR6XpY",
+   "name": "VIA EMILIA",
+   "arrondissement": 9,
+   "address": "22 Rue la Bruyère, 75009 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=VIA+EMILIA&query_place_id=ChIJYYjjKUZu5kcRMtEm8JR6XpY",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p006",
+   "place_id": "ChIJMRLwjR1v5kcReDsggkvWTmw",
+   "name": "Wagyu Restaurant 1129 (iiniku)",
+   "arrondissement": 1,
+   "address": "18 Rue du Louvre, 75001 Paris, France",
+   "location": {
+    "lat": 48.861362199999995,
+    "lng": 2.3412561999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wagyu+Restaurant+1129+%28iiniku%29&query_place_id=ChIJMRLwjR1v5kcReDsggkvWTmw",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p294",
+   "place_id": "ChIJ9cxIebxz5kcRlKFpuVusEZg",
+   "name": "Wakanda factory Paris nation",
+   "arrondissement": 12,
+   "address": "23 Rue Claude Tillier, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wakanda+factory+Paris+nation&query_place_id=ChIJ9cxIebxz5kcRlKFpuVusEZg",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "p254",
+   "place_id": "ChIJl_5Lo-Zz5kcRm21c2fsA5NE",
+   "name": "Yup Thaï",
+   "arrondissement": 11,
+   "address": "13 Rue Léon Frot, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yup+Tha%C3%AF&query_place_id=ChIJl_5Lo-Zz5kcRm21c2fsA5NE",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p620",
+   "place_id": null,
+   "name": "Zambalha",
+   "arrondissement": null,
+   "address": "",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Zambalha+Paris",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p295",
+   "place_id": "ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
+   "name": "ZAÏ ZAÏ CAFÉ",
+   "arrondissement": 12,
+   "address": "11 Rue Dubrunfaut, 75012 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ZA%C3%8F+ZA%C3%8F+CAF%C3%89&query_place_id=ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
+   "in_lists": [
+    {
+     "id": "arr-12",
+     "name": "TOP MAP 12 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ]
+}

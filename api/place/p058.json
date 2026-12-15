@@ -1,0 +1,25 @@
+{
+ "id": "p058",
+ "place_id": "ChIJWzCgvuRx5kcR_y2t62_hwl0",
+ "name": "Le vent d'Armor",
+ "arrondissement": 5,
+ "address": "25 Quai de la Tournelle, 75005 Paris, France",
+ "location": {
+  "lat": 48.850048799999996,
+  "lng": 2.3540557,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "seafood"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+vent+d%27Armor&query_place_id=ChIJWzCgvuRx5kcR_y2t62_hwl0",
+ "in_lists": [
+  {
+   "id": "seafood",
+   "name": "TOP MAP POISSON",
+   "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+}

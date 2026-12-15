@@ -1,0 +1,25 @@
+{
+ "id": "p087",
+ "place_id": "ChIJT5kMTYdv5kcRUjFq5kdypdg",
+ "name": "Oh My French Burger",
+ "arrondissement": 8,
+ "address": "25 Rue Lavoisier, 75008 Paris, France",
+ "location": {
+  "lat": 48.8736961,
+  "lng": 2.319878,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "burger"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oh+My+French+Burger&query_place_id=ChIJT5kMTYdv5kcRUjFq5kdypdg",
+ "in_lists": [
+  {
+   "id": "burgers",
+   "name": "TOP MAP BURGERS",
+   "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+}

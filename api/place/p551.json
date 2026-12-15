@@ -1,0 +1,26 @@
+{
+ "id": "p551",
+ "place_id": "ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+ "name": "Pizzeria La Tipica",
+ "arrondissement": 18,
+ "address": "117 Rue Damrémont, 75018 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+La+Tipica&query_place_id=ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

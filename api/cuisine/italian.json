@@ -1,0 +1,1044 @@
+{
+ "collection": {
+  "id": "cuisine/italian",
+  "title": "Best italian restaurants and pizzerias in Paris, rated 4.8+",
+  "type": "cuisine",
+  "google_maps_list": {
+   "name": "TOP MAP ITALIEN",
+   "share_url": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+   "places_on_map": 41
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 40,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/italian/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/italian.md"
+ },
+ "places": [
+  {
+   "id": "p164",
+   "place_id": "ChIJpQC1MmVt5kcROSolTViv2TQ",
+   "name": "A Smorfia Pizzeria",
+   "arrondissement": 11,
+   "address": "158 Rue Saint-Maur, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=A+Smorfia+Pizzeria&query_place_id=ChIJpQC1MmVt5kcROSolTViv2TQ",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p574",
+   "place_id": "ChIJx3g6o4xt5kcRcjy4wOzbDlE",
+   "name": "AHO • cucina moderna",
+   "arrondissement": 20,
+   "address": "67 Rue des Vignoles, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AHO+%E2%80%A2+cucina+moderna&query_place_id=ChIJx3g6o4xt5kcRcjy4wOzbDlE",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p501",
+   "place_id": "ChIJbcqNc6Zv5kcR-V2Wt1l0LZ4",
+   "name": "AMORE da Francesca - restaurant pizzeria",
+   "arrondissement": 18,
+   "address": "80 Rue du Mont-Cenis, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AMORE+da+Francesca+-+restaurant+pizzeria&query_place_id=ChIJbcqNc6Zv5kcR-V2Wt1l0LZ4",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p168",
+   "place_id": "ChIJb_ib1Ppt5kcRrgHryS8CkwI",
+   "name": "ARTISANAL PIZZA",
+   "arrondissement": 11,
+   "address": "99 Rue Oberkampf, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ARTISANAL+PIZZA&query_place_id=ChIJb_ib1Ppt5kcRrgHryS8CkwI",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p008",
+   "place_id": "ChIJPQLFz2Rv5kcR086L4im0nHo",
+   "name": "CARIN'O PIZZA",
+   "arrondissement": 2,
+   "address": "6 Rue Chénier, 75002 Paris, France",
+   "location": {
+    "lat": 48.8692652,
+    "lng": 2.3515705,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CARIN%27O+PIZZA&query_place_id=ChIJPQLFz2Rv5kcR086L4im0nHo",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p143",
+   "place_id": "ChIJA4YgkKxv5kcRbVPZpfyuFk0",
+   "name": "Da Giuseppe - Pizzeria Paris 10",
+   "arrondissement": 10,
+   "address": "76 Rue du Faubourg Poissonnière, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Giuseppe+-+Pizzeria+Paris+10&query_place_id=ChIJA4YgkKxv5kcRbVPZpfyuFk0",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p029",
+   "place_id": "ChIJgbiM9oFv5kcR9ndAP3bqrIg",
+   "name": "Da Melo Cucina Italiana",
+   "arrondissement": 3,
+   "address": "73 Rue des Archives, 75003 Paris, France",
+   "location": {
+    "lat": 48.8627964,
+    "lng": 2.3599323,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Melo+Cucina+Italiana&query_place_id=ChIJgbiM9oFv5kcR9ndAP3bqrIg",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p582",
+   "place_id": "ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+   "name": "Del Totorino la pizza au feu de bois",
+   "arrondissement": 20,
+   "address": "36 Rue de Bagnolet, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Del+Totorino+la+pizza+au+feu+de+bois&query_place_id=ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p041",
+   "place_id": "ChIJM99S_v9t5kcRj02d6p01blw",
+   "name": "DICE Caffè",
+   "arrondissement": 4,
+   "address": "11 Rue du Pas de la Mule, 75004 Paris, France",
+   "location": {
+    "lat": 48.8559262,
+    "lng": 2.3670624,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DICE+Caff%C3%A8&query_place_id=ChIJM99S_v9t5kcRj02d6p01blw",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p104",
+   "place_id": "ChIJVyS6_vJv5kcRczHAlkqvutE",
+   "name": "Fimmina - Pizzeria Paris 9",
+   "arrondissement": 9,
+   "address": "43 Rue Laffitte, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fimmina+-+Pizzeria+Paris+9&query_place_id=ChIJVyS6_vJv5kcRczHAlkqvutE",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p379",
+   "place_id": "ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
+   "name": "Fratelli Castellano",
+   "arrondissement": 15,
+   "address": "43 Rue Fondary, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fratelli+Castellano&query_place_id=ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p386",
+   "place_id": "ChIJndTz8Alx5kcRt5DrDywfyuU",
+   "name": "La Delizia, restaurant & traiteur Italien - Paris 15",
+   "arrondissement": 15,
+   "address": "174 Rue Lecourbe, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Delizia%2C+restaurant+%26+traiteur+Italien+-+Paris+15&query_place_id=ChIJndTz8Alx5kcRt5DrDywfyuU",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p112",
+   "place_id": "ChIJzWpVB-pv5kcRMuKD-Q8QzZM",
+   "name": "La Padellina - Restaurant Italien Paris 9",
+   "arrondissement": 9,
+   "address": "1 Rue Chaptal, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Padellina+-+Restaurant+Italien+Paris+9&query_place_id=ChIJzWpVB-pv5kcRMuKD-Q8QzZM",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p147",
+   "place_id": "ChIJT5zam9Vv5kcRHkVDd60OTrs",
+   "name": "Le Petit Brady - Pizzeria Paris 10",
+   "arrondissement": 10,
+   "address": "97 Pass. Brady, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Brady+-+Pizzeria+Paris+10&query_place_id=ChIJT5zam9Vv5kcRHkVDd60OTrs",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p118",
+   "place_id": "ChIJNRgQVrJv5kcRS0U-8VpiCGk",
+   "name": "Les RDV Italiens",
+   "arrondissement": 9,
+   "address": "151 Rue du Faubourg Poissonnière, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+RDV+Italiens&query_place_id=ChIJNRgQVrJv5kcRS0U-8VpiCGk",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p152",
+   "place_id": "ChIJy4ZPFOJt5kcRxxE6jOjnxE4",
+   "name": "Marcus Pizze Amore",
+   "arrondissement": 10,
+   "address": "4 Rue Bichat, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marcus+Pizze+Amore&query_place_id=ChIJy4ZPFOJt5kcRxxE6jOjnxE4",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p225",
+   "place_id": "ChIJzRM_xd1t5kcR4WGo2KHBrNk",
+   "name": "Martha Pizze Amore",
+   "arrondissement": 11,
+   "address": "48 Rue Richard Lenoir, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Martha+Pizze+Amore&query_place_id=ChIJzRM_xd1t5kcR4WGo2KHBrNk",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p154",
+   "place_id": "ChIJra34Zr9v5kcRG2pzcYIrNd4",
+   "name": "Naturale - Street food Italienne",
+   "arrondissement": 10,
+   "address": "40 bis Rue du Faubourg Poissonnière, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Naturale+-+Street+food+Italienne&query_place_id=ChIJra34Zr9v5kcRG2pzcYIrNd4",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p359",
+   "place_id": "ChIJwfKScqBx5kcRnVAP20FzxKA",
+   "name": "O'Bella Ciao",
+   "arrondissement": 14,
+   "address": "147 Av. du Maine, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Bella+Ciao&query_place_id=ChIJwfKScqBx5kcRnVAP20FzxKA",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p062",
+   "place_id": "ChIJec6I8_Bx5kcRXsHTzcKn7fw",
+   "name": "Osteria Brutto - Restaurant Italien Paris 5",
+   "arrondissement": 5,
+   "address": "15 Rue Gracieuse, 75005 Paris, France",
+   "location": {
+    "lat": 48.8425138,
+    "lng": 2.3514424,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Osteria+Brutto+-+Restaurant+Italien+Paris+5&query_place_id=ChIJec6I8_Bx5kcRXsHTzcKn7fw",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p075",
+   "place_id": "ChIJwXl0r1Zx5kcROBburF1IhKA",
+   "name": "Osteria del Sesto",
+   "arrondissement": 6,
+   "address": "11 Rue de la Grande Chaumière, 75006 Paris, France",
+   "location": {
+    "lat": 48.8422128,
+    "lng": 2.3306850999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Osteria+del+Sesto&query_place_id=ChIJwXl0r1Zx5kcROBburF1IhKA",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p003",
+   "place_id": "ChIJSUc5XgBv5kcRyqpIzLiiYHc",
+   "name": "PEPPE PIZZERIA Etienne Marcel",
+   "arrondissement": 1,
+   "address": "11 Rue Étienne Marcel, 75001 Paris, France",
+   "location": {
+    "lat": 48.863456899999996,
+    "lng": 2.3500174,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PEPPE+PIZZERIA+Etienne+Marcel&query_place_id=ChIJSUc5XgBv5kcRyqpIzLiiYHc",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p125",
+   "place_id": "ChIJsSBXkz9v5kcRtPl2X806ZSs",
+   "name": "Peppe Pizzeria Martyrs",
+   "arrondissement": 9,
+   "address": "61 R. des Martyrs, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Peppe+Pizzeria+Martyrs&query_place_id=ChIJsSBXkz9v5kcRtPl2X806ZSs",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p363",
+   "place_id": "ChIJLR9z9ftx5kcRA7C3t-0dNTg",
+   "name": "Pizza Angelina - Pizzeria Paris 14",
+   "arrondissement": 14,
+   "address": "197 Rue Raymond Losserand, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza+Angelina+-+Pizzeria+Paris+14&query_place_id=ChIJLR9z9ftx5kcRA7C3t-0dNTg",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p156",
+   "place_id": "ChIJG5K_tFVv5kcRUiGIJFyRzmA",
+   "name": "Pizza Bellucci - Pizzeria Paris",
+   "arrondissement": 10,
+   "address": "30 Rue de Belzunce, 75010 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza+Bellucci+-+Pizzeria+Paris&query_place_id=ChIJG5K_tFVv5kcRUiGIJFyRzmA",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p235",
+   "place_id": "ChIJQyPfFXVz5kcRg8xEsy189oA",
+   "name": "Pizza Pinocchio",
+   "arrondissement": 11,
+   "address": "291 Rue du Faubourg Saint-Antoine, 75011 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza+Pinocchio&query_place_id=ChIJQyPfFXVz5kcRg8xEsy189oA",
+   "in_lists": [
+    {
+     "id": "arr-11",
+     "name": "TOP MAP 11 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p475",
+   "place_id": "ChIJWz74pbNv5kcRs8cbSEFBB0s",
+   "name": "Pizzeria - Via Roma 17e",
+   "arrondissement": 17,
+   "address": "56 Rue des Dames, 75017 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+-+Via+Roma+17e&query_place_id=ChIJWz74pbNv5kcRs8cbSEFBB0s",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p551",
+   "place_id": "ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+   "name": "Pizzeria La Tipica",
+   "arrondissement": 18,
+   "address": "117 Rue Damrémont, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+La+Tipica&query_place_id=ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p034",
+   "place_id": "ChIJUa6tZAZu5kcRHSTFAFdgheo",
+   "name": "Pizzeria Maria",
+   "arrondissement": 3,
+   "address": "21 Rue de Picardie, 75003 Paris, France",
+   "location": {
+    "lat": 48.8637543,
+    "lng": 2.3626674,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Maria&query_place_id=ChIJUa6tZAZu5kcRHSTFAFdgheo",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p080",
+   "place_id": "ChIJxQbQmSBw5kcR3YXTtqmlziI",
+   "name": "Popu Bistro à Pizza",
+   "arrondissement": 7,
+   "address": "12 Rue du Champ de Mars, 75007 Paris, France",
+   "location": {
+    "lat": 48.8565341,
+    "lng": 2.3057319,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p129",
+   "place_id": "ChIJFyXB7W5v5kcRHP-LiPhqbeM",
+   "name": "Pépé Ronchon - Pizzeria Napolitaine",
+   "arrondissement": 9,
+   "address": "31 Rue Saint-Lazare, 75009 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=P%C3%A9p%C3%A9+Ronchon+-+Pizzeria+Napolitaine&query_place_id=ChIJFyXB7W5v5kcRHP-LiPhqbeM",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p406",
+   "place_id": "ChIJdQcker9x5kcRq_7xLQQnsE8",
+   "name": "Ristorante Italiano da Pupetta",
+   "arrondissement": 15,
+   "address": "55 Rue Brancion, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ristorante+Italiano+da+Pupetta&query_place_id=ChIJdQcker9x5kcRq_7xLQQnsE8",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p083",
+   "place_id": "ChIJy_2jF9dx5kcREtxFXvHPLY4",
+   "name": "Scugnizzo Pizzeria",
+   "arrondissement": 7,
+   "address": "20 Rue Pierre Leroux, 75007 Paris, France",
+   "location": {
+    "lat": 48.8490956,
+    "lng": 2.3191005,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Scugnizzo+Pizzeria&query_place_id=ChIJy_2jF9dx5kcREtxFXvHPLY4",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p596",
+   "place_id": "ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+   "name": "Semola Pizzeria - Pizza à emporter Paris 20",
+   "arrondissement": 20,
+   "address": "7 Rue de Lagny, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Semola+Pizzeria+-+Pizza+%C3%A0+emporter+Paris+20&query_place_id=ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p407",
+   "place_id": "ChIJJXWfkF5x5kcRHslT6iAEqnk",
+   "name": "Senso Pizza",
+   "arrondissement": 15,
+   "address": "49 Rue Olivier de Serres, 75015 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Senso+Pizza&query_place_id=ChIJJXWfkF5x5kcRHslT6iAEqnk",
+   "in_lists": [
+    {
+     "id": "arr-15",
+     "name": "TOP MAP 15 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p487",
+   "place_id": "ChIJidZqyvFv5kcRju7VHvRBfWM",
+   "name": "Simo e i suoi Fratelli",
+   "arrondissement": 17,
+   "address": "39 Rue Saint-Ferdinand, 75017 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Simo+e+i+suoi+Fratelli&query_place_id=ChIJidZqyvFv5kcRju7VHvRBfWM",
+   "in_lists": [
+    {
+     "id": "arr-17",
+     "name": "TOP MAP 17 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p035",
+   "place_id": "ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
+   "name": "Sorrento Pizzeria Napoletana",
+   "arrondissement": 3,
+   "address": "110 Bd de Sébastopol, 75003 Paris, France",
+   "location": {
+    "lat": 48.868595199999994,
+    "lng": 2.3540928000000005,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sorrento+Pizzeria+Napoletana&query_place_id=ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p018",
+   "place_id": "ChIJ-WZa4A9v5kcRPgA2aczQBnQ",
+   "name": "SUGO pasta fresca",
+   "arrondissement": 2,
+   "address": "16 Rue Saint-Augustin, 75002 Paris, France",
+   "location": {
+    "lat": 48.8690001,
+    "lng": 2.3361959,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SUGO+pasta+fresca&query_place_id=ChIJ-WZa4A9v5kcRPgA2aczQBnQ",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p067",
+   "place_id": "ChIJT9_IBi1x5kcROcbP9D-mUyY",
+   "name": "Toscanino",
+   "arrondissement": 5,
+   "address": "4 Rue Mouffetard, 75005 Paris, France",
+   "location": {
+    "lat": 48.844819099999995,
+    "lng": 2.3491058,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Toscanino&query_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p370",
+   "place_id": "ChIJMTVoVZNx5kcRsEdlOaWBfKI",
+   "name": "Uno Italian Pizza",
+   "arrondissement": 14,
+   "address": "6 Rue Montbrun, 75014 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Uno+Italian+Pizza&query_place_id=ChIJMTVoVZNx5kcRsEdlOaWBfKI",
+   "in_lists": [
+    {
+     "id": "arr-14",
+     "name": "TOP MAP 14 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ]
+}

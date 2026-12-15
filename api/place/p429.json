@@ -1,0 +1,19 @@
+{
+ "id": "p429",
+ "place_id": "ChIJZfr-QuVv5kcRITHD9K4CzqA",
+ "name": "Nina's Bagel & Salade",
+ "arrondissement": 16,
+ "address": "33 Rue Boissière, 75116 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nina%27s+Bagel+%26+Salade&query_place_id=ChIJZfr-QuVv5kcRITHD9K4CzqA",
+ "in_lists": [
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+}

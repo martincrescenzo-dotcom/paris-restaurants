@@ -1,0 +1,19 @@
+{
+ "id": "p280",
+ "place_id": "ChIJpbHX1A5y5kcR3MIEwUDmW-U",
+ "name": "Les Delices de Crête",
+ "arrondissement": 12,
+ "address": "154 Rue du Faubourg Saint-Antoine, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Delices+de+Cr%C3%AAte&query_place_id=ChIJpbHX1A5y5kcR3MIEwUDmW-U",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

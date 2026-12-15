@@ -1,0 +1,19 @@
+{
+ "id": "p340",
+ "place_id": "ChIJxWv_dWBx5kcRYh9NwNNI_H8",
+ "name": "FAMOUS SLICE",
+ "arrondissement": 14,
+ "address": "6 Rue d'Odessa, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=FAMOUS+SLICE&query_place_id=ChIJxWv_dWBx5kcRYh9NwNNI_H8",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

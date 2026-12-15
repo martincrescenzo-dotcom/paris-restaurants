@@ -1,0 +1,25 @@
+{
+ "id": "p047",
+ "place_id": "ChIJGc69W7xx5kcRAvAv71gj8Zs",
+ "name": "An An Restaurant Vietnamien",
+ "arrondissement": 5,
+ "address": "185 Rue Saint-Jacques, 75005 Paris, France",
+ "location": {
+  "lat": 48.8453388,
+  "lng": 2.3426703,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

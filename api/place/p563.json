@@ -1,0 +1,26 @@
+{
+ "id": "p563",
+ "place_id": "ChIJB9dboVJt5kcROhiWq_mqbEU",
+ "name": "Chi's Vietfood",
+ "arrondissement": 19,
+ "address": "13 Rue Pradier, 75019 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chi%27s+Vietfood&query_place_id=ChIJB9dboVJt5kcROhiWq_mqbEU",
+ "in_lists": [
+  {
+   "id": "arr-19",
+   "name": "TOP MAP 19 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

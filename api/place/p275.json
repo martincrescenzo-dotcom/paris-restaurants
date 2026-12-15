@@ -1,0 +1,26 @@
+{
+ "id": "p275",
+ "place_id": "ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
+ "name": "La planche libanaise",
+ "arrondissement": 12,
+ "address": "12 Rue de Cotte, 75012 Paris, France",
+ "location": null,
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+planche+libanaise&query_place_id=ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

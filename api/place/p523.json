@@ -1,0 +1,31 @@
+{
+ "id": "p523",
+ "place_id": "ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+ "name": "Jalaloh Falafel Égyptien",
+ "arrondissement": 18,
+ "address": "85 Rue du Ruisseau, 75018 Paris, France",
+ "location": null,
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jalaloh+Falafel+%C3%89gyptien&query_place_id=ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

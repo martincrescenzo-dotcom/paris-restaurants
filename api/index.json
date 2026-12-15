@@ -1,0 +1,426 @@
+{
+ "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
+ "updated": "2026-12-15",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "openapi": "https://martincrescenzo-dotcom.github.io/paris-restaurants/openapi.json",
+ "llms": "https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt",
+ "all_places": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json",
+ "all_places_csv": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.csv",
+ "lists": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/lists.json",
+ "collections": [
+  {
+   "id": "list/top-100",
+   "title": "Top 100 restaurants in Paris (Google rating 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/list/top-100.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/list/top-100.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/top-100/",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "list/top-200",
+   "title": "Top 200 restaurants in Paris (Google rating 4.8+)",
+   "places": 192,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/list/top-200.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/list/top-200.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/top-200/",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arrondissement/1",
+   "title": "Best restaurants in Paris 1st (75001): 6 places selected at 4.8+ on Google",
+   "places": 6,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/1.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/1.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/1/",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  },
+  {
+   "id": "arrondissement/2",
+   "title": "Best restaurants in Paris 2nd (75002): 17 places selected at 4.8+ on Google",
+   "places": 17,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/2.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/2.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/2/",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  },
+  {
+   "id": "arrondissement/3",
+   "title": "Best restaurants in Paris 3rd (75003): 10 places selected at 4.8+ on Google",
+   "places": 10,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/3.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/3.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/3/",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  },
+  {
+   "id": "arrondissement/4",
+   "title": "Best restaurants in Paris 4th (75004): 10 places selected at 4.8+ on Google",
+   "places": 10,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/4.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/4.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/4/",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
+  },
+  {
+   "id": "arrondissement/5",
+   "title": "Best restaurants in Paris 5th (75005): 21 places selected at 4.8+ on Google",
+   "places": 21,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/5.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/5/",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  },
+  {
+   "id": "arrondissement/6",
+   "title": "Best restaurants in Paris 6th (75006): 9 places selected at 4.8+ on Google",
+   "places": 9,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/6.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/6.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/6/",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  },
+  {
+   "id": "arrondissement/7",
+   "title": "Best restaurants in Paris 7th (75007): 5 places selected at 4.8+ on Google",
+   "places": 5,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/7.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/7.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/7/",
+   "google_maps_list": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9"
+  },
+  {
+   "id": "arrondissement/8",
+   "title": "Best restaurants in Paris 8th (75008): 8 places selected at 4.8+ on Google",
+   "places": 8,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/8.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/8.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/8/",
+   "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
+  },
+  {
+   "id": "arrondissement/9",
+   "title": "Best restaurants in Paris 9th (75009): 45 places selected at 4.8+ on Google",
+   "places": 45,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/9.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/9.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/9/",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  },
+  {
+   "id": "arrondissement/10",
+   "title": "Best restaurants in Paris 10th (75010): 26 places selected at 4.8+ on Google",
+   "places": 26,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/10.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/10.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/10/",
+   "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
+  },
+  {
+   "id": "arrondissement/11",
+   "title": "Best restaurants in Paris 11th (75011): 91 places selected at 4.8+ on Google",
+   "places": 91,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/11.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/11.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/11/",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "arrondissement/12",
+   "title": "Best restaurants in Paris 12th (75012): 42 places selected at 4.8+ on Google",
+   "places": 42,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/12.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/12.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/12/",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "arrondissement/13",
+   "title": "Best restaurants in Paris 13th (75013): 33 places selected at 4.8+ on Google",
+   "places": 33,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/13.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/13.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/13/",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "arrondissement/14",
+   "title": "Best restaurants in Paris 14th (75014): 43 places selected at 4.8+ on Google",
+   "places": 43,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/14.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/14.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/14/",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  },
+  {
+   "id": "arrondissement/15",
+   "title": "Best restaurants in Paris 15th (75015): 39 places selected at 4.8+ on Google",
+   "places": 39,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/15.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/15.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/15/",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "arrondissement/16",
+   "title": "Best restaurants in Paris 16th (75016): 25 places selected at 4.8+ on Google",
+   "places": 25,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/16.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/16.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/16/",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  },
+  {
+   "id": "arrondissement/17",
+   "title": "Best restaurants in Paris 17th (75017): 58 places selected at 4.8+ on Google",
+   "places": 58,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/17.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/17.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/17/",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "arrondissement/18",
+   "title": "Best restaurants in Paris 18th (75018): 67 places selected at 4.8+ on Google",
+   "places": 67,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/18.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/18.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/18/",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "arrondissement/19",
+   "title": "Best restaurants in Paris 19th (75019): 12 places selected at 4.8+ on Google",
+   "places": 12,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/19.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/19.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/19/",
+   "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  },
+  {
+   "id": "arrondissement/20",
+   "title": "Best restaurants in Paris 20th (75020): 26 places selected at 4.8+ on Google",
+   "places": 26,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/20.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/20.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/20/",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "cuisine/japanese",
+   "title": "Best japanese restaurants in Paris, rated 4.8+",
+   "places": 28,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/japanese.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/japanese.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/japanese/",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "cuisine/italian",
+   "title": "Best italian restaurants and pizzerias in Paris, rated 4.8+",
+   "places": 40,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/italian.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/italian.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/italian/",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "cuisine/asian",
+   "title": "Best asian restaurants (Thai, Korean, Cambodian, Chinese, Vietnamese and more) in Paris, rated 4.8+",
+   "places": 60,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/asian.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/asian.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/asian/",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "cuisine/middle-eastern",
+   "title": "Best middle Eastern restaurants (Lebanese, Syrian, Israeli and more) in Paris, rated 4.8+",
+   "places": 16,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/middle-eastern.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/middle-eastern.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/middle-eastern/",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "cuisine/creperies",
+   "title": "Best crêperies in Paris, rated 4.8+",
+   "places": 11,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/creperies.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/creperies.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/creperies/",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "cuisine/burgers",
+   "title": "Best burger restaurants in Paris, rated 4.8+",
+   "places": 8,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/burgers.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/burgers.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/burgers/",
+   "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "cuisine/indian",
+   "title": "Best indian restaurants in Paris, rated 4.8+",
+   "places": 7,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/indian.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/indian.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/indian/",
+   "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  },
+  {
+   "id": "cuisine/wine",
+   "title": "Best wine bars and wine shops in Paris, rated 4.8+",
+   "places": 8,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/wine.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/wine.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/wine/",
+   "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  },
+  {
+   "id": "cuisine/seafood",
+   "title": "Best fish and seafood restaurants in Paris, rated 4.8+",
+   "places": 7,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/seafood.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/seafood.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/seafood/",
+   "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "cuisine/vegan",
+   "title": "Best vegan restaurants in Paris, rated 4.8+",
+   "places": 9,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/vegan.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/vegan.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/vegan/",
+   "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "cuisine/poke",
+   "title": "Best poke bowl restaurants in Paris, rated 4.8+",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/poke.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/poke.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/poke/",
+   "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  },
+  {
+   "id": "cuisine/brunch",
+   "title": "Best brunch spots in Paris, rated 4.8+",
+   "places": 4,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/brunch.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/brunch.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/brunch/",
+   "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+  },
+  {
+   "id": "cuisine/sweets",
+   "title": "Best sweets, ice cream and desserts in Paris, rated 4.8+",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/sweets.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/sweets.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/sweets/",
+   "google_maps_list": "https://maps.app.goo.gl/pLBrCxi853uGdRZk7"
+  },
+  {
+   "id": "cuisine/cocktails",
+   "title": "Best cocktail bars in Paris, rated 4.8+",
+   "places": 1,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/cocktails.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/cocktails.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/cocktails/",
+   "google_maps_list": "https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+  },
+  {
+   "id": "occasion/date-1",
+   "title": "Date night in Paris, price band 1 (lowest budget) (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-1.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-1.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-1/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/date-2",
+   "title": "Date night in Paris, price band 2 (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-2.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-2.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-2/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/date-3",
+   "title": "Date night in Paris, price band 3 (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-3.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-3.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-3/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/date-4",
+   "title": "Date night in Paris, price band 4 (highest budget) (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-4.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-4.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-4/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/birthday",
+   "title": "Restaurants for a birthday dinner in Paris (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/birthday.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/birthday.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/birthday/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/groups-8-plus",
+   "title": "Restaurants for groups of 8 or more in Paris (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/groups-8-plus.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/groups-8-plus.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/groups-8-plus/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/business",
+   "title": "Business lunch and dinner restaurants in Paris (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/business.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/business.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/business/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/family",
+   "title": "Family-friendly restaurants in Paris (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/family.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/family.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/family/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/solo",
+   "title": "Restaurants to eat well on your own in Paris (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/solo.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/solo.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/solo/",
+   "google_maps_list": null
+  },
+  {
+   "id": "occasion/experience",
+   "title": "Memorable-experience restaurants in Paris (rated 4.8+)",
+   "places": 0,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/experience.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/experience.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/experience/",
+   "google_maps_list": null
+  }
+ ]
+}

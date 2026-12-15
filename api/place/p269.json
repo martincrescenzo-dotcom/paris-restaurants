@@ -1,0 +1,26 @@
+{
+ "id": "p269",
+ "place_id": "ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
+ "name": "Gare Aux Vins",
+ "arrondissement": 12,
+ "address": "26 Bd Diderot, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [
+  "wine"
+ ],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gare+Aux+Vins&query_place_id=ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "wine",
+   "name": "TOP MAP VINS",
+   "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+}

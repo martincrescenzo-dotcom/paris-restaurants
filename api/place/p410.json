@@ -1,0 +1,24 @@
+{
+ "id": "p410",
+ "place_id": "ChIJa5gHDBpw5kcRxO9VFrbA2KA",
+ "name": "Tiam - Chez Darius",
+ "arrondissement": 15,
+ "address": "81 Rue du Théâtre, 75015 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tiam+-+Chez+Darius&query_place_id=ChIJa5gHDBpw5kcRxO9VFrbA2KA",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p206",
+ "place_id": "ChIJE3_8yTBv5kcRNtfiFlNQ8s8",
+ "name": "Kubri",
+ "arrondissement": 11,
+ "address": "108 Rue Amelot, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kubri&query_place_id=ChIJE3_8yTBv5kcRNtfiFlNQ8s8",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

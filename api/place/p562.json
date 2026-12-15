@@ -1,0 +1,19 @@
+{
+ "id": "p562",
+ "place_id": "ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
+ "name": "Boolofood",
+ "arrondissement": 19,
+ "address": "20 Rue de Joinville, 75019 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boolofood&query_place_id=ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
+ "in_lists": [
+  {
+   "id": "arr-19",
+   "name": "TOP MAP 19 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
+}

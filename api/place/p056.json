@@ -1,0 +1,25 @@
+{
+ "id": "p056",
+ "place_id": "ChIJ_2DTyuhx5kcRU223k4_UePM",
+ "name": "Le Cèdre",
+ "arrondissement": 5,
+ "address": "6 Rue Mouffetard, 75005 Paris, France",
+ "location": {
+  "lat": 48.8447415,
+  "lng": 2.3491192,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+C%C3%A8dre&query_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM",
+ "in_lists": [
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p576",
+ "place_id": "ChIJLxjie4Zt5kcR6Agt4V6D5as",
+ "name": "Au petit Bamako",
+ "arrondissement": 20,
+ "address": "108 Rue de Bagnolet, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+petit+Bamako&query_place_id=ChIJLxjie4Zt5kcR6Agt4V6D5as",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

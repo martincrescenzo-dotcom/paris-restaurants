@@ -1,0 +1,19 @@
+{
+ "id": "p462",
+ "place_id": "ChIJPft6gVZv5kcRtz0SWHW4VeU",
+ "name": "Les Paresseux",
+ "arrondissement": 17,
+ "address": "41 Rue des Dames, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Paresseux&query_place_id=ChIJPft6gVZv5kcRtz0SWHW4VeU",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

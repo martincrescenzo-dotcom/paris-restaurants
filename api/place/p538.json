@@ -1,0 +1,21 @@
+{
+ "id": "p538",
+ "place_id": "ChIJkbHxRqJv5kcRzNdcLceFvLQ",
+ "name": "LE ST. GRAAL - Burgers & Beers",
+ "arrondissement": 18,
+ "address": "10 Rue Coustou, 75018 Paris, France",
+ "location": null,
+ "cuisines": [
+  "burger"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LE+ST.+GRAAL+-+Burgers+%26+Beers&query_place_id=ChIJkbHxRqJv5kcRzNdcLceFvLQ",
+ "in_lists": [
+  {
+   "id": "burgers",
+   "name": "TOP MAP BURGERS",
+   "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+}

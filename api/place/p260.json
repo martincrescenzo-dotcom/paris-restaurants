@@ -1,0 +1,19 @@
+{
+ "id": "p260",
+ "place_id": "ChIJASIlxEFz5kcR_llGyQ5EvqE",
+ "name": "BerbèrHygge",
+ "arrondissement": 12,
+ "address": "1 Rue de Wattignies, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Berb%C3%A8rHygge&query_place_id=ChIJASIlxEFz5kcR_llGyQ5EvqE",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

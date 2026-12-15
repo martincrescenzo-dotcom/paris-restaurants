@@ -1,0 +1,25 @@
+{
+ "id": "p016",
+ "place_id": "ChIJw34dx7Nv5kcRp4Pbicj8FFQ",
+ "name": "Mama No Bento",
+ "arrondissement": 2,
+ "address": "32 Rue Poissonnière, 75002 Paris, France",
+ "location": {
+  "lat": 48.869848999999995,
+  "lng": 2.3479521,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mama+No+Bento&query_place_id=ChIJw34dx7Nv5kcRp4Pbicj8FFQ",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

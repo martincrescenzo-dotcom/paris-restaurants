@@ -1,0 +1,26 @@
+{
+ "id": "p193",
+ "place_id": "ChIJTdd-W7xz5kcR6ESJT_Sra0Q",
+ "name": "Crêperie Bertine - Paris",
+ "arrondissement": 11,
+ "address": "149 Av. Ledru Rollin, 75011 Paris, France",
+ "location": null,
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Bertine+-+Paris&query_place_id=ChIJTdd-W7xz5kcR6ESJT_Sra0Q",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

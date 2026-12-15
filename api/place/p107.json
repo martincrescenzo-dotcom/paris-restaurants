@@ -1,0 +1,21 @@
+{
+ "id": "p107",
+ "place_id": "ChIJIwxPn3Nv5kcRRp8n9T3_h18",
+ "name": "Galetezen - La Street Food Bretonne",
+ "arrondissement": 9,
+ "address": "78 Rue La Fayette, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Galetezen+-+La+Street+Food+Bretonne&query_place_id=ChIJIwxPn3Nv5kcRRp8n9T3_h18",
+ "in_lists": [
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

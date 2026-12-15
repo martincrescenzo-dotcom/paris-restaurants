@@ -1,0 +1,19 @@
+{
+ "id": "p434",
+ "place_id": "ChIJRaRwLadv5kcRvB58Lez1MNI",
+ "name": "SOGNO PARIS",
+ "arrondissement": 16,
+ "address": "42 Rue de l'Amiral Hamelin, 75016 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOGNO+PARIS&query_place_id=ChIJRaRwLadv5kcRvB58Lez1MNI",
+ "in_lists": [
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+}

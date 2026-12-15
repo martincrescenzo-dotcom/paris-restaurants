@@ -1,0 +1,19 @@
+{
+ "id": "p507",
+ "place_id": "ChIJs1Cy4cRv5kcRCbGxR9U7tx0",
+ "name": "Bobby",
+ "arrondissement": 18,
+ "address": "29 Rue Lambert, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bobby&query_place_id=ChIJs1Cy4cRv5kcRCbGxR9U7tx0",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

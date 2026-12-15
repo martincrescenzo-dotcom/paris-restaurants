@@ -1,0 +1,1446 @@
+{
+ "collection": {
+  "id": "arrondissement/18",
+  "title": "Best restaurants in Paris 18th (75018): 67 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 18 ARRT",
+   "share_url": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+   "places_on_map": 66
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 67,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/18/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/18.md"
+ },
+ "places": [
+  {
+   "id": "p495",
+   "place_id": "ChIJdaT8gmVv5kcRWVzHe4AyyBo",
+   "name": "ADN Montmartre",
+   "arrondissement": 18,
+   "address": "14 Rue Muller, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p496",
+   "place_id": "ChIJ81Z3EIhv5kcR-eurCHPgU14",
+   "name": "adraba",
+   "arrondissement": 18,
+   "address": "40 Rue Véron, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=adraba&query_place_id=ChIJ81Z3EIhv5kcR-eurCHPgU14",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p497",
+   "place_id": "ChIJV2eH5Rpv5kcRhBhh8ZqGmwc",
+   "name": "Algarvinha",
+   "arrondissement": 18,
+   "address": "18 Rue Ramey, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Algarvinha&query_place_id=ChIJV2eH5Rpv5kcRhBhh8ZqGmwc",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p498",
+   "place_id": "ChIJ1QSirjFv5kcRixHyhYFu1zc",
+   "name": "Altanoor 18",
+   "arrondissement": 18,
+   "address": "142 Rue Marcadet, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Altanoor+18&query_place_id=ChIJ1QSirjFv5kcRixHyhYFu1zc",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p499",
+   "place_id": "ChIJkT3sLqhv5kcRPfbrX2E5u18",
+   "name": "Aléa",
+   "arrondissement": 18,
+   "address": "39 Rue Lamarck, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Al%C3%A9a&query_place_id=ChIJkT3sLqhv5kcRPfbrX2E5u18",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p500",
+   "place_id": "ChIJf5xLfwpv5kcRrl5yBSTm-iE",
+   "name": "Amico",
+   "arrondissement": 18,
+   "address": "29 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Amico&query_place_id=ChIJf5xLfwpv5kcRrl5yBSTm-iE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p501",
+   "place_id": "ChIJbcqNc6Zv5kcR-V2Wt1l0LZ4",
+   "name": "AMORE da Francesca - restaurant pizzeria",
+   "arrondissement": 18,
+   "address": "80 Rue du Mont-Cenis, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AMORE+da+Francesca+-+restaurant+pizzeria&query_place_id=ChIJbcqNc6Zv5kcR-V2Wt1l0LZ4",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p502",
+   "place_id": "ChIJT12Ozq9v5kcRFRGAf-22aq8",
+   "name": "Ardi Concept Store",
+   "arrondissement": 18,
+   "address": "10-12 All. Lydia Becker, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ardi+Concept+Store&query_place_id=ChIJT12Ozq9v5kcRFRGAf-22aq8",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p503",
+   "place_id": "ChIJra2X6Odv5kcRtHTwsnPcvME",
+   "name": "Asian cantine",
+   "arrondissement": 18,
+   "address": "34 Av. de Saint-Ouen, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Asian+cantine&query_place_id=ChIJra2X6Odv5kcRtHTwsnPcvME",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p504",
+   "place_id": "ChIJp-IIuZVv5kcR7calfqbNz7s",
+   "name": "Au DéTour 18",
+   "arrondissement": 18,
+   "address": "15 Rue Ganneron, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+D%C3%A9Tour+18&query_place_id=ChIJp-IIuZVv5kcR7calfqbNz7s",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p505",
+   "place_id": "ChIJCcbgU1Zv5kcR5J-niMIEA4g",
+   "name": "Bicoques",
+   "arrondissement": 18,
+   "address": "29 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bicoques&query_place_id=ChIJCcbgU1Zv5kcR5J-niMIEA4g",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p506",
+   "place_id": "ChIJAQD0mFBu5kcR3CNElnYMWXg",
+   "name": "Birdie Num Num",
+   "arrondissement": 18,
+   "address": "91 Rue Lamarck, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Birdie+Num+Num&query_place_id=ChIJAQD0mFBu5kcR3CNElnYMWXg",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p507",
+   "place_id": "ChIJs1Cy4cRv5kcRCbGxR9U7tx0",
+   "name": "Bobby",
+   "arrondissement": 18,
+   "address": "29 Rue Lambert, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bobby&query_place_id=ChIJs1Cy4cRv5kcRCbGxR9U7tx0",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p508",
+   "place_id": "ChIJjQFmrDBv5kcRpJBfAM6t1UQ",
+   "name": "Breton",
+   "arrondissement": 18,
+   "address": "11 Rue Joseph Dijon, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Breton&query_place_id=ChIJjQFmrDBv5kcRpJBfAM6t1UQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p509",
+   "place_id": "ChIJ2wXMwVRv5kcRnyVmQ0QG7x0",
+   "name": "Café Contresort",
+   "arrondissement": 18,
+   "address": "11 Rue des Portes Blanches, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Contresort&query_place_id=ChIJ2wXMwVRv5kcRnyVmQ0QG7x0",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p510",
+   "place_id": "ChIJF_F9KShv5kcRK4C7yvLdvxY",
+   "name": "Chantoiseau",
+   "arrondissement": 18,
+   "address": "63 Rue Lepic, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chantoiseau&query_place_id=ChIJF_F9KShv5kcRK4C7yvLdvxY",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p511",
+   "place_id": "ChIJEZks1Qpv5kcRSb8fy4BsAqQ",
+   "name": "Chez Pitou",
+   "arrondissement": 18,
+   "address": "28 Rue Tholozé, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Pitou&query_place_id=ChIJEZks1Qpv5kcRSb8fy4BsAqQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p512",
+   "place_id": "ChIJdwVx3ARv5kcReirFuIQaF3w",
+   "name": "Cocotte et Tire-Bouchon",
+   "arrondissement": 18,
+   "address": "184 Rue Marcadet, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cocotte+et+Tire-Bouchon&query_place_id=ChIJdwVx3ARv5kcReirFuIQaF3w",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p513",
+   "place_id": "ChIJh56IXFJv5kcRawMmXvd3epQ",
+   "name": "Coloré - Restaurant Paris 18",
+   "arrondissement": 18,
+   "address": "20 Rue du Ruisseau, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Color%C3%A9+-+Restaurant+Paris+18&query_place_id=ChIJh56IXFJv5kcRawMmXvd3epQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p514",
+   "place_id": "ChIJlzZ5eiFv5kcRTu7djqaJZUw",
+   "name": "Creme Restaurant",
+   "arrondissement": 18,
+   "address": "18 Rue Eugène Sue, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Creme+Restaurant&query_place_id=ChIJlzZ5eiFv5kcRTu7djqaJZUw",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p515",
+   "place_id": "ChIJEZd5BLZv5kcRGNhxIwpck10",
+   "name": "DEVOTIONS Café",
+   "arrondissement": 18,
+   "address": "5 Rue Ramey, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DEVOTIONS+Caf%C3%A9&query_place_id=ChIJEZd5BLZv5kcRGNhxIwpck10",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p516",
+   "place_id": "ChIJGz626YNv5kcRRdj3PBCsdFg",
+   "name": "Dicha",
+   "arrondissement": 18,
+   "address": "1 Rue Letort, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dicha&query_place_id=ChIJGz626YNv5kcRRdj3PBCsdFg",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p517",
+   "place_id": "ChIJ3d-K_tZv5kcRcltqnQwVRAY",
+   "name": "Eat africa - Restaurant africain",
+   "arrondissement": 18,
+   "address": "13 Rue de Suez, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eat+africa+-+Restaurant+africain&query_place_id=ChIJ3d-K_tZv5kcRcltqnQwVRAY",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p518",
+   "place_id": "ChIJ8yVn5XBv5kcRbvVnMiqeUKE",
+   "name": "Ecru Kitchen",
+   "arrondissement": 18,
+   "address": "4 Rue Audran, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ecru+Kitchen&query_place_id=ChIJ8yVn5XBv5kcRbvVnMiqeUKE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p519",
+   "place_id": "ChIJ24JlcMBv5kcRwev0xST6luk",
+   "name": "Fric-Frac",
+   "arrondissement": 18,
+   "address": "4 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fric-Frac&query_place_id=ChIJ24JlcMBv5kcRwev0xST6luk",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p520",
+   "place_id": "ChIJc_I-z3Vv5kcRag4LfRJNpKg",
+   "name": "Gomawo",
+   "arrondissement": 18,
+   "address": "18 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gomawo&query_place_id=ChIJc_I-z3Vv5kcRag4LfRJNpKg",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p521",
+   "place_id": "ChIJs_t5wdVv5kcR2THNbZTrO9k",
+   "name": "HIRU Paris Montmartre",
+   "arrondissement": 18,
+   "address": "14 Rue Duc, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HIRU+Paris+Montmartre&query_place_id=ChIJs_t5wdVv5kcR2THNbZTrO9k",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p522",
+   "place_id": "ChIJNYK5UVxu5kcRk0bAtdNl2iw",
+   "name": "Il Padrino",
+   "arrondissement": 18,
+   "address": "49 Rue Custine, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Il+Padrino&query_place_id=ChIJNYK5UVxu5kcRk0bAtdNl2iw",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p523",
+   "place_id": "ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+   "name": "Jalaloh Falafel Égyptien",
+   "arrondissement": 18,
+   "address": "85 Rue du Ruisseau, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jalaloh+Falafel+%C3%89gyptien&query_place_id=ChIJ0X4keohv5kcRp3PnTuv4BsQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p524",
+   "place_id": "ChIJt9g4Dm9v5kcRYLT0JlW5V_g",
+   "name": "La Chaise Haute",
+   "arrondissement": 18,
+   "address": "42 Rue Véron, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Chaise+Haute&query_place_id=ChIJt9g4Dm9v5kcRYLT0JlW5V_g",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p525",
+   "place_id": "ChIJbTCueCRv5kcRlQnXZ6k-UUk",
+   "name": "La Chingada",
+   "arrondissement": 18,
+   "address": "5 Rue Versigny, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Chingada&query_place_id=ChIJbTCueCRv5kcRlQnXZ6k-UUk",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p526",
+   "place_id": "ChIJ81kUTaBv5kcR7Mzti2YZang",
+   "name": "La Fa Brick",
+   "arrondissement": 18,
+   "address": "20 Rue Myrha, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Fa+Brick&query_place_id=ChIJ81kUTaBv5kcR7Mzti2YZang",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p527",
+   "place_id": "ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
+   "name": "La Fa Brïk",
+   "arrondissement": 18,
+   "address": "49 Rue Ordener, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Fa+Br%C3%AFk&query_place_id=ChIJ8xM5jUtv5kcRsmAd2_wfTrM",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p528",
+   "place_id": "ChIJO8bMdyFv5kcRgNUsT4Qt9oc",
+   "name": "La Locanda di Pulcinella",
+   "arrondissement": 18,
+   "address": "17 Rue Damrémont, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Locanda+di+Pulcinella&query_place_id=ChIJO8bMdyFv5kcRgNUsT4Qt9oc",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p529",
+   "place_id": "ChIJ12sxPgRv5kcRN91CIoBJKeU",
+   "name": "La Risotteria de Livia",
+   "arrondissement": 18,
+   "address": "11 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Risotteria+de+Livia&query_place_id=ChIJ12sxPgRv5kcRN91CIoBJKeU",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p530",
+   "place_id": "ChIJazNCk_9v5kcRcfsTrE_reek",
+   "name": "La Travesía",
+   "arrondissement": 18,
+   "address": "19 Rue Muller, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Traves%C3%ADa&query_place_id=ChIJazNCk_9v5kcRcfsTrE_reek",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p531",
+   "place_id": "ChIJCRh3fqtv5kcRWFXOTsPzq8w",
+   "name": "Le 975",
+   "arrondissement": 18,
+   "address": "185 Rue Marcadet, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+975&query_place_id=ChIJCRh3fqtv5kcRWFXOTsPzq8w",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p532",
+   "place_id": "ChIJr5_76w1v5kcRjUBXG0ejPlw",
+   "name": "Le Lamarck",
+   "arrondissement": 18,
+   "address": "8 Rue Lamarck, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Lamarck&query_place_id=ChIJr5_76w1v5kcRjUBXG0ejPlw",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p533",
+   "place_id": "ChIJj_jhijJv5kcR9gcsvsbORKQ",
+   "name": "Le Matré",
+   "arrondissement": 18,
+   "address": "42 Rue Véron, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Matr%C3%A9&query_place_id=ChIJj_jhijJv5kcR9gcsvsbORKQ",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p534",
+   "place_id": "ChIJgRlRvmdu5kcRp6kgLi4QMCU",
+   "name": "Le Normandie",
+   "arrondissement": 18,
+   "address": "13 Rue Custine, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Normandie&query_place_id=ChIJgRlRvmdu5kcRp6kgLi4QMCU",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p535",
+   "place_id": "ChIJlQK8-FBu5kcR1O7LiS46yrg",
+   "name": "Le Petit 18ème",
+   "arrondissement": 18,
+   "address": "48 Rue Damrémont, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Petit+18%C3%A8me&query_place_id=ChIJlQK8-FBu5kcR1O7LiS46yrg",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p536",
+   "place_id": "ChIJmwu2rJ1v5kcR3QgF19dPe2I",
+   "name": "Le Petit Gourmand",
+   "arrondissement": 18,
+   "address": "56 Rue Letort, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Gourmand&query_place_id=ChIJmwu2rJ1v5kcR3QgF19dPe2I",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p537",
+   "place_id": "ChIJr9kxi09u5kcRmNEMcNg7AqI",
+   "name": "Le Piano Perché",
+   "arrondissement": 18,
+   "address": "8 Rue Aristide Bruant, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Piano+Perch%C3%A9&query_place_id=ChIJr9kxi09u5kcRmNEMcNg7AqI",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p538",
+   "place_id": "ChIJkbHxRqJv5kcRzNdcLceFvLQ",
+   "name": "LE ST. GRAAL - Burgers & Beers",
+   "arrondissement": 18,
+   "address": "10 Rue Coustou, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "burger"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LE+ST.+GRAAL+-+Burgers+%26+Beers&query_place_id=ChIJkbHxRqJv5kcRzNdcLceFvLQ",
+   "in_lists": [
+    {
+     "id": "burgers",
+     "name": "TOP MAP BURGERS",
+     "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "p539",
+   "place_id": "ChIJVQQihS9v5kcR4gp9r-agoQE",
+   "name": "Le Tire-Bouchon Montmarte",
+   "arrondissement": 18,
+   "address": "9 Rue Norvins, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Tire-Bouchon+Montmarte&query_place_id=ChIJVQQihS9v5kcR4gp9r-agoQE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p540",
+   "place_id": "ChIJwwKUk0Vu5kcRmudHPF4RjEI",
+   "name": "Les Apôtres de Pigalle",
+   "arrondissement": 18,
+   "address": "2 Rue Germain Pilon, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Ap%C3%B4tres+de+Pigalle&query_place_id=ChIJwwKUk0Vu5kcRmudHPF4RjEI",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p541",
+   "place_id": "ChIJg-mb4G9v5kcRWsVeuKsy6sk",
+   "name": "Les Darons Wine Bar",
+   "arrondissement": 18,
+   "address": "104 Rue Caulaincourt, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [
+    "wine"
+   ],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Darons+Wine+Bar&query_place_id=ChIJg-mb4G9v5kcRWsVeuKsy6sk",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "wine",
+     "name": "TOP MAP VINS",
+     "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  },
+  {
+   "id": "p542",
+   "place_id": "ChIJWXYkPZZv5kcRPFpZOhxNMTc",
+   "name": "Les Inséparables",
+   "arrondissement": 18,
+   "address": "12 Rue Francœur, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Ins%C3%A9parables&query_place_id=ChIJWXYkPZZv5kcRPFpZOhxNMTc",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p543",
+   "place_id": "ChIJCS95tilv5kcRVfsic9DH_9U",
+   "name": "Les Vins de Montmartre",
+   "arrondissement": 18,
+   "address": "14 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [
+    "wine"
+   ],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Vins+de+Montmartre&query_place_id=ChIJCS95tilv5kcRVfsic9DH_9U",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "wine",
+     "name": "TOP MAP VINS",
+     "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  },
+  {
+   "id": "p544",
+   "place_id": "ChIJJ9f-el1v5kcR4bmizMWsLRY",
+   "name": "Lopin",
+   "arrondissement": 18,
+   "address": "18 Rue Francœur, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lopin&query_place_id=ChIJJ9f-el1v5kcR4bmizMWsLRY",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p545",
+   "place_id": "ChIJzfsLPJdv5kcRblvio3-gH14",
+   "name": "Marjolaine",
+   "arrondissement": 18,
+   "address": "112 Rue Damrémont, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Marjolaine&query_place_id=ChIJzfsLPJdv5kcRblvio3-gH14",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p546",
+   "place_id": "ChIJW1QKfnVv5kcRS5PpZeX40HE",
+   "name": "Meha",
+   "arrondissement": 18,
+   "address": "35 Rue Ramey, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Meha&query_place_id=ChIJW1QKfnVv5kcRS5PpZeX40HE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p547",
+   "place_id": "ChIJW8bKgPJv5kcRV7X9qGsXCWo",
+   "name": "Nakatsu",
+   "arrondissement": 18,
+   "address": "25 Rue Ramey, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nakatsu&query_place_id=ChIJW8bKgPJv5kcRV7X9qGsXCWo",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p548",
+   "place_id": "ChIJ29ZNbIJv5kcRrSDwNB3fi8w",
+   "name": "Ose",
+   "arrondissement": 18,
+   "address": "3 Rue Durantin, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ose&query_place_id=ChIJ29ZNbIJv5kcRrSDwNB3fi8w",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p549",
+   "place_id": "ChIJT5szon9v5kcRrnljD7T6e_0",
+   "name": "P1 Bouche",
+   "arrondissement": 18,
+   "address": "151bis Rue Marcadet, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=P1+Bouche&query_place_id=ChIJT5szon9v5kcRrnljD7T6e_0",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p550",
+   "place_id": "ChIJ7dGuOFZv5kcRAYIj3YgHCvE",
+   "name": "Patoche - Microbrasserie",
+   "arrondissement": 18,
+   "address": "32 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Patoche+-+Microbrasserie&query_place_id=ChIJ7dGuOFZv5kcRAYIj3YgHCvE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p551",
+   "place_id": "ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+   "name": "Pizzeria La Tipica",
+   "arrondissement": 18,
+   "address": "117 Rue Damrémont, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria+La+Tipica&query_place_id=ChIJyfKT8p1v5kcRgtuFmn-iq1E",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p552",
+   "place_id": "ChIJgY2gUZ1v5kcRjEDaoIJAwac",
+   "name": "Pliage",
+   "arrondissement": 18,
+   "address": "82 Rue Championnet, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pliage&query_place_id=ChIJgY2gUZ1v5kcRjEDaoIJAwac",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p553",
+   "place_id": "ChIJo_yNjp9v5kcR0pIKwdk-EOE",
+   "name": "RANNOUCH EXPRESS - SNACK LIBANAIS",
+   "arrondissement": 18,
+   "address": "54 bis Rue Ordener, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RANNOUCH+EXPRESS+-+SNACK+LIBANAIS&query_place_id=ChIJo_yNjp9v5kcR0pIKwdk-EOE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p554",
+   "place_id": "ChIJU2l0zqJv5kcRMuTM8urkjto",
+   "name": "Restaurant Promessa",
+   "arrondissement": 18,
+   "address": "49 Rue Caulaincourt, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Promessa&query_place_id=ChIJU2l0zqJv5kcRMuTM8urkjto",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p555",
+   "place_id": "ChIJf-oe7Wdu5kcRRto099RQ9Fc",
+   "name": "Sacrée Fleur",
+   "arrondissement": 18,
+   "address": "50 Rue de Clignancourt, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sacr%C3%A9e+Fleur&query_place_id=ChIJf-oe7Wdu5kcRRto099RQ9Fc",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p556",
+   "place_id": "ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
+   "name": "Signature",
+   "arrondissement": 18,
+   "address": "12 Rue des Trois Frères, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Signature&query_place_id=ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p557",
+   "place_id": "ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
+   "name": "Sosso Restaurant",
+   "arrondissement": 18,
+   "address": "36 Rue Ramey, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sosso+Restaurant&query_place_id=ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p558",
+   "place_id": "ChIJ2WZBKN1v5kcRSmT12h2DfAE",
+   "name": "Tatò",
+   "arrondissement": 18,
+   "address": "10 Rue de la Font du But, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tat%C3%B2&query_place_id=ChIJ2WZBKN1v5kcRSmT12h2DfAE",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p559",
+   "place_id": "ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+   "name": "TIBET CORNER",
+   "arrondissement": 18,
+   "address": "30 Bd de la Chapelle, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TIBET+CORNER&query_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p560",
+   "place_id": "ChIJQ5XAim1v5kcR4NRo8-MFNfU",
+   "name": "Titi Graille",
+   "arrondissement": 18,
+   "address": "98 R. des Martyrs, 75018 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Titi+Graille&query_place_id=ChIJQ5XAim1v5kcR4NRo8-MFNfU",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "p561",
+   "place_id": "ChIJ5REfqVhv5kcRIe4neZ5dNLo",
+   "name": "Urban Greener",
+   "arrondissement": 18,
+   "address": "30 Rue Muller, 75018 Paris, France",
+   "location": null,
+   "cuisines": [
+    "vegan"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Urban+Greener&query_place_id=ChIJ5REfqVhv5kcRIe4neZ5dNLo",
+   "in_lists": [
+    {
+     "id": "arr-18",
+     "name": "TOP MAP 18 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+    },
+    {
+     "id": "vegan",
+     "name": "TOP MAP VEGAN",
+     "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  }
+ ]
+}

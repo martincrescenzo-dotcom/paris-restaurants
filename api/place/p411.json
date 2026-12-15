@@ -1,0 +1,26 @@
+{
+ "id": "p411",
+ "place_id": "ChIJBw6daDlw5kcRumqlcytX1ro",
+ "name": "Ty Galettes",
+ "arrondissement": 15,
+ "address": "218 Rue de Vaugirard, 75015 Paris, France",
+ "location": null,
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ty+Galettes&query_place_id=ChIJBw6daDlw5kcRumqlcytX1ro",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

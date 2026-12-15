@@ -1,0 +1,24 @@
+{
+ "id": "p486",
+ "place_id": "ChIJKdULAVBv5kcRicmEEmQDF9I",
+ "name": "Seoul Toque",
+ "arrondissement": 17,
+ "address": "54 Rue Laugier, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seoul+Toque&query_place_id=ChIJKdULAVBv5kcRicmEEmQDF9I",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

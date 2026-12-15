@@ -1,0 +1,26 @@
+{
+ "id": "p264",
+ "place_id": "ChIJ-XKDO2py5kcRxG6BDXyjqQg",
+ "name": "Bánh Mi Sàigòn",
+ "arrondissement": 12,
+ "address": "8 Rue de Wattignies, 75012 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mi+S%C3%A0ig%C3%B2n&query_place_id=ChIJ-XKDO2py5kcRxG6BDXyjqQg",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

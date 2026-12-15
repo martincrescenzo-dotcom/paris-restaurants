@@ -1,0 +1,24 @@
+{
+ "id": "p242",
+ "place_id": "ChIJV4R4MzNt5kcRVvSZjL-7Gck",
+ "name": "SEOUL LAB",
+ "arrondissement": 11,
+ "address": "91 Rue Amelot, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SEOUL+LAB&query_place_id=ChIJV4R4MzNt5kcRVvSZjL-7Gck",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

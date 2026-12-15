@@ -1,0 +1,21 @@
+{
+ "id": "p364",
+ "place_id": "ChIJOVhA5XRx5kcRzbgA7UFiWNs",
+ "name": "RAMEN WANG",
+ "arrondissement": 14,
+ "address": "20 Rue des Plantes, 75014 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RAMEN+WANG&query_place_id=ChIJOVhA5XRx5kcRzbgA7UFiWNs",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

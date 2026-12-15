@@ -1,0 +1,19 @@
+{
+ "id": "p469",
+ "place_id": "ChIJ-5A0x9Vv5kcRkHkE8Du_hw4",
+ "name": "Mova",
+ "arrondissement": 17,
+ "address": "39 Rue des Dames, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mova&query_place_id=ChIJ-5A0x9Vv5kcRkHkE8Du_hw4",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

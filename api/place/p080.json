@@ -1,0 +1,25 @@
+{
+ "id": "p080",
+ "place_id": "ChIJxQbQmSBw5kcR3YXTtqmlziI",
+ "name": "Popu Bistro à Pizza",
+ "arrondissement": 7,
+ "address": "12 Rue du Champ de Mars, 75007 Paris, France",
+ "location": {
+  "lat": 48.8565341,
+  "lng": 2.3057319,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI",
+ "in_lists": [
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

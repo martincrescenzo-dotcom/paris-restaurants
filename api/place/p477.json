@@ -1,0 +1,24 @@
+{
+ "id": "p477",
+ "place_id": "ChIJ7V91Ildv5kcR9QlmCtcVfOg",
+ "name": "Prima | Pizza Gourmet",
+ "arrondissement": 17,
+ "address": "103 Rue des Dames, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Prima+%7C+Pizza+Gourmet&query_place_id=ChIJ7V91Ildv5kcR9QlmCtcVfOg",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

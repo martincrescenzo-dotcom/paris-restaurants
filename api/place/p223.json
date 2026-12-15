@@ -1,0 +1,19 @@
+{
+ "id": "p223",
+ "place_id": "ChIJOfGrKkxz5kcRYQb45dmDpcQ",
+ "name": "Madito",
+ "arrondissement": 11,
+ "address": "12 Rue de Candie, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Madito&query_place_id=ChIJOfGrKkxz5kcRYQb45dmDpcQ",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

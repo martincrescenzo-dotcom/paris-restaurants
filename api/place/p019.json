@@ -1,0 +1,25 @@
+{
+ "id": "p019",
+ "place_id": "ChIJIeDnbvVv5kcRCkaxpqe56vk",
+ "name": "Sushi Yoshinaga",
+ "arrondissement": 2,
+ "address": "27 Rue du 4 septembre, 75002 Paris, France",
+ "location": {
+  "lat": 48.8697398,
+  "lng": 2.3349675999999997,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+Yoshinaga&query_place_id=ChIJIeDnbvVv5kcRCkaxpqe56vk",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

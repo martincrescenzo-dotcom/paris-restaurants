@@ -1,0 +1,19 @@
+{
+ "id": "p015",
+ "place_id": "ChIJw11_9-5v5kcRqbKiQT4AmpU",
+ "name": "Maison Maudain",
+ "arrondissement": 2,
+ "address": "26 Rue Poissonnière, 75002 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison+Maudain&query_place_id=ChIJw11_9-5v5kcRqbKiQT4AmpU",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

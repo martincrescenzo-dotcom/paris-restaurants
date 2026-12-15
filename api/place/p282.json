@@ -1,0 +1,26 @@
+{
+ "id": "p282",
+ "place_id": "ChIJawqJk_1z5kcRoUkcW63jC_E",
+ "name": "MAISON DU NAAN",
+ "arrondissement": 12,
+ "address": "6 Rue de Bercy, 75012 Paris, France",
+ "location": null,
+ "cuisines": [
+  "indian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MAISON+DU+NAAN&query_place_id=ChIJawqJk_1z5kcRoUkcW63jC_E",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "indian",
+   "name": "TOP MAP INDIEN",
+   "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+}

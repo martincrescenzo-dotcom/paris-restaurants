@@ -1,0 +1,19 @@
+{
+ "id": "p347",
+ "place_id": "ChIJD2dXMgBx5kcRMjuA2gE3Ar0",
+ "name": "La Table du Prince",
+ "arrondissement": 14,
+ "address": "8 Rue Mouton-Duvernet, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Table+du+Prince&query_place_id=ChIJD2dXMgBx5kcRMjuA2gE3Ar0",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

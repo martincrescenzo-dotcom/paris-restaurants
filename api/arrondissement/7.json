@@ -1,0 +1,151 @@
+{
+ "collection": {
+  "id": "arrondissement/7",
+  "title": "Best restaurants in Paris 7th (75007): 5 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 7 ARRT",
+   "share_url": "https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+   "places_on_map": 12
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 5,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/7/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/7.md"
+ },
+ "places": [
+  {
+   "id": "p079",
+   "place_id": "ChIJW0ICZg5v5kcRvyEFYPJKYxo",
+   "name": "Akabeko - Restaurant fusion franco japonais",
+   "arrondissement": 7,
+   "address": "40 Rue de l'Université, 75007 Paris, France",
+   "location": {
+    "lat": 48.8576715,
+    "lng": 2.3283996,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Akabeko+-+Restaurant+fusion+franco+japonais&query_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p080",
+   "place_id": "ChIJxQbQmSBw5kcR3YXTtqmlziI",
+   "name": "Popu Bistro à Pizza",
+   "arrondissement": 7,
+   "address": "12 Rue du Champ de Mars, 75007 Paris, France",
+   "location": {
+    "lat": 48.8565341,
+    "lng": 2.3057319,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p081",
+   "place_id": "ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
+   "name": "Ravioli Queen 苗姐家手工饺子馆7区",
+   "arrondissement": 7,
+   "address": "27 Rue Augereau, 75007 Paris, France",
+   "location": {
+    "lat": 48.8566392,
+    "lng": 2.3026706,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ravioli+Queen+%E8%8B%97%E5%A7%90%E5%AE%B6%E6%89%8B%E5%B7%A5%E9%A5%BA%E5%AD%90%E9%A6%867%E5%8C%BA&query_place_id=ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p082",
+   "place_id": "ChIJpSfstK9x5kcRQR0vNi3A9w8",
+   "name": "Restaurant 7 Nouilles幸福拉面馆",
+   "arrondissement": 7,
+   "address": "34 Rue de l'Exposition, 75007 Paris, France",
+   "location": {
+    "lat": 48.856904899999996,
+    "lng": 2.3034022999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+7+Nouilles%E5%B9%B8%E7%A6%8F%E6%8B%89%E9%9D%A2%E9%A6%86&query_place_id=ChIJpSfstK9x5kcRQR0vNi3A9w8",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p083",
+   "place_id": "ChIJy_2jF9dx5kcREtxFXvHPLY4",
+   "name": "Scugnizzo Pizzeria",
+   "arrondissement": 7,
+   "address": "20 Rue Pierre Leroux, 75007 Paris, France",
+   "location": {
+    "lat": 48.8490956,
+    "lng": 2.3191005,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Scugnizzo+Pizzeria&query_place_id=ChIJy_2jF9dx5kcREtxFXvHPLY4",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ]
+}

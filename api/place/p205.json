@@ -1,0 +1,26 @@
+{
+ "id": "p205",
+ "place_id": "ChIJkWrquqZt5kcR1a76-YQCaP8",
+ "name": "KOW Paris - Restaurant Cambodgien",
+ "arrondissement": 11,
+ "address": "53 Rue Basfroi, 75011 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KOW+Paris+-+Restaurant+Cambodgien&query_place_id=ChIJkWrquqZt5kcR1a76-YQCaP8",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

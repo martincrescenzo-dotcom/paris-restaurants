@@ -1,0 +1,19 @@
+{
+ "id": "p308",
+ "place_id": "ChIJX0Sz2iNy5kcRgJ9WXPmDIXE",
+ "name": "Incubateur de Fraîcheur -BAR-RESTAURANT-TAPAS",
+ "arrondissement": 13,
+ "address": "13 Rue Louise Weiss, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Incubateur+de+Fra%C3%AEcheur+-BAR-RESTAURANT-TAPAS&query_place_id=ChIJX0Sz2iNy5kcRgJ9WXPmDIXE",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

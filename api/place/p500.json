@@ -1,0 +1,19 @@
+{
+ "id": "p500",
+ "place_id": "ChIJf5xLfwpv5kcRrl5yBSTm-iE",
+ "name": "Amico",
+ "arrondissement": 18,
+ "address": "29 Rue des Trois Frères, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Amico&query_place_id=ChIJf5xLfwpv5kcRrl5yBSTm-iE",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

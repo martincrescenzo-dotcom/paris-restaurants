@@ -1,0 +1,26 @@
+{
+ "id": "p581",
+ "place_id": "ChIJPfyAjZFt5kcRcHbplb06nBE",
+ "name": "CrepesSalades",
+ "arrondissement": 20,
+ "address": "37 Rue Orfila, 75020 Paris, France",
+ "location": null,
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CrepesSalades&query_place_id=ChIJPfyAjZFt5kcRcHbplb06nBE",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

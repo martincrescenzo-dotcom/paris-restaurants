@@ -1,0 +1,19 @@
+{
+ "id": "p344",
+ "place_id": "ChIJT45xBctx5kcRocYQydn9jyE",
+ "name": "Ker Beer - Bar à bières",
+ "arrondissement": 14,
+ "address": "10 Rue Vandamme, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ker+Beer+-+Bar+%C3%A0+bi%C3%A8res&query_place_id=ChIJT45xBctx5kcRocYQydn9jyE",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "p227",
+ "place_id": "ChIJsV6fjq9z5kcRPAUi1NQc3SI",
+ "name": "Mori café",
+ "arrondissement": 11,
+ "address": "2 Rue des Taillandiers, 75011 Paris, France",
+ "location": null,
+ "cuisines": [
+  "vegan"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mori+caf%C3%A9&query_place_id=ChIJsV6fjq9z5kcRPAUi1NQc3SI",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "vegan",
+   "name": "TOP MAP VEGAN",
+   "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+}

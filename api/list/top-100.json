@@ -1,0 +1,20 @@
+{
+ "collection": {
+  "id": "list/top-100",
+  "title": "Top 100 restaurants in Paris (Google rating 4.8+)",
+  "type": "list",
+  "google_maps_list": {
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "share_url": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+   "places_on_map": 100
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 0,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/top-100/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/list/top-100.md"
+ },
+ "places": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "p596",
+ "place_id": "ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+ "name": "Semola Pizzeria - Pizza à emporter Paris 20",
+ "arrondissement": 20,
+ "address": "7 Rue de Lagny, 75020 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Semola+Pizzeria+-+Pizza+%C3%A0+emporter+Paris+20&query_place_id=ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

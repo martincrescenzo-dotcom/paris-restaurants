@@ -1,0 +1,19 @@
+{
+ "id": "p299",
+ "place_id": "ChIJya-V6fJx5kcRhweonO-9MdU",
+ "name": "Chefs du Quartier",
+ "arrondissement": 13,
+ "address": "12 Rue du Jura, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chefs+du+Quartier&query_place_id=ChIJya-V6fJx5kcRhweonO-9MdU",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

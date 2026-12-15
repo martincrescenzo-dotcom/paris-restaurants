@@ -1,0 +1,19 @@
+{
+ "id": "p300",
+ "place_id": "ChIJuS-yrbFx5kcRhkNqfawimi4",
+ "name": "Chez Eugène",
+ "arrondissement": 13,
+ "address": "20 Rue Coypel, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Eug%C3%A8ne&query_place_id=ChIJuS-yrbFx5kcRhkNqfawimi4",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

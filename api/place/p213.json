@@ -1,0 +1,19 @@
+{
+ "id": "p213",
+ "place_id": "ChIJy3B2w8Ft5kcRpW1F1uBBn5w",
+ "name": "La Maison du Daya - Paris 11",
+ "arrondissement": 11,
+ "address": "115 Rue du Chemin Vert, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Maison+du+Daya+-+Paris+11&query_place_id=ChIJy3B2w8Ft5kcRpW1F1uBBn5w",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

@@ -1,0 +1,557 @@
+{
+ "collection": {
+  "id": "arrondissement/5",
+  "title": "Best restaurants in Paris 5th (75005): 21 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 5 ARRT",
+   "share_url": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+   "places_on_map": 49
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 21,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/5/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md"
+ },
+ "places": [
+  {
+   "id": "p047",
+   "place_id": "ChIJGc69W7xx5kcRAvAv71gj8Zs",
+   "name": "An An Restaurant Vietnamien",
+   "arrondissement": 5,
+   "address": "185 Rue Saint-Jacques, 75005 Paris, France",
+   "location": {
+    "lat": 48.8453388,
+    "lng": 2.3426703,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p048",
+   "place_id": "ChIJI7jEef5x5kcRkWRFsJD96So",
+   "name": "Bistro des Lettres",
+   "arrondissement": 5,
+   "address": "52 Bd Saint-Germain, 75005 Paris, France",
+   "location": {
+    "lat": 48.85000050000001,
+    "lng": 2.3497224,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p049",
+   "place_id": "ChIJxwEBFENx5kcRQr8-al-SrVU",
+   "name": "Bobun 210",
+   "arrondissement": 5,
+   "address": "210 Rue Saint-Jacques, 75005 Paris, France",
+   "location": {
+    "lat": 48.8454686,
+    "lng": 2.3425099,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bobun+210&query_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p050",
+   "place_id": "ChIJswqWuu5x5kcRM5cS6KLAXhI",
+   "name": "Crêperie Pinocchio",
+   "arrondissement": 5,
+   "address": "41 Rue Descartes, 75005 Paris, France",
+   "location": {
+    "lat": 48.845410799999996,
+    "lng": 2.3492933,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "creperie"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Pinocchio&query_place_id=ChIJswqWuu5x5kcRM5cS6KLAXhI",
+   "in_lists": [
+    {
+     "id": "creperies",
+     "name": "TOP MAP CREPERIES",
+     "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "p051",
+   "place_id": "ChIJ___rV_Jx5kcRlrQiFlMz37Q",
+   "name": "EV Brochettes & Mezzés",
+   "arrondissement": 5,
+   "address": "54 Bd Saint-Marcel, 75005 Paris, France",
+   "location": {
+    "lat": 48.8384242,
+    "lng": 2.3563956999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=EV+Brochettes+%26+Mezz%C3%A9s&query_place_id=ChIJ___rV_Jx5kcRlrQiFlMz37Q",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p052",
+   "place_id": "ChIJ0ff45lRx5kcRMKbxY7P4RtU",
+   "name": "Il était un burger...",
+   "arrondissement": 5,
+   "address": "78 Rue Mouffetard, 75005 Paris, France",
+   "location": {
+    "lat": 48.8423789,
+    "lng": 2.3495616,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "burger"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Il+%C3%A9tait+un+burger...&query_place_id=ChIJ0ff45lRx5kcRMKbxY7P4RtU",
+   "in_lists": [
+    {
+     "id": "burgers",
+     "name": "TOP MAP BURGERS",
+     "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "p053",
+   "place_id": "ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
+   "name": "Invitez vous chez nous!",
+   "arrondissement": 5,
+   "address": "7 Rue de l'Épée de Bois, 75005 Paris, France",
+   "location": {
+    "lat": 48.841526599999995,
+    "lng": 2.3510272999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Invitez+vous+chez+nous%21&query_place_id=ChIJu6T8r6Rx5kcRXrD6KpDF6oM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p054",
+   "place_id": "ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+   "name": "Khonkaen Udon Thaï蕉叶泰餐",
+   "arrondissement": 5,
+   "address": "4 Bd de Port-Royal, 75005 Paris, France",
+   "location": {
+    "lat": 48.8370864,
+    "lng": 2.350968,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Khonkaen+Udon+Tha%C3%AF%E8%95%89%E5%8F%B6%E6%B3%B0%E9%A4%90&query_place_id=ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p056",
+   "place_id": "ChIJ_2DTyuhx5kcRU223k4_UePM",
+   "name": "Le Cèdre",
+   "arrondissement": 5,
+   "address": "6 Rue Mouffetard, 75005 Paris, France",
+   "location": {
+    "lat": 48.8447415,
+    "lng": 2.3491192,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+C%C3%A8dre&query_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p057",
+   "place_id": "ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+   "name": "Le Son de la Terre",
+   "arrondissement": 5,
+   "address": "2 Port Montebello, 75005 Paris, France",
+   "location": {
+    "lat": 48.851475099999995,
+    "lng": 2.3511096,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Son+de+la+Terre&query_place_id=ChIJSYqUIpRx5kcRRav_z3ZSZyM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p058",
+   "place_id": "ChIJWzCgvuRx5kcR_y2t62_hwl0",
+   "name": "Le vent d'Armor",
+   "arrondissement": 5,
+   "address": "25 Quai de la Tournelle, 75005 Paris, France",
+   "location": {
+    "lat": 48.850048799999996,
+    "lng": 2.3540557,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "seafood"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+vent+d%27Armor&query_place_id=ChIJWzCgvuRx5kcR_y2t62_hwl0",
+   "in_lists": [
+    {
+     "id": "seafood",
+     "name": "TOP MAP POISSON",
+     "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "p059",
+   "place_id": "ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+   "name": "L’Instant Libanais",
+   "arrondissement": 5,
+   "address": "45 Rue Descartes, 75005 Paris, France",
+   "location": {
+    "lat": 48.845256199999994,
+    "lng": 2.3491873,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Instant+Libanais&query_place_id=ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p060",
+   "place_id": "ChIJoxKwXg1x5kcRbcZFRusRhDM",
+   "name": "Okazaki",
+   "arrondissement": 5,
+   "address": "8 Rue Linné, 75005 Paris, France",
+   "location": {
+    "lat": 48.8443973,
+    "lng": 2.3549574,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Okazaki&query_place_id=ChIJoxKwXg1x5kcRbcZFRusRhDM",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p061",
+   "place_id": "ChIJYyvX9_Fx5kcR0TSqrpH6iRc",
+   "name": "Orphée",
+   "arrondissement": 5,
+   "address": "30 Rue Broca, 75005 Paris, France",
+   "location": {
+    "lat": 48.8382395,
+    "lng": 2.3480852,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Orph%C3%A9e&query_place_id=ChIJYyvX9_Fx5kcR0TSqrpH6iRc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p062",
+   "place_id": "ChIJec6I8_Bx5kcRXsHTzcKn7fw",
+   "name": "Osteria Brutto - Restaurant Italien Paris 5",
+   "arrondissement": 5,
+   "address": "15 Rue Gracieuse, 75005 Paris, France",
+   "location": {
+    "lat": 48.8425138,
+    "lng": 2.3514424,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Osteria+Brutto+-+Restaurant+Italien+Paris+5&query_place_id=ChIJec6I8_Bx5kcRXsHTzcKn7fw",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p063",
+   "place_id": "ChIJ6YUKZmVx5kcR8wbDeph029E",
+   "name": "Ostra Paris",
+   "arrondissement": 5,
+   "address": "17 Rue du Petit Pont, 75005 Paris, France",
+   "location": {
+    "lat": 48.8522892,
+    "lng": 2.346532,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ostra+Paris&query_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p064",
+   "place_id": "ChIJO1zRe31x5kcRp1SrbxehAK4",
+   "name": "Restaurant LiBeyrouth",
+   "arrondissement": 5,
+   "address": "72 Rue Mouffetard, 75005 Paris, France",
+   "location": {
+    "lat": 48.842550700000004,
+    "lng": 2.3493843,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+LiBeyrouth&query_place_id=ChIJO1zRe31x5kcRp1SrbxehAK4",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p065",
+   "place_id": "ChIJ61BlpSFx5kcRuFZt-FhbA8w",
+   "name": "Rivières d’himalaya",
+   "arrondissement": 5,
+   "address": "61 Rue Claude Bernard, 75005 Paris, France",
+   "location": {
+    "lat": 48.8406284,
+    "lng": 2.3446841,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian",
+    "indian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rivi%C3%A8res+d%E2%80%99himalaya&query_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    },
+    {
+     "id": "indian",
+     "name": "TOP MAP INDIEN",
+     "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "p066",
+   "place_id": "ChIJf8M-gExx5kcRQhE3-sG2wac",
+   "name": "Sama Loubnane",
+   "arrondissement": 5,
+   "address": "83 Bd Saint-Michel, 75005 Paris, France",
+   "location": {
+    "lat": 48.8454914,
+    "lng": 2.3401424,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "middle-eastern"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sama+Loubnane&query_place_id=ChIJf8M-gExx5kcRQhE3-sG2wac",
+   "in_lists": [
+    {
+     "id": "middle-eastern",
+     "name": "TOP MAP MOYEN-ORIENT",
+     "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "p067",
+   "place_id": "ChIJT9_IBi1x5kcROcbP9D-mUyY",
+   "name": "Toscanino",
+   "arrondissement": 5,
+   "address": "4 Rue Mouffetard, 75005 Paris, France",
+   "location": {
+    "lat": 48.844819099999995,
+    "lng": 2.3491058,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Toscanino&query_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
+   "in_lists": [
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p069",
+   "place_id": "ChIJi0KFxzNx5kcR2FsKYZY-IZA",
+   "name": "대장 DAEJANG (restaurant coréen)",
+   "arrondissement": 5,
+   "address": "33 Rue Descartes, 75005 Paris, France",
+   "location": {
+    "lat": 48.8456865,
+    "lng": 2.3492721999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%9E%A5+DAEJANG+%28restaurant+cor%C3%A9en%29&query_place_id=ChIJi0KFxzNx5kcR2FsKYZY-IZA",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ]
+}

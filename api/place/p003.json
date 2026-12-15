@@ -1,0 +1,25 @@
+{
+ "id": "p003",
+ "place_id": "ChIJSUc5XgBv5kcRyqpIzLiiYHc",
+ "name": "PEPPE PIZZERIA Etienne Marcel",
+ "arrondissement": 1,
+ "address": "11 Rue Étienne Marcel, 75001 Paris, France",
+ "location": {
+  "lat": 48.863456899999996,
+  "lng": 2.3500174,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PEPPE+PIZZERIA+Etienne+Marcel&query_place_id=ChIJSUc5XgBv5kcRyqpIzLiiYHc",
+ "in_lists": [
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

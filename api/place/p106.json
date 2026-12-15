@@ -1,0 +1,21 @@
+{
+ "id": "p106",
+ "place_id": "ChIJI-yAvCxv5kcRBVtWuv2tBAs",
+ "name": "Gaijin Ramen - The Restaurant",
+ "arrondissement": 9,
+ "address": "40 Rue Jean-Baptiste Pigalle, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gaijin+Ramen+-+The+Restaurant&query_place_id=ChIJI-yAvCxv5kcRBVtWuv2tBAs",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

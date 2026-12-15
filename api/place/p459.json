@@ -1,0 +1,19 @@
+{
+ "id": "p459",
+ "place_id": "ChIJzbPP-H27rhIRa2ErRupgIow",
+ "name": "Leriche",
+ "arrondissement": 17,
+ "address": "16 Rue Brey, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Leriche&query_place_id=ChIJzbPP-H27rhIRa2ErRupgIow",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

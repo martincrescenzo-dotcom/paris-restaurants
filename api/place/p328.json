@@ -1,0 +1,26 @@
+{
+ "id": "p328",
+ "place_id": "ChIJC71VNjdx5kcRAveqhwzdEWI",
+ "name": "Tasty Saigon",
+ "arrondissement": 13,
+ "address": "101 Bd de l'Hôpital, 75013 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tasty+Saigon&query_place_id=ChIJC71VNjdx5kcRAveqhwzdEWI",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

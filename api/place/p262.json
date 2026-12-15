@@ -1,0 +1,19 @@
+{
+ "id": "p262",
+ "place_id": "ChIJqb91YeFz5kcRK18cA0IlFz0",
+ "name": "Biyo Dürüm",
+ "arrondissement": 12,
+ "address": "144 Rue du Faubourg Saint-Antoine, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biyo+D%C3%BCr%C3%BCm&query_place_id=ChIJqb91YeFz5kcRK18cA0IlFz0",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "p329",
+ "place_id": "ChIJxXOBs4lx5kcRjDibl43LW9c",
+ "name": "아빠 키친 - Appa Kitchen - Restaurant coréen - Salon de thé",
+ "arrondissement": 13,
+ "address": "69 Rue Broca, 75013 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EB%B9%A0+%ED%82%A4%EC%B9%9C+-+Appa+Kitchen+-+Restaurant+cor%C3%A9en+-+Salon+de+th%C3%A9&query_place_id=ChIJxXOBs4lx5kcRjDibl43LW9c",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

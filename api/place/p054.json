@@ -1,0 +1,30 @@
+{
+ "id": "p054",
+ "place_id": "ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+ "name": "Khonkaen Udon Thaï蕉叶泰餐",
+ "arrondissement": 5,
+ "address": "4 Bd de Port-Royal, 75005 Paris, France",
+ "location": {
+  "lat": 48.8370864,
+  "lng": 2.350968,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Khonkaen+Udon+Tha%C3%AF%E8%95%89%E5%8F%B6%E6%B3%B0%E9%A4%90&query_place_id=ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

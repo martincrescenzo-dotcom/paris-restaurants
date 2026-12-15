@@ -1,0 +1,23 @@
+{
+ "id": "p096",
+ "place_id": "ChIJOw-KKP9v5kcRi1QDm5ojkXI",
+ "name": "BISTROT KINZO",
+ "arrondissement": 9,
+ "address": "13 Rue Rougemont, 75009 Paris, France",
+ "location": {
+  "lat": 48.8720575,
+  "lng": 2.3459016,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BISTROT+KINZO&query_place_id=ChIJOw-KKP9v5kcRi1QDm5ojkXI",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

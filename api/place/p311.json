@@ -1,0 +1,19 @@
+{
+ "id": "p311",
+ "place_id": "ChIJDzdubodx5kcRsW4IdxJzRA0",
+ "name": "L'Hommage",
+ "arrondissement": 13,
+ "address": "36 Av. de Choisy, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27Hommage&query_place_id=ChIJDzdubodx5kcRsW4IdxJzRA0",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

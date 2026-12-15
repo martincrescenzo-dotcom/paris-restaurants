@@ -1,0 +1,19 @@
+{
+ "id": "p535",
+ "place_id": "ChIJlQK8-FBu5kcR1O7LiS46yrg",
+ "name": "Le Petit 18ème",
+ "arrondissement": 18,
+ "address": "48 Rue Damrémont, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Petit+18%C3%A8me&query_place_id=ChIJlQK8-FBu5kcR1O7LiS46yrg",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

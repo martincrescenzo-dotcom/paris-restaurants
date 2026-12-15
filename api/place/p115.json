@@ -1,0 +1,19 @@
+{
+ "id": "p115",
+ "place_id": "ChIJe1X3kQlv5kcR_TZlCBakvMo",
+ "name": "Le Comptoir Boutary",
+ "arrondissement": 9,
+ "address": "32 Rue Catherine de la Rochefoucauld, 75009 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Comptoir+Boutary&query_place_id=ChIJe1X3kQlv5kcR_TZlCBakvMo",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

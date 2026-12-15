@@ -1,0 +1,32 @@
+{
+ "id": "p145",
+ "place_id": "ChIJPUVkEFZt5kcRy1I69XqKN7I",
+ "name": "La Cuisine de l'Himalaya",
+ "arrondissement": 10,
+ "address": "44 Rue du Faubourg du Temple, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian",
+  "indian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Cuisine+de+l%27Himalaya&query_place_id=ChIJPUVkEFZt5kcRy1I69XqKN7I",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "indian",
+   "name": "TOP MAP INDIEN",
+   "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

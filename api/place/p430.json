@@ -1,0 +1,19 @@
+{
+ "id": "p430",
+ "place_id": "ChIJNxXvacZv5kcR1O7dbHgSnd8",
+ "name": "Oscar",
+ "arrondissement": 16,
+ "address": "6 Rue de Chaillot 16e, 75116 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oscar&query_place_id=ChIJNxXvacZv5kcR1O7dbHgSnd8",
+ "in_lists": [
+  {
+   "id": "arr-16",
+   "name": "TOP MAP 16 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
+}

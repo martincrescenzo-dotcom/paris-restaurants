@@ -1,0 +1,19 @@
+{
+ "id": "p591",
+ "place_id": "ChIJM8iUPY5z5kcR2eZYsD3CKtU",
+ "name": "Paulownia",
+ "arrondissement": 20,
+ "address": "15 Rue des Vignoles, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Paulownia&query_place_id=ChIJM8iUPY5z5kcR2eZYsD3CKtU",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

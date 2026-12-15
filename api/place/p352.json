@@ -1,0 +1,19 @@
+{
+ "id": "p352",
+ "place_id": "ChIJV4S6eNdx5kcRlwchD_OyMGo",
+ "name": "LE RUISSEAU - Paris 14",
+ "arrondissement": 14,
+ "address": "8 Rue Brézin, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LE+RUISSEAU+-+Paris+14&query_place_id=ChIJV4S6eNdx5kcRlwchD_OyMGo",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

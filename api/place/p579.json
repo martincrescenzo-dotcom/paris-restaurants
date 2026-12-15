@@ -1,0 +1,19 @@
+{
+ "id": "p579",
+ "place_id": "ChIJa4-n065t5kcRgxwR9_dH1xQ",
+ "name": "Cendrillon",
+ "arrondissement": 20,
+ "address": "50 Rue Piat, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cendrillon&query_place_id=ChIJa4-n065t5kcRgxwR9_dH1xQ",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

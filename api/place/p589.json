@@ -1,0 +1,19 @@
+{
+ "id": "p589",
+ "place_id": "ChIJf0K3e-Zt5kcRzS4i3ugZLrw",
+ "name": "Mezaia Orteaux",
+ "arrondissement": 20,
+ "address": "90 Rue des Orteaux, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mezaia+Orteaux&query_place_id=ChIJf0K3e-Zt5kcRzS4i3ugZLrw",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

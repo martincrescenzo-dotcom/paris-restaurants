@@ -1,0 +1,24 @@
+{
+ "id": "p316",
+ "place_id": "ChIJu8enqfBz5kcR-G8Kz53-VDE",
+ "name": "LE PETIT SFAX",
+ "arrondissement": 13,
+ "address": "46 Rue de Tolbiac, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LE+PETIT+SFAX&query_place_id=ChIJu8enqfBz5kcR-G8Kz53-VDE",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

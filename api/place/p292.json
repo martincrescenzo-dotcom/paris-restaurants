@@ -1,0 +1,19 @@
+{
+ "id": "p292",
+ "place_id": "ChIJfe0cOQ9y5kcRa69y4RFpF_s",
+ "name": "TOWA Restaurant",
+ "arrondissement": 12,
+ "address": "75 Rue Crozatier, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TOWA+Restaurant&query_place_id=ChIJfe0cOQ9y5kcRa69y4RFpF_s",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

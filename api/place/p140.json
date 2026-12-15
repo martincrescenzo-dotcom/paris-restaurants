@@ -1,0 +1,21 @@
+{
+ "id": "p140",
+ "place_id": "ChIJVa31Mmpt5kcRi21C1emid48",
+ "name": "Crêperie Armorix",
+ "arrondissement": 10,
+ "address": "23 Rue Sainte-Marthe, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Armorix&query_place_id=ChIJVa31Mmpt5kcRi21C1emid48",
+ "in_lists": [
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

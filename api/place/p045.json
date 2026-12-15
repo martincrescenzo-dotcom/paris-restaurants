@@ -1,0 +1,25 @@
+{
+ "id": "p045",
+ "place_id": "ChIJpe41citv5kcR5-O-UERclxw",
+ "name": "PHO SAINT MARTIN",
+ "arrondissement": 4,
+ "address": "94 Rue Saint-Martin, 75004 Paris, France",
+ "location": {
+  "lat": 48.859934499999994,
+  "lng": 2.3509786999999998,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PHO+SAINT+MARTIN&query_place_id=ChIJpe41citv5kcR5-O-UERclxw",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

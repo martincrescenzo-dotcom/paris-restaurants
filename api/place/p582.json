@@ -1,0 +1,26 @@
+{
+ "id": "p582",
+ "place_id": "ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+ "name": "Del Totorino la pizza au feu de bois",
+ "arrondissement": 20,
+ "address": "36 Rue de Bagnolet, 75020 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Del+Totorino+la+pizza+au+feu+de+bois&query_place_id=ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

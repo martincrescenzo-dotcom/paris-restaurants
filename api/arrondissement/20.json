@@ -1,0 +1,577 @@
+{
+ "collection": {
+  "id": "arrondissement/20",
+  "title": "Best restaurants in Paris 20th (75020): 26 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 20 ARRT",
+   "share_url": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+   "places_on_map": 23
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 26,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/20/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/20.md"
+ },
+ "places": [
+  {
+   "id": "p574",
+   "place_id": "ChIJx3g6o4xt5kcRcjy4wOzbDlE",
+   "name": "AHO • cucina moderna",
+   "arrondissement": 20,
+   "address": "67 Rue des Vignoles, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AHO+%E2%80%A2+cucina+moderna&query_place_id=ChIJx3g6o4xt5kcRcjy4wOzbDlE",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p575",
+   "place_id": "ChIJpxx4NHdt5kcRfHxXE4wks4M",
+   "name": "Annali",
+   "arrondissement": 20,
+   "address": "74 Rue Belgrand, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Annali&query_place_id=ChIJpxx4NHdt5kcRfHxXE4wks4M",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p576",
+   "place_id": "ChIJLxjie4Zt5kcR6Agt4V6D5as",
+   "name": "Au petit Bamako",
+   "arrondissement": 20,
+   "address": "108 Rue de Bagnolet, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au+petit+Bamako&query_place_id=ChIJLxjie4Zt5kcR6Agt4V6D5as",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p577",
+   "place_id": "ChIJodEt3FNz5kcRPoeiv9ekr_U",
+   "name": "Becchi - Nation Cours de Vincennes",
+   "arrondissement": 20,
+   "address": "67 Cr de Vincennes, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Becchi+-+Nation+Cours+de+Vincennes&query_place_id=ChIJodEt3FNz5kcRPoeiv9ekr_U",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p578",
+   "place_id": "ChIJASa1Y01t5kcReTqic-SH3zI",
+   "name": "Brunchy Café Paris",
+   "arrondissement": 20,
+   "address": "33 Rue du Surmelin, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [
+    "brunch"
+   ],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brunchy+Caf%C3%A9+Paris&query_place_id=ChIJASa1Y01t5kcReTqic-SH3zI",
+   "in_lists": [
+    {
+     "id": "brunch",
+     "name": "TOP MAP BRUNCH",
+     "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+  },
+  {
+   "id": "p579",
+   "place_id": "ChIJa4-n065t5kcRgxwR9_dH1xQ",
+   "name": "Cendrillon",
+   "arrondissement": 20,
+   "address": "50 Rue Piat, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cendrillon&query_place_id=ChIJa4-n065t5kcRgxwR9_dH1xQ",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p580",
+   "place_id": "ChIJnx0x1hFt5kcRIFLI-_K4Y98",
+   "name": "Comme Chez Toi",
+   "arrondissement": 20,
+   "address": "337 Rue des Pyrénées, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Comme+Chez+Toi&query_place_id=ChIJnx0x1hFt5kcRIFLI-_K4Y98",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p581",
+   "place_id": "ChIJPfyAjZFt5kcRcHbplb06nBE",
+   "name": "CrepesSalades",
+   "arrondissement": 20,
+   "address": "37 Rue Orfila, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "creperie"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CrepesSalades&query_place_id=ChIJPfyAjZFt5kcRcHbplb06nBE",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "creperies",
+     "name": "TOP MAP CREPERIES",
+     "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "p582",
+   "place_id": "ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+   "name": "Del Totorino la pizza au feu de bois",
+   "arrondissement": 20,
+   "address": "36 Rue de Bagnolet, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Del+Totorino+la+pizza+au+feu+de+bois&query_place_id=ChIJuzyeTIht5kcRj7lUnG_P_Gs",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p583",
+   "place_id": "ChIJ5038LTZt5kcR5kLU-mm74sc",
+   "name": "Grazia Maria",
+   "arrondissement": 20,
+   "address": "13 bis Rue du Borrégo, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grazia+Maria&query_place_id=ChIJ5038LTZt5kcR5kLU-mm74sc",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p584",
+   "place_id": "ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
+   "name": "KALANK",
+   "arrondissement": 20,
+   "address": "52 Boulevard de Charonne, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KALANK&query_place_id=ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p585",
+   "place_id": "ChIJUyA_gMVt5kcR0PLiuY0rdhY",
+   "name": "La cantina",
+   "arrondissement": 20,
+   "address": "4 Bd de Ménilmontant, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+cantina&query_place_id=ChIJUyA_gMVt5kcR0PLiuY0rdhY",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p586",
+   "place_id": "ChIJlyxGWqVt5kcRLbK1uz5h2As",
+   "name": "La Margherita Bagnolet",
+   "arrondissement": 20,
+   "address": "41 Rue de Bagnolet, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Margherita+Bagnolet&query_place_id=ChIJlyxGWqVt5kcRLbK1uz5h2As",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p587",
+   "place_id": "ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
+   "name": "La Roche d'Orient",
+   "arrondissement": 20,
+   "address": "77 Rue d'Avron, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+Roche+d%27Orient&query_place_id=ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p588",
+   "place_id": "ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
+   "name": "Le rouge aux lèvres",
+   "arrondissement": 20,
+   "address": "71 Rue des Grands Champs, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+rouge+aux+l%C3%A8vres&query_place_id=ChIJ3zFpzbVz5kcRL8H6gEkFzVI",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p589",
+   "place_id": "ChIJf0K3e-Zt5kcRzS4i3ugZLrw",
+   "name": "Mezaia Orteaux",
+   "arrondissement": 20,
+   "address": "90 Rue des Orteaux, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mezaia+Orteaux&query_place_id=ChIJf0K3e-Zt5kcRzS4i3ugZLrw",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p590",
+   "place_id": "ChIJBx2g2-1t5kcRhJeqOiotnhY",
+   "name": "Mijo T",
+   "arrondissement": 20,
+   "address": "6 Rue Victor Letalle, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mijo+T&query_place_id=ChIJBx2g2-1t5kcRhJeqOiotnhY",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p591",
+   "place_id": "ChIJM8iUPY5z5kcR2eZYsD3CKtU",
+   "name": "Paulownia",
+   "arrondissement": 20,
+   "address": "15 Rue des Vignoles, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Paulownia&query_place_id=ChIJM8iUPY5z5kcR2eZYsD3CKtU",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p592",
+   "place_id": "ChIJmeD9hC9t5kcRw-MdIK-P9eo",
+   "name": "Pavillon aux Pivoines",
+   "arrondissement": 20,
+   "address": "21 Rue des Couronnes, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pavillon+aux+Pivoines&query_place_id=ChIJmeD9hC9t5kcRw-MdIK-P9eo",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p593",
+   "place_id": "ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+   "name": "Restaurant Enat",
+   "arrondissement": 20,
+   "address": "312 Rue des Pyrénées, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Enat&query_place_id=ChIJvwDvt2Vt5kcRsbXQFTrOETU",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p594",
+   "place_id": "ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
+   "name": "ROND - Sarrazin et Calvados -",
+   "arrondissement": 20,
+   "address": "21 Rue du Transvaal, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ROND+-+Sarrazin+et+Calvados+-&query_place_id=ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p595",
+   "place_id": "ChIJAba3GExt5kcRkAhEcRaOXog",
+   "name": "Savy Savy",
+   "arrondissement": 20,
+   "address": "22 Bd de Ménilmontant, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Savy+Savy&query_place_id=ChIJAba3GExt5kcRkAhEcRaOXog",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p596",
+   "place_id": "ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+   "name": "Semola Pizzeria - Pizza à emporter Paris 20",
+   "arrondissement": 20,
+   "address": "7 Rue de Lagny, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "italian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Semola+Pizzeria+-+Pizza+%C3%A0+emporter+Paris+20&query_place_id=ChIJhfaJsOlz5kcRVLU69G1Rxrs",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    },
+    {
+     "id": "italian",
+     "name": "TOP MAP ITALIEN",
+     "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+    },
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "p597",
+   "place_id": "ChIJw1QLvolt5kcR1SWBKkF1go8",
+   "name": "Wanobi",
+   "arrondissement": 20,
+   "address": "22 Rue de Bagnolet, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wanobi&query_place_id=ChIJw1QLvolt5kcR1SWBKkF1go8",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p598",
+   "place_id": "ChIJCzk9zRZt5kcRiTuRPOQZkjs",
+   "name": "Wupisi",
+   "arrondissement": 20,
+   "address": "54 Rue de Terre Neuve, 75020 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wupisi&query_place_id=ChIJCzk9zRZt5kcRiTuRPOQZkjs",
+   "in_lists": [
+    {
+     "id": "arr-20",
+     "name": "TOP MAP 20 ARRT",
+     "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  },
+  {
+   "id": "p599",
+   "place_id": "ChIJtzBKAblt5kcRlb2icS8aMPc",
+   "name": "流口水火锅小面20区liukoushui hot pot nouilles",
+   "arrondissement": 20,
+   "address": "40 Rue de Belleville, 75020 Paris, France",
+   "location": null,
+   "cuisines": [
+    "asian"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%81%E5%8F%A3%E6%B0%B4%E7%81%AB%E9%94%85%E5%B0%8F%E9%9D%A220%E5%8C%BAliukoushui+hot+pot+nouilles&query_place_id=ChIJtzBKAblt5kcRlb2icS8aMPc",
+   "in_lists": [
+    {
+     "id": "asian",
+     "name": "TOP MAP ASIATIQUE",
+     "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ]
+}

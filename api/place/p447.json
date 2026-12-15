@@ -1,0 +1,26 @@
+{
+ "id": "p447",
+ "place_id": "ChIJOyxcR31v5kcRY-cySX073Mw",
+ "name": "Dalmania - Restaurant Traiteur indien",
+ "arrondissement": 17,
+ "address": "16 Rue Jouffroy d'Abbans, 75017 Paris, France",
+ "location": null,
+ "cuisines": [
+  "indian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dalmania+-+Restaurant+Traiteur+indien&query_place_id=ChIJOyxcR31v5kcRY-cySX073Mw",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "indian",
+   "name": "TOP MAP INDIEN",
+   "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+}

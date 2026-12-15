@@ -1,0 +1,19 @@
+{
+ "id": "p577",
+ "place_id": "ChIJodEt3FNz5kcRPoeiv9ekr_U",
+ "name": "Becchi - Nation Cours de Vincennes",
+ "arrondissement": 20,
+ "address": "67 Cr de Vincennes, 75020 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Becchi+-+Nation+Cours+de+Vincennes&query_place_id=ChIJodEt3FNz5kcRPoeiv9ekr_U",
+ "in_lists": [
+  {
+   "id": "arr-20",
+   "name": "TOP MAP 20 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
+}

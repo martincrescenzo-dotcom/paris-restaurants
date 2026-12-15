@@ -1,0 +1,21 @@
+{
+ "id": "p162",
+ "place_id": "ChIJ8Ywdwspv5kcR9u5PWEEl3cE",
+ "name": "Sushi Bar",
+ "arrondissement": 10,
+ "address": "85 Bis Bd de Magenta, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+Bar&query_place_id=ChIJ8Ywdwspv5kcR9u5PWEEl3cE",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "p407",
+ "place_id": "ChIJJXWfkF5x5kcRHslT6iAEqnk",
+ "name": "Senso Pizza",
+ "arrondissement": 15,
+ "address": "49 Rue Olivier de Serres, 75015 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Senso+Pizza&query_place_id=ChIJJXWfkF5x5kcRHslT6iAEqnk",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

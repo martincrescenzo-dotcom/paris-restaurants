@@ -1,0 +1,26 @@
+{
+ "id": "p408",
+ "place_id": "ChIJQ6kEE0Nw5kcR4lMbPPhl2Y8",
+ "name": "Sushi Gare",
+ "arrondissement": 15,
+ "address": "123 Rue Brancion, 75015 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+Gare&query_place_id=ChIJQ6kEE0Nw5kcR4lMbPPhl2Y8",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  },
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

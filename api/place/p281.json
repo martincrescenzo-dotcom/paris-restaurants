@@ -1,0 +1,31 @@
+{
+ "id": "p281",
+ "place_id": "ChIJu6iiJLJz5kcRSBgHjnmPFfA",
+ "name": "M.A.D Waffles Chicken Burgers",
+ "arrondissement": 12,
+ "address": "50 Bd de Picpus, 75012 Paris, France",
+ "location": null,
+ "cuisines": [
+  "burger"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=M.A.D+Waffles+Chicken+Burgers&query_place_id=ChIJu6iiJLJz5kcRSBgHjnmPFfA",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "burgers",
+   "name": "TOP MAP BURGERS",
+   "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+}

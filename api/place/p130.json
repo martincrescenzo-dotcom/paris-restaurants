@@ -1,0 +1,26 @@
+{
+ "id": "p130",
+ "place_id": "ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+ "name": "Restaurant Chefs à Table",
+ "arrondissement": 9,
+ "address": "15 Rue Manuel, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Chefs+%C3%A0+Table&query_place_id=ChIJa-cJVkdv5kcRJU0sKgX6BAM",
+ "in_lists": [
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

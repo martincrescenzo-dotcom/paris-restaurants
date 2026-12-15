@@ -1,0 +1,25 @@
+{
+ "id": "p046",
+ "place_id": "ChIJER28KPdx5kcRk8EsUWBMr3Q",
+ "name": "Poget & De Witte",
+ "arrondissement": 4,
+ "address": "5 Rue Jean du Bellay, 75004 Paris, France",
+ "location": {
+  "lat": 48.8532685,
+  "lng": 2.3537014,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "seafood"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Poget+%26+De+Witte&query_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q",
+ "in_lists": [
+  {
+   "id": "seafood",
+   "name": "TOP MAP POISSON",
+   "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+}

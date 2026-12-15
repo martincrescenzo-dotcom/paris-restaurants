@@ -1,0 +1,19 @@
+{
+ "id": "p277",
+ "place_id": "ChIJOaA0vWhz5kcRzjinVGlj1J8",
+ "name": "LA VEGA",
+ "arrondissement": 12,
+ "address": "12 Rue Rottembourg, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LA+VEGA&query_place_id=ChIJOaA0vWhz5kcRzjinVGlj1J8",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

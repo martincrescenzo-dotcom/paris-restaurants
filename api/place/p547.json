@@ -1,0 +1,26 @@
+{
+ "id": "p547",
+ "place_id": "ChIJW8bKgPJv5kcRV7X9qGsXCWo",
+ "name": "Nakatsu",
+ "arrondissement": 18,
+ "address": "25 Rue Ramey, 75018 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nakatsu&query_place_id=ChIJW8bKgPJv5kcRV7X9qGsXCWo",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  },
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

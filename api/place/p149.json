@@ -1,0 +1,21 @@
+{
+ "id": "p149",
+ "place_id": "ChIJ-cGk2Bpv5kcRwiU9Zm1Wt5g",
+ "name": "Les Tontons Veg",
+ "arrondissement": 10,
+ "address": "8 Rue de Paradis, 75010 Paris, France",
+ "location": null,
+ "cuisines": [
+  "vegan"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Tontons+Veg&query_place_id=ChIJ-cGk2Bpv5kcRwiU9Zm1Wt5g",
+ "in_lists": [
+  {
+   "id": "vegan",
+   "name": "TOP MAP VEGAN",
+   "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+}

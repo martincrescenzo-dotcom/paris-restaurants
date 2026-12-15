@@ -1,0 +1,25 @@
+{
+ "id": "p039",
+ "place_id": "ChIJ7eruzRhx5kcRALxbepu4G4g",
+ "name": "Crêperie île Saint-Louis",
+ "arrondissement": 4,
+ "address": "88 Rue Saint-Louis en l'Île, 75004 Paris, France",
+ "location": {
+  "lat": 48.8527847,
+  "lng": 2.3541193,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "creperie"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+%C3%AEle+Saint-Louis&query_place_id=ChIJ7eruzRhx5kcRALxbepu4G4g",
+ "in_lists": [
+  {
+   "id": "creperies",
+   "name": "TOP MAP CREPERIES",
+   "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+}

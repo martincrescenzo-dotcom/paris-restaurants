@@ -1,0 +1,209 @@
+{
+ "collection": {
+  "id": "arrondissement/8",
+  "title": "Best restaurants in Paris 8th (75008): 8 places selected at 4.8+ on Google",
+  "type": "arrondissement",
+  "google_maps_list": {
+   "name": "TOP MAP 8 ARRT",
+   "share_url": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+   "places_on_map": 31
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 8,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/8/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/8.md"
+ },
+ "places": [
+  {
+   "id": "p084",
+   "place_id": "ChIJj1WdBq5v5kcRy1lYbUDxEkE",
+   "name": "Côté Orient",
+   "arrondissement": 8,
+   "address": "45 Rue de Berri, 75008 Paris, France",
+   "location": {
+    "lat": 48.8745142,
+    "lng": 2.3076564999999998,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=C%C3%B4t%C3%A9+Orient&query_place_id=ChIJj1WdBq5v5kcRy1lYbUDxEkE",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p085",
+   "place_id": "ChIJ3V68g8Zv5kcRviazXz56y2g",
+   "name": "Komatsubaki Paris",
+   "arrondissement": 8,
+   "address": "3 Rue d'Artois, 75008 Paris, France",
+   "location": {
+    "lat": 48.872240999999995,
+    "lng": 2.3086949999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Komatsubaki+Paris&query_place_id=ChIJ3V68g8Zv5kcRviazXz56y2g",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p086",
+   "place_id": "ChIJZ8yNJuhv5kcRAcHrclt49NM",
+   "name": "L’Orangerie",
+   "arrondissement": 8,
+   "address": "31 Av. George V, 75008 Paris, France",
+   "location": {
+    "lat": 48.868853099999995,
+    "lng": 2.3006219999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Orangerie&query_place_id=ChIJZ8yNJuhv5kcRAcHrclt49NM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p087",
+   "place_id": "ChIJT5kMTYdv5kcRUjFq5kdypdg",
+   "name": "Oh My French Burger",
+   "arrondissement": 8,
+   "address": "25 Rue Lavoisier, 75008 Paris, France",
+   "location": {
+    "lat": 48.8736961,
+    "lng": 2.319878,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "burger"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oh+My+French+Burger&query_place_id=ChIJT5kMTYdv5kcRUjFq5kdypdg",
+   "in_lists": [
+    {
+     "id": "burgers",
+     "name": "TOP MAP BURGERS",
+     "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "p088",
+   "place_id": "ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
+   "name": "Okamé",
+   "arrondissement": 8,
+   "address": "235 Rue du Faubourg Saint-Honoré, 75008 Paris, France",
+   "location": {
+    "lat": 48.8774125,
+    "lng": 2.2988695999999997,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [
+    "japanese"
+   ],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Okam%C3%A9&query_place_id=ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
+   "in_lists": [
+    {
+     "id": "japanese",
+     "name": "TOP MAP JAPONAIS",
+     "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "p089",
+   "place_id": "ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
+   "name": "Origines",
+   "arrondissement": 8,
+   "address": "6 Rue de Ponthieu, 75008 Paris, France",
+   "location": {
+    "lat": 48.8702721,
+    "lng": 2.311283,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Origines&query_place_id=ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p090",
+   "place_id": "ChIJ9a63lwxv5kcRIP3lPdJFWuc",
+   "name": "Restaurant Le 3V",
+   "arrondissement": 8,
+   "address": "3 Rue de Vienne, 75008 Paris, France",
+   "location": {
+    "lat": 48.8764459,
+    "lng": 2.3211934,
+    "fetched": "2026-12-15"
+   },
+   "cuisines": [],
+   "themes": [],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Le+3V&query_place_id=ChIJ9a63lwxv5kcRIP3lPdJFWuc",
+   "in_lists": [
+    {
+     "id": "top-200",
+     "name": "BIG MAP TOP 200",
+     "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "p091",
+   "place_id": "ChIJUwJ8XkFv5kcRdZcCr0FyegE",
+   "name": "Unplug - Cocktails & Tapas",
+   "arrondissement": 8,
+   "address": "57 Rue d'Anjou, 75008 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [
+    "cocktails"
+   ],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Unplug+-+Cocktails+%26+Tapas&query_place_id=ChIJUwJ8XkFv5kcRdZcCr0FyegE",
+   "in_lists": [
+    {
+     "id": "cocktails",
+     "name": "TOP MAP COCKTAILS",
+     "google_maps_list": "https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP COCKTAILS — https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+  }
+ ]
+}

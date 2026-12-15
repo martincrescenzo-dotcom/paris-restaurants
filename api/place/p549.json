@@ -1,0 +1,19 @@
+{
+ "id": "p549",
+ "place_id": "ChIJT5szon9v5kcRrnljD7T6e_0",
+ "name": "P1 Bouche",
+ "arrondissement": 18,
+ "address": "151bis Rue Marcadet, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=P1+Bouche&query_place_id=ChIJT5szon9v5kcRrnljD7T6e_0",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

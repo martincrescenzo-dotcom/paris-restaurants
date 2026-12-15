@@ -1,0 +1,30 @@
+{
+ "id": "p006",
+ "place_id": "ChIJMRLwjR1v5kcReDsggkvWTmw",
+ "name": "Wagyu Restaurant 1129 (iiniku)",
+ "arrondissement": 1,
+ "address": "18 Rue du Louvre, 75001 Paris, France",
+ "location": {
+  "lat": 48.861362199999995,
+  "lng": 2.3412561999999997,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wagyu+Restaurant+1129+%28iiniku%29&query_place_id=ChIJMRLwjR1v5kcReDsggkvWTmw",
+ "in_lists": [
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

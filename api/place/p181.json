@@ -1,0 +1,19 @@
+{
+ "id": "p181",
+ "place_id": "ChIJ0UpnfuZt5kcRnGBxuV_p6lg",
+ "name": "Bulgogi Restaurant",
+ "arrondissement": 11,
+ "address": "12 Rue Louis Bonnet, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bulgogi+Restaurant&query_place_id=ChIJ0UpnfuZt5kcRnGBxuV_p6lg",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

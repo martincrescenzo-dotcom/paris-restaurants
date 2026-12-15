@@ -1,0 +1,30 @@
+{
+ "id": "p059",
+ "place_id": "ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+ "name": "L’Instant Libanais",
+ "arrondissement": 5,
+ "address": "45 Rue Descartes, 75005 Paris, France",
+ "location": {
+  "lat": 48.845256199999994,
+  "lng": 2.3491873,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Instant+Libanais&query_place_id=ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
+ "in_lists": [
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

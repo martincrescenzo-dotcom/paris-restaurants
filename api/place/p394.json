@@ -1,0 +1,19 @@
+{
+ "id": "p394",
+ "place_id": "ChIJrVcnvnBx5kcR5L4B3ziT7hE",
+ "name": "Les Petites Dalles",
+ "arrondissement": 15,
+ "address": "357 Rue Lecourbe, 75015 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les+Petites+Dalles&query_place_id=ChIJrVcnvnBx5kcR5L4B3ziT7hE",
+ "in_lists": [
+  {
+   "id": "arr-15",
+   "name": "TOP MAP 15 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
+}

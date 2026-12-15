@@ -1,0 +1,21 @@
+{
+ "id": "p234",
+ "place_id": "ChIJp8ypkghy5kcRB-RvBC7_Lp8",
+ "name": "Pianovins",
+ "arrondissement": 11,
+ "address": "46 Rue Trousseau, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [
+  "wine"
+ ],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pianovins&query_place_id=ChIJp8ypkghy5kcRB-RvBC7_Lp8",
+ "in_lists": [
+  {
+   "id": "wine",
+   "name": "TOP MAP VINS",
+   "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+}

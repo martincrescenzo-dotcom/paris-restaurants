@@ -1,0 +1,26 @@
+{
+ "id": "p439",
+ "place_id": "ChIJNSz5AO9v5kcRvdtDjeAe5wA",
+ "name": "Banhmila",
+ "arrondissement": 17,
+ "address": "24 Rue Biot, 75017 Paris, France",
+ "location": null,
+ "cuisines": [
+  "asian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Banhmila&query_place_id=ChIJNSz5AO9v5kcRvdtDjeAe5wA",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "asian",
+   "name": "TOP MAP ASIATIQUE",
+   "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+}

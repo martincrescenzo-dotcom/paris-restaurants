@@ -1,0 +1,19 @@
+{
+ "id": "p186",
+ "place_id": "ChIJn0W4ymFt5kcRo74E4Wrk7bI",
+ "name": "Chez Funda",
+ "arrondissement": 11,
+ "address": "170 Av. Ledru Rollin, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez+Funda&query_place_id=ChIJn0W4ymFt5kcRo74E4Wrk7bI",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

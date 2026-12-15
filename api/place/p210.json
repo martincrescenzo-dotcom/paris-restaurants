@@ -1,0 +1,19 @@
+{
+ "id": "p210",
+ "place_id": "ChIJtxZeb3Jt5kcRqe3jQMBgEzA",
+ "name": "L'insolite",
+ "arrondissement": 11,
+ "address": "30 Rue de la Folie Méricourt, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27insolite&query_place_id=ChIJtxZeb3Jt5kcRqe3jQMBgEzA",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "p067",
+ "place_id": "ChIJT9_IBi1x5kcROcbP9D-mUyY",
+ "name": "Toscanino",
+ "arrondissement": 5,
+ "address": "4 Rue Mouffetard, 75005 Paris, France",
+ "location": {
+  "lat": 48.844819099999995,
+  "lng": 2.3491058,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Toscanino&query_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
+ "in_lists": [
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

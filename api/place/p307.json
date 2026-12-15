@@ -1,0 +1,19 @@
+{
+ "id": "p307",
+ "place_id": "ChIJwUSAAJRx5kcRhtFv4x-CYs4",
+ "name": "Il était un square",
+ "arrondissement": 13,
+ "address": "54 Rue Corvisart, 75013 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Il+%C3%A9tait+un+square&query_place_id=ChIJwUSAAJRx5kcRhtFv4x-CYs4",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+}

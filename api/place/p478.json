@@ -1,0 +1,24 @@
+{
+ "id": "p478",
+ "place_id": "ChIJzSUx4cZv5kcRz726Rm42vOQ",
+ "name": "Quatre-Vingt-Neuf Batignolles",
+ "arrondissement": 17,
+ "address": "89 Rue Lemercier, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Quatre-Vingt-Neuf+Batignolles&query_place_id=ChIJzSUx4cZv5kcRz726Rm42vOQ",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

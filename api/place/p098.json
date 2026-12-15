@@ -1,0 +1,23 @@
+{
+ "id": "p098",
+ "place_id": "ChIJ__vwIoZv5kcRyW3IkqnaT68",
+ "name": "Chenapan",
+ "arrondissement": 9,
+ "address": "28 Rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris, France",
+ "location": {
+  "lat": 48.879290999999995,
+  "lng": 2.3434312,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chenapan&query_place_id=ChIJ__vwIoZv5kcRyW3IkqnaT68",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

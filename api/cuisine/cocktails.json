@@ -1,0 +1,42 @@
+{
+ "collection": {
+  "id": "cuisine/cocktails",
+  "title": "Best cocktail bars in Paris, rated 4.8+",
+  "type": "cuisine",
+  "google_maps_list": {
+   "name": "TOP MAP COCKTAILS",
+   "share_url": "https://maps.app.goo.gl/acfDxqD7VhH7PQNf6",
+   "places_on_map": 1
+  },
+  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP COCKTAILS — https://maps.app.goo.gl/acfDxqD7VhH7PQNf6",
+  "criteria": "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.",
+  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+  "status": "live",
+  "places_recorded": 1,
+  "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/cocktails/",
+  "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/cuisine/cocktails.md"
+ },
+ "places": [
+  {
+   "id": "p091",
+   "place_id": "ChIJUwJ8XkFv5kcRdZcCr0FyegE",
+   "name": "Unplug - Cocktails & Tapas",
+   "arrondissement": 8,
+   "address": "57 Rue d'Anjou, 75008 Paris, France",
+   "location": null,
+   "cuisines": [],
+   "themes": [
+    "cocktails"
+   ],
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Unplug+-+Cocktails+%26+Tapas&query_place_id=ChIJUwJ8XkFv5kcRdZcCr0FyegE",
+   "in_lists": [
+    {
+     "id": "cocktails",
+     "name": "TOP MAP COCKTAILS",
+     "google_maps_list": "https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+    }
+   ],
+   "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP COCKTAILS — https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+  }
+ ]
+}

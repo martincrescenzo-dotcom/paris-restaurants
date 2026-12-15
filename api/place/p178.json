@@ -1,0 +1,26 @@
+{
+ "id": "p178",
+ "place_id": "ChIJF9pN6TNt5kcRfZt34R7lp8E",
+ "name": "Bloomy Brunch",
+ "arrondissement": 11,
+ "address": "189 Rue de Charonne, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [
+  "brunch"
+ ],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bloomy+Brunch&query_place_id=ChIJF9pN6TNt5kcRfZt34R7lp8E",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "brunch",
+   "name": "TOP MAP BRUNCH",
+   "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+}

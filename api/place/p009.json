@@ -1,0 +1,25 @@
+{
+ "id": "p009",
+ "place_id": "ChIJW9zjc21v5kcRymhZnuvWZYE",
+ "name": "CURRY BOWL",
+ "arrondissement": 2,
+ "address": "36 Rue Poissonnière, 75002 Paris, France",
+ "location": {
+  "lat": 48.87004,
+  "lng": 2.3480060000000003,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "indian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CURRY+BOWL&query_place_id=ChIJW9zjc21v5kcRymhZnuvWZYE",
+ "in_lists": [
+  {
+   "id": "indian",
+   "name": "TOP MAP INDIEN",
+   "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+}

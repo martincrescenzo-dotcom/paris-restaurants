@@ -1,0 +1,26 @@
+{
+ "id": "p309",
+ "place_id": "ChIJz5DroZRx5kcRAow67Qu1T40",
+ "name": "Ishin Sushi",
+ "arrondissement": 13,
+ "address": "61 Rue Pascal, 75013 Paris, France",
+ "location": null,
+ "cuisines": [
+  "japanese"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ishin+Sushi&query_place_id=ChIJz5DroZRx5kcRAow67Qu1T40",
+ "in_lists": [
+  {
+   "id": "arr-13",
+   "name": "TOP MAP 13 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
+  },
+  {
+   "id": "japanese",
+   "name": "TOP MAP JAPONAIS",
+   "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+}

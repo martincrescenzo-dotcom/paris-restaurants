@@ -1,0 +1,19 @@
+{
+ "id": "p560",
+ "place_id": "ChIJQ5XAim1v5kcR4NRo8-MFNfU",
+ "name": "Titi Graille",
+ "arrondissement": 18,
+ "address": "98 R. des Martyrs, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Titi+Graille&query_place_id=ChIJQ5XAim1v5kcR4NRo8-MFNfU",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

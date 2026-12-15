@@ -1,0 +1,19 @@
+{
+ "id": "p509",
+ "place_id": "ChIJ2wXMwVRv5kcRnyVmQ0QG7x0",
+ "name": "Café Contresort",
+ "arrondissement": 18,
+ "address": "11 Rue des Portes Blanches, 75018 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Contresort&query_place_id=ChIJ2wXMwVRv5kcRnyVmQ0QG7x0",
+ "in_lists": [
+  {
+   "id": "arr-18",
+   "name": "TOP MAP 18 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
+}

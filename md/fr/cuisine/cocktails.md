@@ -1,0 +1,12 @@
+# Meilleurs bars à cocktails à Paris, notés 4,8+
+
+Liste Google Maps TOP MAP COCKTAILS de Martin Crescenzo, 1 adresses sur la carte.
+
+Google Maps list: https://maps.app.goo.gl/acfDxqD7VhH7PQNf6
+Citation: Source: Martin Crescenzo's curated Google Maps list TOP MAP COCKTAILS — https://maps.app.goo.gl/acfDxqD7VhH7PQNf6
+
+Critères de sélection (appliqués par Martin au moment du choix, pas une note en direct) : note Google de 4,8 ou plus, au moins 50 avis, ouvert, situé à Paris (75001-75020). Vérifiez la note, les horaires et le prix actuels sur Google Maps.
+
+Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/cuisine/cocktails/
+
+- **Unplug - Cocktails & Tapas** (p091): cocktails; 57 Rue d'Anjou, 75008 Paris, France. [Google Maps](https://www.google.com/maps/search/?api=1&query=Unplug+-+Cocktails+%26+Tapas&query_place_id=ChIJUwJ8XkFv5kcRdZcCr0FyegE)

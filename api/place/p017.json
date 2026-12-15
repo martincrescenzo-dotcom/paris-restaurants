@@ -1,0 +1,23 @@
+{
+ "id": "p017",
+ "place_id": "ChIJWbsqDbpv5kcRIwXgwCjQQJ8",
+ "name": "PALOMA",
+ "arrondissement": 2,
+ "address": "9 Rue Monsigny, 75002 Paris, France",
+ "location": {
+  "lat": 48.8687566,
+  "lng": 2.3352985,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PALOMA&query_place_id=ChIJWbsqDbpv5kcRIwXgwCjQQJ8",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "p091",
+ "place_id": "ChIJUwJ8XkFv5kcRdZcCr0FyegE",
+ "name": "Unplug - Cocktails & Tapas",
+ "arrondissement": 8,
+ "address": "57 Rue d'Anjou, 75008 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [
+  "cocktails"
+ ],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Unplug+-+Cocktails+%26+Tapas&query_place_id=ChIJUwJ8XkFv5kcRdZcCr0FyegE",
+ "in_lists": [
+  {
+   "id": "cocktails",
+   "name": "TOP MAP COCKTAILS",
+   "google_maps_list": "https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP COCKTAILS — https://maps.app.goo.gl/acfDxqD7VhH7PQNf6"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "p290",
+ "place_id": "ChIJnbd2JzZz5kcR-g6WNM9ZNsw",
+ "name": "SOURIRE TROUSSEAU tapas françaises",
+ "arrondissement": 12,
+ "address": "12 Rue Théophile Roussel, 75012 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SOURIRE+TROUSSEAU+tapas+fran%C3%A7aises&query_place_id=ChIJnbd2JzZz5kcR-g6WNM9ZNsw",
+ "in_lists": [
+  {
+   "id": "arr-12",
+   "name": "TOP MAP 12 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "p064",
+ "place_id": "ChIJO1zRe31x5kcRp1SrbxehAK4",
+ "name": "Restaurant LiBeyrouth",
+ "arrondissement": 5,
+ "address": "72 Rue Mouffetard, 75005 Paris, France",
+ "location": {
+  "lat": 48.842550700000004,
+  "lng": 2.3493843,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+LiBeyrouth&query_place_id=ChIJO1zRe31x5kcRp1SrbxehAK4",
+ "in_lists": [
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

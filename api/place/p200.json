@@ -1,0 +1,19 @@
+{
+ "id": "p200",
+ "place_id": "ChIJpTNIDGBz5kcRz0M6SsHKzms",
+ "name": "GIAGIA",
+ "arrondissement": 11,
+ "address": "10 Rue St Sabin, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=GIAGIA&query_place_id=ChIJpTNIDGBz5kcRz0M6SsHKzms",
+ "in_lists": [
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p353",
+ "place_id": "ChIJL8rCN65x5kcRRf3SjYeGWl8",
+ "name": "Le Welcome",
+ "arrondissement": 14,
+ "address": "12 Rue Brézin, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Welcome&query_place_id=ChIJL8rCN65x5kcRRf3SjYeGWl8",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "p051",
+ "place_id": "ChIJ___rV_Jx5kcRlrQiFlMz37Q",
+ "name": "EV Brochettes & Mezzés",
+ "arrondissement": 5,
+ "address": "54 Bd Saint-Marcel, 75005 Paris, France",
+ "location": {
+  "lat": 48.8384242,
+  "lng": 2.3563956999999998,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [
+  "middle-eastern"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=EV+Brochettes+%26+Mezz%C3%A9s&query_place_id=ChIJ___rV_Jx5kcRlrQiFlMz37Q",
+ "in_lists": [
+  {
+   "id": "middle-eastern",
+   "name": "TOP MAP MOYEN-ORIENT",
+   "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+}

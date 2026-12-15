@@ -1,0 +1,19 @@
+{
+ "id": "p453",
+ "place_id": "ChIJL3flZcVv5kcRGeLvar6y1dw",
+ "name": "La cantine de Léo",
+ "arrondissement": 17,
+ "address": "10 Rue Lebon, 75017 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La+cantine+de+L%C3%A9o&query_place_id=ChIJL3flZcVv5kcRGeLvar6y1dw",
+ "in_lists": [
+  {
+   "id": "arr-17",
+   "name": "TOP MAP 17 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
+}

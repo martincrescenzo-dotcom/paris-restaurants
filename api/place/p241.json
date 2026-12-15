@@ -1,0 +1,24 @@
+{
+ "id": "p241",
+ "place_id": "ChIJl6w2r3Vt5kcR-l0vevwk7iw",
+ "name": "Rôtisserie Cot Cot Gardette",
+ "arrondissement": 11,
+ "address": "22 Rue Rochebrune, 75011 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=R%C3%B4tisserie+Cot+Cot+Gardette&query_place_id=ChIJl6w2r3Vt5kcR-l0vevwk7iw",
+ "in_lists": [
+  {
+   "id": "arr-11",
+   "name": "TOP MAP 11 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+  },
+  {
+   "id": "top-200",
+   "name": "BIG MAP TOP 200",
+   "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
+}

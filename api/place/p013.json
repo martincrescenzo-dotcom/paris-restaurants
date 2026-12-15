@@ -1,0 +1,25 @@
+{
+ "id": "p013",
+ "place_id": "ChIJJef8sBBv5kcRhzKCJcoSqFA",
+ "name": "Immersion Sentier - Lunch | Everyday Brunch | Coffee",
+ "arrondissement": 2,
+ "address": "106 Rue Montmartre, 75002 Paris, France",
+ "location": {
+  "lat": 48.867542199999995,
+  "lng": 2.344098,
+  "fetched": "2026-12-15"
+ },
+ "cuisines": [],
+ "themes": [
+  "brunch"
+ ],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Immersion+Sentier+-+Lunch+%7C+Everyday+Brunch+%7C+Coffee&query_place_id=ChIJJef8sBBv5kcRhzKCJcoSqFA",
+ "in_lists": [
+  {
+   "id": "brunch",
+   "name": "TOP MAP BRUNCH",
+   "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+}

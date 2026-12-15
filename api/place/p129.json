@@ -1,0 +1,21 @@
+{
+ "id": "p129",
+ "place_id": "ChIJFyXB7W5v5kcRHP-LiPhqbeM",
+ "name": "Pépé Ronchon - Pizzeria Napolitaine",
+ "arrondissement": 9,
+ "address": "31 Rue Saint-Lazare, 75009 Paris, France",
+ "location": null,
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=P%C3%A9p%C3%A9+Ronchon+-+Pizzeria+Napolitaine&query_place_id=ChIJFyXB7W5v5kcRHP-LiPhqbeM",
+ "in_lists": [
+  {
+   "id": "italian",
+   "name": "TOP MAP ITALIEN",
+   "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "p345",
+ "place_id": "ChIJY8JjR7Rx5kcRt-zai-5W7Y0",
+ "name": "Kigawa",
+ "arrondissement": 14,
+ "address": "186 Rue du Château, 75014 Paris, France",
+ "location": null,
+ "cuisines": [],
+ "themes": [],
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kigawa&query_place_id=ChIJY8JjR7Rx5kcRt-zai-5W7Y0",
+ "in_lists": [
+  {
+   "id": "arr-14",
+   "name": "TOP MAP 14 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+  }
+ ],
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
+}
