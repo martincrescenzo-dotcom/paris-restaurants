@@ -1,5 +1,7 @@
 # paris-restaurants-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-martincrescenzo-dotcom-paris-restaurants-a637afa1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-martincrescenzo-dotcom-paris-restaurants-a637afa1)
+
 Stdio MCP server (Python stdlib only, no dependencies) over Martin Crescenzo's curated Paris restaurant lists (places selected at Google 4.8+ with 50+ reviews, open, Paris 75001-75020). Independent, not affiliated with Google. It does not return ratings, hours or prices: users should check those on the Google Maps link.
 
 Tools
