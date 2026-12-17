@@ -9,11 +9,13 @@
  "hood": [
   "quartier-latin"
  ],
+ "opening_hours_osm": "Tu-Sa 11:00-15:00,18:00-21:00",
  "pid": "ChIJH7wpyu9x5kcRLNkT7_YNegs",
- "cl": "top-100",
+ "cl": "arr-5",
  "maps": "https://www.google.com/maps/search/?api=1&query=THE+3+MUSKETEERS&query_place_id=ChIJH7wpyu9x5kcRLNkT7_YNegs",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=THE+3+MUSKETEERS&destination_place_id=ChIJH7wpyu9x5kcRLNkT7_YNegs",
  "in_lists": [
@@ -21,10 +23,17 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4081895346",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

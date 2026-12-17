@@ -29,12 +29,14 @@
  ],
  "max_group": 11,
  "book_ahead": "small, book ahead",
+ "wheelchair": "no",
  "pid": "ChIJgbiM9oFv5kcR9ndAP3bqrIg",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Da+Melo+Cucina+Italiana&query_place_id=ChIJgbiM9oFv5kcR9ndAP3bqrIg",
  "lists": [
   "top-200",
-  "italian"
+  "italian",
+  "arr-3"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Da+Melo+Cucina+Italiana&destination_place_id=ChIJgbiM9oFv5kcR9ndAP3bqrIg",
  "in_lists": [
@@ -47,6 +49,11 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
  "evidence": [
@@ -63,5 +70,7 @@
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3396907066",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

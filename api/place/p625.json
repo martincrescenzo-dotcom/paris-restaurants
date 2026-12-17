@@ -1,10 +1,24 @@
 {
  "id": "p625",
  "name": "Maslow",
+ "arr": 1,
+ "lat": 48.85815,
+ "lng": 2.34432,
+ "metro": "Pont Neuf (7) ~160 m",
+ "hood": [
+  "chatelet-les-halles"
+ ],
+ "outdoor_seating": "yes",
+ "diet_vegetarian": "only",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-22:30; Su 11:15-20:00",
+ "reservation_osm": "yes",
+ "website": "https://maslow-restaurants.com/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Maslow+Paris",
- "cl": "top-100",
+ "cl": "arr-1",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-1"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Maslow",
  "in_lists": [
@@ -12,10 +26,17 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
   }
  ],
  "evidence": [],
- "coordinates_source": null,
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3481937893",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

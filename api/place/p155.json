@@ -9,6 +9,11 @@
  "lat": 48.88341,
  "lng": 2.36823,
  "metro": "Stalingrad (2,5,7) ~130 m",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Su-Th 12:00-14:30,18:30-24:00, Fr,Sa 18:30-24:00",
+ "late_night": true,
  "pid": "ChIJ__8vM3Zu5kcR9i5rIVKM4j0",
  "cl": "indian",
  "maps": "https://www.google.com/maps/search/?api=1&query=PETIT+INDIA&query_place_id=ChIJ__8vM3Zu5kcR9i5rIVKM4j0",
@@ -38,5 +43,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11967449573",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

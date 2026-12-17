@@ -9,6 +9,14 @@
  "lat": 48.82894,
  "lng": 2.33286,
  "metro": "Mouton Duvernet (4) ~330 m",
+ "osm_cuisine": [
+  "asian"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "12:00-14:30,19:00-22:30",
+ "website": "https://leflorissant.com/",
  "pid": "ChIJi7hSpSNx5kcRq8tY0fFyPVk",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Florissant+-+Restaurant+Asiatique+Paris+14&query_place_id=ChIJi7hSpSNx5kcRq8tY0fFyPVk",
@@ -32,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/667338349",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

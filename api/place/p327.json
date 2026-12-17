@@ -9,6 +9,10 @@
  "lat": 48.83723,
  "lng": 2.36012,
  "metro": "Saint-Marcel (5) ~150 m",
+ "osm_cuisine": [
+  "kebab"
+ ],
+ "opening_hours_osm": "Mo-Sa 11:00-22:00",
  "pid": "ChIJvY3SgI9x5kcRNIxYyMKooAs",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=S%C3%9CPER+D%C3%96NER+-+N%C3%A9o+Kebab&query_place_id=ChIJvY3SgI9x5kcRNIxYyMKooAs",
@@ -32,5 +36,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10755488786",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

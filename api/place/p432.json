@@ -6,6 +6,18 @@
  "lat": 48.83895,
  "lng": 2.26635,
  "metro": "Exelmans (9) ~630 m",
+ "osm_cuisine": [
+  "ice_cream",
+  "international",
+  "italian",
+  "pizza"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Mo-Fr 12:00-14:30,18:00-23:00; Sa 18:00-23:00",
+ "late_night": true,
+ "reservation_osm": "yes",
+ "website": "http://lapizzadanita.com/",
  "pid": "ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Anita&query_place_id=ChIJ7QZFkqJ65kcRmUWMOggy9Jg",
@@ -23,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8986152817",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

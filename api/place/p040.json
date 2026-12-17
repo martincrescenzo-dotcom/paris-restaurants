@@ -10,12 +10,15 @@
   "marais",
   "chatelet-les-halles"
  ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
  "pid": "ChIJk6d8saxv5kcR2COb5BoXYpo",
- "cl": "top-100",
+ "cl": "arr-4",
  "maps": "https://www.google.com/maps/search/?api=1&query=C%E2%80%99est+Comme+%C3%80+La+Maison+-+CCALM&query_place_id=ChIJk6d8saxv5kcR2COb5BoXYpo",
  "lists": [
   "top-100",
-  "top-200"
+  "top-200",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=C’est+Comme+À+La+Maison+-+CCALM&destination_place_id=ChIJk6d8saxv5kcR2COb5BoXYpo",
  "in_lists": [
@@ -28,10 +31,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5373404821",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

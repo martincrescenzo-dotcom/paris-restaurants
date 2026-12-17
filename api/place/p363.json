@@ -9,6 +9,25 @@
  "lat": 48.82913,
  "lng": 2.30861,
  "metro": "Porte de Vanves (13) ~270 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "family visits noted, warm small room",
+   "band": "€",
+   "vibes": [
+    "cozy"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "cozy"
+ ],
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "opening_hours_osm": "Mo-Fr 11:30-14:30,18:30-22:30; Sa,Su 18:30-23:00",
+ "late_night": true,
  "pid": "ChIJLR9z9ftx5kcRA7C3t-0dNTg",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pizza+Angelina+-+Pizzeria+Paris+14&query_place_id=ChIJLR9z9ftx5kcRA7C3t-0dNTg",
@@ -38,5 +57,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6731408605",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

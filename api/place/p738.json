@@ -1,0 +1,23 @@
+{
+ "id": "p738",
+ "name": "Twilsons - Westfield Forum des Halles",
+ "arr": 1,
+ "addr": "Westfield Forum des Halles, Rue Berger niveau -3, 75001 Paris",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Twilsons+-+Westfield+Forum+des+Halles+Paris",
+ "cl": "arr-1",
+ "lists": [
+  "arr-1"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Twilsons+-+Westfield+Forum+des+Halles",
+ "in_lists": [
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": null,
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

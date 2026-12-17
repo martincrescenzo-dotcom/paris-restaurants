@@ -6,6 +6,8 @@
  "lat": 48.83393,
  "lng": 2.30965,
  "metro": "Plaisance / Vercingétorix (13) ~400 m",
+ "opening_hours_osm": "Mo-Fr 12:15-14:30, Mo-Sa 19:15-22:30",
+ "website": "https://restaurant-goulu.paris",
  "pid": "ChIJ0zk0_Qdx5kcRwfeTELx5wJ0",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Goulu%28e%29&query_place_id=ChIJ0zk0_Qdx5kcRwfeTELx5wJ0",
@@ -23,5 +25,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9469292786",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

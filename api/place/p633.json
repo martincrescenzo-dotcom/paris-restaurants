@@ -10,10 +10,11 @@
   "opera"
  ],
  "pid": "ChIJ6TJW64Zv5kcRX0x1tbXBzPo",
- "cl": "top-100",
+ "cl": "arr-2",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ha%C3%AFnan+chicken+rice&query_place_id=ChIJ6TJW64Zv5kcRX0x1tbXBzPo",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Haïnan+chicken+rice&destination_place_id=ChIJ6TJW64Zv5kcRX0x1tbXBzPo",
  "in_lists": [
@@ -21,10 +22,15 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

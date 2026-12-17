@@ -6,6 +6,12 @@
  "lat": 48.8297,
  "lng": 2.32803,
  "metro": "Alésia (4) ~180 m",
+ "osm_cuisine": [
+  "peruvian"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
+ "website": "https://fogata-latina.fr/fr",
  "pid": "ChIJeWjT-U9x5kcRynxhHffBBBE",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=FOGATA+LATINA&query_place_id=ChIJeWjT-U9x5kcRynxhHffBBBE",
@@ -29,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1367712519",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,37 @@
+{
+ "id": "p804",
+ "name": "La Côte ou la Cuisse",
+ "arr": 5,
+ "addr": "8 Rue Tournefort, 75005 Paris",
+ "lat": 48.844,
+ "lng": 2.34804,
+ "metro": "Place Monge (7) ~330 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30",
+ "website": "https://lacoteoulacuisse.com",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+C%C3%B4te+ou+la+Cuisse+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Côte+ou+la+Cuisse",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9813148797",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

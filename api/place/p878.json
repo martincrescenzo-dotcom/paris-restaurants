@@ -1,0 +1,26 @@
+{
+ "id": "p878",
+ "name": "Hai Lua La Fayette",
+ "arr": 9,
+ "addr": "83 bis Rue La Fayette, 75009 Paris",
+ "lat": 48.877,
+ "lng": 2.34783,
+ "metro": "Poissonnière (7) ~70 m",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Hai+Lua+La+Fayette+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Hai+Lua+La+Fayette",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

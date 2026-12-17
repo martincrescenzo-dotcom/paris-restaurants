@@ -9,6 +9,15 @@
  "hood": [
   "quartier-latin"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Su 11:45-22:30",
+ "website": "https://www.bistrodeslettres.com",
  "pid": "ChIJI7jEef5x5kcRkWRFsJD96So",
  "cl": "top-200",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So",
@@ -26,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4403798190",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

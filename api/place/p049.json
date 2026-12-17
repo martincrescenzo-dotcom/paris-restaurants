@@ -12,11 +12,15 @@
  "hood": [
   "quartier-latin"
  ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
+ "opening_hours_osm": "Mo-Sa 11:45-14:30,18:45-22:00",
  "pid": "ChIJxwEBFENx5kcRQr8-al-SrVU",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bobun+210&query_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU",
  "lists": [
-  "asian"
+  "asian",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Bobun+210&destination_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU",
  "in_lists": [
@@ -24,10 +28,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4040161901",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

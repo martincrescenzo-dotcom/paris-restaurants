@@ -1,0 +1,40 @@
+{
+ "id": "p754",
+ "name": "Le D'Argout",
+ "arr": 2,
+ "addr": "69 Rue d'Argout, 75002 Paris",
+ "lat": 48.86624,
+ "lng": 2.34414,
+ "metro": "Sentier (3) ~230 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil"
+ ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Fr 09:00-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+D%27Argout+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+D'Argout",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5999700606",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

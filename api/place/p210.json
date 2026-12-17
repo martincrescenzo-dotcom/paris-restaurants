@@ -9,6 +9,10 @@
  "hood": [
   "oberkampf"
  ],
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Tu-Su 12:00-14:30, 19:30-22:30",
  "pid": "ChIJtxZeb3Jt5kcRqe3jQMBgEzA",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27insolite&query_place_id=ChIJtxZeb3Jt5kcRqe3jQMBgEzA",
@@ -26,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2936664331",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

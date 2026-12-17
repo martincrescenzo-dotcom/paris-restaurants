@@ -10,6 +10,13 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "website": "https://www.noorifamily.com",
  "pid": "ChIJqaKCgK5v5kcRFhP-_l2HkwQ",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=NooRi&query_place_id=ChIJqaKCgK5v5kcRFhP-_l2HkwQ",
@@ -27,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4257561194",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

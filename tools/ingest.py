@@ -64,6 +64,34 @@ if rows:
     P[:] = [p for p in P if p["lists"] or p.get("arrondissement") is None and False]
     IX = reindex()
 stats["membership_rows"] = len(rows)
+for p in P:
+    if not p.get("arrondissement"):
+        a = [int(i[4:]) for i in p["lists"] if i.startswith("arr-")]
+        if len(set(a)) == 1: p["arrondissement"] = a[0]; stats["arr_from_list"] += 1
+# 1b. merge duplicates (same street address + compatible name), e.g. a list copy without place_id
+def addr_key(a):
+    m = re.search(r"75\d{3}", a or ""); st = (a or "").split(",")[0]
+    return (norm(st), m.group(0)) if m and re.match(r"\s*\d", st) else None
+def nm_ok(a, b):
+    na, nb = norm(a), norm(b)
+    return bool(na and nb and (na in nb or nb in na or na[:5] == nb[:5]))
+def merge(keep, dup):
+    for i in dup["lists"]:
+        if i not in keep["lists"]: keep["lists"].append(i)
+    if not keep.get("place_id") and dup.get("place_id"): keep["place_id"] = dup["place_id"]; keep["maps_url"] = dup.get("maps_url") or keep.get("maps_url")
+    if not keep.get("address") and dup.get("address"): keep["address"] = dup["address"]
+    if not keep.get("arrondissement") and dup.get("arrondissement"): keep["arrondissement"] = dup["arrondissement"]
+rank = lambda p: (0 if p.get("place_id") else 1, -len(p["lists"]), p["id"])
+groups = collections.defaultdict(list)
+for p in P:
+    k = addr_key(p.get("address"))
+    if k: groups[k].append(p)
+gone = set()
+for k, g in groups.items():
+    g.sort(key=rank)
+    for d in g[1:]:
+        if d["id"] not in gone and nm_ok(g[0]["name"], d["name"]): merge(g[0], d); gone.add(d["id"])
+P = [p for p in P if p["id"] not in gone]; IX = reindex(); stats["merged_dupes"] = len(gone)
 # 2. exclusions
 non = set(); ok = set()
 for r in tsv("martin_picks.tsv"):
@@ -114,6 +142,81 @@ for p in P:
         near = min(M, key=lambda s: hav(p["lat"], p["lng"], s["lat"], s["lng"]))
         p["metro"] = {"name": near["name"], "lines": near["lines"], "straight_line_m": round(hav(p["lat"], p["lng"], near["lat"], near["lng"]) / 10) * 10}
         p["neighborhoods"] = [h["slug"] for h in HOODS if hav(p["lat"], p["lng"], h["lat"], h["lng"]) <= h["radius_m"]]
+        if not a and g["pc"].startswith("750"): p["arrondissement"] = int(g["pc"][-2:])
+stats["geocoded"] = sum(1 for p in P if p.get("lat") is not None)
+# 4b. OpenStreetMap open data (ODbL). Cached Overpass response; conservative match: <= 45 m and normalised name match.
+OSM_F = os.environ.get("OSM_CACHE", os.path.join(ROOT, "..", "cache", "overpass_paris.json"))
+STOP = {"restaurant","le","la","les","l","chez","paris","cafe","bistrot","bistro","bar","the","de","du","des","et","au","aux"}
+def toks(s):
+    t = re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).split()
+    return [x for x in t if x not in STOP and len(x) > 1]
+def name_match(a, b):
+    na, nb = norm(a), norm(b)
+    if not na or not nb: return False
+    if na == nb: return True
+    ta, tb = toks(a), toks(b)
+    if not ta or not tb: return False
+    ka, kb = "".join(ta), "".join(tb)
+    if ka == kb: return True
+    if min(len(ka), len(kb)) >= 5 and (ka in kb or kb in ka): return True
+    sa, sb = set(ta), set(tb)
+    return len(sa & sb) >= 1 and len(sa & sb) / min(len(sa), len(sb)) >= 0.99 and max(len(x) for x in sa & sb) >= 4
+def near_info(p):
+    near = min(M, key=lambda s: hav(p["lat"], p["lng"], s["lat"], s["lng"]))
+    p["metro"] = {"name": near["name"], "lines": near["lines"], "straight_line_m": round(hav(p["lat"], p["lng"], near["lat"], near["lng"]) / 10) * 10}
+    p["neighborhoods"] = [h["slug"] for h in HOODS if hav(p["lat"], p["lng"], h["lat"], h["lng"]) <= h["radius_m"]]
+for p in P: p.pop("osm", None)
+if os.path.exists(OSM_F):
+    els = []
+    for x in json.load(open(OSM_F, encoding="utf-8")).get("elements", []):
+        t = x.get("tags", {}); la = x.get("lat") or (x.get("center") or {}).get("lat"); lo = x.get("lon") or (x.get("center") or {}).get("lon")
+        if la and t.get("name"): els.append((la, lo, t, "%s/%s" % (x["type"], x["id"])))
+    grid = collections.defaultdict(list)
+    for e in els: grid[(int(e[0] * 500), int(e[1] * 330))].append(e)
+    byname = collections.defaultdict(list)
+    for e in els: byname[norm(e[2]["name"])].append(e)
+    def cands(la, lo):
+        gi, gj = int(la * 500), int(lo * 330)
+        return [e for di in (-1, 0, 1) for dj in (-1, 0, 1) for e in grid.get((gi + di, gj + dj), [])]
+    for p in P:
+        hit = None
+        if p.get("lat") is not None:
+            cs = [(hav(p["lat"], p["lng"], e[0], e[1]), e) for e in cands(p["lat"], p["lng"]) if name_match(p["name"], e[2]["name"])]
+            cs = [c for c in cs if c[0] <= 45]
+            if cs: hit = min(cs, key=lambda c: c[0])[1]
+        else:
+            cs = byname.get(norm(p["name"]), [])
+            if len(cs) == 1 and len(norm(p["name"])) >= 5:
+                e = cs[0]; pcode = e[2].get("addr:postcode", "")
+                if not p.get("arrondissement") or not pcode or pcode == "750%02d" % p["arrondissement"]:
+                    hit = e; p["lat"], p["lng"], p["coord_source"] = round(e[0], 5), round(e[1], 5), "OpenStreetMap (ODbL) position of the unique same-name venue in Paris"
+                    near_info(p); stats["coords_from_osm"] += 1
+                    if not p.get("arrondissement") and pcode.startswith("750"): p["arrondissement"] = int(pcode[-2:])
+        if not hit: continue
+        t = hit[2]; o = {"osm_id": hit[3]}
+        w = t.get("website") or t.get("contact:website")
+        if w and re.match(r"https?://", w) and not re.search(r"google\.|facebook\.com|instagram\.com", w): o["website"] = w.split(";")[0].strip()
+        elif w and re.match(r"https?://", w): o["social"] = w.split(";")[0].strip()
+        if t.get("cuisine"): o["osm_cuisine"] = sorted({c.strip().lower() for c in t["cuisine"].split(";") if c.strip()})
+        if t.get("outdoor_seating") in ("yes", "no"): o["outdoor_seating"] = t["outdoor_seating"]
+        if t.get("wheelchair") in ("yes", "no", "limited"): o["wheelchair"] = t["wheelchair"]
+        for k in ("vegetarian", "vegan"):
+            v = t.get("diet:" + k)
+            if v in ("yes", "only", "limited", "no"): o["diet_" + k] = v
+        if t.get("opening_hours"): o["opening_hours_osm"] = t["opening_hours"]
+        if t.get("reservation") in ("yes", "required", "recommended", "no"): o["reservation_osm"] = t["reservation"]
+        if t.get("amenity"): o["osm_type"] = t["amenity"]
+        p["osm"] = o; stats["osm_matched"] += 1
+        for k in ("website", "outdoor_seating", "wheelchair", "diet_vegetarian", "diet_vegan", "osm_cuisine", "opening_hours_osm"):
+            if k in o: stats["osm_" + k] += 1
+byosm = collections.defaultdict(list)
+for p in P:
+    if p.get("osm"): byosm[p["osm"]["osm_id"]].append(p)
+gone = set()
+for g in byosm.values():
+    g.sort(key=rank)
+    for d in g[1:]: merge(g[0], d); gone.add(d["id"])
+P = [p for p in P if p["id"] not in gone]; IX = reindex(); stats["merged_dupes_osm"] = len(gone)
 stats["geocoded"] = sum(1 for p in P if p.get("lat") is not None)
 # 5. occasions / evidence (own curation from Maps Manager)
 def okey(s):
@@ -159,7 +262,7 @@ for p in P:
         ns = [e["supporting_reviews"] for e in p["evidence"] if e["supporting_reviews"] is not None]
         p["evidence_count"] = sum(ns) if ns else None
 stats["occ_places"] = sum(1 for p in P if p.get("occ")); stats["evidence_places"] = sum(1 for p in P if p.get("evidence")); stats["unmatched_rows"] = unm
-B2 = {"generated": __import__("datetime").date.today().isoformat(), "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons, price bands and vibes: our own words, from Maps Manager's review-based classification (no review text, no Google ratings, prices or hours).", "restaurants": P}
+B2 = {"generated": __import__("datetime").date.today().isoformat(), "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons, price bands and vibes: our own words, from Maps Manager's review-based classification (no review text, no Google ratings, prices or hours).", "restaurants": P}
 json.dump(B2, open(pub_f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump({"confident_lists": sorted(conf), "partial_lists": sorted(LID[n] for n in cov if n in LID and LID[n] not in conf)}, open(os.path.join(ROOT, "data", "coverage.json"), "w"), indent=1)
 print(dict(stats), "| places public:", len(P))

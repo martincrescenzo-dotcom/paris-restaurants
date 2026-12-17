@@ -1,0 +1,39 @@
+{
+ "id": "p768",
+ "name": "Restaurant Anne - Place des Vosges, le Pavillon de la Reine",
+ "arr": 3,
+ "addr": "28 Pl. des Vosges, 75003 Paris",
+ "lat": 48.85624,
+ "lng": 2.36603,
+ "metro": "Chemin Vert (8) ~180 m",
+ "hood": [
+  "marais",
+  "bastille"
+ ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Tu off; We-Sa 12:30-14:00,19:00-21:30; Su 12:30-14:00",
+ "reservation_osm": "yes",
+ "website": "https://www.pavillon-de-la-reine.com/restaurant-bar",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Anne+-+Place+des+Vosges%2C+le+Pavillon+de+la+Reine+Paris",
+ "cl": "arr-3",
+ "lists": [
+  "arr-3"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Anne+-+Place+des+Vosges,+le+Pavillon+de+la+Reine",
+ "in_lists": [
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11071168963",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

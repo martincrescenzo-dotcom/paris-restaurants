@@ -13,12 +13,17 @@
   "marais",
   "bastille"
  ],
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Tu-Sa 12:00-14:30,18:00-21:30",
+ "website": "https://bbetterparis.fr/",
  "pid": "ChIJXafW7Bpx5kcRLCOtDXT-7SE",
  "cl": "vegan",
  "maps": "https://www.google.com/maps/search/?api=1&query=B.Better&query_place_id=ChIJXafW7Bpx5kcRLCOtDXT-7SE",
  "lists": [
   "top-200",
-  "vegan"
+  "vegan",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=B.Better&destination_place_id=ChIJXafW7Bpx5kcRLCOtDXT-7SE",
  "in_lists": [
@@ -31,10 +36,17 @@
    "id": "vegan",
    "name": "TOP MAP VEGAN",
    "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/705299777",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

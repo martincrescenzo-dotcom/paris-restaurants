@@ -9,6 +9,12 @@
  "lat": 48.82926,
  "lng": 2.30172,
  "metro": "Porte de Vanves (13) ~320 m",
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Fr 11:00-15:00, Mo-Su 18:00-22:30",
+ "website": "http://www.sushi-gare.fr/",
  "pid": "ChIJQ6kEE0Nw5kcR4lMbPPhl2Y8",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Sushi+Gare&query_place_id=ChIJQ6kEE0Nw5kcR4lMbPPhl2Y8",
@@ -32,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4153965289",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

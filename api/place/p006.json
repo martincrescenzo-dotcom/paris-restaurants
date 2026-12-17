@@ -13,12 +13,18 @@
   "chatelet-les-halles",
   "louvre-palais-royal"
  ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
  "pid": "ChIJMRLwjR1v5kcReDsggkvWTmw",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Wagyu+Restaurant+1129+%28iiniku%29&query_place_id=ChIJMRLwjR1v5kcReDsggkvWTmw",
  "lists": [
   "top-200",
-  "japanese"
+  "japanese",
+  "arr-1"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Wagyu+Restaurant+1129+(iiniku)&destination_place_id=ChIJMRLwjR1v5kcReDsggkvWTmw",
  "in_lists": [
@@ -31,10 +37,17 @@
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9670905935",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

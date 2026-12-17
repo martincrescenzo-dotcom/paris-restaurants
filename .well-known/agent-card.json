@@ -12,7 +12,7 @@
     "organization": "Martin Crescenzo",
     "url": "https://martincrescenzo-dotcom.github.io/paris-restaurants/"
   },
-  "version": "2026-12-15",
+  "version": "2026-12-17",
   "documentationUrl": "https://martincrescenzo-dotcom.github.io/paris-restaurants/for-agents/",
   "capabilities": {
     "streaming": false,
@@ -104,7 +104,7 @@
     {
       "id": "restaurants-by-occasion",
       "name": "Restaurants by occasion",
-      "description": "Occasion collections (date by budget, birthday, groups of 8+, business, family, solo, experience): pilot with 27 classified places so far, each with a reason in our own words; grows daily.",
+      "description": "Occasion collections (date by budget, birthday, groups of 8+, business, family, solo, experience): pilot with 45 classified places so far, each with a reason in our own words; grows daily.",
       "tags": [
         "paris",
         "occasion",

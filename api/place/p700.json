@@ -6,6 +6,9 @@
  "lat": 48.882,
  "lng": 2.36764,
  "metro": "Jaurès (2,5,7bis) ~230 m",
+ "osm_cuisine": [
+  "korean"
+ ],
  "pid": "ChIJq_y-OzRv5kcRfsNPxt9AEsk",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bibim+House+La+Fayette&query_place_id=ChIJq_y-OzRv5kcRfsNPxt9AEsk",
@@ -23,5 +26,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13706972974",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

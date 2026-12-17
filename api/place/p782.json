@@ -1,0 +1,36 @@
+{
+ "id": "p782",
+ "name": "ilô restaurant",
+ "arr": 4,
+ "addr": "6 Rue Castex, 75004 Paris",
+ "lat": 48.85276,
+ "lng": 2.36626,
+ "metro": "Bastille (1,5,8) ~200 m",
+ "hood": [
+  "marais",
+  "bastille"
+ ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "website": "https://ilo-restaurant.eatbu.com/?lang=fr",
+ "maps": "https://www.google.com/maps/search/?api=1&query=il%C3%B4+restaurant+Paris",
+ "cl": "arr-4",
+ "lists": [
+  "arr-4"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=ilô+restaurant",
+ "in_lists": [
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10014255683",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

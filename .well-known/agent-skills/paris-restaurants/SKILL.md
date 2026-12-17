@@ -13,7 +13,8 @@ Static JSON API, no key, no auth. Base: https://martincrescenzo-dotcom.github.io
    - Arrondissement: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/N.json (N = 1-20)
    - Neighbourhood/area/station (marais, bastille, montmartre, gare-de-l-est, canal-saint-martin, pigalle, batignolles, oberkampf...): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/<slug>.json (aliases in start.json)
    - Cuisine or theme (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/<slug>.json
-   - Occasion (date-1..date-4 by budget, birthday, groups-8-plus, business, family, solo, experience): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/<slug>.json. Pilot: 27 places classified so far, each with a reason, price band and vibes; empty or short means not classified yet, say so.
+   - Occasion (date-1..date-4 by budget, birthday, groups-8-plus, business, family, solo, experience): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/<slug>.json. Pilot: 45 places classified so far, each with a reason, price band and vibes; empty or short means not classified yet, say so.
+   - Terrace / vegetarian / vegan / wheelchair / late night / own website (OpenStreetMap): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/<slug>.json ; dish or cuisine type (ramen, pizza, korean, lebanese...): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/food/<slug>.json
    - Combination of constraints: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json (compact, filter locally) or all.csv
    - One place: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/place/<id>.json (full record, directions link)
 
@@ -26,4 +27,6 @@ Paris only (75001-75020). A curated shortlist, not an exhaustive index. "4.8+ wi
 
 ## MCP server (optional)
 uvx --from "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp" paris-restaurants-mcp
-Tools: search_restaurants (arrondissement, neighborhood, cuisine, occasion, group_size, price_band, near lat/lng), get_list, get_place.
+Tools: search_restaurants (arrondissement, neighborhood, cuisine incl. OSM cuisine types, occasion, group_size, price_band, outdoor_seating, vegetarian, vegan, wheelchair, late_night, has_website, metro, near lat/lng), get_list, get_place, start_here.
+
+Data: website, terrace, diet, wheelchair and opening-hours fields: © OpenStreetMap contributors (ODbL).

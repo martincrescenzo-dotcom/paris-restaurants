@@ -10,6 +10,13 @@
   "canal-saint-martin",
   "oberkampf"
  ],
+ "osm_cuisine": [
+  "french",
+  "regional"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu-Su 09:30-12:15,12:30-14:45,15:00-19:15,19:30-22:30; Su 10:00-13:00",
+ "website": "https://www.lerigodon.fr/",
  "pid": "ChIJCxv3v5Rt5kcRg2oTJUvAGBI",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Rigodon&query_place_id=ChIJCxv3v5Rt5kcRg2oTJUvAGBI",
@@ -27,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8756496506",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

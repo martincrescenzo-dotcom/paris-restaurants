@@ -1,0 +1,38 @@
+{
+ "id": "p813",
+ "name": "Eleni",
+ "arr": 5,
+ "addr": "24 Rue Monge, 75005 Paris",
+ "lat": 48.84691,
+ "lng": 2.35122,
+ "metro": "Cardinal Lemoine (10) ~40 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "osm_cuisine": [
+  "greek"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Tu-Th 12:00-15:00,18:00-22:30; Fr-Sa 12:00-16:00,18:00-22:30; Su 12:00-16:00,18:00-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Eleni+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Eleni",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3864583361",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

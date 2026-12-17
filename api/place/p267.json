@@ -6,6 +6,10 @@
  "lat": 48.83669,
  "lng": 2.39262,
  "metro": "Dugommier (6) ~340 m",
+ "osm_cuisine": [
+  "asian",
+  "vietnamese"
+ ],
  "pid": "ChIJxR5yUEhz5kcRfgsX0nbTDp4",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m+S%C3%A0ig%C3%B2n&query_place_id=ChIJxR5yUEhz5kcRfgsX0nbTDp4",
@@ -23,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/500255592",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

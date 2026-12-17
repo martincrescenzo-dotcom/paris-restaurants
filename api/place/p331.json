@@ -9,6 +9,13 @@
  "lat": 48.82877,
  "lng": 2.32883,
  "metro": "Alésia (4) ~140 m",
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-14:30, 19:00-22:30",
+ "website": "https://auvieuxhanoi.com",
  "pid": "ChIJ0cnBCg9x5kcRXhOs9lQJO_E",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=AU+VIEUX+HANOI&query_place_id=ChIJ0cnBCg9x5kcRXhOs9lQJO_E",
@@ -32,5 +39,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7294855787",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

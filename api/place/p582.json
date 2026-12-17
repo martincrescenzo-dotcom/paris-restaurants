@@ -9,6 +9,10 @@
  "lat": 48.8569,
  "lng": 2.39789,
  "metro": "Alexandre Dumas (2) ~250 m",
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "outdoor_seating": "yes",
  "pid": "ChIJuzyeTIht5kcRj7lUnG_P_Gs",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Del+Totorino+la+pizza+au+feu+de+bois&query_place_id=ChIJuzyeTIht5kcRj7lUnG_P_Gs",
@@ -38,5 +42,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9674764454",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

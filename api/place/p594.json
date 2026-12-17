@@ -9,6 +9,11 @@
  "hood": [
   "belleville"
  ],
+ "osm_cuisine": [
+  "crepe",
+  "french"
+ ],
+ "diet_vegetarian": "yes",
  "pid": "ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=ROND+-+Sarrazin+et+Calvados+-&query_place_id=ChIJ1eEi-n1t5kcRk2y0GgYIy0U",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9907269353",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

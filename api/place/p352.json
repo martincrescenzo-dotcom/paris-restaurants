@@ -6,6 +6,11 @@
  "lat": 48.83108,
  "lng": 2.3286,
  "metro": "Mouton Duvernet (4) ~80 m",
+ "osm_cuisine": [
+  "burger"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu-Su 12:00-14:30,19:00-22:30",
  "pid": "ChIJV4S6eNdx5kcRlwchD_OyMGo",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=LE+RUISSEAU+-+Paris+14&query_place_id=ChIJV4S6eNdx5kcRlwchD_OyMGo",
@@ -23,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6349116988",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,10 @@
  "hood": [
   "montparnasse"
  ],
+ "osm_cuisine": [
+  "korean"
+ ],
+ "opening_hours_osm": "Mo-Sa 12:00-14:00, 18:00-22:00",
  "pid": "ChIJY1H6RkFx5kcRhq8G3Rso-rE",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Misu&query_place_id=ChIJY1H6RkFx5kcRhq8G3Rso-rE",
@@ -26,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8757139624",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -12,6 +12,67 @@
  "hood": [
   "saint-germain-des-pres"
  ],
+ "occ": [
+  {
+   "id": "date-4",
+   "why": "romantic omakase counter above 100 €",
+   "band": "€€€€",
+   "vibes": [
+    "counter",
+    "intimate"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "omakase by the chef, a night out in itself",
+   "band": "€€€€",
+   "vibes": [
+    "counter",
+    "intimate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "small anniversary and birthday dinners at the counter",
+   "sub": "small",
+   "band": "€€€€",
+   "vibes": [
+    "counter",
+    "intimate"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "business lunch with a partner noted",
+   "band": "€€€€",
+   "vibes": [
+    "counter",
+    "intimate"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "counter seats facing the kitchen suit one diner",
+   "sub": "counter",
+   "band": "€€€€",
+   "vibes": [
+    "counter",
+    "intimate"
+   ]
+  }
+ ],
+ "price_band": "€€€€",
+ "vibes": [
+  "counter",
+  "intimate"
+ ],
+ "evidence_reviews": 3,
+ "osm_cuisine": [
+  "french",
+  "japanese"
+ ],
+ "opening_hours_osm": "Tu-Sa 12:00-13:45,19:00-21:45",
+ "website": "https://akabekorestaurant.com",
  "pid": "ChIJW0ICZg5v5kcRvyEFYPJKYxo",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Akabeko+-+Restaurant+fusion+franco+japonais&query_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo",
@@ -38,8 +99,31 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "date",
+   "conclusion": "romantic, quiet omakase counter",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "birthday",
+   "conclusion": "many anniversary and birthday dinners",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "business",
+   "conclusion": "business lunch with a partner",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "solo",
+   "conclusion": "counter seats facing the kitchen",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5003432656",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

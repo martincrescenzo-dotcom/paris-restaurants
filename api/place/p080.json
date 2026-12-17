@@ -12,6 +12,13 @@
  "hood": [
   "trocadero-tour-eiffel"
  ],
+ "osm_cuisine": [
+  "pizza",
+  "regional"
+ ],
+ "opening_hours_osm": "Mo-Su 09:30-23:00",
+ "late_night": true,
+ "website": "https://popupizza.fr/",
  "pid": "ChIJxQbQmSBw5kcR3YXTtqmlziI",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI",
@@ -35,5 +42,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10782444606",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

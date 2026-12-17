@@ -12,6 +12,10 @@
  "hood": [
   "bastille"
  ],
+ "osm_cuisine": [
+  "crepe"
+ ],
+ "opening_hours_osm": "Tu-Fr 12:00-14:30,19:00-22:00; Sa 12:00-15:00,19:00-22:00",
  "pid": "ChIJTdd-W7xz5kcR6ESJT_Sra0Q",
  "cl": "creperies",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Bertine+-+Paris&query_place_id=ChIJTdd-W7xz5kcR6ESJT_Sra0Q",
@@ -35,5 +39,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7907911830",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

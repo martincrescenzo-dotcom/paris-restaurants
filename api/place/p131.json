@@ -13,11 +13,15 @@
   "pigalle",
   "saint-lazare"
  ],
+ "outdoor_seating": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
  "pid": "ChIJn1dJFWVv5kcREL50dRpav8c",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=So+Noodles&query_place_id=ChIJn1dJFWVv5kcREL50dRpav8c",
  "lists": [
-  "asian"
+  "asian",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=So+Noodles&destination_place_id=ChIJn1dJFWVv5kcREL50dRpav8c",
  "in_lists": [
@@ -25,10 +29,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2927494301",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,11 @@
  "hood": [
   "aligre"
  ],
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Sa",
  "pid": "ChIJpYL6UQ9y5kcRi0_4fGFspL8",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=DO+%26+Coco&query_place_id=ChIJpYL6UQ9y5kcRi0_4fGFspL8",
@@ -26,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8026478921",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,9 @@
  "hood": [
   "montmartre"
  ],
+ "wheelchair": "yes",
+ "opening_hours_osm": "Tu-Th 12:00-14:00,19:30-21:30; Fr-Sa 12:00-14:00,19:30-22:00",
+ "website": "https://www.meha.paris/",
  "pid": "ChIJW1QKfnVv5kcRS5PpZeX40HE",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=Meha&query_place_id=ChIJW1QKfnVv5kcRS5PpZeX40HE",
@@ -32,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12118567694",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

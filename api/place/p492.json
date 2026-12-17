@@ -9,6 +9,10 @@
  "hood": [
   "batignolles"
  ],
+ "osm_cuisine": [
+  "coffee_shop"
+ ],
+ "website": "https://www.veryfrenchbeans.fr/",
  "pid": "ChIJMW_jOgqS40IRVzUnwQ5SJVA",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Very+French+Beans+%7C+Caf%C3%A9+%E2%80%A2+Kitchen+%E2%80%A2+British+Deli&query_place_id=ChIJMW_jOgqS40IRVzUnwQ5SJVA",
@@ -26,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7995899174",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

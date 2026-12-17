@@ -1,6 +1,9 @@
 {
  "id": "p607",
  "name": "Hanoi Pho",
+ "lat": 48.87413,
+ "lng": 2.34262,
+ "metro": "Le Peletier (7) ~180 m",
  "occ": [
   {
    "id": "solo",
@@ -16,6 +19,10 @@
  "vibes": [
   "quick lunch"
  ],
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "opening_hours_osm": "Mo-Su 11:00-20:00",
  "maps": "https://www.google.com/maps/search/?api=1&query=Hanoi+Pho+Paris",
  "cl": "top-200",
  "lists": [
@@ -30,7 +37,9 @@
   }
  ],
  "evidence": [],
- "coordinates_source": null,
+ "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13704961001",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

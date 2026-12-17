@@ -6,6 +6,13 @@
  "lat": 48.82415,
  "lng": 2.32462,
  "metro": "Porte d'Orléans (4) ~110 m",
+ "osm_cuisine": [
+  "korean"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30; PH closed",
+ "website": "https://www.ma-shi-ta.com",
  "pid": "ChIJYTAeY6Bx5kcReWyHJOHToR8",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=MA-SHI-TA&query_place_id=ChIJYTAeY6Bx5kcReWyHJOHToR8",
@@ -29,5 +36,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10068830267",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

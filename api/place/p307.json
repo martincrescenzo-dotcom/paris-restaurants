@@ -7,8 +7,18 @@
  "lng": 2.348,
  "metro": "Corvisart (6) ~220 m",
  "hood": [
-  "butte-aux-cailles"
+  "butte-aux-cailles",
+  "place-d-italie"
  ],
+ "osm_cuisine": [
+  "burger",
+  "tartare"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-15:00,19:30-22:00",
+ "website": "http://www.iletaitunsquare.com/",
  "pid": "ChIJwUSAAJRx5kcRhtFv4x-CYs4",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=Il+%C3%A9tait+un+square&query_place_id=ChIJwUSAAJRx5kcRhtFv4x-CYs4",
@@ -26,5 +36,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2696259258",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

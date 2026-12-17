@@ -6,6 +6,30 @@
  "lat": 48.84403,
  "lng": 2.28172,
  "metro": "Javel (10) ~340 m",
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "small room used for birthday lunches and anniversaries",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "cozy",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "vibes": [
+  "cozy",
+  "reservations needed"
+ ],
+ "max_group": 5,
+ "book_ahead": "small, reserve ahead; seats fill fast",
+ "evidence_reviews": 4,
+ "osm_cuisine": [
+  "korean"
+ ],
+ "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-22:30",
  "pid": "ChIJW-QyTyVx5kcRd9cdDCG59IY",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Kochi+%EA%BC%AC%EC%B9%98+%E4%B8%B2&query_place_id=ChIJW-QyTyVx5kcRd9cdDCG59IY",
@@ -26,8 +50,26 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthday",
+   "conclusion": "birthday lunches and anniversaries in a small room",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "small, reserve ahead; seats fill fast",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "small room; largest group noted about 5",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3409230781",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

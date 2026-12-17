@@ -9,6 +9,9 @@
  "lat": 48.83603,
  "lng": 2.38569,
  "metro": "Cour Saint-Emilion (14) ~310 m",
+ "osm_cuisine": [
+  "indian"
+ ],
  "pid": "ChIJawqJk_1z5kcRoUkcW63jC_E",
  "cl": "indian",
  "maps": "https://www.google.com/maps/search/?api=1&query=MAISON+DU+NAAN&query_place_id=ChIJawqJk_1z5kcRoUkcW63jC_E",
@@ -38,5 +41,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8737018030",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

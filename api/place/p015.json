@@ -10,6 +10,7 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "website": "https://www.maisonmaudain.fr/",
  "pid": "ChIJw11_9-5v5kcRqbKiQT4AmpU",
  "cl": "top-100",
  "maps": "https://www.google.com/maps/search/?api=1&query=Maison+Maudain&query_place_id=ChIJw11_9-5v5kcRqbKiQT4AmpU",
@@ -33,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11372112840",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

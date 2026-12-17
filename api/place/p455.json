@@ -6,6 +6,11 @@
  "lat": 48.8814,
  "lng": 2.30259,
  "metro": "Courcelles (2) ~250 m",
+ "osm_cuisine": [
+  "filipino"
+ ],
+ "opening_hours_osm": "We 16:00-22:00; Th-Fr 12:30-22:00; Sa-Su 13:00-22:00",
+ "website": "https://www.lalaskitchenparis.com/",
  "pid": "ChIJL1LPwS1v5kcRI4WXRvcsQKE",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Lala%27s+kitchen+and+restaurant&query_place_id=ChIJL1LPwS1v5kcRI4WXRvcsQKE",
@@ -23,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12663039302",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

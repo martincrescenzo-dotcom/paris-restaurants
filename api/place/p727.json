@@ -1,6 +1,7 @@
 {
  "id": "p727",
  "name": "Monts et Rizières",
+ "arr": 5,
  "addr": "162",
  "cuisines": [
   "asian"
@@ -9,7 +10,8 @@
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Monts+et+Rizi%C3%A8res&query_place_id=ChIJXaER0u1x5kcRGESqKWhgUhU",
  "lists": [
-  "asian"
+  "asian",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Monts+et+Rizières&destination_place_id=ChIJXaER0u1x5kcRGESqKWhgUhU",
  "in_lists": [
@@ -17,6 +19,11 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],

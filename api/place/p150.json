@@ -29,6 +29,12 @@
   }
  ],
  "price_band": "€€€",
+ "evidence_reviews": 8,
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Tu-We 19:00-22:00; Th-Sa 12:00-14:00,19:00-22:00",
+ "website": "https://www.langelusducanal.fr/",
  "pid": "ChIJr0jMLhhv5kcRJE6na2CDGFk",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99angelus+du+canal&query_place_id=ChIJr0jMLhhv5kcRJE6na2CDGFk",
@@ -55,8 +61,16 @@
    "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "popular for birthday dinners",
+   "supporting_reviews": 8
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2491923386",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

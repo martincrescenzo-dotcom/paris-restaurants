@@ -1,0 +1,39 @@
+{
+ "id": "p758",
+ "name": "Mayli's Resto & Co",
+ "arr": 2,
+ "addr": "36 Rue Blondel, 75002 Paris",
+ "lat": 48.86896,
+ "lng": 2.3525,
+ "metro": "Strasbourg - Saint-Denis (4,8,9) ~130 m",
+ "hood": [
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "osm_cuisine": [
+  "empanada",
+  "mexican"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Tu-We 11:45-15:30,17:00-22:00; Th-Fr 11:45-14:30,17:00-22:00; Sa 11:45-22:00",
+ "website": "https://maylis.site.bykomdab.com/fr/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Mayli%27s+Resto+%26+Co+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Mayli's+Resto+&+Co",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7151976485",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -6,6 +6,8 @@
  "lat": 48.85101,
  "lng": 2.27519,
  "metro": "Mirabeau (10) ~470 m",
+ "opening_hours_osm": "Tu-Fr 12:00-14:15,19:00-22:15; Sa 12:00-14:45,19:00-22:45",
+ "website": "https://latabledemartine-paris16.fr",
  "pid": "ChIJCWnXP7h75kcRihRhVGiUUVg",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Table+de+Martine&query_place_id=ChIJCWnXP7h75kcRihRhVGiUUVg",
@@ -23,5 +25,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13235946784",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

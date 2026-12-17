@@ -6,6 +6,9 @@
  "lat": 48.82811,
  "lng": 2.31579,
  "metro": "Plaisance / Vercingétorix (13) ~430 m",
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00",
  "pid": "ChIJRbkdvE1w5kcRSQsmchzUc7A",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Crocus+Paris&query_place_id=ChIJRbkdvE1w5kcRSQsmchzUc7A",
@@ -35,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2149899597",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

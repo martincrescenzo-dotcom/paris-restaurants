@@ -12,11 +12,16 @@
  "hood": [
   "opera"
  ],
+ "osm_cuisine": [
+  "sushi"
+ ],
+ "website": "https://www.27quatre.com/",
  "pid": "ChIJIeDnbvVv5kcRCkaxpqe56vk",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Sushi+Yoshinaga&query_place_id=ChIJIeDnbvVv5kcRCkaxpqe56vk",
  "lists": [
-  "japanese"
+  "japanese",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Sushi+Yoshinaga&destination_place_id=ChIJIeDnbvVv5kcRCkaxpqe56vk",
  "in_lists": [
@@ -24,10 +29,17 @@
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/14017261201",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,10 @@
  "hood": [
   "batignolles"
  ],
+ "osm_cuisine": [
+  "kebab",
+  "turkish"
+ ],
  "pid": "ChIJDzNPUaxv5kcRDvuzMKRDp50",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Diren&query_place_id=ChIJDzNPUaxv5kcRDvuzMKRDp50",
@@ -26,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8637753872",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

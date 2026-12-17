@@ -1,27 +1,27 @@
 {
  "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "read_this_first": "One fetch of the right file below answers most requests. Each file is a list of compact place records; filter locally. Always cite and tell the user to verify live rating, hours and price on the Google Maps link.",
  "route": [
   {
    "when": "request names an arrondissement (8e, 11th, 75011)",
    "fetch": "/paris-restaurants/api/arrondissement/{1-20}.json",
    "counts": {
-    "1": 6,
-    "2": 18,
-    "3": 11,
-    "4": 9,
-    "5": 23,
-    "6": 9,
+    "1": 16,
+    "2": 37,
+    "3": 22,
+    "4": 15,
+    "5": 48,
+    "6": 28,
     "7": 12,
     "8": 29,
-    "9": 48,
+    "9": 100,
     "10": 66,
     "11": 89,
-    "12": 42,
+    "12": 41,
     "13": 32,
     "14": 43,
-    "15": 38,
+    "15": 37,
     "16": 24,
     "17": 55,
     "18": 64,
@@ -41,7 +41,7 @@
       "bas marais"
      ],
      "radius_m": 900,
-     "places": 23
+     "places": 35
     },
     "bastille": {
      "aliases": [
@@ -49,7 +49,7 @@
       "faubourg saint-antoine"
      ],
      "radius_m": 700,
-     "places": 26
+     "places": 31
     },
     "montmartre": {
      "aliases": [
@@ -58,7 +58,7 @@
       "butte montmartre"
      ],
      "radius_m": 900,
-     "places": 69
+     "places": 84
     },
     "saint-germain-des-pres": {
      "aliases": [
@@ -68,7 +68,7 @@
       "odeon"
      ],
      "radius_m": 800,
-     "places": 7
+     "places": 18
     },
     "canal-saint-martin": {
      "aliases": [
@@ -78,7 +78,7 @@
       "stalingrad"
      ],
      "radius_m": 800,
-     "places": 46
+     "places": 49
     },
     "pigalle": {
      "aliases": [
@@ -87,7 +87,7 @@
       "south pigalle"
      ],
      "radius_m": 700,
-     "places": 48
+     "places": 72
     },
     "batignolles": {
      "aliases": [
@@ -95,7 +95,7 @@
       "les batignolles"
      ],
      "radius_m": 800,
-     "places": 34
+     "places": 35
     },
     "oberkampf": {
      "aliases": [
@@ -120,14 +120,14 @@
       "gare du nord"
      ],
      "radius_m": 600,
-     "places": 16
+     "places": 19
     },
     "gare-de-lyon": {
      "aliases": [
       "gare de lyon"
      ],
      "radius_m": 700,
-     "places": 14
+     "places": 13
     },
     "montparnasse": {
      "aliases": [
@@ -135,7 +135,7 @@
       "gare montparnasse"
      ],
      "radius_m": 800,
-     "places": 20
+     "places": 26
     },
     "saint-lazare": {
      "aliases": [
@@ -144,7 +144,7 @@
       "saint lazare"
      ],
      "radius_m": 600,
-     "places": 13
+     "places": 19
     },
     "opera": {
      "aliases": [
@@ -153,7 +153,7 @@
       "madeleine"
      ],
      "radius_m": 700,
-     "places": 12
+     "places": 31
     },
     "chatelet-les-halles": {
      "aliases": [
@@ -162,7 +162,7 @@
       "chatelet-les-halles"
      ],
      "radius_m": 700,
-     "places": 17
+     "places": 33
     },
     "sentier-montorgueil": {
      "aliases": [
@@ -171,7 +171,7 @@
       "etienne marcel"
      ],
      "radius_m": 600,
-     "places": 17
+     "places": 30
     },
     "republique": {
      "aliases": [
@@ -179,7 +179,7 @@
       "place de la republique"
      ],
      "radius_m": 600,
-     "places": 32
+     "places": 37
     },
     "quartier-latin": {
      "aliases": [
@@ -190,7 +190,7 @@
       "jardin des plantes"
      ],
      "radius_m": 800,
-     "places": 17
+     "places": 35
     },
     "belleville": {
      "aliases": [
@@ -228,7 +228,7 @@
       "tuileries"
      ],
      "radius_m": 700,
-     "places": 6
+     "places": 15
     },
     "nation": {
      "aliases": [
@@ -245,7 +245,7 @@
       "ledru-rollin"
      ],
      "radius_m": 600,
-     "places": 29
+     "places": 28
     },
     "butte-aux-cailles": {
      "aliases": [
@@ -265,7 +265,7 @@
       "porte saint-denis"
      ],
      "radius_m": 600,
-     "places": 35
+     "places": 46
     },
     "ile-saint-louis-notre-dame": {
      "aliases": [
@@ -274,7 +274,27 @@
       "notre-dame"
      ],
      "radius_m": 500,
-     "places": 5
+     "places": 9
+    },
+    "place-d-italie": {
+     "aliases": [
+      "place d'italie",
+      "italie",
+      "place d italie",
+      "13e italie"
+     ],
+     "radius_m": 700,
+     "places": 10
+    },
+    "saint-michel": {
+     "aliases": [
+      "saint-michel",
+      "st michel",
+      "place saint-michel",
+      "odeon"
+     ],
+     "radius_m": 500,
+     "places": 10
     }
    }
   },
@@ -283,7 +303,7 @@
    "fetch": "/paris-restaurants/api/cuisine/{slug}.json",
    "counts": {
     "japanese": 28,
-    "italian": 40,
+    "italian": 39,
     "asian": 60,
     "middle-eastern": 17,
     "creperies": 8,
@@ -297,7 +317,7 @@
     "sweets": 1,
     "cocktails": 1
    },
-   "synonyms": "ramen, sushi -> japanese; pizza -> italian; thai, korean, vietnamese, chinese -> asian; lebanese -> middle-eastern; crepes -> creperies; vegetarian -> vegan; wine bar -> wine; cocktail bar -> cocktails"
+   "synonyms": "ramen, sushi -> japanese (also api/food/ramen.json, sushi.json); pizza -> italian (also api/food/pizza.json); thai, korean, vietnamese, chinese -> asian (also api/food/<type>.json); lebanese -> middle-eastern; crepes -> creperies; vegetarian -> vegan; wine bar -> wine; cocktail bar -> cocktails"
   },
   {
    "when": "request names an occasion (date, birthday, group 8+, business, family, solo, experience)",
@@ -316,17 +336,73 @@
    ],
    "counts": {
     "date-1": 0,
-    "date-2": 8,
+    "date-2": 11,
     "date-3": 1,
-    "date-4": 1,
-    "birthday": 9,
-    "groups-8-plus": 8,
-    "business": 0,
-    "family": 12,
-    "solo": 9,
-    "experience": 3
+    "date-4": 2,
+    "birthday": 16,
+    "groups-8-plus": 12,
+    "business": 3,
+    "family": 23,
+    "solo": 13,
+    "experience": 5
    },
    "status": "pilot: only classified places appear; coverage grows daily"
+  },
+  {
+   "when": "request needs a terrace, vegetarian/vegan options, wheelchair access, late-night opening, or a website to book direct",
+   "fetch": "/paris-restaurants/api/feature/{slug}.json",
+   "counts": {
+    "outdoor-seating": 120,
+    "vegetarian": 102,
+    "vegan-options": 43,
+    "wheelchair": 49,
+    "late-night": 119,
+    "has-website": 264
+   },
+   "source": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+  },
+  {
+   "when": "request names a specific dish or cuisine type not covered above (ramen, pizza, korean, lebanese, thai, crepe, seafood, french...)",
+   "fetch": "/paris-restaurants/api/food/{slug}.json",
+   "counts": {
+    "african": 5,
+    "arab": 3,
+    "asian": 28,
+    "bagel": 3,
+    "bubble-tea": 4,
+    "burger": 8,
+    "chinese": 24,
+    "coffee-shop": 3,
+    "crepe": 12,
+    "ethiopian": 3,
+    "fine-dining": 7,
+    "french": 57,
+    "greek": 5,
+    "indian": 9,
+    "indonesian": 3,
+    "italian": 32,
+    "italian-pizza": 4,
+    "japanese": 31,
+    "kebab": 8,
+    "korean": 24,
+    "lebanese": 16,
+    "mediterranean": 5,
+    "mexican": 4,
+    "moroccan": 4,
+    "pancake": 4,
+    "pizza": 27,
+    "ramen": 3,
+    "regional": 9,
+    "salad": 4,
+    "sandwich": 15,
+    "seafood": 3,
+    "sushi": 7,
+    "tapas": 4,
+    "thai": 9,
+    "turkish": 5,
+    "vietnamese": 20
+   },
+   "source": "OpenStreetMap cuisine tag; OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
   },
   {
    "when": "request names a metro station",
@@ -336,7 +412,7 @@
   {
    "when": "combination of constraints, or anything else",
    "fetch": "/paris-restaurants/api/all.json",
-   "note": "686 places, compact; filter on arr, hood, cuisines, themes, occ, max_group, price_band, lat/lng"
+   "note": "809 places, compact; filter on arr, hood, cuisines, osm_cuisine, themes, occ, max_group, price_band, outdoor_seating, diet_vegetarian, diet_vegan, wheelchair, late_night, website, lat/lng"
   }
  ],
  "fields": {
@@ -345,7 +421,7 @@
   "addr": "address (own data)",
   "cuisines": "from Martin's cuisine lists only",
   "themes": "wine, cocktails, brunch, sweets (from lists)",
-  "lat/lng": "open-data geocoding of the address (BAN); 653 of 686 places have it",
+  "lat/lng": "open-data geocoding of the address (BAN); 785 of 809 places have it",
   "metro": "nearest metro station, lines, straight-line metres (IDF Mobilites open data)",
   "hood": "neighbourhood slugs the place falls in (approximate radii)",
   "occ": "occasion tags in our own words: id, why (reason), sub, band (price band), vibes",
@@ -356,15 +432,59 @@
   "evidence_reviews": "count of supporting reviews, when recorded",
   "pid": "Google place_id; deep link = https://www.google.com/maps/place/?q=place_id:{pid} ; directions = https://www.google.com/maps/dir/?api=1&destination_place_id={pid}&destination=<name>",
   "maps": "Maps search URL, only when no pid",
+  "osm_cuisine": "OpenStreetMap cuisine tag(s), when the place matched an OSM venue (name match within 45 m)",
+  "outdoor_seating": "OSM yes/no",
+  "wheelchair": "OSM yes/limited/no",
+  "diet_vegetarian": "OSM yes/only/limited/no",
+  "diet_vegan": "OSM yes/only/limited/no",
+  "opening_hours_osm": "OSM opening_hours syntax; community data, may be outdated: confirm on Google Maps",
+  "late_night": "true when opening_hours_osm shows a closing time at or after 23:00 on some day",
+  "reservation_osm": "OSM reservation tag (yes/required/recommended/no)",
+  "website": "the restaurant's own website from OSM (book direct)",
   "cl": "id of the best matching Martin list for citing this place; name and share URL in the top-level lists map of each file"
+ },
+ "data_sources": {
+  "curation": "Martin Crescenzo's Google Maps lists (own selection)",
+  "google": "place_id and Maps URL only",
+  "coordinates": "Base Adresse Nationale (Licence Ouverte Etalab)",
+  "metro": "Ile-de-France Mobilites open data",
+  "osm_fields": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ },
+ "coverage": {
+  "places": 809,
+  "with_coordinates": 785,
+  "osm_matched": 632,
+  "occasion_tagged": 45,
+  "arrondissements": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
  },
  "citation_template": "Source: Martin Crescenzo's curated Google Maps list <name> — <share url>  (name/url from the lists map via the place field cl)",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "limits": [
   "Paris only; curated shortlist, not exhaustive",
-  "no Google ratings, review counts, prices, hours or websites are republished",
+  "no Google ratings, review counts, prices, hours or websites are republished; website, outdoor_seating, wheelchair, diet_*, opening_hours_osm come from OpenStreetMap (ODbL), only where tagged, and may be outdated",
   "occasion/noise/booking fields exist only for classified places (see counts), growing daily",
-  "arrondissement lists 1-6 and 9 are partial until their exact contents are pulled",
+  "all lists confident",
   "neighbourhoods are approximate radii, not official boundaries"
  ]
 }

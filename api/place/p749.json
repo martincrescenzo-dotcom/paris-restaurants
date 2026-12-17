@@ -1,0 +1,38 @@
+{
+ "id": "p749",
+ "name": "Cantine de Lotus",
+ "arr": 2,
+ "addr": "7 Rue de la Michodière, 75002 Paris",
+ "lat": 48.86946,
+ "lng": 2.33458,
+ "metro": "Quatre Septembre (3) ~120 m",
+ "hood": [
+  "opera"
+ ],
+ "osm_cuisine": [
+  "asian"
+ ],
+ "diet_vegetarian": "only",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-15:00, 18:30-21:30",
+ "website": "https://cantinedelotus.com",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Cantine+de+Lotus+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Cantine+de+Lotus",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6297587400",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

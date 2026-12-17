@@ -6,6 +6,16 @@
  "lat": 48.88199,
  "lng": 2.37178,
  "metro": "Jaurès (2,5,7bis) ~90 m",
+ "osm_cuisine": [
+  "kebab"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Mo-Su 11:30-00:00",
+ "late_night": true,
+ "website": "https://doniberliner.fr/",
  "pid": "ChIJ0bWKn0Bt5kcRiQ-ONJx2cfc",
  "cl": "arr-19",
  "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%B6ni+Berliner+Paris&query_place_id=ChIJ0bWKn0Bt5kcRiQ-ONJx2cfc",
@@ -23,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2889949605",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

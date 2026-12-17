@@ -9,6 +9,13 @@
  "lat": 48.83081,
  "lng": 2.33075,
  "metro": "Mouton Duvernet (4) ~80 m",
+ "osm_cuisine": [
+  "japanese",
+  "sushi"
+ ],
+ "wheelchair": "limited",
+ "opening_hours_osm": "18:30-22:45, Mo-Fr 12:00-15:00",
+ "website": "https://www.sushikyomy.com",
  "pid": "ChIJ7YRAmctx5kcRf01fXza_SgU",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Sushi+Kyomy&query_place_id=ChIJ7YRAmctx5kcRf01fXza_SgU",
@@ -38,5 +45,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2996097316",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

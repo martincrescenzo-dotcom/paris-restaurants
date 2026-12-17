@@ -12,11 +12,17 @@
  "hood": [
   "quartier-latin"
  ],
+ "osm_cuisine": [
+  "korean"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Tu-Su 12:00-15:00,19:00-22:30",
  "pid": "ChIJi0KFxzNx5kcR2FsKYZY-IZA",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%9E%A5+DAEJANG+%28restaurant+cor%C3%A9en%29&query_place_id=ChIJi0KFxzNx5kcR2FsKYZY-IZA",
  "lists": [
-  "asian"
+  "asian",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=대장+DAEJANG+(restaurant+coréen)&destination_place_id=ChIJi0KFxzNx5kcR2FsKYZY-IZA",
  "in_lists": [
@@ -24,10 +30,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6532221250",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

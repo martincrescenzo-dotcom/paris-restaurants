@@ -12,6 +12,10 @@
  "hood": [
   "gare-du-nord"
  ],
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "website": "https://belluccipizza-paris10.fr/",
  "pid": "ChIJG5K_tFVv5kcRUiGIJFyRzmA",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pizza+Bellucci+-+Pizzeria+Paris&query_place_id=ChIJG5K_tFVv5kcRUiGIJFyRzmA",
@@ -41,5 +45,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13176758816",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

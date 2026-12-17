@@ -9,6 +9,9 @@
  "hood": [
   "montmartre"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
  "pid": "ChIJkT3sLqhv5kcRPfbrX2E5u18",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=Al%C3%A9a&query_place_id=ChIJkT3sLqhv5kcRPfbrX2E5u18",
@@ -32,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13029828101",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

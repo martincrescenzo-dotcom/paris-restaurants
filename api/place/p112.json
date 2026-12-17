@@ -12,11 +12,13 @@
  "hood": [
   "pigalle"
  ],
+ "outdoor_seating": "yes",
  "pid": "ChIJzWpVB-pv5kcRMuKD-Q8QzZM",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Padellina+-+Restaurant+Italien+Paris+9&query_place_id=ChIJzWpVB-pv5kcRMuKD-Q8QzZM",
  "lists": [
-  "italian"
+  "italian",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Padellina+-+Restaurant+Italien+Paris+9&destination_place_id=ChIJzWpVB-pv5kcRMuKD-Q8QzZM",
  "in_lists": [
@@ -24,10 +26,17 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10316331233",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

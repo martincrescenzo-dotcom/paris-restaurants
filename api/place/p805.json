@@ -1,0 +1,33 @@
+{
+ "id": "p805",
+ "name": "Il Pomod’oro Paris 5",
+ "arr": 5,
+ "addr": "340 Rue St Jacques, 75005 Paris",
+ "lat": 48.83951,
+ "lng": 2.34003,
+ "metro": "Raspail (4,6) ~680 m",
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "opening_hours_osm": "19:00-22:30, Mo-Sa 11:30-14:30",
+ "website": "https://www.ilpomodoroparis.fr",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Il+Pomod%E2%80%99oro+Paris+5+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Il+Pomod’oro+Paris+5",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8927040022",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

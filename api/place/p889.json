@@ -1,0 +1,34 @@
+{
+ "id": "p889",
+ "name": "Gangnam",
+ "arr": 9,
+ "addr": "74 Rue de Maubeuge, 75009 Paris",
+ "lat": 48.87906,
+ "lng": 2.34772,
+ "metro": "Poissonnière (7) ~230 m",
+ "hood": [
+  "gare-du-nord"
+ ],
+ "osm_cuisine": [
+  "asian"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Gangnam+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Gangnam",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9132780817",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

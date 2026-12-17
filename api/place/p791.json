@@ -1,0 +1,35 @@
+{
+ "id": "p791",
+ "name": "Fu Wei",
+ "arr": 5,
+ "addr": "12b Bd de Port-Royal, 75005 Paris",
+ "lat": 48.83719,
+ "lng": 2.34974,
+ "metro": "Les Gobelins (7) ~250 m",
+ "osm_cuisine": [
+  "chinese",
+  "noodles",
+  "sichuan"
+ ],
+ "wheelchair": "yes",
+ "opening_hours_osm": "Mo-Sa 11:30-15:00, 18:30-22:00; Su 18:30-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Fu+Wei+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Fu+Wei",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1964223359",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

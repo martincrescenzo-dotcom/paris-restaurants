@@ -10,6 +10,13 @@
   "canal-saint-martin",
   "gare-de-l-est"
  ],
+ "osm_cuisine": [
+  "barbecue",
+  "french"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "website": "https://www.ephemera-group.com/jungle-palace-ephemera",
  "pid": "ChIJqSmqRVdv5kcRWn3NXEJnXIg",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Jungle+Palace+Restaurant+-+Ephemera&query_place_id=ChIJqSmqRVdv5kcRWn3NXEJnXIg",
@@ -27,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10871837270",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

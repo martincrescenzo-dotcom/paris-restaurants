@@ -10,6 +10,15 @@
   "canal-saint-martin",
   "oberkampf"
  ],
+ "osm_cuisine": [
+  "indian"
+ ],
+ "outdoor_seating": "yes",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "We-Su 12:00-15:00,19:00-23:00; Mo-Tu 19:00-23:00",
+ "late_night": true,
+ "reservation_osm": "yes",
+ "website": "https://www.rangrestaurant.com",
  "pid": "ChIJMSLepZRt5kcRs6WCcoGDhJE",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=RANG&query_place_id=ChIJMSLepZRt5kcRs6WCcoGDhJE",
@@ -33,5 +42,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/252550640",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

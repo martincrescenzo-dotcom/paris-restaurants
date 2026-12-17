@@ -12,6 +12,12 @@
  "hood": [
   "batignolles"
  ],
+ "osm_cuisine": [
+  "indian"
+ ],
+ "outdoor_seating": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
  "pid": "ChIJOyxcR31v5kcRY-cySX073Mw",
  "cl": "indian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Dalmania+-+Restaurant+Traiteur+indien&query_place_id=ChIJOyxcR31v5kcRY-cySX073Mw",
@@ -35,5 +41,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11208467651",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

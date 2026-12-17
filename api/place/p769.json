@@ -1,0 +1,39 @@
+{
+ "id": "p769",
+ "name": "Rannouch City",
+ "arr": 3,
+ "addr": "44 R. de Turbigo, 75003 Paris",
+ "lat": 48.86507,
+ "lng": 2.35484,
+ "metro": "Arts et Métiers (11,3) ~140 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles",
+  "strasbourg-saint-denis"
+ ],
+ "osm_cuisine": [
+  "lebanese"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Rannouch+City+Paris",
+ "cl": "arr-3",
+ "lists": [
+  "arr-3"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Rannouch+City",
+ "in_lists": [
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10273858308",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

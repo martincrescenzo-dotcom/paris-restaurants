@@ -1,10 +1,12 @@
 {
  "id": "p624",
  "name": "Assanabel",
+ "arr": 6,
  "maps": "https://www.google.com/maps/search/?api=1&query=Assanabel+Paris",
- "cl": "top-100",
+ "cl": "arr-6",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-6"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Assanabel",
  "in_lists": [
@@ -12,10 +14,15 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
  "evidence": [],
  "coordinates_source": null,
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

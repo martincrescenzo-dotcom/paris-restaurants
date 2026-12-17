@@ -29,6 +29,12 @@
  "vibes": [
   "tasting menu"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Mo-Th 19:30-23:30; Fr-Sa 12:00-14:30,19:30-23:30",
+ "late_night": true,
+ "website": "https://www.chefs-a-table.com/",
  "pid": "ChIJhTmRlWFz5kcRDkmQTLvvHfw",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chefs+%C3%A0+Table&query_place_id=ChIJhTmRlWFz5kcRDkmQTLvvHfw",
@@ -52,5 +58,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13787446514",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

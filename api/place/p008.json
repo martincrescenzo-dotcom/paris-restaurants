@@ -13,11 +13,19 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Th 11:30-22:30; Fr,Sa 11:30-23:00",
+ "late_night": true,
  "pid": "ChIJPQLFz2Rv5kcR086L4im0nHo",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=CARIN%27O+PIZZA&query_place_id=ChIJPQLFz2Rv5kcR086L4im0nHo",
  "lists": [
-  "italian"
+  "italian",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=CARIN'O+PIZZA&destination_place_id=ChIJPQLFz2Rv5kcR086L4im0nHo",
  "in_lists": [
@@ -25,10 +33,17 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13277535937",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

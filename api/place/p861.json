@@ -1,0 +1,34 @@
+{
+ "id": "p861",
+ "name": "Tsubame",
+ "arr": 9,
+ "addr": "40 Rue de Douai, 75009 Paris",
+ "lat": 48.88292,
+ "lng": 2.33191,
+ "metro": "Blanche (2) ~130 m",
+ "hood": [
+  "pigalle"
+ ],
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Tu-Sa 12:00-14:30; Fr, Sa 20:00-22:30",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Tsubame+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Tsubame",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6873485288",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

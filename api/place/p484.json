@@ -46,6 +46,11 @@
  ],
  "max_group": 12,
  "noise": "busy and noisy",
+ "evidence_reviews": 6,
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "opening_hours_osm": "Tu-Sa 12:00-15:00, 19:00-23:59",
+ "late_night": true,
  "pid": "ChIJJ-UL3mlv5kcReaslcLqAr7A",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=R%C3%AAve+de+gosse&query_place_id=ChIJJ-UL3mlv5kcReaslcLqAr7A",
@@ -70,15 +75,22 @@
   {
    "tag": "group_max_size",
    "conclusion": "group of about 12 in the basement room, privatised",
-   "supporting_reviews": null
+   "supporting_reviews": 6
   },
   {
    "tag": "noise",
    "conclusion": "busy and noisy",
    "supporting_reviews": null
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "often chosen for birthday dinners",
+   "supporting_reviews": null
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5705861302",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

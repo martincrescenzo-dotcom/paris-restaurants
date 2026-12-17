@@ -7,7 +7,8 @@
  "lng": 2.35466,
  "metro": "Place d'Italie - Italie 2 (5,6,7) ~260 m",
  "hood": [
-  "butte-aux-cailles"
+  "butte-aux-cailles",
+  "place-d-italie"
  ],
  "pid": "ChIJuS-yrbFx5kcRhkNqfawimi4",
  "cl": "arr-13",
@@ -26,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7948782797",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

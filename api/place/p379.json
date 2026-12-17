@@ -9,6 +9,11 @@
  "lat": 48.84768,
  "lng": 2.29443,
  "metro": "Avenue Émile Zola (10) ~90 m",
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "opening_hours_osm": "We-Su 12:00-14:30,19:00-22:30",
+ "website": "https://www.pizzeriafratellicastellanoparis.fr/",
  "pid": "ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Fratelli+Castellano&query_place_id=ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11247978755",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

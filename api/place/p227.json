@@ -13,6 +13,14 @@
   "bastille",
   "aligre"
  ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegan": "only",
+ "opening_hours_osm": "Mo-Th 12:00-15:00; Fr-Sa 12:00-15:00, 18:00-21:00",
+ "website": "https://www.moricafeparis.com/",
  "pid": "ChIJsV6fjq9z5kcRPAUi1NQc3SI",
  "cl": "vegan",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mori+caf%C3%A9&query_place_id=ChIJsV6fjq9z5kcRPAUi1NQc3SI",
@@ -36,5 +44,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7514785271",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

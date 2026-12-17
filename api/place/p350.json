@@ -6,6 +6,15 @@
  "lat": 48.82907,
  "lng": 2.31694,
  "metro": "Plaisance / Vercingétorix (13) ~370 m",
+ "osm_cuisine": [
+  "fine_dining",
+  "french",
+  "spanish"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Mo-Su 12:00-14:00,19:00-22:00",
+ "website": "https://www.lejeroboam.fr",
  "pid": "ChIJwXuqqk1w5kcRsKIDTpgRJzA",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+J%C3%A9roboam&query_place_id=ChIJwXuqqk1w5kcRsKIDTpgRJzA",
@@ -23,5 +32,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2544659047",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

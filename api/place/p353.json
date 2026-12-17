@@ -6,6 +6,10 @@
  "lat": 48.83114,
  "lng": 2.32835,
  "metro": "Mouton Duvernet (4) ~100 m",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Sa 08:30-23:00",
+ "late_night": true,
+ "website": "https://www.lewelcome.net",
  "pid": "ChIJL8rCN65x5kcRRf3SjYeGWl8",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Welcome&query_place_id=ChIJL8rCN65x5kcRRf3SjYeGWl8",
@@ -23,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7309601188",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

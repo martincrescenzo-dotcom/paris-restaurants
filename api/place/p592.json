@@ -10,6 +10,9 @@
   "oberkampf",
   "belleville"
  ],
+ "osm_cuisine": [
+  "chinese"
+ ],
  "pid": "ChIJmeD9hC9t5kcRw-MdIK-P9eo",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pavillon+aux+Pivoines&query_place_id=ChIJmeD9hC9t5kcRw-MdIK-P9eo",
@@ -27,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12367316246",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

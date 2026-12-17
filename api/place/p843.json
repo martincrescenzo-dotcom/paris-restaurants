@@ -1,0 +1,29 @@
+{
+ "id": "p843",
+ "name": "Le comptoir Canaille",
+ "arr": 9,
+ "addr": "31 Rue la Bruyère, 75009 Paris",
+ "lat": 48.8794,
+ "lng": 2.33404,
+ "metro": "Saint-Georges (12) ~310 m",
+ "hood": [
+  "pigalle"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+comptoir+Canaille+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+comptoir+Canaille",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

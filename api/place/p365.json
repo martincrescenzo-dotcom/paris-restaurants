@@ -6,6 +6,13 @@
  "lat": 48.83215,
  "lng": 2.32025,
  "metro": "Pernety (13) ~260 m",
+ "osm_cuisine": [
+  "korean"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Tu-Su 12:00-15:00,19:00-23:00",
+ "late_night": true,
  "pid": "ChIJV8vA9rxx5kcRvDsOgO8wi0w",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Raon&query_place_id=ChIJV8vA9rxx5kcRvDsOgO8wi0w",
@@ -23,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/495670797",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

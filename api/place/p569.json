@@ -12,6 +12,38 @@
  "hood": [
   "belleville"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "quiet room used for work lunches and a small work group",
+   "band": "€",
+   "vibes": [
+    "cozy",
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family sharing platters; parents bring kids",
+   "band": "€",
+   "vibes": [
+    "cozy",
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "cozy",
+  "quick lunch"
+ ],
+ "noise": "quiet, zen, light music",
+ "evidence_reviews": 3,
+ "osm_cuisine": [
+  "sushi"
+ ],
+ "outdoor_seating": "no",
+ "website": "http://helou.paris/",
  "pid": "ChIJ5Q5JX1ht5kcRAFu8zYOxU98",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=H%C3%A9lou+-+Sushi+House+Scandinave&query_place_id=ChIJ5Q5JX1ht5kcRAFu8zYOxU98",
@@ -38,8 +70,21 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business",
+   "conclusion": "used for work lunches and remote work",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet, zen, light music",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7307247510",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

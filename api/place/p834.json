@@ -1,0 +1,29 @@
+{
+ "id": "p834",
+ "name": "Jeanne Sandwicherie",
+ "arr": 6,
+ "addr": "108 Rue du Cherche-Midi, 75006 Paris",
+ "lat": 48.84675,
+ "lng": 2.32108,
+ "metro": "Vaneau (10) ~230 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Jeanne+Sandwicherie+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Jeanne+Sandwicherie",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

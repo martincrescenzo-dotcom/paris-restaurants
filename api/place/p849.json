@@ -1,0 +1,32 @@
+{
+ "id": "p849",
+ "name": "Taitu Cuisine éthiopienne",
+ "arr": 9,
+ "addr": "1 Bis Rue Bleue, 75009 Paris",
+ "lat": 48.87575,
+ "lng": 2.34776,
+ "metro": "Poissonnière (7) ~170 m",
+ "osm_cuisine": [
+  "ethiopian"
+ ],
+ "website": "https://taitu-paris.business.site/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Taitu+Cuisine+%C3%A9thiopienne+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Taitu+Cuisine+éthiopienne",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4488714447",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

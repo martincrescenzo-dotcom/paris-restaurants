@@ -9,11 +9,14 @@
  "hood": [
   "pigalle"
  ],
+ "opening_hours_osm": "Mo 12:00-14:30; Tu-Th 11:30-14:30, 18:00-24:00; Fr 00:00-02:00, 18:00-24:00; Sa 00:00-02:00, 17:00-24:00; Su 00:00-02:00",
+ "late_night": true,
  "pid": "ChIJk8s95NNv5kcR7JDpq8-ducA",
- "cl": "top-100",
+ "cl": "arr-9",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Cabanon+Pigalle&query_place_id=ChIJk8s95NNv5kcR7JDpq8-ducA",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Cabanon+Pigalle&destination_place_id=ChIJk8s95NNv5kcR7JDpq8-ducA",
  "in_lists": [
@@ -21,10 +24,17 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7644560510",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

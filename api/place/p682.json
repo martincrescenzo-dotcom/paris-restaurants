@@ -14,6 +14,8 @@
   "gare-de-l-est",
   "strasbourg-saint-denis"
  ],
+ "opening_hours_osm": "Mo-Sa 11:30-15:00",
+ "website": "https://cozypoke.ojscafe.com/",
  "pid": "ChIJmX-_Ti5v5kcRK9I5YVBzqBE",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cozy+poke&query_place_id=ChIJmX-_Ti5v5kcRK9I5YVBzqBE",
@@ -37,5 +39,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13308846899",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

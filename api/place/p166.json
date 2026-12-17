@@ -6,6 +6,8 @@
  "lat": 48.85452,
  "lng": 2.38595,
  "metro": "Charonne (9) ~110 m",
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "We-Fr 10:00-17:00; Sa,Su 10:00-18:00",
  "pid": "ChIJy1sily9z5kcRH0Fqx8I1ssg",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Agria+Coffee-Shop&query_place_id=ChIJy1sily9z5kcRH0Fqx8I1ssg",
@@ -23,5 +25,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3654613072",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,12 @@
  "lat": 48.83393,
  "lng": 2.32464,
  "metro": "Pernety (13) ~440 m",
+ "osm_cuisine": [
+  "italian"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
+ "diet_vegetarian": "yes",
  "pid": "ChIJwfKScqBx5kcRnVAP20FzxKA",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=O%27Bella+Ciao&query_place_id=ChIJwfKScqBx5kcRnVAP20FzxKA",
@@ -32,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7491742085",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

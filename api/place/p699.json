@@ -10,6 +10,8 @@
   "canal-saint-martin",
   "republique"
  ],
+ "opening_hours_osm": "Tu-Th 19:00-22:00; Fr 19:00-22:30; Sa 12:00-14:30, 19:00-22:30; Su 12:00-15:00",
+ "website": "https://larchimede.paris/",
  "pid": "ChIJJahFcvFv5kcRZ9w_gYq5KQE",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=LArchimede+-+Restaurant+Bistronomique+Paris+10&query_place_id=ChIJJahFcvFv5kcRZ9w_gYq5KQE",
@@ -27,5 +29,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8071654768",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

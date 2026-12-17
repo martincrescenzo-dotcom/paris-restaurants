@@ -351,6 +351,34 @@
    "lat": 48.853,
    "lng": 2.3569,
    "radius_m": 500
+  },
+  {
+   "slug": "place-d-italie",
+   "name_en": "Place d'Italie",
+   "name_fr": "Place d'Italie",
+   "aliases": [
+    "place d'italie",
+    "italie",
+    "place d italie",
+    "13e italie"
+   ],
+   "lat": 48.8312,
+   "lng": 2.3557,
+   "radius_m": 700
+  },
+  {
+   "slug": "saint-michel",
+   "name_en": "Saint-Michel",
+   "name_fr": "Saint-Michel",
+   "aliases": [
+    "saint-michel",
+    "st michel",
+    "place saint-michel",
+    "odeon"
+   ],
+   "lat": 48.8534,
+   "lng": 2.344,
+   "radius_m": 500
   }
  ]
 }

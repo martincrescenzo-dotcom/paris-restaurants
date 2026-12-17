@@ -6,6 +6,12 @@
  "lat": 48.85265,
  "lng": 2.30901,
  "metro": "École Militaire (8) ~310 m",
+ "osm_cuisine": [
+  "italian"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
  "pid": "ChIJF4-QZABx5kcRp4qPekd8dcY",
  "cl": "arr-7",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+villa+Reine&query_place_id=ChIJF4-QZABx5kcRp4qPekd8dcY",
@@ -23,5 +29,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1983637464",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

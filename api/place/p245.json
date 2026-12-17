@@ -9,6 +9,12 @@
  "hood": [
   "bastille"
  ],
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-22:15",
+ "website": "https://www.pandapandagroup.com/fr/suzie-wong",
  "pid": "ChIJyWH-q6tz5kcRn4ZRaiL1XSY",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Suzie+Wong&query_place_id=ChIJyWH-q6tz5kcRn4ZRaiL1XSY",
@@ -26,5 +32,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5424310046",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

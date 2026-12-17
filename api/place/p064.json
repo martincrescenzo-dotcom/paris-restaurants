@@ -9,11 +9,17 @@
  "lat": 48.84257,
  "lng": 2.34966,
  "metro": "Place Monge (7) ~190 m",
+ "osm_cuisine": [
+  "lebanese"
+ ],
+ "opening_hours_osm": "Mo-Su 12:00-15:00, 18:30-22:30",
+ "reservation_osm": "no",
  "pid": "ChIJO1zRe31x5kcRp1SrbxehAK4",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+LiBeyrouth&query_place_id=ChIJO1zRe31x5kcRp1SrbxehAK4",
  "lists": [
-  "middle-eastern"
+  "middle-eastern",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+LiBeyrouth&destination_place_id=ChIJO1zRe31x5kcRp1SrbxehAK4",
  "in_lists": [
@@ -21,10 +27,17 @@
    "id": "middle-eastern",
    "name": "TOP MAP MOYEN-ORIENT",
    "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2788471676",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

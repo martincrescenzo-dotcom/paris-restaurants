@@ -1,0 +1,34 @@
+{
+ "id": "p815",
+ "name": "Kozy Notre Dame- All day Brunch & Coffee",
+ "arr": 5,
+ "addr": "6 Rue du Petit Pont, 75005 Paris",
+ "lat": 48.85241,
+ "lng": 2.34628,
+ "metro": "Cluny - La Sorbonne (10) ~210 m",
+ "hood": [
+  "quartier-latin",
+  "saint-michel"
+ ],
+ "opening_hours_osm": "Mo-Fr 08:30-15:30, Sa-Su 09:00-16:30",
+ "website": "https://www.kozy.fr/kozy-notredame-brunch",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Kozy+Notre+Dame-+All+day+Brunch+%26+Coffee+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Kozy+Notre+Dame-+All+day+Brunch+&+Coffee",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3350313293",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

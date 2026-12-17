@@ -1,0 +1,39 @@
+{
+ "id": "p837",
+ "name": "17.45 Paris Pigalle - Planches à composer",
+ "arr": 9,
+ "addr": "49 Rue Jean-Baptiste Pigalle, 75009 Paris",
+ "lat": 48.88033,
+ "lng": 2.3348,
+ "metro": "Pigalle (12,2) ~300 m",
+ "hood": [
+  "pigalle"
+ ],
+ "osm_cuisine": [
+  "deli",
+  "french"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Tu-Sa 17:45-01:00",
+ "late_night": true,
+ "website": "https://www.le17-45.fr/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=17.45+Paris+Pigalle+-+Planches+%C3%A0+composer+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=17.45+Paris+Pigalle+-+Planches+à+composer",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6992391774",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

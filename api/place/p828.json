@@ -1,0 +1,39 @@
+{
+ "id": "p828",
+ "name": "Maracuja Odéon",
+ "arr": 6,
+ "addr": "6 Rue André Mazet, 75006 Paris",
+ "lat": 48.85399,
+ "lng": 2.33897,
+ "metro": "Odéon (10,4) ~230 m",
+ "hood": [
+  "saint-germain-des-pres",
+  "quartier-latin",
+  "saint-michel"
+ ],
+ "osm_cuisine": [
+  "bubble_tea",
+  "sandwich",
+  "vietnamese"
+ ],
+ "opening_hours_osm": "Mo-Sa 11:00-21:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Maracuja+Od%C3%A9on+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Maracuja+Odéon",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11937604630",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

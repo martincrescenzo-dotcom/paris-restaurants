@@ -1,0 +1,26 @@
+{
+ "id": "p872",
+ "name": "Passionné",
+ "arr": 9,
+ "addr": "17 Rue Bergère, 75009 Paris",
+ "lat": 48.87228,
+ "lng": 2.34559,
+ "metro": "Grands Boulevards (8,9) ~140 m",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Passionn%C3%A9+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Passionné",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

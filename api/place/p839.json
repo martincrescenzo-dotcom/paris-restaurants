@@ -1,0 +1,29 @@
+{
+ "id": "p839",
+ "name": "DS Café Lafayette",
+ "arr": 9,
+ "addr": "40 Bd Haussmann, 75009 Paris",
+ "lat": 48.8732,
+ "lng": 2.33243,
+ "metro": "Chaussée d'Antin - La Fayette (7,9) ~130 m",
+ "hood": [
+  "opera"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=DS+Caf%C3%A9+Lafayette+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=DS+Café+Lafayette",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

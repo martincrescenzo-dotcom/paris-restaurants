@@ -14,12 +14,19 @@
   "montmartre",
   "pigalle"
  ],
+ "osm_cuisine": [
+  "kebab"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Sa 11:00-22:30",
+ "website": "https://www.chezcleopatre.fr/",
  "pid": "ChIJH_OSwL1v5kcRL0Rqeu1C0Gs",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Cleopatre.+%28Kebab+-+Burger%29&query_place_id=ChIJH_OSwL1v5kcRL0Rqeu1C0Gs",
  "lists": [
   "middle-eastern",
-  "burgers"
+  "burgers",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Cleopatre.+(Kebab+-+Burger)&destination_place_id=ChIJH_OSwL1v5kcRL0Rqeu1C0Gs",
  "in_lists": [
@@ -32,10 +39,17 @@
    "id": "burgers",
    "name": "TOP MAP BURGERS",
    "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4874157926",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

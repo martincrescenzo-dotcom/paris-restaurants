@@ -9,6 +9,12 @@
  "hood": [
   "bastille"
  ],
+ "osm_cuisine": [
+  "argentinian"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-23:30",
+ "late_night": true,
  "pid": "ChIJN4EGozVz5kcRcL9OSHhiPWE",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Blanca+Restaurant&query_place_id=ChIJN4EGozVz5kcRcL9OSHhiPWE",
@@ -32,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9556423217",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

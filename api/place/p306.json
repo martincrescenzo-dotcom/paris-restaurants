@@ -6,6 +6,13 @@
  "lat": 48.83243,
  "lng": 2.37129,
  "metro": "Chevaleret (6) ~360 m",
+ "osm_cuisine": [
+  "italian",
+  "italian_pizza"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "website": "https://ipiccoli.fr/",
  "pid": "ChIJcZ1rzhlz5kcR9U-RQp6Ws7M",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=I+Piccoli&query_place_id=ChIJcZ1rzhlz5kcR9U-RQp6Ws7M",
@@ -23,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4814272792",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

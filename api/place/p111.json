@@ -12,12 +12,22 @@
  "hood": [
   "pigalle"
  ],
+ "osm_cuisine": [
+  "lebanese"
+ ],
+ "wheelchair": "limited",
+ "diet_vegetarian": "only",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Sa 11:00-23:00; Su 11:00-16:00",
+ "late_night": true,
+ "website": "https://lacantinedesam.fr",
  "pid": "ChIJ-9EC0-xv5kcR-kti5w4dnoE",
  "cl": "vegan",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+cantine+de+Sam&query_place_id=ChIJ-9EC0-xv5kcR-kti5w4dnoE",
  "lists": [
   "top-200",
-  "vegan"
+  "vegan",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=La+cantine+de+Sam&destination_place_id=ChIJ-9EC0-xv5kcR-kti5w4dnoE",
  "in_lists": [
@@ -30,10 +40,17 @@
    "id": "vegan",
    "name": "TOP MAP VEGAN",
    "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10809403905",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

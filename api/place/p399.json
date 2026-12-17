@@ -9,6 +9,11 @@
  "lat": 48.83712,
  "lng": 2.29991,
  "metro": "Convention (12) ~270 m",
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Sa 12:00-15:00, 18:00-22:30",
  "pid": "ChIJ_3r4iD9w5kcRha0NrSWqIbw",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Nouilles+Danseuses&query_place_id=ChIJ_3r4iD9w5kcRha0NrSWqIbw",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2500448637",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

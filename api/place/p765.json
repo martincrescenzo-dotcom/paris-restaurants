@@ -1,0 +1,34 @@
+{
+ "id": "p765",
+ "name": "YAMMY salad",
+ "arr": 3,
+ "addr": "48 Rue des Gravilliers, 75003 Paris",
+ "lat": 48.86415,
+ "lng": 2.35573,
+ "metro": "Arts et Métiers (11,3) ~160 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "maps": "https://www.google.com/maps/search/?api=1&query=YAMMY+salad+Paris",
+ "cl": "arr-3",
+ "lists": [
+  "arr-3"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=YAMMY+salad",
+ "in_lists": [
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3205814086",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

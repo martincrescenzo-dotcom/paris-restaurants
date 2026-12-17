@@ -1,0 +1,32 @@
+{
+ "id": "p810",
+ "name": "Tcham",
+ "arr": 5,
+ "addr": "50 Rue Daubenton, 75005 Paris",
+ "lat": 48.84014,
+ "lng": 2.35004,
+ "metro": "Censier Daubenton (7) ~120 m",
+ "osm_cuisine": [
+  "korean"
+ ],
+ "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Tcham+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Tcham",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8515978526",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

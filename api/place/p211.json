@@ -10,6 +10,13 @@
   "canal-saint-martin",
   "republique"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Mo-Sa 12:00-14:30,19:30-23:00",
+ "late_night": true,
+ "reservation_osm": "yes",
+ "website": "https://www.restaurant-lapharmacie.fr",
  "pid": "ChIJy4pV1adt5kcRzuB3gvf23hU",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27Officine+Paris&query_place_id=ChIJy4pV1adt5kcRzuB3gvf23hU",
@@ -27,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2010636773",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

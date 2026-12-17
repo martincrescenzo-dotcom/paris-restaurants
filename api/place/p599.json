@@ -12,6 +12,13 @@
  "hood": [
   "belleville"
  ],
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Fr 12:00-15:00,18:00-23:00; Sa,Su 12:00-23:00",
+ "late_night": true,
  "pid": "ChIJtzBKAblt5kcRlb2icS8aMPc",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=%E6%B5%81%E5%8F%A3%E6%B0%B4%E7%81%AB%E9%94%85%E5%B0%8F%E9%9D%A220%E5%8C%BAliukoushui+hot+pot+nouilles&query_place_id=ChIJtzBKAblt5kcRlb2icS8aMPc",
@@ -29,5 +36,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11170135326",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

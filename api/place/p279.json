@@ -9,6 +9,10 @@
  "hood": [
   "gare-de-lyon"
  ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Mo-Fr 07:45-21:00; Sa 11:00-21:00",
+ "website": "https://leferryville.eatbu.com/",
  "pid": "ChIJ9YrRFdJz5kcRj7QToNEo5oY",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Ferryville&query_place_id=ChIJ9YrRFdJz5kcRj7QToNEo5oY",
@@ -26,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/535935020",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

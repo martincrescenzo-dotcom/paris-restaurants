@@ -10,6 +10,13 @@
   "gare-de-l-est",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "african",
+  "burger"
+ ],
+ "opening_hours_osm": "Mo-Fr 12:00-15:00,19:00-23:00; We,Th 12:00-14:30,19:00-23:00; Sa,Su 12:00-16:00,19:00-23:00",
+ "late_night": true,
+ "website": "https://www.bomayeclub.com",
  "pid": "ChIJp-lQJMhv5kcR1XpBMSPaaqM",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bomaye+Burger&query_place_id=ChIJp-lQJMhv5kcR1XpBMSPaaqM",
@@ -27,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5417941786",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

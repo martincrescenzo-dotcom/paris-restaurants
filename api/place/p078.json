@@ -10,14 +10,23 @@
  "lng": 2.33788,
  "metro": "Mabillon (10) ~260 m",
  "hood": [
-  "saint-germain-des-pres"
+  "saint-germain-des-pres",
+  "saint-michel"
  ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Tu-Su 12:00-20:30",
+ "website": "https://taiyakioden.metro.bar/",
  "pid": "ChIJb24EIZ9x5kcRA7m-T6iSJTg",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Taiyaki+Oden&query_place_id=ChIJb24EIZ9x5kcRA7m-T6iSJTg",
  "lists": [
   "top-200",
-  "japanese"
+  "japanese",
+  "arr-6"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Taiyaki+Oden&destination_place_id=ChIJb24EIZ9x5kcRA7m-T6iSJTg",
  "in_lists": [
@@ -30,10 +39,17 @@
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11377682669",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

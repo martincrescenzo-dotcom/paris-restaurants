@@ -12,11 +12,17 @@
  "hood": [
   "saint-germain-des-pres"
  ],
+ "osm_cuisine": [
+  "sandwich",
+  "vietnamese"
+ ],
+ "opening_hours_osm": "Mo-Fr 11:30-15:30",
  "pid": "ChIJr--gFwpx5kcR44dmAvbn8xM",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+vietnam&query_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM",
  "lists": [
-  "asian"
+  "asian",
+  "arr-6"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Banh+Mi+vietnam&destination_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM",
  "in_lists": [
@@ -24,10 +30,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9879856654",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

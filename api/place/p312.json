@@ -6,6 +6,7 @@
  "lat": 48.83807,
  "lng": 2.36006,
  "metro": "Saint-Marcel (5) ~80 m",
+ "outdoor_seating": "yes",
  "pid": "ChIJ100rI6lx5kcRKwJCZlpBBl4",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27%C3%8Elot&query_place_id=ChIJ100rI6lx5kcRKwJCZlpBBl4",
@@ -23,5 +24,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "way/259656605",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -6,6 +6,9 @@
  "lat": 48.8561,
  "lng": 2.27812,
  "metro": "La Muette (9) ~360 m",
+ "opening_hours_osm": "18:00-23:00",
+ "late_night": true,
+ "website": "https://www.langousta.com",
  "pid": "ChIJcY0ObQBw5kcRfMpiOEBQnQc",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=Langousta&query_place_id=ChIJcY0ObQBw5kcRfMpiOEBQnQc",
@@ -23,5 +26,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7703833252",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

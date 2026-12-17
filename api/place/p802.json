@@ -1,0 +1,35 @@
+{
+ "id": "p802",
+ "name": "Alliance",
+ "arr": 5,
+ "addr": "5 Rue de Poissy, 75005 Paris",
+ "lat": 48.84993,
+ "lng": 2.35329,
+ "metro": "Maubert Mutualité (10) ~370 m",
+ "hood": [
+  "quartier-latin",
+  "ile-saint-louis-notre-dame"
+ ],
+ "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed",
+ "late_night": true,
+ "website": "https://www.restaurant-alliance.fr/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Alliance+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Alliance",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4399470176",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

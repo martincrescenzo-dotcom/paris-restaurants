@@ -7,13 +7,18 @@
  "lng": 2.34652,
  "metro": "Cluny - La Sorbonne (10) ~210 m",
  "hood": [
-  "quartier-latin"
+  "quartier-latin",
+  "saint-michel"
+ ],
+ "osm_cuisine": [
+  "seafood"
  ],
  "pid": "ChIJ6YUKZmVx5kcR8wbDeph029E",
- "cl": "top-200",
+ "cl": "arr-5",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ostra+Paris&query_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Ostra+Paris&destination_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
  "in_lists": [
@@ -21,10 +26,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3085086585",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

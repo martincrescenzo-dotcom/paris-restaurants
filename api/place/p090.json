@@ -9,6 +9,8 @@
  "hood": [
   "saint-lazare"
  ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
  "pid": "ChIJ9a63lwxv5kcRIP3lPdJFWuc",
  "cl": "arr-8",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Le+3V&query_place_id=ChIJ9a63lwxv5kcRIP3lPdJFWuc",
@@ -38,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11497116604",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,14 @@
  "hood": [
   "belleville"
  ],
+ "osm_cuisine": [
+  "asian"
+ ],
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Fr-We 11:00-22:30",
+ "website": "https://www.limsept.fr/",
  "pid": "ChIJpaONKZVt5kcRaHHhsTqLzXY",
  "cl": "arr-19",
  "maps": "https://www.google.com/maps/search/?api=1&query=LIM+SEPT&query_place_id=ChIJpaONKZVt5kcRaHHhsTqLzXY",
@@ -26,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8514501798",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

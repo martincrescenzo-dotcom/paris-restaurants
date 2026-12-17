@@ -9,6 +9,15 @@
  "hood": [
   "nation"
  ],
+ "osm_cuisine": [
+  "mediterranean"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Mo-Sa 09:00-19:00",
+ "website": "https://www.kalank-sud.fr/le-restaurant-kalank/",
  "pid": "ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=KALANK&query_place_id=ChIJ2fBeqR-lgIARHZ5qX7ETeGA",
@@ -32,5 +41,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11005439177",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

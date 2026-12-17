@@ -1,0 +1,31 @@
+{
+ "id": "p821",
+ "name": "Restaurant Aux Perchés",
+ "arr": 6,
+ "addr": "25 Rue Servandoni, 75006 Paris",
+ "lat": 48.84929,
+ "lng": 2.33487,
+ "metro": "Saint-Sulpice (4) ~360 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Aux+Perch%C3%A9s+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Aux+Perchés",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/306156749",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

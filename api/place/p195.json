@@ -12,6 +12,15 @@
  "hood": [
   "oberkampf"
  ],
+ "osm_cuisine": [
+  "indian"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "website": "https://www.tandoor-club.com/restaurant/delhi-bazaar",
  "pid": "ChIJG6qb9Udt5kcR_i-B42z72So",
  "cl": "indian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Delhi+Bazaar&query_place_id=ChIJG6qb9Udt5kcR_i-B42z72So",
@@ -35,5 +44,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3688329411",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -15,11 +15,19 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "asian"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo off; Tu-Su 12:00-14:30,19:00-22:00",
+ "website": "https://yansai.fr",
  "pid": "ChIJU_-MsVlv5kcRR6i7seYe0yw",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Yansai+3+-+Restaurant+asiatique&query_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw",
  "lists": [
-  "asian"
+  "asian",
+  "arr-3"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Yansai+3+-+Restaurant+asiatique&destination_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw",
  "in_lists": [
@@ -27,10 +35,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4906419150",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

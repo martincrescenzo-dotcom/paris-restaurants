@@ -9,6 +9,15 @@
  "hood": [
   "montmartre"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Tu-Sa 10:00-18:00",
+ "website": "https://www.cafecontresort.fr",
  "pid": "ChIJ2wXMwVRv5kcRnyVmQ0QG7x0",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Contresort&query_place_id=ChIJ2wXMwVRv5kcRnyVmQ0QG7x0",
@@ -26,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3519054914",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

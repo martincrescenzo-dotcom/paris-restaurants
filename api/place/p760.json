@@ -1,0 +1,36 @@
+{
+ "id": "p760",
+ "name": "L'Atelier Entrecôte & Volaille",
+ "arr": 2,
+ "addr": "128 Rue Réaumur, 75002 Paris",
+ "lat": 48.86835,
+ "lng": 2.34328,
+ "metro": "Bourse (3) ~140 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil"
+ ],
+ "osm_cuisine": [
+  "tacos"
+ ],
+ "outdoor_seating": "yes",
+ "maps": "https://www.google.com/maps/search/?api=1&query=L%27Atelier+Entrec%C3%B4te+%26+Volaille+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=L'Atelier+Entrecôte+&+Volaille",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3576432681",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

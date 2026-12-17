@@ -9,6 +9,11 @@
  "hood": [
   "trocadero-tour-eiffel"
  ],
+ "osm_cuisine": [
+  "italian"
+ ],
+ "opening_hours_osm": "Su-Th 12:00-22:30; Fr-Sa 12:00-23:00",
+ "late_night": true,
  "pid": "ChIJuydi56Zx5kcRC0kh-pV5jwM",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Melagodo&query_place_id=ChIJuydi56Zx5kcRC0kh-pV5jwM",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11618282969",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,40 @@
+{
+ "id": "p877",
+ "name": "Hélia Grands Boulevards",
+ "arr": 9,
+ "addr": "3 Rue Rougemont, 75009 Paris",
+ "lat": 48.87146,
+ "lng": 2.34574,
+ "metro": "Grands Boulevards (8,9) ~90 m",
+ "hood": [
+  "sentier-montorgueil"
+ ],
+ "osm_cuisine": [
+  "mediterranean",
+  "turkish"
+ ],
+ "outdoor_seating": "yes",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Sa 11:30-23:00; Su off",
+ "late_night": true,
+ "website": "https://restauranthelia.fr",
+ "maps": "https://www.google.com/maps/search/?api=1&query=H%C3%A9lia+Grands+Boulevards+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Hélia+Grands+Boulevards",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4954891340",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

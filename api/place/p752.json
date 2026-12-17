@@ -1,0 +1,30 @@
+{
+ "id": "p752",
+ "name": "Restaurant Yanhuo 烟伙",
+ "arr": 2,
+ "addr": "Paris, Rue de Tracy, 75002",
+ "lat": 48.86806,
+ "lng": 2.35263,
+ "metro": "Réaumur Sébastopol (3,4) ~170 m",
+ "hood": [
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Yanhuo+%E7%83%9F%E4%BC%99+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Yanhuo+烟伙",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

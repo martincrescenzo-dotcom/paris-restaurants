@@ -12,6 +12,7 @@
  "hood": [
   "aligre"
  ],
+ "opening_hours_osm": "Tu-Sa 12:00-22:00",
  "pid": "ChIJp8ypkghy5kcRB-RvBC7_Lp8",
  "cl": "wine",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pianovins&query_place_id=ChIJp8ypkghy5kcRB-RvBC7_Lp8",
@@ -29,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5026068722",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

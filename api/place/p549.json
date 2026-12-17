@@ -9,6 +9,11 @@
  "hood": [
   "montmartre"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "We-Fr 08:30-15:00; Sa-Su 09:00-16:00",
+ "website": "https://atelierp1.fr/",
  "pid": "ChIJT5szon9v5kcRrnljD7T6e_0",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=P1+Bouche&query_place_id=ChIJT5szon9v5kcRrnljD7T6e_0",
@@ -26,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3247434465",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

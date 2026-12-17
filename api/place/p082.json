@@ -12,6 +12,11 @@
  "hood": [
   "trocadero-tour-eiffel"
  ],
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "opening_hours_osm": "Mo-Sa 11:45-14:45,18:30-22:30",
+ "website": "https://restaurant7nouilles.com/",
  "pid": "ChIJpSfstK9x5kcRQR0vNi3A9w8",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+7+Nouilles%E5%B9%B8%E7%A6%8F%E6%8B%89%E9%9D%A2%E9%A6%86&query_place_id=ChIJpSfstK9x5kcRQR0vNi3A9w8",
@@ -35,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10253011987",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

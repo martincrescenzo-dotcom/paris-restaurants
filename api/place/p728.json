@@ -12,11 +12,18 @@
  "hood": [
   "quartier-latin"
  ],
+ "osm_cuisine": [
+  "bubble_tea"
+ ],
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Sa 11:00-19:00",
  "pid": "ChIJL1iTL3Zx5kcRR8x9DFr5y7w",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Yumy+Bowl+-+Poke+Bowl+%26+Bubble+Tea&query_place_id=ChIJL1iTL3Zx5kcRR8x9DFr5y7w",
  "lists": [
-  "poke"
+  "poke",
+  "top-100",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Yumy+Bowl+-+Poke+Bowl+&+Bubble+Tea&destination_place_id=ChIJL1iTL3Zx5kcRR8x9DFr5y7w",
  "in_lists": [
@@ -24,10 +31,22 @@
    "id": "poke",
    "name": "TOP MAP POKE",
    "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  },
+  {
+   "id": "top-100",
+   "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
+   "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9859233493",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

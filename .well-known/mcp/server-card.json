@@ -5,7 +5,7 @@
   "serverInfo": {
     "name": "io.github.martincrescenzo-dotcom/paris-restaurants-mcp",
     "title": "Paris restaurants 4.8+",
-    "version": "0.4.0"
+    "version": "0.5.0"
   },
   "description": "Well-rated Paris restaurants by arrondissement, neighbourhood, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with nearest metro, place_id, Google Maps link and a citation line.",
   "documentationUrl": "https://github.com/martincrescenzo-dotcom/paris-restaurants/tree/main/mcp",

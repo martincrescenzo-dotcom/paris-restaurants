@@ -1,0 +1,35 @@
+{
+ "id": "p884",
+ "name": "Numéro 10",
+ "arr": 9,
+ "addr": "10 Rue Frochot, 75009 Paris",
+ "lat": 48.88152,
+ "lng": 2.33752,
+ "metro": "Pigalle (12,2) ~80 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "opening_hours_osm": "Tu-Fr 09:00-23:59; Sa 00:00-02:00, 10:00-23:59; Su 00:00-02:00",
+ "late_night": true,
+ "website": "https://www.10pigalle.fr/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Num%C3%A9ro+10+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Numéro+10",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3023533333",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

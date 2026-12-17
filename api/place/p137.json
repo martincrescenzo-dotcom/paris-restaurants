@@ -12,11 +12,13 @@
  "hood": [
   "pigalle"
  ],
+ "outdoor_seating": "yes",
  "pid": "ChIJv0slnl9v5kcR5K2ROAPgHr8",
  "cl": "wine",
  "maps": "https://www.google.com/maps/search/?api=1&query=ZINCOU+-+Vins+%26+Tapas&query_place_id=ChIJv0slnl9v5kcR5K2ROAPgHr8",
  "lists": [
-  "wine"
+  "wine",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=ZINCOU+-+Vins+&+Tapas&destination_place_id=ChIJv0slnl9v5kcR5K2ROAPgHr8",
  "in_lists": [
@@ -24,10 +26,17 @@
    "id": "wine",
    "name": "TOP MAP VINS",
    "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7644290883",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

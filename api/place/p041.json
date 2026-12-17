@@ -13,11 +13,16 @@
   "marais",
   "bastille"
  ],
+ "osm_cuisine": [
+  "italian"
+ ],
+ "wheelchair": "no",
  "pid": "ChIJM99S_v9t5kcRj02d6p01blw",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=DICE+Caff%C3%A8&query_place_id=ChIJM99S_v9t5kcRj02d6p01blw",
  "lists": [
-  "italian"
+  "italian",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=DICE+Caffè&destination_place_id=ChIJM99S_v9t5kcRj02d6p01blw",
  "in_lists": [
@@ -25,10 +30,17 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9757305717",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

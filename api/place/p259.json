@@ -6,6 +6,11 @@
  "lat": 48.84038,
  "lng": 2.39868,
  "metro": "Bel-Air (6) ~200 m",
+ "osm_cuisine": [
+  "polish"
+ ],
+ "opening_hours_osm": "Mo-Fr 10:30-19:30; Sa 10:30-18:00",
+ "website": "https://auxregals.com/",
  "pid": "ChIJg7m9UW9y5kcRbKduMsUbyN0",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=Aux+Regals&query_place_id=ChIJg7m9UW9y5kcRbKduMsUbyN0",
@@ -23,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/14059927884",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

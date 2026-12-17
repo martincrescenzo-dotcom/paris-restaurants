@@ -13,11 +13,14 @@
   "chatelet-les-halles",
   "sentier-montorgueil"
  ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
  "pid": "ChIJX8M8ys1v5kcRPQhEarEQj5M",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+m%C3%AC+Kim+Linh&query_place_id=ChIJX8M8ys1v5kcRPQhEarEQj5M",
  "lists": [
-  "asian"
+  "asian",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Bánh+mì+Kim+Linh&destination_place_id=ChIJX8M8ys1v5kcRPQhEarEQj5M",
  "in_lists": [
@@ -25,10 +28,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11503989118",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

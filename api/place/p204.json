@@ -9,6 +9,14 @@
  "hood": [
   "bastille"
  ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu 12:30-14:00,19:15-21:00; We,Fr-Sa 12:15-14:00,19:15-21:00",
+ "reservation_osm": "required",
+ "website": "https://restaurant-kawamoto.com/",
  "pid": "ChIJmYUioPht5kcR1dD1xrRTDJs",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Kawamoto&query_place_id=ChIJmYUioPht5kcR1dD1xrRTDJs",
@@ -38,5 +46,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9920144786",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

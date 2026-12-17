@@ -17,7 +17,8 @@
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pho+29&query_place_id=ChIJ1U5m4SZv5kcRYbLWKso6dwQ",
  "lists": [
-  "asian"
+  "asian",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Pho+29&destination_place_id=ChIJ1U5m4SZv5kcRYbLWKso6dwQ",
  "in_lists": [
@@ -25,6 +26,11 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],

@@ -9,6 +9,9 @@
  "hood": [
   "montparnasse"
  ],
+ "osm_cuisine": [
+  "italian"
+ ],
  "pid": "ChIJAQA8Nc9x5kcRIqFSkSm0V3g",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Terra+Mia&query_place_id=ChIJAQA8Nc9x5kcRIqFSkSm0V3g",
@@ -26,5 +29,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5912633810",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

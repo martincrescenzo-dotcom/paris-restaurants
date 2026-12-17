@@ -9,6 +9,14 @@
  "hood": [
   "batignolles"
  ],
+ "osm_cuisine": [
+  "afghan"
+ ],
+ "outdoor_seating": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Sa 19:00-23:00",
+ "late_night": true,
  "pid": "ChIJjfZdPk1u5kcRqfJsyU_jrgw",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Buzkashi+Restaurant&query_place_id=ChIJjfZdPk1u5kcRqfJsyU_jrgw",
@@ -32,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3390831489",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

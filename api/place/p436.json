@@ -6,6 +6,57 @@
  "lat": 48.84074,
  "lng": 2.266,
  "metro": "Chardon Lagache (10) ~500 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "tables of about 9 noted",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "great with toddlers, kids menu",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "intimate dinner for two, around 20–30 €",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday table of about 9",
+   "sub": "large",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "vibes": [
+  "intimate",
+  "kids OK"
+ ],
+ "max_group": 9,
+ "kids": "great with toddlers, kids menu",
+ "evidence_reviews": 4,
+ "osm_cuisine": [
+  "asian"
+ ],
+ "opening_hours_osm": "Mo-Fr 12:00-14:00,19:00-22:00",
  "pid": "ChIJTS6OjwN75kcRqsBUgwInJQ0",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=Talai+Lamo+Restaurant&query_place_id=ChIJTS6OjwN75kcRqsBUgwInJQ0",
@@ -32,8 +83,26 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "tables of about 9",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "kids",
+   "conclusion": "great with toddlers, kids menu",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "date",
+   "conclusion": "Valentine dinner, intimate warm room",
+   "supporting_reviews": 1
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3665505650",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

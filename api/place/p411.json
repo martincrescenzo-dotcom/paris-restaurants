@@ -9,6 +9,9 @@
  "lat": 48.84096,
  "lng": 2.30579,
  "metro": "Volontaires (12) ~170 m",
+ "osm_cuisine": [
+  "italian"
+ ],
  "pid": "ChIJBw6daDlw5kcRumqlcytX1ro",
  "cl": "creperies",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ty+Galettes&query_place_id=ChIJBw6daDlw5kcRumqlcytX1ro",
@@ -32,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2917352885",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

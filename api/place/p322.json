@@ -6,6 +6,13 @@
  "lat": 48.83243,
  "lng": 2.37129,
  "metro": "Chevaleret (6) ~360 m",
+ "osm_cuisine": [
+  "fine_dining"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu-Sa 11:45-14:30, 19:00-22:00; Mo 11:45-14:30",
+ "website": "https://www.nplusun.fr",
  "pid": "ChIJXS9KaBdz5kcRRT_4dZssKIg",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=N%2B1&query_place_id=ChIJXS9KaBdz5kcRRT_4dZssKIg",
@@ -23,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4381997400",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

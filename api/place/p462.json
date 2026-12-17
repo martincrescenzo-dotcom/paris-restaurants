@@ -9,6 +9,10 @@
  "hood": [
   "batignolles"
  ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Su 18:00-23:00",
+ "late_night": true,
+ "website": "https://www.lesparesseux.fr",
  "pid": "ChIJPft6gVZv5kcRtz0SWHW4VeU",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Les+Paresseux&query_place_id=ChIJPft6gVZv5kcRtz0SWHW4VeU",
@@ -26,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3961750083",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

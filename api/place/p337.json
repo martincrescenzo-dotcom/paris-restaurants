@@ -9,6 +9,13 @@
  "hood": [
   "montparnasse"
  ],
+ "osm_cuisine": [
+  "salad"
+ ],
+ "outdoor_seating": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Fr 11:30-14:30",
  "pid": "ChIJgSgE5ptx5kcRZg7uCuBHhbI",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bowl+%26+Co&query_place_id=ChIJgSgE5ptx5kcRZg7uCuBHhbI",
@@ -26,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4123870691",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,36 @@
+{
+ "id": "p811",
+ "name": "Xiu",
+ "arr": 5,
+ "addr": "48 Rue Monge, 75005 Paris",
+ "lat": 48.84517,
+ "lng": 2.352,
+ "metro": "Cardinal Lemoine (10) ~170 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Sa 11:00-21:30; Mo-Th 15:00-18:00 closed",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Xiu+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Xiu",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10706926212",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

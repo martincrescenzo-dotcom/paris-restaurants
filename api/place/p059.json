@@ -27,13 +27,16 @@
  "vibes": [
   "quick lunch"
  ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
  "pid": "ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Instant+Libanais&query_place_id=ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
  "lists": [
   "top-100",
   "top-200",
-  "middle-eastern"
+  "middle-eastern",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=L’Instant+Libanais&destination_place_id=ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
  "in_lists": [
@@ -51,10 +54,17 @@
    "id": "middle-eastern",
    "name": "TOP MAP MOYEN-ORIENT",
    "google_maps_list": "https://maps.app.goo.gl/4oVemM1Sy58SxnD28"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1145811915",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

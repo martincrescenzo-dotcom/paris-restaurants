@@ -12,11 +12,20 @@
  "hood": [
   "quartier-latin"
  ],
+ "osm_cuisine": [
+  "italian"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "11:30-15:00,18:30-22:00, Fr-Sa 18:30-23:00",
+ "late_night": true,
  "pid": "ChIJT9_IBi1x5kcROcbP9D-mUyY",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Toscanino&query_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
  "lists": [
-  "italian"
+  "italian",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Toscanino&destination_place_id=ChIJT9_IBi1x5kcROcbP9D-mUyY",
  "in_lists": [
@@ -24,10 +33,17 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1696042960",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

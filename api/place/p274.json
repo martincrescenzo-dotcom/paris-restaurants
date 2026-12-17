@@ -9,6 +9,14 @@
  "hood": [
   "aligre"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "no",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Tu-Su 19:00-22:00, We-Su 12:00-14:00",
  "pid": "ChIJwYSa5w1y5kcR2Xj32h0WkX0",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27Aubergeade&query_place_id=ChIJwYSa5w1y5kcR2Xj32h0WkX0",
@@ -26,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/486121563",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

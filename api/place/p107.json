@@ -13,7 +13,8 @@
  "cl": "creperies",
  "maps": "https://www.google.com/maps/search/?api=1&query=Galetezen+-+La+Street+Food+Bretonne&query_place_id=ChIJIwxPn3Nv5kcRRp8n9T3_h18",
  "lists": [
-  "creperies"
+  "creperies",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Galetezen+-+La+Street+Food+Bretonne&destination_place_id=ChIJIwxPn3Nv5kcRRp8n9T3_h18",
  "in_lists": [
@@ -21,10 +22,17 @@
    "id": "creperies",
    "name": "TOP MAP CREPERIES",
    "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1242439652",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

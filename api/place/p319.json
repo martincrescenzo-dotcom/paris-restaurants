@@ -6,6 +6,14 @@
  "lat": 48.8348,
  "lng": 2.36832,
  "metro": "Chevaleret (6) ~20 m",
+ "osm_cuisine": [
+  "healthy"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Fr 08:30-14:30",
+ "website": "https://www.cafe-la-haut.fr/",
  "pid": "ChIJi9NEzCFy5kcRudrBw-vu8zw",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A0-haut&query_place_id=ChIJi9NEzCFy5kcRudrBw-vu8zw",
@@ -23,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8879699603",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

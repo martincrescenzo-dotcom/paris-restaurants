@@ -1,6 +1,15 @@
 {
  "id": "p653",
  "name": "Empreinte",
+ "lat": 48.86883,
+ "lng": 2.33782,
+ "metro": "Quatre Septembre (3) ~150 m",
+ "hood": [
+  "opera"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Tu-Sa 12:00-13:30,19:00-21:30",
+ "website": "https://www.empreinte-paris.com/",
  "pid": "ChIJpwHctrBv5kcR1evzFe4zMRM",
  "cl": "top-200",
  "maps": "https://www.google.com/maps/search/?api=1&query=Empreinte&query_place_id=ChIJpwHctrBv5kcR1evzFe4zMRM",
@@ -16,7 +25,9 @@
   }
  ],
  "evidence": [],
- "coordinates_source": null,
+ "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11383754713",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

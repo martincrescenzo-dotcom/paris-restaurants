@@ -1,0 +1,33 @@
+{
+ "id": "p875",
+ "name": "Pick And Co.",
+ "arr": 9,
+ "addr": "29 Rue Saint-Georges, 75009 Paris",
+ "lat": 48.87644,
+ "lng": 2.33702,
+ "metro": "Notre-Dame-de-Lorette (12) ~60 m",
+ "hood": [
+  "pigalle"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Fr 11:30-15:30",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Pick+And+Co.+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Pick+And+Co.",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5916181911",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

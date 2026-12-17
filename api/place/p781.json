@@ -1,0 +1,34 @@
+{
+ "id": "p781",
+ "name": "Atatakai",
+ "arr": 4,
+ "addr": "13 Rue du Pas de la Mule, 75004 Paris",
+ "lat": 48.85594,
+ "lng": 2.36697,
+ "metro": "Chemin Vert (8) ~160 m",
+ "hood": [
+  "marais",
+  "bastille"
+ ],
+ "wheelchair": "limited",
+ "opening_hours_osm": "We-Su 12:00-20:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Atatakai+Paris",
+ "cl": "arr-4",
+ "lists": [
+  "arr-4"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Atatakai",
+ "in_lists": [
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13370070207",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -13,11 +13,14 @@
   "chatelet-les-halles",
   "sentier-montorgueil"
  ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
  "pid": "ChIJJef8sBBv5kcRhzKCJcoSqFA",
  "cl": "brunch",
  "maps": "https://www.google.com/maps/search/?api=1&query=Immersion+Sentier+-+Lunch+%7C+Everyday+Brunch+%7C+Coffee&query_place_id=ChIJJef8sBBv5kcRhzKCJcoSqFA",
  "lists": [
-  "brunch"
+  "brunch",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Immersion+Sentier+-+Lunch+|+Everyday+Brunch+|+Coffee&destination_place_id=ChIJJef8sBBv5kcRhzKCJcoSqFA",
  "in_lists": [
@@ -25,10 +28,17 @@
    "id": "brunch",
    "name": "TOP MAP BRUNCH",
    "google_maps_list": "https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3700828912",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

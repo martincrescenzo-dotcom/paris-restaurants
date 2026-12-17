@@ -6,6 +6,8 @@
  "lat": 48.83615,
  "lng": 2.29281,
  "metro": "Convention (12) ~270 m",
+ "opening_hours_osm": "Tu-Fr 12:00-14:00,19:00-21:45; Sa 12:30-14:30,19:00-21:45",
+ "website": "https://www.maisonpark.com",
  "pid": "ChIJ8-JdtgFx5kcRRMlsUCwBDvg",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Maison+Park&query_place_id=ChIJ8-JdtgFx5kcRRMlsUCwBDvg",
@@ -29,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9983272387",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,35 @@
+{
+ "id": "p789",
+ "name": "An An",
+ "arr": 5,
+ "addr": "185 Rue St Jacques, 75005 Paris",
+ "lat": 48.84535,
+ "lng": 2.34261,
+ "metro": "Cluny - La Sorbonne (10) ~650 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "outdoor_seating": "no",
+ "maps": "https://www.google.com/maps/search/?api=1&query=An+An+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=An+An",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4040156222",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "p873",
+ "name": "Bon Bouquet Café",
+ "arr": 9,
+ "addr": "30 Rue Le Peletier, 75009 Paris",
+ "lat": 48.87431,
+ "lng": 2.33932,
+ "metro": "Le Peletier (7) ~120 m",
+ "hood": [
+  "opera"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Bon+Bouquet+Caf%C3%A9+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Bon+Bouquet+Café",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12852965202",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

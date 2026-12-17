@@ -10,12 +10,17 @@
  "lat": 48.84069,
  "lng": 2.3447,
  "metro": "Censier Daubenton (7) ~510 m",
+ "osm_cuisine": [
+  "indian",
+  "nepalese"
+ ],
  "pid": "ChIJ61BlpSFx5kcRuFZt-FhbA8w",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Rivi%C3%A8res+d%E2%80%99himalaya&query_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
  "lists": [
   "asian",
-  "indian"
+  "indian",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Rivières+d’himalaya&destination_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
  "in_lists": [
@@ -28,10 +33,17 @@
    "id": "indian",
    "name": "TOP MAP INDIEN",
    "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10807924222",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

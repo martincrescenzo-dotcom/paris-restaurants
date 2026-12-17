@@ -12,11 +12,19 @@
  "hood": [
   "pigalle"
  ],
+ "osm_cuisine": [
+  "asian"
+ ],
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-23:00",
+ "late_night": true,
  "pid": "ChIJk_hmvNpv5kcReca9xRpcXZg",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Yum+Sakebar&query_place_id=ChIJk_hmvNpv5kcReca9xRpcXZg",
  "lists": [
-  "japanese"
+  "japanese",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Yum+Sakebar&destination_place_id=ChIJk_hmvNpv5kcReca9xRpcXZg",
  "in_lists": [
@@ -24,10 +32,17 @@
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10940304095",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

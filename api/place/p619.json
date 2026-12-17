@@ -1,6 +1,14 @@
 {
  "id": "p619",
  "name": "Tolia",
+ "arr": 2,
+ "lat": 48.86891,
+ "lng": 2.35273,
+ "metro": "Strasbourg - Saint-Denis (4,8,9) ~110 m",
+ "hood": [
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
  "occ": [
   {
    "id": "solo",
@@ -16,10 +24,12 @@
  "vibes": [
   "quick lunch"
  ],
+ "website": "https://tolia.byclickeat.fr/store/entrypoint",
  "maps": "https://www.google.com/maps/search/?api=1&query=Tolia+Paris",
- "cl": "top-200",
+ "cl": "arr-2",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Tolia",
  "in_lists": [
@@ -27,10 +37,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
- "coordinates_source": null,
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13830647341",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

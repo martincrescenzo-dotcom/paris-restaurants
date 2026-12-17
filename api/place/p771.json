@@ -1,0 +1,35 @@
+{
+ "id": "p771",
+ "name": "MALA MALA",
+ "arr": 3,
+ "addr": "324 Rue Saint-Martin, 75003 Paris",
+ "lat": 48.86827,
+ "lng": 2.35536,
+ "metro": "Strasbourg - Saint-Denis (4,8,9) ~170 m",
+ "hood": [
+  "canal-saint-martin",
+  "strasbourg-saint-denis"
+ ],
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=MALA+MALA+Paris",
+ "cl": "arr-3",
+ "lists": [
+  "arr-3"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=MALA+MALA",
+ "in_lists": [
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9585099918",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "p822",
+ "name": "Baillotte",
+ "arr": 6,
+ "addr": "16 Rue du Dragon, 75006 Paris",
+ "lat": 48.85348,
+ "lng": 2.33097,
+ "metro": "Saint-Germain-des-Prés (4) ~210 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "opening_hours_osm": "Tu-Th,Sa,Su 12:00-14:00, Fr 12:00-15:00, Tu-Sa 19:00-22:00",
+ "website": "https://www.restaurantbaillotte.fr",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Baillotte+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Baillotte",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5001826046",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

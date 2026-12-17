@@ -9,11 +9,17 @@
  "hood": [
   "montparnasse"
  ],
+ "osm_cuisine": [
+  "japanese",
+  "sushi"
+ ],
+ "opening_hours_osm": "Tu-Su 12:00-14:45,19:00-22:45",
  "pid": "ChIJEZfXAcVx5kcRHQGcF21SLyw",
- "cl": "top-200",
+ "cl": "arr-6",
  "maps": "https://www.google.com/maps/search/?api=1&query=Kanpai+Paris&query_place_id=ChIJEZfXAcVx5kcRHQGcF21SLyw",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-6"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Kanpai+Paris&destination_place_id=ChIJEZfXAcVx5kcRHQGcF21SLyw",
  "in_lists": [
@@ -21,10 +27,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10047610744",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -6,6 +6,11 @@
  "lat": 48.83612,
  "lng": 2.29126,
  "metro": "Convention (12) ~380 m",
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Tu-Sa 19:00-22:30",
+ "website": "https://www.restaurant-biscotte.com",
  "pid": "ChIJB9SzTgZx5kcRp7lN4whrb3U",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Biscotte&query_place_id=ChIJB9SzTgZx5kcRp7lN4whrb3U",
@@ -23,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3027263469",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,8 @@
  "lat": 48.87371,
  "lng": 2.34801,
  "metro": "Bonne Nouvelle (8,9) ~350 m",
+ "opening_hours_osm": "Mo-Sa 11:30-22:30",
+ "website": "https://naturale-paris.fr/",
  "pid": "ChIJra34Zr9v5kcRG2pzcYIrNd4",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Naturale+-+Street+food+Italienne&query_place_id=ChIJra34Zr9v5kcRG2pzcYIrNd4",
@@ -32,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13195359529",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,11 @@
  "lat": 48.83723,
  "lng": 2.36012,
  "metro": "Saint-Marcel (5) ~150 m",
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "opening_hours_osm": "Mo-Fr 11:00-20:00",
+ "website": "https://tasty-saigon.metro.rest",
  "pid": "ChIJC71VNjdx5kcRAveqhwzdEWI",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Tasty+Saigon&query_place_id=ChIJC71VNjdx5kcRAveqhwzdEWI",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10782706366",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

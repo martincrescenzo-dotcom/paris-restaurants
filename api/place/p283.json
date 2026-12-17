@@ -10,6 +10,11 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "osm_cuisine": [
+  "korean"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-14:00,19:00-22:00; Su 12:00-14:30",
  "pid": "ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mamalee&query_place_id=ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
@@ -27,5 +32,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/508588172",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

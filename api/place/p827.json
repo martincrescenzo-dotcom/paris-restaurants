@@ -1,0 +1,36 @@
+{
+ "id": "p827",
+ "name": "Cook'n Saj",
+ "arr": 6,
+ "addr": "5 Rue Bernard Palissy, 75006 Paris",
+ "lat": 48.85314,
+ "lng": 2.33197,
+ "metro": "Saint-Germain-des-Prés (4) ~150 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "osm_cuisine": [
+  "syrian"
+ ],
+ "opening_hours_osm": "Tu-Fr 12:00-16:00,19:00-22:30; Sa 12:00-22:30",
+ "website": "https://www.cooknsaj.com",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Cook%27n+Saj+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Cook'n+Saj",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5001825202",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

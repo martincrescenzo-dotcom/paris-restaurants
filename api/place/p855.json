@@ -1,0 +1,35 @@
+{
+ "id": "p855",
+ "name": "Makan Makan",
+ "arr": 9,
+ "addr": "24 Rue Richer, 75009 Paris",
+ "lat": 48.87409,
+ "lng": 2.34584,
+ "metro": "Cadet (7) ~230 m",
+ "osm_cuisine": [
+  "indonesian"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Fr 12:00-14:30, 18:30-22:00; Sa 12:00-15:00, 19:00-22:30",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Makan+Makan+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Makan+Makan",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4548570150",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

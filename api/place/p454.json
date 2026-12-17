@@ -20,6 +20,7 @@
  ],
  "price_band": "€€",
  "max_group": 15,
+ "evidence_reviews": 3,
  "pid": "ChIJDw65z6Rv5kcRUcYNSnmvdPA",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+maison+du+couscous+%F0%9F%87%A9%F0%9F%87%BF&query_place_id=ChIJDw65z6Rv5kcRUcYNSnmvdPA",
@@ -44,7 +45,7 @@
   {
    "tag": "group_max_size",
    "conclusion": "groups of 10 to 15 seen",
-   "supporting_reviews": null
+   "supporting_reviews": 3
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

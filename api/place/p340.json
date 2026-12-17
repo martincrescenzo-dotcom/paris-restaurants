@@ -9,6 +9,15 @@
  "hood": [
   "montparnasse"
  ],
+ "osm_cuisine": [
+  "kebab",
+  "pizza"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Su 11:00-02:00",
+ "late_night": true,
  "pid": "ChIJxWv_dWBx5kcRYh9NwNNI_H8",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=FAMOUS+SLICE&query_place_id=ChIJxWv_dWBx5kcRYh9NwNNI_H8",
@@ -26,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6287698549",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

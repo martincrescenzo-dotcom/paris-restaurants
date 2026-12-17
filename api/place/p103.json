@@ -45,12 +45,16 @@
   "sharing plates"
  ],
  "max_group": 20,
+ "osm_cuisine": [
+  "taiwanese"
+ ],
  "pid": "ChIJowdIiM1v5kcRg57lTNHp1lw",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Fat+Bao&query_place_id=ChIJowdIiM1v5kcRg57lTNHp1lw",
  "lists": [
   "top-200",
-  "asian"
+  "asian",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Fat+Bao&destination_place_id=ChIJowdIiM1v5kcRg57lTNHp1lw",
  "in_lists": [
@@ -63,6 +67,11 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [
@@ -74,5 +83,7 @@
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11265571161",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

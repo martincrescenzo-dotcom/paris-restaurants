@@ -1,0 +1,39 @@
+{
+ "id": "p829",
+ "name": "MANAL",
+ "arr": 6,
+ "addr": "77 Rue de Rennes, 75006 Paris",
+ "lat": 48.8505,
+ "lng": 2.33032,
+ "metro": "Saint-Sulpice (4) ~70 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "osm_cuisine": [
+  "lebanese"
+ ],
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "11:00-23:00",
+ "late_night": true,
+ "website": "https://manalrestaurant.fr",
+ "maps": "https://www.google.com/maps/search/?api=1&query=MANAL+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=MANAL",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10210974744",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -9,6 +9,8 @@
  "lat": 48.86902,
  "lng": 2.40494,
  "metro": "Pelleport (3bis) ~260 m",
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo,We,Th,Fr 11:00-16:00; Sa-Su 10:00-17:00",
  "pid": "ChIJASa1Y01t5kcReTqic-SH3zI",
  "cl": "brunch",
  "maps": "https://www.google.com/maps/search/?api=1&query=Brunchy+Caf%C3%A9+Paris&query_place_id=ChIJASa1Y01t5kcReTqic-SH3zI",
@@ -26,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13019679102",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

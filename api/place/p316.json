@@ -6,6 +6,13 @@
  "lat": 48.82783,
  "lng": 2.37144,
  "metro": "Olympiades (14) ~320 m",
+ "osm_cuisine": [
+  "crepe"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Sa 12:00-02:00",
+ "late_night": true,
  "pid": "ChIJu8enqfBz5kcR-G8Kz53-VDE",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=LE+PETIT+SFAX&query_place_id=ChIJu8enqfBz5kcR-G8Kz53-VDE",
@@ -35,5 +42,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4416252689",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

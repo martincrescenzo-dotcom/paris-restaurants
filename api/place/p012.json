@@ -17,7 +17,8 @@
  "maps": "https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak",
  "lists": [
   "top-200",
-  "poke"
+  "poke",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Hawaiian+poké&destination_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak",
  "in_lists": [
@@ -30,10 +31,17 @@
    "id": "poke",
    "name": "TOP MAP POKE",
    "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9610328501",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

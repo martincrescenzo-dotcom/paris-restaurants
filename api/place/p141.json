@@ -9,6 +9,11 @@
  "lat": 48.87552,
  "lng": 2.34948,
  "metro": "Poissonnière (7) ~180 m",
+ "osm_cuisine": [
+  "crepe"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Fr 12:00-15:00",
  "pid": "ChIJ__9D2xRu5kcRSxDoc7aHtHI",
  "cl": "creperies",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+La+Belle+Bio&query_place_id=ChIJ__9D2xRu5kcRSxDoc7aHtHI",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12318648501",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

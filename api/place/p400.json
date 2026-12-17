@@ -9,6 +9,26 @@
  "lat": 48.83877,
  "lng": 2.29329,
  "metro": "Convention (12) ~280 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "family-friendly momo spot with a kids menu",
+   "band": "€",
+   "vibes": [
+    "intimate",
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "intimate",
+  "kids OK"
+ ],
+ "osm_cuisine": [
+  "tibetan"
+ ],
+ "opening_hours_osm": "Mo-Sa 11:30-14:30,18:30-22:30",
  "pid": "ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Nouilles+maison+Zambalha+restaurant+tib%C3%A9tain&query_place_id=ChIJJYnSWJdx5kcR2y4Jy5N2rAk",
@@ -44,5 +64,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11251221366",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

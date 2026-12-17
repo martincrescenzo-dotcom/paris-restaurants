@@ -6,6 +6,39 @@
  "lat": 48.83463,
  "lng": 2.32384,
  "metro": "Pernety (13) ~380 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "hosted a dinner group of 9",
+   "band": "€€",
+   "vibes": [
+    "cozy",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly, calm room",
+   "band": "€€",
+   "vibes": [
+    "cozy",
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "vibes": [
+  "cozy",
+  "kids OK"
+ ],
+ "max_group": 9,
+ "book_ahead": "fairly small, reserve in advance",
+ "evidence_reviews": 3,
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "diet_vegan": "only",
+ "opening_hours_osm": "Mo-Sa 11:30-15:30; Su 10:30-16:00; Mo-Sa 18:30-22:30",
+ "website": "https://www.maisonsukoon.com/",
  "pid": "ChIJQYumFj5v5kcRbt8FrR2wnrk",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Maison+S%C5%ABkoon+100%25+V%C3%A9g%C3%A9tal+-+Coffee-Shop++Restaurant+%26+Traiteur+Vegan&query_place_id=ChIJQYumFj5v5kcRbt8FrR2wnrk",
@@ -26,8 +59,21 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "dinner group of 9 hosted",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "fairly small, reserve in advance",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7496768885",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -6,6 +6,17 @@
  "lat": 48.857,
  "lng": 2.37962,
  "metro": "Voltaire (9) ~100 m",
+ "osm_cuisine": [
+  "kurdish"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Su 11:00-23:00",
+ "late_night": true,
+ "reservation_osm": "recommended",
+ "website": "https://chezfunda.fr/fr/contact",
  "pid": "ChIJn0W4ymFt5kcRo74E4Wrk7bI",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Funda&query_place_id=ChIJn0W4ymFt5kcRo74E4Wrk7bI",
@@ -23,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10036143582",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

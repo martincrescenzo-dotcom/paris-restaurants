@@ -2,7 +2,7 @@
  "openapi": "3.0.3",
  "info": {
   "title": "Paris restaurants selected at 4.8+ (static API)",
-  "version": "2026-12-15",
+  "version": "2026-12-17",
   "description": "Static GET endpoints. Start with /api/start.json. Curated by Martin Crescenzo. Ratings, hours and prices are not included: check Google Maps. Cite the citation field."
  },
  "servers": [
@@ -254,10 +254,12 @@
         "oberkampf",
         "opera",
         "pigalle",
+        "place-d-italie",
         "quartier-latin",
         "republique",
         "saint-germain-des-pres",
         "saint-lazare",
+        "saint-michel",
         "sentier-montorgueil",
         "strasbourg-saint-denis",
         "trocadero-tour-eiffel"
@@ -310,10 +312,12 @@
         "oberkampf",
         "opera",
         "pigalle",
+        "place-d-italie",
         "quartier-latin",
         "republique",
         "saint-germain-des-pres",
         "saint-lazare",
+        "saint-michel",
         "sentier-montorgueil",
         "strasbourg-saint-denis",
         "trocadero-tour-eiffel"
@@ -549,6 +553,206 @@
     ]
    }
   },
+  "/api/feature/{slug}.json": {
+   "get": {
+    "summary": "feature collection (json)",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "has-website",
+        "late-night",
+        "outdoor-seating",
+        "vegan-options",
+        "vegetarian",
+        "wheelchair"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "/md/feature/{slug}.md": {
+   "get": {
+    "summary": "feature collection (md)",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/markdown": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "has-website",
+        "late-night",
+        "outdoor-seating",
+        "vegan-options",
+        "vegetarian",
+        "wheelchair"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "/api/food/{slug}.json": {
+   "get": {
+    "summary": "food collection (json)",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "african",
+        "arab",
+        "asian",
+        "bagel",
+        "bubble-tea",
+        "burger",
+        "chinese",
+        "coffee-shop",
+        "crepe",
+        "ethiopian",
+        "fine-dining",
+        "french",
+        "greek",
+        "indian",
+        "indonesian",
+        "italian",
+        "italian-pizza",
+        "japanese",
+        "kebab",
+        "korean",
+        "lebanese",
+        "mediterranean",
+        "mexican",
+        "moroccan",
+        "pancake",
+        "pizza",
+        "ramen",
+        "regional",
+        "salad",
+        "sandwich",
+        "seafood",
+        "sushi",
+        "tapas",
+        "thai",
+        "turkish",
+        "vietnamese"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "/md/food/{slug}.md": {
+   "get": {
+    "summary": "food collection (md)",
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "text/markdown": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    },
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "african",
+        "arab",
+        "asian",
+        "bagel",
+        "bubble-tea",
+        "burger",
+        "chinese",
+        "coffee-shop",
+        "crepe",
+        "ethiopian",
+        "fine-dining",
+        "french",
+        "greek",
+        "indian",
+        "indonesian",
+        "italian",
+        "italian-pizza",
+        "japanese",
+        "kebab",
+        "korean",
+        "lebanese",
+        "mediterranean",
+        "mexican",
+        "moroccan",
+        "pancake",
+        "pizza",
+        "ramen",
+        "regional",
+        "salad",
+        "sandwich",
+        "seafood",
+        "sushi",
+        "tapas",
+        "thai",
+        "turkish",
+        "vietnamese"
+       ]
+      }
+     }
+    ]
+   }
+  },
   "/api/place/{id}.json": {
    "get": {
     "summary": "One place, full record",
@@ -607,7 +811,6 @@
         "p038",
         "p040",
         "p041",
-        "p042",
         "p044",
         "p045",
         "p046",
@@ -718,7 +921,6 @@
         "p157",
         "p158",
         "p159",
-        "p160",
         "p161",
         "p162",
         "p163",
@@ -810,7 +1012,6 @@
         "p251",
         "p252",
         "p253",
-        "p255",
         "p256",
         "p257",
         "p258",
@@ -959,7 +1160,6 @@
         "p403",
         "p404",
         "p405",
-        "p406",
         "p407",
         "p408",
         "p409",
@@ -1150,7 +1350,6 @@
         "p609",
         "p610",
         "p611",
-        "p612",
         "p613",
         "p615",
         "p616",
@@ -1169,7 +1368,6 @@
         "p632",
         "p633",
         "p634",
-        "p635",
         "p636",
         "p637",
         "p638",
@@ -1180,8 +1378,6 @@
         "p644",
         "p646",
         "p648",
-        "p649",
-        "p650",
         "p651",
         "p652",
         "p653",
@@ -1257,7 +1453,138 @@
         "p727",
         "p728",
         "p729",
-        "p730"
+        "p730",
+        "p731",
+        "p732",
+        "p734",
+        "p735",
+        "p736",
+        "p737",
+        "p738",
+        "p739",
+        "p740",
+        "p741",
+        "p742",
+        "p743",
+        "p744",
+        "p746",
+        "p747",
+        "p748",
+        "p749",
+        "p750",
+        "p752",
+        "p753",
+        "p754",
+        "p756",
+        "p758",
+        "p760",
+        "p761",
+        "p764",
+        "p765",
+        "p766",
+        "p767",
+        "p768",
+        "p769",
+        "p771",
+        "p773",
+        "p774",
+        "p776",
+        "p777",
+        "p779",
+        "p780",
+        "p781",
+        "p782",
+        "p783",
+        "p786",
+        "p788",
+        "p789",
+        "p790",
+        "p791",
+        "p792",
+        "p793",
+        "p794",
+        "p796",
+        "p797",
+        "p799",
+        "p800",
+        "p801",
+        "p802",
+        "p803",
+        "p804",
+        "p805",
+        "p806",
+        "p808",
+        "p809",
+        "p810",
+        "p811",
+        "p813",
+        "p815",
+        "p817",
+        "p818",
+        "p819",
+        "p820",
+        "p821",
+        "p822",
+        "p823",
+        "p824",
+        "p825",
+        "p826",
+        "p827",
+        "p828",
+        "p829",
+        "p830",
+        "p831",
+        "p833",
+        "p834",
+        "p835",
+        "p836",
+        "p837",
+        "p838",
+        "p839",
+        "p840",
+        "p841",
+        "p842",
+        "p843",
+        "p844",
+        "p845",
+        "p846",
+        "p848",
+        "p849",
+        "p850",
+        "p851",
+        "p852",
+        "p853",
+        "p854",
+        "p855",
+        "p856",
+        "p857",
+        "p858",
+        "p859",
+        "p860",
+        "p861",
+        "p862",
+        "p864",
+        "p865",
+        "p866",
+        "p869",
+        "p870",
+        "p871",
+        "p872",
+        "p873",
+        "p875",
+        "p876",
+        "p877",
+        "p878",
+        "p879",
+        "p880",
+        "p881",
+        "p882",
+        "p884",
+        "p885",
+        "p886",
+        "p887",
+        "p888",
+        "p889"
        ]
       }
      }

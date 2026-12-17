@@ -12,6 +12,9 @@
  "hood": [
   "montmartre"
  ],
+ "diet_vegan": "only",
+ "opening_hours_osm": "Tu-Fr 19:00-21:30; Sa 11:30-15:00,19:00-21:30; Su 11:30-16:00",
+ "website": "https://bookings.zenchef.com/results?rid=360558&pid=1001",
  "pid": "ChIJ5REfqVhv5kcRIe4neZ5dNLo",
  "cl": "vegan",
  "maps": "https://www.google.com/maps/search/?api=1&query=Urban+Greener&query_place_id=ChIJ5REfqVhv5kcRIe4neZ5dNLo",
@@ -35,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6470496250",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,48 @@
+{
+ "id": "p817",
+ "name": "Delta",
+ "arr": 6,
+ "addr": "8 Rue Princesse, 75006 Paris",
+ "lat": 48.85241,
+ "lng": 2.33444,
+ "metro": "Mabillon (10) ~100 m",
+ "hood": [
+  "saint-germain-des-pres"
+ ],
+ "occ": [
+  {
+   "id": "date-2",
+   "why": "tapas-style plates for two",
+   "band": "€€€",
+   "vibes": [
+    "sharing plates"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "vibes": [
+  "sharing plates"
+ ],
+ "opening_hours_osm": "Tu-We 12:00-14:30,19:00-23:00; Th-Sa 12:00-14:30,19:00-24:00",
+ "late_night": true,
+ "website": "https://www.delta-paris.com/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Delta+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Delta",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8121110502",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -14,12 +14,41 @@
   "quartier-latin",
   "ile-saint-louis-notre-dame"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "small oyster bar used for birthday celebrations",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "cozy",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family meal with grandmother noted",
+   "band": "€€€",
+   "vibes": [
+    "cozy",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "vibes": [
+  "cozy",
+  "reservations needed"
+ ],
+ "book_ahead": "usually full, reserve",
+ "evidence_reviews": 3,
  "pid": "ChIJER28KPdx5kcRk8EsUWBMr3Q",
  "cl": "seafood",
  "maps": "https://www.google.com/maps/search/?api=1&query=Poget+%26+De+Witte&query_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q",
  "lists": [
   "top-200",
-  "seafood"
+  "seafood",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Poget+&+De+Witte&destination_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q",
  "in_lists": [
@@ -32,9 +61,25 @@
    "id": "seafood",
    "name": "TOP MAP POISSON",
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthday",
+   "conclusion": "birthday celebrations in a small oyster bar",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "usually full, reserve",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

@@ -6,6 +6,10 @@
  "lat": 48.8914,
  "lng": 2.38279,
  "metro": "Corentin Cariou (7) ~360 m",
+ "outdoor_seating": "no",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Tu-We 12:00-14:00; Th-Fr 12:00-14:00, 19:00-22:00; Sa 12:00-15:00",
+ "website": "https://www.comitecaribe.com/",
  "pid": "ChIJqyNVGrVt5kcRibPS4dPMYvg",
  "cl": "arr-19",
  "maps": "https://www.google.com/maps/search/?api=1&query=Comit%C3%A9+Caribe&query_place_id=ChIJqyNVGrVt5kcRibPS4dPMYvg",
@@ -29,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12825468201",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

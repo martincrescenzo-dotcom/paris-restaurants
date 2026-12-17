@@ -1,0 +1,35 @@
+{
+ "id": "p818",
+ "name": "Aristotte",
+ "arr": 6,
+ "addr": "23 Rue Bréa, 75006 Paris",
+ "lat": 48.84259,
+ "lng": 2.32985,
+ "metro": "Vavin (4) ~70 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "osm_cuisine": [
+  "sandwich"
+ ],
+ "opening_hours_osm": "Mo-Fr 10:00-15:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Aristotte+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Aristotte",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10047610747",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -20,6 +20,8 @@
    "sub": "quick"
   }
  ],
+ "wheelchair": "limited",
+ "diet_vegetarian": "no",
  "pid": "ChIJl6w2r3Vt5kcR-l0vevwk7iw",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=R%C3%B4tisserie+Cot+Cot+Gardette&query_place_id=ChIJl6w2r3Vt5kcR-l0vevwk7iw",
@@ -43,5 +45,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9456592398",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

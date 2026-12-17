@@ -1,10 +1,24 @@
 {
  "id": "p600",
  "name": "Bombance",
+ "arr": 4,
+ "lat": 48.85977,
+ "lng": 2.35519,
+ "metro": "Rambuteau (11) ~200 m",
+ "hood": [
+  "marais",
+  "chatelet-les-halles"
+ ],
+ "osm_cuisine": [
+  "regional"
+ ],
+ "wheelchair": "no",
+ "website": "https://bombanceparis.fr/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bombance+Paris",
- "cl": "top-200",
+ "cl": "arr-4",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Bombance",
  "in_lists": [
@@ -12,10 +26,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
  "evidence": [],
- "coordinates_source": null,
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3264216609",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

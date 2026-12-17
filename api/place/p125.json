@@ -13,11 +13,22 @@
   "montmartre",
   "pigalle"
  ],
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Th 12:00-14:30,19:00-22:30; Fr 12:00-14:30,19:00-23:15; Sa 12:00-15:15,19:00-23:15; Su 12:00-15:30,19:00-22:30",
+ "late_night": true,
+ "reservation_osm": "yes",
+ "website": "https://peppe.pizza",
  "pid": "ChIJsSBXkz9v5kcRtPl2X806ZSs",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Peppe+Pizzeria+Martyrs&query_place_id=ChIJsSBXkz9v5kcRtPl2X806ZSs",
  "lists": [
-  "italian"
+  "italian",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Peppe+Pizzeria+Martyrs&destination_place_id=ChIJsSBXkz9v5kcRtPl2X806ZSs",
  "in_lists": [
@@ -25,10 +36,17 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5897513855",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

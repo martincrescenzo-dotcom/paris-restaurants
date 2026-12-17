@@ -1,0 +1,33 @@
+{
+ "id": "p819",
+ "name": "La Charrette",
+ "arr": 6,
+ "addr": "17 Rue des Beaux Arts, 75006 Paris",
+ "lat": 48.85639,
+ "lng": 2.33491,
+ "metro": "Saint-Germain-des-Prés (4) ~310 m",
+ "hood": [
+  "saint-germain-des-pres",
+  "louvre-palais-royal"
+ ],
+ "opening_hours_osm": "Mo-Sa 10:00-21:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Charrette+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Charrette",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9773853177",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

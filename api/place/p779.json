@@ -1,0 +1,31 @@
+{
+ "id": "p779",
+ "name": "Porta Via",
+ "arr": 4,
+ "addr": "6 Rue de Sévigné, 75004 Paris",
+ "lat": 48.85533,
+ "lng": 2.36196,
+ "metro": "Saint-Paul (Le Marais) (1) ~70 m",
+ "hood": [
+  "marais",
+  "bastille",
+  "ile-saint-louis-notre-dame"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Porta+Via+Paris",
+ "cl": "arr-4",
+ "lists": [
+  "arr-4"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Porta+Via",
+ "in_lists": [
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

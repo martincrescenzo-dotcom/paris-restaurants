@@ -9,6 +9,23 @@
  "lat": 48.87937,
  "lng": 2.29775,
  "metro": "Ternes (2) ~160 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "takeaway sushi counter with about two tables",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "takeaway-leaning",
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "quick lunch",
+  "takeaway-leaning"
+ ],
  "pid": "ChIJA5VNrZVv5kcRzIAWFA25Clk",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=FUSI+SUSHI&query_place_id=ChIJA5VNrZVv5kcRzIAWFA25Clk",
@@ -35,8 +52,16 @@
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "solo",
+   "conclusion": "takeaway counter with about two tables",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13073033302",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -17,7 +17,8 @@
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mon+Pok%C3%A9&query_place_id=ChIJZa38CCRv5kcRAwSmjGiQGgk",
  "lists": [
-  "poke"
+  "poke",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Mon+Poké&destination_place_id=ChIJZa38CCRv5kcRAwSmjGiQGgk",
  "in_lists": [
@@ -25,6 +26,11 @@
    "id": "poke",
    "name": "TOP MAP POKE",
    "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],

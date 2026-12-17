@@ -9,6 +9,11 @@
  "hood": [
   "nation"
  ],
+ "osm_cuisine": [
+  "italian"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "We-Mo 12:00-14:30,19:00-22:30",
  "pid": "ChIJ_fj09LVz5kcRXqXwO4gBBRQ",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+IMPRONTA&query_place_id=ChIJ_fj09LVz5kcRXqXwO4gBBRQ",
@@ -26,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12174273307",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

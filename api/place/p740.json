@@ -1,0 +1,37 @@
+{
+ "id": "p740",
+ "name": "HANDO Parisian Handroll Vendôme",
+ "arr": 1,
+ "addr": "25 Rue Danielle Casanova, 75001 Paris",
+ "lat": 48.86795,
+ "lng": 2.33149,
+ "metro": "Opéra (3,7,8) ~290 m",
+ "hood": [
+  "opera"
+ ],
+ "osm_cuisine": [
+  "sushi"
+ ],
+ "opening_hours_osm": "Mo-Fr 12:00-15:00; 19:30-23:00; Sa-Su 12:30-17:00; 19:30-23:00",
+ "late_night": true,
+ "website": "https://www.hando-paris.com/vendome",
+ "maps": "https://www.google.com/maps/search/?api=1&query=HANDO+Parisian+Handroll+Vend%C3%B4me+Paris",
+ "cl": "arr-1",
+ "lists": [
+  "arr-1"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=HANDO+Parisian+Handroll+Vendôme",
+ "in_lists": [
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13241421412",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

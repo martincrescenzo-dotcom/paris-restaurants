@@ -9,6 +9,11 @@
  "hood": [
   "batignolles"
  ],
+ "osm_cuisine": [
+  "crepe"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-22:30",
  "pid": "ChIJPbYwrbFv5kcR9EeepC0ts60",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Maxence&query_place_id=ChIJPbYwrbFv5kcR9EeepC0ts60",
@@ -26,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5157524350",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -30,6 +30,12 @@
  "vibes": [
   "sharing plates"
  ],
+ "osm_cuisine": [
+  "french",
+  "tapas"
+ ],
+ "opening_hours_osm": "Tu-Fr 19:00-22:30; Sa-Su 12:00-14:30, 19:00-22:30",
+ "website": "https://www.sourire-restaurant.com/sourire-trousseau-tapas-françaises",
  "pid": "ChIJnbd2JzZz5kcR-g6WNM9ZNsw",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=SOURIRE+TROUSSEAU+tapas+fran%C3%A7aises&query_place_id=ChIJnbd2JzZz5kcR-g6WNM9ZNsw",
@@ -59,5 +65,7 @@
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1197621414",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -6,6 +6,9 @@
  "lat": 48.83846,
  "lng": 2.29709,
  "metro": "Convention (12) ~160 m",
+ "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-23:00",
+ "late_night": true,
+ "website": "https://www.restaurant-alkaram.fr",
  "pid": "ChIJJRmYaRVw5kcRqjvMKFlSNI8",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=AlKaram+Paris+75015&query_place_id=ChIJJRmYaRVw5kcRqjvMKFlSNI8",
@@ -23,5 +26,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9623068748",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -14,6 +14,11 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "lebanese"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
  "pid": "ChIJefdti7xv5kcRgz6Tvah0-Xw",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw",
@@ -37,5 +42,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5955576886",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,15 @@
  "lat": 48.83125,
  "lng": 2.32406,
  "metro": "Alésia (4) ~410 m",
+ "osm_cuisine": [
+  "ramen"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-22:30",
+ "website": "https://www.ramenwang.fr",
  "pid": "ChIJOVhA5XRx5kcRzbgA7UFiWNs",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=RAMEN+WANG&query_place_id=ChIJOVhA5XRx5kcRzbgA7UFiWNs",
@@ -26,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10202455461",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

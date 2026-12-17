@@ -14,11 +14,19 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "fish_and_chips"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "diet_vegetarian": "no",
+ "opening_hours_osm": "Mo-Sa 12:00-15:00, 19:00-22:00",
  "pid": "ChIJIYlShxdu5kcRsfCuNM60TpM",
  "cl": "seafood",
  "maps": "https://www.google.com/maps/search/?api=1&query=Johana%27s+Fish+%26+Chips&query_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM",
  "lists": [
-  "seafood"
+  "seafood",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Johana's+Fish+&+Chips&destination_place_id=ChIJIYlShxdu5kcRsfCuNM60TpM",
  "in_lists": [
@@ -26,10 +34,17 @@
    "id": "seafood",
    "name": "TOP MAP POISSON",
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5075080832",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

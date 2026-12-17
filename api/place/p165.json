@@ -9,6 +9,11 @@
  "hood": [
   "oberkampf"
  ],
+ "osm_cuisine": [
+  "fine_dining"
+ ],
+ "opening_hours_osm": "Tu 19:30-22:30; We-Su 12:00-14:00, 19:30-22:30",
+ "website": "https://acmeparis11.fr/",
  "pid": "ChIJzztiaENt5kcRcdB70FUQ87E",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Acm%C3%A9&query_place_id=ChIJzztiaENt5kcRcdB70FUQ87E",
@@ -38,5 +43,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6575669658",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

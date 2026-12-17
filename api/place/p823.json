@@ -1,0 +1,35 @@
+{
+ "id": "p823",
+ "name": "Le Chien Andalou",
+ "arr": 6,
+ "addr": "19 Rue Littré, 75006 Paris",
+ "lat": 48.84493,
+ "lng": 2.32432,
+ "metro": "Gare Montparnasse (12,13,4,6) ~240 m",
+ "hood": [
+  "montparnasse"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo,Su off; Tu-Th 17:00-23:00; Fr-Sa 12:00-15:00,17:00-24:00",
+ "late_night": true,
+ "website": "http://lechienandalou.fr/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Chien+Andalou+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Chien+Andalou",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12723567551",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

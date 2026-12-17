@@ -11,12 +11,15 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "wheelchair": "limited",
+ "diet_vegetarian": "only",
  "pid": "ChIJS7juq3dv5kcRnPpYcboCQp8",
- "cl": "top-100",
+ "cl": "arr-3",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Eating&query_place_id=ChIJS7juq3dv5kcRnPpYcboCQp8",
  "lists": [
   "top-100",
-  "top-200"
+  "top-200",
+  "arr-3"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Chez+Eating&destination_place_id=ChIJS7juq3dv5kcRnPpYcboCQp8",
  "in_lists": [
@@ -29,10 +32,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12000302758",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,10 +1,20 @@
 {
  "id": "p646",
  "name": "Le Cancan Pigalle",
+ "arr": 9,
+ "lat": 48.88129,
+ "lng": 2.33567,
+ "metro": "Pigalle (12,2) ~180 m",
+ "hood": [
+  "montmartre",
+  "pigalle"
+ ],
+ "outdoor_seating": "yes",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Cancan+Pigalle+Paris",
- "cl": "top-100",
+ "cl": "arr-9",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Cancan+Pigalle",
  "in_lists": [
@@ -12,10 +22,17 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
- "coordinates_source": null,
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10940343814",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

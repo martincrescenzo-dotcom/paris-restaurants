@@ -9,6 +9,7 @@
  "hood": [
   "champs-elysees"
  ],
+ "outdoor_seating": "no",
  "pid": "ChIJNxXvacZv5kcR1O7dbHgSnd8",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=Oscar&query_place_id=ChIJNxXvacZv5kcR1O7dbHgSnd8",
@@ -26,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3811331583",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

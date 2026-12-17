@@ -1,0 +1,34 @@
+{
+ "id": "p833",
+ "name": "Le Jardin Saint-Germain",
+ "arr": 6,
+ "addr": "9 Rue de l'Éperon, 75006 Paris",
+ "lat": 48.8526,
+ "lng": 2.34068,
+ "metro": "Odéon (10,4) ~70 m",
+ "hood": [
+  "saint-germain-des-pres",
+  "quartier-latin",
+  "saint-michel"
+ ],
+ "opening_hours_osm": "Tu-Sa 12:00-15:00,19:00-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Jardin+Saint-Germain+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Jardin+Saint-Germain",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6742366578",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

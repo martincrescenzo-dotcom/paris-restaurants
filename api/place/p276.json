@@ -6,6 +6,36 @@
  "lat": 48.84624,
  "lng": 2.40621,
  "metro": "Porte de Vincennes (1) ~180 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "business lunch in a refined couscous setting",
+   "band": "€€",
+   "vibes": [
+    "cozy"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kids menus, families with children",
+   "band": "€€",
+   "vibes": [
+    "cozy"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "vibes": [
+  "cozy"
+ ],
+ "kids": "kids menus, families with children",
+ "evidence_reviews": 5,
+ "osm_cuisine": [
+  "french"
+ ],
+ "wheelchair": "limited",
+ "opening_hours_osm": "Mo-Su 08:00-24:00+",
+ "late_night": true,
  "pid": "ChIJbz1dsQBz5kcRCXX_mRMBRT8",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=LA+SORBONNE&query_place_id=ChIJbz1dsQBz5kcRCXX_mRMBRT8",
@@ -26,8 +56,21 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business",
+   "conclusion": "business lunch in a refined setting",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids menus, families with children",
+   "supporting_reviews": 4
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4978359929",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

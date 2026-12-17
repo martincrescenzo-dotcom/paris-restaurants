@@ -13,6 +13,11 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "opening_hours_osm": "Mo 10:00-19:00; Tu-We 10:00-20:00; Th-Fr 10:00-20:30; Sa 10:00-13:00,16:30-20:00",
+ "website": "https://gareauxvins.com",
  "pid": "ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
  "cl": "wine",
  "maps": "https://www.google.com/maps/search/?api=1&query=Gare+Aux+Vins&query_place_id=ChIJy5vy_Gpz5kcRcSaNTmqlPxE",
@@ -36,5 +41,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/534910294",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

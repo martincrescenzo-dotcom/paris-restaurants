@@ -9,11 +9,15 @@
  "lat": 48.84239,
  "lng": 2.34969,
  "metro": "Place Monge (7) ~190 m",
+ "osm_cuisine": [
+  "burger"
+ ],
  "pid": "ChIJ0ff45lRx5kcRMKbxY7P4RtU",
  "cl": "burgers",
  "maps": "https://www.google.com/maps/search/?api=1&query=Il+%C3%A9tait+un+burger...&query_place_id=ChIJ0ff45lRx5kcRMKbxY7P4RtU",
  "lists": [
-  "burgers"
+  "burgers",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Il+était+un+burger...&destination_place_id=ChIJ0ff45lRx5kcRMKbxY7P4RtU",
  "in_lists": [
@@ -21,10 +25,17 @@
    "id": "burgers",
    "name": "TOP MAP BURGERS",
    "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9843859462",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

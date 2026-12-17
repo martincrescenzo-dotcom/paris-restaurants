@@ -1,0 +1,40 @@
+{
+ "id": "p750",
+ "name": "Big Black Cook",
+ "arr": 2,
+ "addr": "5 Rue Tiquetonne, 75002 Paris",
+ "lat": 48.86435,
+ "lng": 2.34973,
+ "metro": "Étienne Marcel (4) ~40 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil"
+ ],
+ "osm_cuisine": [
+  "caribbean"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "12:00-22:00",
+ "reservation_osm": "yes",
+ "website": "https://bigblackcook.shop",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Big+Black+Cook+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Big+Black+Cook",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3575298897",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

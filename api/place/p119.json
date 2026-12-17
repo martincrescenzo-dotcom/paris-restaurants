@@ -12,6 +12,10 @@
  "hood": [
   "gare-du-nord"
  ],
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Mo,Tu 09:00-18:00, We-Fr 09:00-22:00, Sa 10:00-22:00",
+ "website": "https://leandres.paris/",
  "pid": "ChIJsWuZXmpu5kcRTPc_JcoDhFU",
  "cl": "brunch",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A9andr%C3%A9s+happy+food+%26+coffee+roaster&query_place_id=ChIJsWuZXmpu5kcRTPc_JcoDhFU",
@@ -29,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BRUNCH — https://maps.app.goo.gl/eaJDX2V5Mq5ju1Uy8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4879421221",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

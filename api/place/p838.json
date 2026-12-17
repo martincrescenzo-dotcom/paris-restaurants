@@ -1,0 +1,32 @@
+{
+ "id": "p838",
+ "name": "Naï Naï - Bistrot chic asiatique",
+ "arr": 9,
+ "addr": "93 Rue de la Victoire, 75009 Paris",
+ "lat": 48.87477,
+ "lng": 2.3308,
+ "metro": "Trinité d'Estienne d'Orves (12) ~240 m",
+ "hood": [
+  "saint-lazare",
+  "opera"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Na%C3%AF+Na%C3%AF+-+Bistrot+chic+asiatique+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Naï+Naï+-+Bistrot+chic+asiatique",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2334291864",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

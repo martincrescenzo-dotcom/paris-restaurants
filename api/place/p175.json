@@ -9,6 +9,12 @@
  "lat": 48.85459,
  "lng": 2.38455,
  "metro": "Charonne (9) ~60 m",
+ "osm_cuisine": [
+  "lebanese"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu-Sa 12:00-23:00",
+ "late_night": true,
  "pid": "ChIJiWtVEApy5kcRGNWeyGlkJ4c",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+Beyrouth&query_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c",
@@ -32,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4916526859",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

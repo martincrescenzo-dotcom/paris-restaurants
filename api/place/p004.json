@@ -11,11 +11,16 @@
   "sentier-montorgueil",
   "louvre-palais-royal"
  ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Tu-Sa 12:30-14:00, 19:30-22:00",
+ "reservation_osm": "yes",
+ "website": "https://omardhiab.com/",
  "pid": "ChIJR7fpoO5v5kcRlFje00R0PpI",
- "cl": "top-200",
+ "cl": "arr-1",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Omar+Dhiab&query_place_id=ChIJR7fpoO5v5kcRlFje00R0PpI",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-1"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Restaurant+Omar+Dhiab&destination_place_id=ChIJR7fpoO5v5kcRlFje00R0PpI",
  "in_lists": [
@@ -23,10 +28,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1240426837",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

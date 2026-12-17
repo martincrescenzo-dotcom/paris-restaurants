@@ -13,6 +13,11 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "osm_cuisine": [
+  "crepe"
+ ],
+ "diet_vegetarian": "yes",
+ "website": "https://creperie-le-goeland-daligre.business.site/",
  "pid": "ChIJCXVTXilz5kcRkxKPfrCBznE",
  "cl": "creperies",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Le+Go%C3%A9land+d%27Aligre&query_place_id=ChIJCXVTXilz5kcRkxKPfrCBznE",
@@ -48,5 +53,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9810810520",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

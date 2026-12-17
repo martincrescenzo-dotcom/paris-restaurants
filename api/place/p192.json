@@ -9,6 +9,9 @@
  "hood": [
   "oberkampf"
  ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Tu-Sa",
+ "website": "https://coinpop.fr/",
  "pid": "ChIJ2-yke_Nt5kcRr8iuzqNRqds",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Coin+Pop&query_place_id=ChIJ2-yke_Nt5kcRr8iuzqNRqds",
@@ -26,5 +29,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7726940996",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

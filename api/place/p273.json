@@ -9,6 +9,11 @@
  "lat": 48.84018,
  "lng": 2.39827,
  "metro": "Daumesnil (6,8) ~190 m",
+ "osm_cuisine": [
+  "korean"
+ ],
+ "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00; Su 12:00-14:00",
+ "website": "https://www.kimchistreet.com",
  "pid": "ChIJZ_4OEFpz5kcRaB4-2RBg9Qw",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Kimchi+Street&query_place_id=ChIJZ_4OEFpz5kcRaB4-2RBg9Qw",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/14059982543",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

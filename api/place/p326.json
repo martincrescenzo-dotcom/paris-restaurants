@@ -7,8 +7,17 @@
  "lng": 2.36063,
  "metro": "Tolbiac (7) ~250 m",
  "hood": [
-  "butte-aux-cailles"
+  "butte-aux-cailles",
+  "place-d-italie"
  ],
+ "osm_cuisine": [
+  "tapas"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Tu-Sa 18:30-23:00",
+ "late_night": true,
+ "website": "https://socoaparis.fr/",
  "pid": "ChIJc4qHJyVx5kcR-aVo1GRDJy4",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=SOCOA+-+Bar+a+Tapas&query_place_id=ChIJc4qHJyVx5kcR-aVo1GRDJy4",
@@ -26,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10010511482",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

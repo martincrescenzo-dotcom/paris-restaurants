@@ -9,6 +9,13 @@
  "hood": [
   "oberkampf"
  ],
+ "osm_cuisine": [
+  "crepe",
+  "pancake"
+ ],
+ "opening_hours_osm": "Mo-Th,Su 12:00-23:00; Fr-Sa 12:00-24:00",
+ "late_night": true,
+ "website": "https://www.bernadettegalette.fr/",
  "pid": "ChIJtcsZqpNt5kcRrYnKYFKDBVQ",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=bernadette&query_place_id=ChIJtcsZqpNt5kcRrYnKYFKDBVQ",
@@ -26,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1292272439",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

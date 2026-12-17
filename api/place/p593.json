@@ -20,6 +20,12 @@
   }
  ],
  "max_group": 14,
+ "osm_cuisine": [
+  "ethiopian"
+ ],
+ "opening_hours_osm": "Mo,Tu,Th-Sa 12:00-15:00,18:30-01:00, We,Su 18:30-01:00",
+ "late_night": true,
+ "website": "https://enat-ethioipia-resto.com/",
  "pid": "ChIJvwDvt2Vt5kcRsbXQFTrOETU",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Enat&query_place_id=ChIJvwDvt2Vt5kcRsbXQFTrOETU",
@@ -55,5 +61,7 @@
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6719871940",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

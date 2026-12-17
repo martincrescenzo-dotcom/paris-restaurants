@@ -11,6 +11,13 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "osm_cuisine": [
+  "thai",
+  "vietnamese"
+ ],
+ "opening_hours_osm": "Mo-Fr 11:30-15:00,18:30-21:00",
+ "reservation_osm": "recommended",
+ "website": "https://o-saveur-bar.com/",
  "pid": "ChIJTd19ygVy5kcRMb8Qf58-86k",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=O+Saveur+Bar&query_place_id=ChIJTd19ygVy5kcRMb8Qf58-86k",
@@ -28,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1353062973",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

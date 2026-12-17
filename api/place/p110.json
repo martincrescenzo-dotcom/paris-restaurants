@@ -17,7 +17,8 @@
  "cl": "vegan",
  "maps": "https://www.google.com/maps/search/?api=1&query=Green+Farmer%E2%80%99s&query_place_id=ChIJw2nOM-Rv5kcRkILdyC7xat4",
  "lists": [
-  "vegan"
+  "vegan",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Green+Farmer’s&destination_place_id=ChIJw2nOM-Rv5kcRkILdyC7xat4",
  "in_lists": [
@@ -25,6 +26,11 @@
    "id": "vegan",
    "name": "TOP MAP VEGAN",
    "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],

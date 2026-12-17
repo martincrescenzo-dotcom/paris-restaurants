@@ -9,6 +9,37 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "table of 8 and a larger group noted",
+   "band": "€€€",
+   "vibes": [
+    "sharing plates",
+    "intimate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "intimate birthday dinners",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "sharing plates",
+    "intimate"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "vibes": [
+  "intimate",
+  "sharing plates"
+ ],
+ "max_group": 8,
+ "noise": "fairly noisy acoustics",
+ "evidence_reviews": 7,
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
  "pid": "ChIJNaWNlQ1v5kcREfdDUmhdf4M",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=OYA&query_place_id=ChIJNaWNlQ1v5kcREfdDUmhdf4M",
@@ -35,8 +66,26 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "table of 8 and a larger group",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "birthday",
+   "conclusion": "birthday dinners, intimate setting",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "noise",
+   "conclusion": "fairly noisy acoustics",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3812591363",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

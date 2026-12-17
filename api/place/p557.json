@@ -9,6 +9,57 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "full or partial privatisation for about 20",
+   "band": "€€",
+   "vibes": [
+    "sharing plates",
+    "lively",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "can be privatised for a birthday, about 20–21 guests",
+   "sub": "private",
+   "band": "€€",
+   "vibes": [
+    "sharing plates",
+    "lively",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "date-friendly sharing plates around 20–30 €",
+   "band": "€€",
+   "vibes": [
+    "sharing plates",
+    "lively",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "good for families, high chairs",
+   "band": "€€",
+   "vibes": [
+    "sharing plates",
+    "lively",
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "vibes": [
+  "kids OK",
+  "lively",
+  "sharing plates"
+ ],
+ "max_group": 21,
+ "evidence_reviews": 9,
  "pid": "ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=Sosso+Restaurant&query_place_id=ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
@@ -35,8 +86,26 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "full privatisation for about 20–21, partial about 20",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "birthday",
+   "conclusion": "birthdays, including privatised parties",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "date",
+   "conclusion": "described as good for a date",
+   "supporting_reviews": 1
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12643592705",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -11,10 +11,11 @@
   "louvre-palais-royal"
  ],
  "pid": "ChIJ1YFmqNZv5kcRBAVR2JH8pEo",
- "cl": "top-100",
+ "cl": "arr-1",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pl%C3%A9nitude&query_place_id=ChIJ1YFmqNZv5kcRBAVR2JH8pEo",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-1"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Plénitude&destination_place_id=ChIJ1YFmqNZv5kcRBAVR2JH8pEo",
  "in_lists": [
@@ -22,10 +23,15 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

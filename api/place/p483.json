@@ -9,6 +9,14 @@
  "hood": [
   "batignolles"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
+ "diet_vegetarian": "no",
+ "opening_hours_osm": "Mo-Fr 12:00-14:00; 19:00-22:00",
+ "website": "https://www.rooster-restaurant.com/",
  "pid": "ChIJsz8Sqrpv5kcRm1B61Dpq_t8",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Rooster+par+Fr%C3%A9d%C3%A9ric+Duca&query_place_id=ChIJsz8Sqrpv5kcRm1B61Dpq_t8",
@@ -32,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3743926821",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

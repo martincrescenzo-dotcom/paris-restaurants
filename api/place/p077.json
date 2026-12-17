@@ -16,7 +16,8 @@
  "cl": "seafood",
  "maps": "https://www.google.com/maps/search/?api=1&query=Poissonnerie+Viot&query_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY",
  "lists": [
-  "seafood"
+  "seafood",
+  "arr-6"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Poissonnerie+Viot&destination_place_id=ChIJxU_Ahelx5kcRjHgSF7ySCsY",
  "in_lists": [
@@ -24,6 +25,11 @@
    "id": "seafood",
    "name": "TOP MAP POISSON",
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
  "evidence": [],

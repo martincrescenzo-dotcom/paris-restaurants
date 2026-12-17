@@ -9,6 +9,11 @@
  "lat": 48.82397,
  "lng": 2.36801,
  "metro": "Porte d'Ivry (7) ~310 m",
+ "osm_cuisine": [
+  "asian"
+ ],
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo,We-Sa 12:00-14:30,18:30-22:30",
  "pid": "ChIJ51Tp6V1z5kcRDhULul_3lV0",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pho+Indochine&query_place_id=ChIJ51Tp6V1z5kcRDhULul_3lV0",
@@ -38,5 +43,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4405512602",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

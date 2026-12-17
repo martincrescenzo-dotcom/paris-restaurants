@@ -1,0 +1,31 @@
+{
+ "id": "p747",
+ "name": "Un jour à Peyrassol",
+ "arr": 2,
+ "addr": "13 Rue Vivienne, 75002 Paris",
+ "lat": 48.86814,
+ "lng": 2.33957,
+ "metro": "Bourse (3) ~140 m",
+ "hood": [
+  "opera",
+  "sentier-montorgueil",
+  "louvre-palais-royal"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Un+jour+%C3%A0+Peyrassol+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Un+jour+à+Peyrassol",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

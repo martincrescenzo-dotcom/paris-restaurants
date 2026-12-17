@@ -6,6 +6,12 @@
  "lat": 48.83485,
  "lng": 2.29148,
  "metro": "Porte de Versailles (12) ~370 m",
+ "osm_cuisine": [
+  "indonesian"
+ ],
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30",
  "pid": "ChIJ6SBm4wlx5kcR0L-t9IQUIs8",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Borobudur&query_place_id=ChIJ6SBm4wlx5kcR0L-t9IQUIs8",
@@ -23,5 +29,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4230053590",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

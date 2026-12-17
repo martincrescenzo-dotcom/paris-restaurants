@@ -6,6 +6,13 @@
  "lat": 48.85536,
  "lng": 2.40034,
  "metro": "Buzenval / Avron (2,9) ~380 m",
+ "osm_cuisine": [
+  "african"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Tu-Sa 12:00-15:00, 18:00-23:00; Su 12:00-16:00, 18:00-22:00",
+ "late_night": true,
+ "website": "https://www.wupisi.com/",
  "pid": "ChIJCzk9zRZt5kcRiTuRPOQZkjs",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Wupisi&query_place_id=ChIJCzk9zRZt5kcRiTuRPOQZkjs",
@@ -23,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13240405801",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

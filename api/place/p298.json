@@ -10,8 +10,16 @@
  "lng": 2.35378,
  "metro": "Place d'Italie - Italie 2 (5,6,7) ~180 m",
  "hood": [
-  "butte-aux-cailles"
+  "butte-aux-cailles",
+  "place-d-italie"
  ],
+ "osm_cuisine": [
+  "thai"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "only",
+ "opening_hours_osm": "Mo-Su 11:30-13:30, Mo-Sa 17:30-22:30",
  "pid": "ChIJB4j4dERx5kcRTCKWCbIMQyU",
  "cl": "vegan",
  "maps": "https://www.google.com/maps/search/?api=1&query=Buja+V%C3%A9g%C3%A9tarien&query_place_id=ChIJB4j4dERx5kcRTCKWCbIMQyU",
@@ -35,5 +43,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8439316817",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -6,6 +6,9 @@
  "lat": 48.88818,
  "lng": 2.30647,
  "metro": "Wagram (3) ~500 m",
+ "osm_cuisine": [
+  "french"
+ ],
  "pid": "ChIJA6FPR6Nv5kcRsZaRKh2An3A",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Que+pour+les+Gourmands&query_place_id=ChIJA6FPR6Nv5kcRsZaRKh2An3A",
@@ -23,5 +26,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2836144901",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

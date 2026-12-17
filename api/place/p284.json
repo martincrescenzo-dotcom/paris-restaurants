@@ -10,6 +10,12 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "osm_cuisine": [
+  "brunch"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Th 10:00-16:00; Sa-Su 09:00-17:00",
  "pid": "ChIJJ5uMpz1z5kcRQbTr01qAuoA",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=MARVELY&query_place_id=ChIJJ5uMpz1z5kcRQbTr01qAuoA",
@@ -27,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2587863772",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

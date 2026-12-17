@@ -9,6 +9,7 @@
  "hood": [
   "aligre"
  ],
+ "opening_hours_osm": "Tu-Su 11:30-14:30, 19:30-20:30",
  "pid": "ChIJ__-zAA5y5kcRqLoe0pGwlcw",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=Virtus&query_place_id=ChIJ__-zAA5y5kcRqLoe0pGwlcw",
@@ -26,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2874646167",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

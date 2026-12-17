@@ -6,6 +6,8 @@
  "lat": 48.83022,
  "lng": 2.31366,
  "metro": "Plaisance / Vercingétorix (13) ~180 m",
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
  "pid": "ChIJw69IlNVx5kcRAELh7PAtSOQ",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=le+petit+plaisir&query_place_id=ChIJw69IlNVx5kcRAELh7PAtSOQ",
@@ -23,5 +25,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1931492402",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

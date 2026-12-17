@@ -1,0 +1,39 @@
+{
+ "id": "p786",
+ "name": "KUMA - Marais",
+ "arr": 4,
+ "addr": "5 Rue des Écouffes, 75004 Paris",
+ "lat": 48.85654,
+ "lng": 2.35831,
+ "metro": "Saint-Paul (Le Marais) (1) ~240 m",
+ "hood": [
+  "marais",
+  "ile-saint-louis-notre-dame"
+ ],
+ "osm_cuisine": [
+  "curry",
+  "japanese"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "maps": "https://www.google.com/maps/search/?api=1&query=KUMA+-+Marais+Paris",
+ "cl": "arr-4",
+ "lists": [
+  "arr-4"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=KUMA+-+Marais",
+ "in_lists": [
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9233565004",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -9,6 +9,11 @@
  "hood": [
   "montmartre"
  ],
+ "osm_cuisine": [
+  "coffee_shop",
+  "regional"
+ ],
+ "opening_hours_osm": "Tu-Sa 12:00-20:00",
  "pid": "ChIJGz626YNv5kcRRdj3PBCsdFg",
  "cl": "top-200",
  "maps": "https://www.google.com/maps/search/?api=1&query=Dicha&query_place_id=ChIJGz626YNv5kcRRdj3PBCsdFg",
@@ -26,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1668688542",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

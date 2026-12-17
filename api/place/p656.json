@@ -6,6 +6,8 @@
  "lat": 48.85491,
  "lng": 2.30564,
  "metro": "École Militaire (8) ~60 m",
+ "opening_hours_osm": "Tu-Fr 12:00-14:30,19:00-22:00; Sa 19:00-22:00",
+ "website": "https://www.milagroparis.com/",
  "pid": "ChIJD00qfklx5kcRjT5AYTaiy_Q",
  "cl": "arr-7",
  "maps": "https://www.google.com/maps/search/?api=1&query=Milagro&query_place_id=ChIJD00qfklx5kcRjT5AYTaiy_Q",
@@ -23,5 +25,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 7 ARRT — https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/582747931",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

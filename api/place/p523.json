@@ -9,6 +9,32 @@
  "lat": 48.89559,
  "lng": 2.34114,
  "metro": "Porte de Clignancourt (4) ~340 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick Egyptian street food, easy for one",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "lively",
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family visits noted",
+   "band": "€",
+   "vibes": [
+    "lively",
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "lively",
+  "quick lunch"
+ ],
  "pid": "ChIJ0X4keohv5kcRp3PnTuv4BsQ",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=Jalaloh+Falafel+%C3%89gyptien&query_place_id=ChIJ0X4keohv5kcRp3PnTuv4BsQ",

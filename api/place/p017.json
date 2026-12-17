@@ -10,11 +10,19 @@
   "opera",
   "louvre-palais-royal"
  ],
+ "osm_cuisine": [
+  "spanish"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "opening_hours_osm": "Mo 12:00-15:00; Tu-Fr 12:00-15:00,18:30-22:00; Sa 18:30-22:00",
+ "website": "https://restaurantpaloma.fr/",
  "pid": "ChIJWbsqDbpv5kcRIwXgwCjQQJ8",
- "cl": "top-200",
+ "cl": "arr-2",
  "maps": "https://www.google.com/maps/search/?api=1&query=PALOMA&query_place_id=ChIJWbsqDbpv5kcRIwXgwCjQQJ8",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=PALOMA&destination_place_id=ChIJWbsqDbpv5kcRIwXgwCjQQJ8",
  "in_lists": [
@@ -22,10 +30,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9034435068",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

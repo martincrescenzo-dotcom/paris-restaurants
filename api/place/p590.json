@@ -10,6 +10,12 @@
   "oberkampf",
   "belleville"
  ],
+ "osm_cuisine": [
+  "french",
+  "local"
+ ],
+ "opening_hours_osm": "Tu-Sa 19:00-22:30",
+ "website": "https://mijot.fr",
  "pid": "ChIJBx2g2-1t5kcRhJeqOiotnhY",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mijo+T&query_place_id=ChIJBx2g2-1t5kcRhJeqOiotnhY",
@@ -27,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12894650901",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

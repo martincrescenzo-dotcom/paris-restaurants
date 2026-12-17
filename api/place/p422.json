@@ -9,6 +9,12 @@
  "lat": 48.85631,
  "lng": 2.27973,
  "metro": "La Muette (9) ~450 m",
+ "osm_cuisine": [
+  "seafood"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu-Sa 10:00-12:00,15:00-18:00",
+ "website": "https://huitres-et-saumons-de-passy.fr/",
  "pid": "ChIJ0_xzNQBw5kcRQhkYhT536L0",
  "cl": "seafood",
  "maps": "https://www.google.com/maps/search/?api=1&query=HSP+La+Table+-+Hu%C3%AEtres+et+Saumons+de+Passy&query_place_id=ChIJ0_xzNQBw5kcRQhkYhT536L0",
@@ -32,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2285384053",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

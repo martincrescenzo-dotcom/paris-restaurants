@@ -1,0 +1,35 @@
+{
+ "id": "p731",
+ "name": "L'Amphi Quai de Seine",
+ "arr": 1,
+ "addr": "23 Av. Victoria, 75001 Paris",
+ "lat": 48.85806,
+ "lng": 2.34596,
+ "metro": "Châtelet (1,11,14,4,7) ~100 m",
+ "hood": [
+  "chatelet-les-halles"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Su 00:00-02:00, 16:00-23:59",
+ "late_night": true,
+ "website": "https://www.privateaser.com/lieu/143-Amphi",
+ "maps": "https://www.google.com/maps/search/?api=1&query=L%27Amphi+Quai+de+Seine+Paris",
+ "cl": "arr-1",
+ "lists": [
+  "arr-1"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=L'Amphi+Quai+de+Seine",
+ "in_lists": [
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11302497269",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

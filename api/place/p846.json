@@ -1,0 +1,35 @@
+{
+ "id": "p846",
+ "name": "Prenzo",
+ "arr": 9,
+ "addr": "73 Rue de Clichy, 75009 Paris",
+ "lat": 48.8821,
+ "lng": 2.32799,
+ "metro": "Place de Clichy (13,2) ~200 m",
+ "hood": [
+  "batignolles"
+ ],
+ "osm_cuisine": [
+  "italian",
+  "italian_pizza"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Prenzo+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Prenzo",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10120462629",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

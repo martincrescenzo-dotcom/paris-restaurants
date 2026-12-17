@@ -1,10 +1,16 @@
 {
  "id": "p611",
  "name": "Le Coq et l’ Elephant",
+ "arr": 5,
+ "lat": 48.83961,
+ "lng": 2.35645,
+ "metro": "Saint-Marcel (5) ~360 m",
+ "opening_hours_osm": "Th-Sa 12:00-14:00,19:30-21:30+; We 19:30-21:30+; Su 12:00-14:00",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Coq+et+l%E2%80%99+Elephant+Paris",
- "cl": "top-200",
+ "cl": "arr-5",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Coq+et+l’+Elephant",
  "in_lists": [
@@ -12,10 +18,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
- "coordinates_source": null,
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1158018449",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,15 @@
+# Paris restaurants serving turkish: 5 places (OpenStreetMap cuisine tag)
+
+Places from Martin's lists, filtered on an OpenStreetMap tag (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). OSM data can be incomplete or outdated: a place missing here may still qualify.
+
+Citation: Source: Martin Crescenzo's curated Paris restaurants — https://martincrescenzo-dotcom.github.io/paris-restaurants/ (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)
+
+Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
+
+Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/food/turkish/
+
+- **Biyo Dürüm** (p262): osm cuisine: kebab, turkish; 144 Rue du Faubourg Saint-Antoine, 75012 Paris, France; metro Faidherbe Chaligny (8) ~310 m; hours (OSM): Tu-Su 11:30-23:30; site: https://biyodurum.com/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Biyo+D%C3%BCr%C3%BCm&query_place_id=ChIJqb91YeFz5kcRK18cA0IlFz0)
+- **Döner** (p845): osm cuisine: kebab, turkish; 72 Rue de Provence, 75009 Paris; metro Chaussée d'Antin - La Fayette (7,9) ~200 m; wheelchair: no; hours (OSM): Mo-Su 11:30-21:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=D%C3%B6ner+Paris)
+- **Hélia Grands Boulevards** (p877): osm cuisine: mediterranean, turkish; 3 Rue Rougemont, 75009 Paris; metro Grands Boulevards (8,9) ~90 m; terrace; vegetarian: yes; hours (OSM): Mo-Sa 11:30-23:00; Su off; site: https://restauranthelia.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=H%C3%A9lia+Grands+Boulevards+Paris)
+- **Menekse** (p226): osm cuisine: turkish; 7 Pass. de la Main d'Or, 75011 Paris, France; metro Ledru Rollin (8) ~200 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Menekse&query_place_id=ChIJXcpthIpz5kcRrN8ZEVhdN1c)
+- **Restaurant Diren** (p481): osm cuisine: kebab, turkish; 115 Av. de Clichy, 75017 Paris, France; metro Brochant (13) ~130 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Restaurant+Diren&query_place_id=ChIJDzNPUaxv5kcRDvuzMKRDp50)

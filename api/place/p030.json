@@ -16,7 +16,8 @@
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Joon+%22Restaurant+N%C3%A9palais%22&query_place_id=ChIJMerciHZv5kcRqR9sjSRR00s",
  "lists": [
-  "asian"
+  "asian",
+  "arr-3"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Joon+\"Restaurant+Népalais\"&destination_place_id=ChIJMerciHZv5kcRqR9sjSRR00s",
  "in_lists": [
@@ -24,10 +25,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3209525521",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -28,6 +28,9 @@
   }
  ],
  "price_band": "€€€",
+ "evidence_reviews": 6,
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
  "pid": "ChIJzSUx4cZv5kcRz726Rm42vOQ",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Quatre-Vingt-Neuf+Batignolles&query_place_id=ChIJzSUx4cZv5kcRz726Rm42vOQ",
@@ -48,8 +51,21 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "used for birthday meals",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "some reviewers describe it as romantic",
+   "supporting_reviews": 2
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8334280598",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

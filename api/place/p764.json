@@ -1,0 +1,31 @@
+{
+ "id": "p764",
+ "name": "Loaf Banh mi Corner",
+ "arr": 3,
+ "addr": "4 Rue du Vertbois, 75003 Paris",
+ "lat": 48.86662,
+ "lng": 2.36009,
+ "metro": "Temple (3) ~50 m",
+ "hood": [
+  "canal-saint-martin",
+  "republique",
+  "strasbourg-saint-denis"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Loaf+Banh+mi+Corner+Paris",
+ "cl": "arr-3",
+ "lists": [
+  "arr-3"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Loaf+Banh+mi+Corner",
+ "in_lists": [
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

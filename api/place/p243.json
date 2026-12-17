@@ -9,6 +9,8 @@
  "hood": [
   "oberkampf"
  ],
+ "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "website": "https://en.ephemera-group.com/stellar-ephemera",
  "pid": "ChIJrbxjimxt5kcR8wRf2dLRao4",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Stellar+Restaurant+-+Ephemera&query_place_id=ChIJrbxjimxt5kcR8wRf2dLRao4",
@@ -26,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11637774069",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

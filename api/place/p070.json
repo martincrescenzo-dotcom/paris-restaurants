@@ -9,11 +9,53 @@
  "hood": [
   "saint-germain-des-pres"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "creative multi-course tasting menus",
+   "band": "€€€€",
+   "vibes": [
+    "tasting menu",
+    "private room",
+    "counter"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday lunches and dinners for a small table",
+   "sub": "small",
+   "band": "€€€€",
+   "vibes": [
+    "tasting menu",
+    "private room",
+    "counter"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "private dining room available",
+   "sub": "private",
+   "band": "€€€€",
+   "vibes": [
+    "tasting menu",
+    "private room",
+    "counter"
+   ]
+  }
+ ],
+ "price_band": "€€€€",
+ "vibes": [
+  "counter",
+  "private room",
+  "tasting menu"
+ ],
+ "evidence_reviews": 4,
  "pid": "ChIJ660fev5x5kcRpI1e5zXVhr8",
- "cl": "top-200",
+ "cl": "arr-6",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ambos+Restaurant&query_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-6"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Ambos+Restaurant&destination_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
  "in_lists": [
@@ -21,10 +63,28 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthday",
+   "conclusion": "birthday lunches and dinners",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "groups",
+   "conclusion": "private dining room available",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9765386733",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

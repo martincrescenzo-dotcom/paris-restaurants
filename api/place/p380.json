@@ -6,6 +6,10 @@
  "lat": 48.84173,
  "lng": 2.30695,
  "metro": "Volontaires (12) ~80 m",
+ "osm_cuisine": [
+  "ethiopian"
+ ],
+ "outdoor_seating": "no",
  "pid": "ChIJT3-ogTlw5kcRFX7OhEWMn9c",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Habesha&query_place_id=ChIJT3-ogTlw5kcRFX7OhEWMn9c",
@@ -23,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4155669397",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

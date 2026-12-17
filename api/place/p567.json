@@ -6,6 +6,9 @@
  "lat": 48.88065,
  "lng": 2.37485,
  "metro": "Bolivar (7bis) ~30 m",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Tu-Fr 12:00-15:00",
  "pid": "ChIJAQDsANxt5kcRMqYiHnxuqBw",
  "cl": "arr-19",
  "maps": "https://www.google.com/maps/search/?api=1&query=ELMA+ET+NAR&query_place_id=ChIJAQDsANxt5kcRMqYiHnxuqBw",
@@ -23,5 +26,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2922523965",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

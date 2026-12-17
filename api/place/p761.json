@@ -1,0 +1,40 @@
+{
+ "id": "p761",
+ "name": "La Petite Bohème",
+ "arr": 2,
+ "addr": "11 Rue Mandar, 75002 Paris",
+ "lat": 48.86569,
+ "lng": 2.34525,
+ "metro": "Sentier (3) ~220 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil"
+ ],
+ "osm_cuisine": [
+  "tapas"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Tu 11:00-15:00; We-Fr 11:00-15:00, 18:00-00:30; Sa 18:00-00:30",
+ "late_night": true,
+ "website": "https://www.restaurantlapetiteboheme.fr/",
+ "maps": "https://www.google.com/maps/search/?api=1&query=La+Petite+Boh%C3%A8me+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=La+Petite+Bohème",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10751910796",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

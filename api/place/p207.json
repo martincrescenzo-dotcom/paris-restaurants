@@ -9,6 +9,8 @@
  "hood": [
   "oberkampf"
  ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
  "pid": "ChIJv543wW5t5kcR7C1QdkZs6XI",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27atelier+Gusto&query_place_id=ChIJv543wW5t5kcR7C1QdkZs6XI",
@@ -26,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8850821796",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

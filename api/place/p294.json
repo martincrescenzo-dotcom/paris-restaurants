@@ -9,6 +9,9 @@
  "hood": [
   "nation"
  ],
+ "opening_hours_osm": "Fr,Su 18:00-23:00, Mo-Th,Sa 11:00-15:00, Mo-Th,Sa 18:00-23:00",
+ "late_night": true,
+ "website": "https://wakandafood.fr",
  "pid": "ChIJ9cxIebxz5kcRlKFpuVusEZg",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=Wakanda+factory+Paris+nation&query_place_id=ChIJ9cxIebxz5kcRlKFpuVusEZg",
@@ -32,5 +35,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12040622083",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

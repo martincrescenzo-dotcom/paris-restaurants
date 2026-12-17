@@ -6,6 +6,10 @@
  "lat": 48.8479,
  "lng": 2.40571,
  "metro": "Porte de Vincennes (1) ~190 m",
+ "osm_cuisine": [
+  "italian"
+ ],
+ "website": "https://becchi.fr/cartes-et-restaurants/",
  "pid": "ChIJodEt3FNz5kcRPoeiv9ekr_U",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Becchi+-+Nation+Cours+de+Vincennes&query_place_id=ChIJodEt3FNz5kcRPoeiv9ekr_U",
@@ -23,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13855747277",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,17 @@
  "lat": 48.82902,
  "lng": 2.32995,
  "metro": "Alésia (4) ~220 m",
+ "osm_cuisine": [
+  "italian",
+  "italian_pizza",
+  "pizza"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "no",
+ "opening_hours_osm": "Tu-Su 11:30-14:30, 18:00-23:30",
+ "late_night": true,
  "pid": "ChIJMTVoVZNx5kcRsEdlOaWBfKI",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Uno+Italian+Pizza&query_place_id=ChIJMTVoVZNx5kcRsEdlOaWBfKI",
@@ -44,5 +55,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2996098149",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

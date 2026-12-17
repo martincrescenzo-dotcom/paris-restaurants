@@ -12,6 +12,12 @@
  "hood": [
   "montmartre"
  ],
+ "osm_cuisine": [
+  "italian"
+ ],
+ "opening_hours_osm": "Mo-Sa 12:00-15:00,19:00-23:00",
+ "late_night": true,
+ "website": "https://amoredafrancesca.fr/",
  "pid": "ChIJbcqNc6Zv5kcR-V2Wt1l0LZ4",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=AMORE+da+Francesca+-+restaurant+pizzeria&query_place_id=ChIJbcqNc6Zv5kcR-V2Wt1l0LZ4",
@@ -35,5 +41,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1674955048",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

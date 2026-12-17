@@ -13,12 +13,20 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "website": "https://commande-en-ligne.laddition.com/commande-en-ligne/sorrento-pizzeria-napoletana",
  "pid": "ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Sorrento+Pizzeria+Napoletana&query_place_id=ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
  "lists": [
   "top-200",
-  "italian"
+  "italian",
+  "arr-3"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Sorrento+Pizzeria+Napoletana&destination_place_id=ChIJJ01e2G9v5kcR1Aj4PD8dNRk",
  "in_lists": [
@@ -31,10 +39,17 @@
    "id": "italian",
    "name": "TOP MAP ITALIEN",
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
+  },
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12744313627",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

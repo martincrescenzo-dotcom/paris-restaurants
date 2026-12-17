@@ -9,11 +9,19 @@
  "hood": [
   "marais"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Su 07:00-02:00",
+ "late_night": true,
+ "website": "https://leju.business.site/",
  "pid": "ChIJ62uOOx1u5kcRhQssBujerII",
- "cl": "top-100",
+ "cl": "arr-4",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Ju%27&query_place_id=ChIJ62uOOx1u5kcRhQssBujerII",
  "lists": [
-  "top-100"
+  "top-100",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Ju'&destination_place_id=ChIJ62uOOx1u5kcRhQssBujerII",
  "in_lists": [
@@ -21,10 +29,17 @@
    "id": "top-100",
    "name": "BIG MAP - TOP 100 RESTAURANTS PARIS",
    "google_maps_list": "https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/599513446",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -6,6 +6,10 @@
  "lat": 48.8757,
  "lng": 2.29672,
  "metro": "Charles de Gaulle - Etoile (1,2,6) ~110 m",
+ "osm_cuisine": [
+  "sandwich"
+ ],
+ "wheelchair": "no",
  "pid": "ChIJbcys6nZv5kcRa3ZxDfbj74Q",
  "cl": "arr-8",
  "maps": "https://www.google.com/maps/search/?api=1&query=Azur+Caf%C3%A9&query_place_id=ChIJbcys6nZv5kcRa3ZxDfbj74Q",
@@ -23,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4153519663",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

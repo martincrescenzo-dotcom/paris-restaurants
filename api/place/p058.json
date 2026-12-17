@@ -14,11 +14,14 @@
   "quartier-latin",
   "ile-saint-louis-notre-dame"
  ],
+ "opening_hours_osm": "Mo-Sa 19:30-22:00, Tu-Sa 12:00-13:30",
+ "website": "https://www.le-vent-darmor.com",
  "pid": "ChIJWzCgvuRx5kcR_y2t62_hwl0",
  "cl": "seafood",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+vent+d%27Armor&query_place_id=ChIJWzCgvuRx5kcR_y2t62_hwl0",
  "lists": [
-  "seafood"
+  "seafood",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+vent+d'Armor&destination_place_id=ChIJWzCgvuRx5kcR_y2t62_hwl0",
  "in_lists": [
@@ -26,10 +29,17 @@
    "id": "seafood",
    "name": "TOP MAP POISSON",
    "google_maps_list": "https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4873410521",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

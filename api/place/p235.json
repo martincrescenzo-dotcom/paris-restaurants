@@ -12,6 +12,11 @@
  "hood": [
   "nation"
  ],
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "outdoor_seating": "yes",
+ "website": "https://pinocchiopizzeria.fr/",
  "pid": "ChIJQyPfFXVz5kcRg8xEsy189oA",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pizza+Pinocchio&query_place_id=ChIJQyPfFXVz5kcRg8xEsy189oA",
@@ -35,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12051667565",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

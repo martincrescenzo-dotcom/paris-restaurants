@@ -6,6 +6,11 @@
  "lat": 48.84499,
  "lng": 2.29723,
  "metro": "Commerce (8) ~240 m",
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00",
+ "website": "http://www.laveraison.fr",
  "pid": "ChIJc6zGyRdw5kcR4uWum3ysiA8",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+V%C3%A9raison&query_place_id=ChIJc6zGyRdw5kcR4uWum3ysiA8",
@@ -23,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1369172433",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -6,6 +6,12 @@
  "lat": 48.85061,
  "lng": 2.30049,
  "metro": "La Motte Picquet - Grenelle (10,6,8) ~190 m",
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "website": "https://www.lacabane47.com/",
  "pid": "ChIJT8URMxlx5kcR4iJW79VLRH0",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Cabane+47&query_place_id=ChIJT8URMxlx5kcR4iJW79VLRH0",
@@ -23,5 +29,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2544195429",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

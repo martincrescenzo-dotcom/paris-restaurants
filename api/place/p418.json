@@ -6,6 +6,9 @@
  "lat": 48.85127,
  "lng": 2.27736,
  "metro": "Mirabeau (10) ~570 m",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Fr 12:00-14:30, 18:30-23:30; Sa 18:30-23:30",
+ "late_night": true,
  "pid": "ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+ma+Poule&query_place_id=ChIJ-2k8-PNx5kcRBMkCb4uIqF8",
@@ -23,5 +26,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6311001055",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

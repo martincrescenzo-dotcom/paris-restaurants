@@ -9,6 +9,11 @@
  "hood": [
   "montmartre"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Tu 19:00-22:00; We-Sa 12:00-14:00,19:00-22:00",
+ "website": "https://www.cocotte-et-tire-bouchon.com/",
  "pid": "ChIJdwVx3ARv5kcReirFuIQaF3w",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cocotte+et+Tire-Bouchon&query_place_id=ChIJdwVx3ARv5kcReirFuIQaF3w",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3650150775",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

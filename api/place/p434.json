@@ -6,6 +6,9 @@
  "lat": 48.86821,
  "lng": 2.29186,
  "metro": "Boissière (6) ~190 m",
+ "osm_cuisine": [
+  "italian"
+ ],
  "pid": "ChIJRaRwLadv5kcRvB58Lez1MNI",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=SOGNO+PARIS&query_place_id=ChIJRaRwLadv5kcRvB58Lez1MNI",
@@ -23,5 +26,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3770824939",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

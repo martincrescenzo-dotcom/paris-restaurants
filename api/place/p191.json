@@ -9,6 +9,13 @@
  "hood": [
   "nation"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "We-Sa 12:15-14:00, 19:15-23:00; Tu 19:15-23:00",
+ "late_night": true,
+ "website": "http://restaurant-clutch.fr",
  "pid": "ChIJmXGkuHhz5kcRyMo3H5jIVeE",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Clutch&query_place_id=ChIJmXGkuHhz5kcRyMo3H5jIVeE",
@@ -26,5 +33,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11533863169",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,15 @@
+# Paris restaurants serving greek: 5 places (OpenStreetMap cuisine tag)
+
+Places from Martin's lists, filtered on an OpenStreetMap tag (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). OSM data can be incomplete or outdated: a place missing here may still qualify.
+
+Citation: Source: Martin Crescenzo's curated Paris restaurants — https://martincrescenzo-dotcom.github.io/paris-restaurants/ (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)
+
+Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
+
+Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/food/greek/
+
+- **Eleni** (p813): osm cuisine: greek; 24 Rue Monge, 75005 Paris; metro Cardinal Lemoine (10) ~40 m; terrace; vegetarian: yes; wheelchair: yes; hours (OSM): Tu-Th 12:00-15:00,18:00-22:30; Fr-Sa 12:00-16:00,18:00-22:30; Su 12:00-16:00,18:00-22:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Eleni+Paris)
+- **Le comptoir de papa** (p348): osm cuisine: greek, mediterranean, persian; 21 Rue de l'Ouest, 75014 Paris, France; metro Gaîté (13) ~190 m; wheelchair: limited; hours (OSM): Mo-Sa 11:00-21:00; site: https://www.lecomptoirdepapa.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+comptoir+de+papa&query_place_id=ChIJwTDREU9x5kcRfjcXXXp8BHY)
+- **Les Delices de Crête** (p280): osm cuisine: greek; 154 Rue du Faubourg Saint-Antoine, 75012 Paris, France; metro Faidherbe Chaligny (8) ~260 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Les+Delices+de+Cr%C3%AAte&query_place_id=ChIJpbHX1A5y5kcR3MIEwUDmW-U)
+- **Pain et Olives "La Crète"** (p361): osm cuisine: greek; 11 Rue d'Odessa, 75014 Paris, France; metro Gare Montparnasse (12,13,4,6) ~150 m; €; hours (OSM): Mo-Sa 10:30-20:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Pain+et+Olives+%22La+Cr%C3%A8te%22&query_place_id=ChIJVVVBbMxx5kcRohc_6HSUYWc)
+- **Spiti Sou** (p820): osm cuisine: greek; 53 Quai des Grands Augustins, 75006 Paris; metro Saint-Michel Notre-Dame (4) ~280 m; hours (OSM): Tu-Th 19:00-24:00, Fr-Sa 19:00-01:00; site: https://www.spitisou.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=Spiti+Sou+Paris)

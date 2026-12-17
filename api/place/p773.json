@@ -1,0 +1,37 @@
+{
+ "id": "p773",
+ "name": "Tanori",
+ "arr": 3,
+ "addr": "12 Rue Volta, 75003 Paris",
+ "lat": 48.86484,
+ "lng": 2.35698,
+ "metro": "Arts et Métiers (11,3) ~70 m",
+ "hood": [
+  "marais",
+  "republique",
+  "strasbourg-saint-denis"
+ ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "outdoor_seating": "yes",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Tanori+Paris",
+ "cl": "arr-3",
+ "lists": [
+  "arr-3"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Tanori",
+ "in_lists": [
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7923610564",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

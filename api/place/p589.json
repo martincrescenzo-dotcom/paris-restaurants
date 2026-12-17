@@ -6,6 +6,7 @@
  "lat": 48.85575,
  "lng": 2.40781,
  "metro": "Maraîchers (9) ~360 m",
+ "diet_vegan": "yes",
  "pid": "ChIJf0K3e-Zt5kcRzS4i3ugZLrw",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mezaia+Orteaux&query_place_id=ChIJf0K3e-Zt5kcRzS4i3ugZLrw",
@@ -23,5 +24,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12174273308",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,6 +9,11 @@
  "hood": [
   "montparnasse"
  ],
+ "osm_cuisine": [
+  "french",
+  "japanese"
+ ],
+ "website": "http://leclosy.com",
  "pid": "ChIJG-Ypy8xx5kcRHZI1UGyum0E",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Clos+Y&query_place_id=ChIJG-Ypy8xx5kcRHZI1UGyum0E",
@@ -26,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/674021607",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,33 @@
+{
+ "id": "p734",
+ "name": "Le Scone Café",
+ "arr": 1,
+ "addr": "14 Quai de la Mégisserie, 75001 Paris",
+ "lat": 48.85813,
+ "lng": 2.34425,
+ "metro": "Pont Neuf (7) ~150 m",
+ "hood": [
+  "chatelet-les-halles"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Fr 12:00-14:30",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Scone+Caf%C3%A9+Paris",
+ "cl": "arr-1",
+ "lists": [
+  "arr-1"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Scone+Café",
+ "in_lists": [
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3481937594",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

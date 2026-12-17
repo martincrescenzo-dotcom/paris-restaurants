@@ -9,6 +9,11 @@
  "lat": 48.85483,
  "lng": 2.26904,
  "metro": "Ranelagh (9) ~110 m",
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "opening_hours_osm": "Mo-Fr 11:30-15:00,18:30-22:30; Sa-Su 18:30-22:30",
+ "website": "https://mozartsushi.business.site",
  "pid": "ChIJv2SxW4V75kcRDK1UmcmSqLE",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=MOZART+SUSHI&query_place_id=ChIJv2SxW4V75kcRDK1UmcmSqLE",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10269169487",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

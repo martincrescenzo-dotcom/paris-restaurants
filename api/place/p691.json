@@ -9,6 +9,12 @@
  "hood": [
   "canal-saint-martin"
  ],
+ "osm_cuisine": [
+  "alsatian"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Tu 19:30-22:30; We-Sa 12:00-14:00,19:30-22:30; Su,Mo off",
+ "website": "https://www.elsass.restaurant/",
  "pid": "ChIJXwO32AVt5kcRXrI_5bT5HaU",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Elsass&query_place_id=ChIJXwO32AVt5kcRXrI_5bT5HaU",
@@ -26,5 +32,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2387361473",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

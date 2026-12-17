@@ -1,0 +1,35 @@
+{
+ "id": "p736",
+ "name": "Campelli",
+ "arr": 1,
+ "addr": "36 Rue Croix des Petits Champs, 75001 Paris",
+ "lat": 48.86428,
+ "lng": 2.34032,
+ "metro": "Palais Royal - Musée Du Louvre (1,7) ~330 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil",
+  "louvre-palais-royal"
+ ],
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:00-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Campelli+Paris",
+ "cl": "arr-1",
+ "lists": [
+  "arr-1"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Campelli",
+ "in_lists": [
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3462158993",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

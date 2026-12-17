@@ -1,0 +1,33 @@
+{
+ "id": "p780",
+ "name": "LA COLLECTIVE PARISIENNE",
+ "arr": 4,
+ "addr": "70 Rue François Miron, 75004 Paris",
+ "lat": 48.8554,
+ "lng": 2.35867,
+ "metro": "Saint-Paul (Le Marais) (1) ~170 m",
+ "hood": [
+  "marais",
+  "ile-saint-louis-notre-dame"
+ ],
+ "opening_hours_osm": "Mo-Sa 12:00-15:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=LA+COLLECTIVE+PARISIENNE+Paris",
+ "cl": "arr-4",
+ "lists": [
+  "arr-4"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=LA+COLLECTIVE+PARISIENNE",
+ "in_lists": [
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8987108153",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

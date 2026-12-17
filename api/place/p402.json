@@ -9,6 +9,9 @@
  "hood": [
   "montparnasse"
  ],
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Fr 12:00-14:30,19:00-22:00",
+ "website": "https://www.parisbogota.fr/",
  "pid": "ChIJV5wZ119x5kcRSHY-JQOHUSA",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Paris+Bogota&query_place_id=ChIJV5wZ119x5kcRSHY-JQOHUSA",
@@ -38,5 +41,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13912579848",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

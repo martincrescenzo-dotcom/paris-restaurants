@@ -9,6 +9,10 @@
  "lat": 48.89584,
  "lng": 2.33782,
  "metro": "Porte de Clignancourt (4) ~540 m",
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "opening_hours_osm": "Mo-Sa 17:45-22:30",
  "pid": "ChIJyfKT8p1v5kcRgtuFmn-iq1E",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pizzeria+La+Tipica&query_place_id=ChIJyfKT8p1v5kcRgtuFmn-iq1E",
@@ -32,5 +36,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/1909223605",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

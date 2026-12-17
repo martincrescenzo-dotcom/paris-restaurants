@@ -6,6 +6,13 @@
  "lat": 48.84014,
  "lng": 2.39039,
  "metro": "Dugommier (6) ~130 m",
+ "osm_cuisine": [
+  "fusion"
+ ],
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Tu-Fr 12:00-14:30; Tu-Fr 17:30-00:30; Sa 12:00-15:00; Sa 17:30-00:30",
+ "late_night": true,
+ "website": "https://zaizaicafe.fr/",
  "pid": "ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=ZA%C3%8F+ZA%C3%8F+CAF%C3%89&query_place_id=ChIJX5rpS8Vz5kcRVS1PP7ZlpZo",
@@ -29,5 +36,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12786058672",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

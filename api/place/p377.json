@@ -6,6 +6,11 @@
  "lat": 48.84483,
  "lng": 2.29636,
  "metro": "Commerce (8) ~180 m",
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "opening_hours_osm": "Tu-Sa 12:00-14:00, 19:00-21:00",
+ "website": "https://www.cheztonton.fr",
  "pid": "ChIJIX0tsMBx5kcRKLLuSDXu2Mc",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Tonton&query_place_id=ChIJIX0tsMBx5kcRKLLuSDXu2Mc",
@@ -23,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13620420901",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

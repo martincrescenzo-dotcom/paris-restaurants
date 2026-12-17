@@ -9,6 +9,11 @@
  "lat": 48.83503,
  "lng": 2.32656,
  "metro": "Denfert Rochereau (4,6) ~440 m",
+ "osm_cuisine": [
+  "asian"
+ ],
+ "wheelchair": "limited",
+ "opening_hours_osm": "Mo-Fr 11:00-20:00; Sa 11:00-16:00",
  "pid": "ChIJH_8AMstx5kcRDS3W59alP0M",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Opla+-+Banh+Mi+%26+more&query_place_id=ChIJH_8AMstx5kcRDS3W59alP0M",
@@ -38,5 +43,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9171129805",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

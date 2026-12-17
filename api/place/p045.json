@@ -13,11 +13,20 @@
   "marais",
   "chatelet-les-halles"
  ],
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "We-Mo 11:00-22:30",
  "pid": "ChIJpe41citv5kcR5-O-UERclxw",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=PHO+SAINT+MARTIN&query_place_id=ChIJpe41citv5kcR5-O-UERclxw",
  "lists": [
-  "asian"
+  "asian",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=PHO+SAINT+MARTIN&destination_place_id=ChIJpe41citv5kcR5-O-UERclxw",
  "in_lists": [
@@ -25,10 +34,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5353492578",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

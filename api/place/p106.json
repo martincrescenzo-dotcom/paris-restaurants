@@ -12,11 +12,18 @@
  "hood": [
   "pigalle"
  ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "opening_hours_osm": "Mo-Sa 12:00-14:30; Mo-We 19:00-22:30; Th 19:00-23:00; Fr-Sa 18:45-23:00; Su 18:45-22:30",
+ "late_night": true,
+ "website": "https://gaijinramenlab.com/",
  "pid": "ChIJI-yAvCxv5kcRBVtWuv2tBAs",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Gaijin+Ramen+-+The+Restaurant&query_place_id=ChIJI-yAvCxv5kcRBVtWuv2tBAs",
  "lists": [
-  "japanese"
+  "japanese",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Gaijin+Ramen+-+The+Restaurant&destination_place_id=ChIJI-yAvCxv5kcRBVtWuv2tBAs",
  "in_lists": [
@@ -24,10 +31,17 @@
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11981144555",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

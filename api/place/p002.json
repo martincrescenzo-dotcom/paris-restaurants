@@ -25,11 +25,17 @@
   "quick lunch"
  ],
  "book_ahead": "small, book ahead",
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Su 12:00-21:30",
  "pid": "ChIJcdQdeONv5kcRkBbsstAd38w",
- "cl": "top-200",
+ "cl": "arr-1",
  "maps": "https://www.google.com/maps/search/?api=1&query=GuLi&query_place_id=ChIJcdQdeONv5kcRkBbsstAd38w",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-1"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=GuLi&destination_place_id=ChIJcdQdeONv5kcRkBbsstAd38w",
  "in_lists": [
@@ -37,6 +43,11 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
   }
  ],
  "evidence": [
@@ -47,6 +58,8 @@
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12098249216",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

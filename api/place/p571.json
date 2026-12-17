@@ -6,6 +6,13 @@
  "lat": 48.88648,
  "lng": 2.38169,
  "metro": "Laumière (5) ~270 m",
+ "osm_cuisine": [
+  "korean"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Fr 11:00-15:00,18:30-24:00; Sa,Su 11:00-24:00",
+ "late_night": true,
+ "website": "https://www.petitgangnam.com/",
  "pid": "ChIJzcVcdd1t5kcRSa0OAbDppMA",
  "cl": "arr-19",
  "maps": "https://www.google.com/maps/search/?api=1&query=Petit+Gangnam&query_place_id=ChIJzcVcdd1t5kcRSa0OAbDppMA",
@@ -23,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11862576819",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

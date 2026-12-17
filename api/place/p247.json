@@ -9,6 +9,10 @@
  "lat": 48.85721,
  "lng": 2.37762,
  "metro": "Voltaire (9) ~190 m",
+ "outdoor_seating": "no",
+ "diet_vegan": "only",
+ "opening_hours_osm": "Tu 19:00-21:30; We-Sa 12:00-13:30, 19:00-21:30",
+ "website": "https://www.the-friendly-kitchen.com/",
  "pid": "ChIJS_Uzo9Vt5kcRw8j6to6AC14",
  "cl": "vegan",
  "maps": "https://www.google.com/maps/search/?api=1&query=the+friendly+kitchen&query_place_id=ChIJS_Uzo9Vt5kcRw8j6to6AC14",
@@ -38,5 +42,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10309310643",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,39 @@
+{
+ "id": "p820",
+ "name": "Spiti Sou",
+ "arr": 6,
+ "addr": "53 Quai des Grands Augustins, 75006 Paris",
+ "lat": 48.85529,
+ "lng": 2.34135,
+ "metro": "Saint-Michel Notre-Dame (4) ~280 m",
+ "hood": [
+  "saint-germain-des-pres",
+  "quartier-latin",
+  "saint-michel"
+ ],
+ "osm_cuisine": [
+  "greek"
+ ],
+ "opening_hours_osm": "Tu-Th 19:00-24:00, Fr-Sa 19:00-01:00",
+ "late_night": true,
+ "website": "https://www.spitisou.fr",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Spiti+Sou+Paris",
+ "cl": "arr-6",
+ "lists": [
+  "arr-6"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Spiti+Sou",
+ "in_lists": [
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4986721620",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

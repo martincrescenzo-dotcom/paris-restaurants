@@ -1,0 +1,38 @@
+{
+ "id": "p744",
+ "name": "Le Minet Galant",
+ "arr": 2,
+ "addr": "8 Rue Monsigny, 75002 Paris",
+ "lat": 48.86867,
+ "lng": 2.33548,
+ "metro": "Quatre Septembre (3) ~120 m",
+ "hood": [
+  "opera",
+  "louvre-palais-royal"
+ ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Tu-Fr 12:00-15:00, Tu 19:00-22:00, We-Sa 19:00-23:00",
+ "late_night": true,
+ "website": "https://www.leminetgalant.com",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Minet+Galant+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Minet+Galant",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/730227420",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

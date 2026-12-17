@@ -9,6 +9,11 @@
  "hood": [
   "batignolles"
  ],
+ "outdoor_seating": "yes",
+ "wheelchair": "yes",
+ "opening_hours_osm": "Mo-Fr 12:00-14:00, We-Fr 19:30-22:00",
+ "reservation_osm": "yes",
+ "website": "https://www.salicorne-batignolles.com/",
  "pid": "ChIJ4-PFEEJv5kcRytYMjbsJrEA",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Salicorne&query_place_id=ChIJ4-PFEEJv5kcRytYMjbsJrEA",
@@ -26,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7888322748",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

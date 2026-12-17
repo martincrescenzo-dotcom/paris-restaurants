@@ -17,6 +17,10 @@
   }
  ],
  "price_band": "€€€",
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "12:00-14:30,18:30-00:30",
+ "late_night": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=TR%C3%82M+130+130+Rue+Saint-Maur%2C+75011+Paris%2C+France",
  "cl": "top-200",
  "lists": [
@@ -33,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5959549888",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

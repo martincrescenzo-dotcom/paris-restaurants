@@ -9,6 +9,14 @@
  "lat": 48.87638,
  "lng": 2.34861,
  "metro": "Poissonnière (7) ~80 m",
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "diet_vegetarian": "yes",
+ "diet_vegan": "yes",
+ "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:00-22:00",
  "pid": "ChIJA4YgkKxv5kcRbVPZpfyuFk0",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Da+Giuseppe+-+Pizzeria+Paris+10&query_place_id=ChIJA4YgkKxv5kcRbVPZpfyuFk0",
@@ -32,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4224614797",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

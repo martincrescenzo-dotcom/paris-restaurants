@@ -12,6 +12,10 @@
    "why": "works for family meals"
   }
  ],
+ "osm_cuisine": [
+  "persian"
+ ],
+ "opening_hours_osm": "Mo-Fr 11:00-22:00",
  "pid": "ChIJa5gHDBpw5kcRxO9VFrbA2KA",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Tiam+-+Chez+Darius&query_place_id=ChIJa5gHDBpw5kcRxO9VFrbA2KA",
@@ -35,5 +39,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/14148269901",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

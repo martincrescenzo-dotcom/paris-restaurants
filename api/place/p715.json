@@ -10,6 +10,8 @@
   "canal-saint-martin",
   "republique"
  ],
+ "opening_hours_osm": "Tu-Sa 19:00-24:00",
+ "late_night": true,
  "pid": "ChIJFfyVFQpu5kcRoIRVV3ihbII",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Babo&query_place_id=ChIJFfyVFQpu5kcRoIRVV3ihbII",
@@ -27,5 +29,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8618044458",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

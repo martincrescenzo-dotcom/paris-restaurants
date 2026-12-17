@@ -6,6 +6,11 @@
  "lat": 48.83776,
  "lng": 2.31134,
  "metro": "Volontaires (12) ~480 m",
+ "osm_cuisine": [
+  "french",
+  "regional"
+ ],
+ "wheelchair": "no",
  "pid": "ChIJ1aA85VJx5kcRH_Jo6mIkLhY",
  "cl": "arr-15",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+15&query_place_id=ChIJ1aA85VJx5kcRH_Jo6mIkLhY",
@@ -23,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/986921184",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

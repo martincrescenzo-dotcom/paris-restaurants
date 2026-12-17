@@ -9,6 +9,12 @@
  "lat": 48.8878,
  "lng": 2.39233,
  "metro": "Porte de Pantin (5) ~80 m",
+ "osm_cuisine": [
+  "asian",
+  "bubble_tea"
+ ],
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Sa 11:30-22:30; Su 11:30-15:00",
  "pid": "ChIJ_bH19fZt5kcR6WYnnEXGo-0",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pok%C3%A9+Go&query_place_id=ChIJ_bH19fZt5kcR6WYnnEXGo-0",
@@ -32,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10076734494",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

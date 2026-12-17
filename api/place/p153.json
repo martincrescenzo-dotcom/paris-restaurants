@@ -13,6 +13,10 @@
   "gare-de-l-est",
   "gare-du-nord"
  ],
+ "osm_cuisine": [
+  "korean"
+ ],
+ "opening_hours_osm": "Mo-Fr 12:00-15:00,18:00-22:00; Sa 12:00-15:00",
  "pid": "ChIJ8cy192Zv5kcR8QxsLhcMITo",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=NAMDO+-+Cuisine+Cor%C3%A9enne&query_place_id=ChIJ8cy192Zv5kcR8QxsLhcMITo",
@@ -36,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11233043984",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

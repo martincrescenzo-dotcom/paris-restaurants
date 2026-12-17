@@ -12,11 +12,17 @@
  "hood": [
   "quartier-latin"
  ],
+ "osm_cuisine": [
+  "regional"
+ ],
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Fr 11:30-20:00; Sa 11:30-15:30",
  "pid": "ChIJOVPMAApx5kcR7mhpciMpp1A",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pok%C3%A9+gourmand&query_place_id=ChIJOVPMAApx5kcR7mhpciMpp1A",
  "lists": [
-  "poke"
+  "poke",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Poké+gourmand&destination_place_id=ChIJOVPMAApx5kcR7mhpciMpp1A",
  "in_lists": [
@@ -24,10 +30,17 @@
    "id": "poke",
    "name": "TOP MAP POKE",
    "google_maps_list": "https://maps.app.goo.gl/KHt474SiHrsKtGSC9"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8679340685",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

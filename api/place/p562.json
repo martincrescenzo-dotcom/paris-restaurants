@@ -6,6 +6,13 @@
  "lat": 48.89026,
  "lng": 2.37942,
  "metro": "Crimée (7) ~180 m",
+ "osm_cuisine": [
+  "african"
+ ],
+ "outdoor_seating": "yes",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Tu-Sa 11:00-15:30, Tu-Sa 18:30-23:00, Su 11:30-19:00",
+ "late_night": true,
  "pid": "ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
  "cl": "arr-19",
  "maps": "https://www.google.com/maps/search/?api=1&query=Boolofood&query_place_id=ChIJpdu2XOJt5kcRQr9Oyy5bnUs",
@@ -23,5 +30,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12762565202",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -9,13 +9,20 @@
  "lat": 48.83705,
  "lng": 2.35092,
  "metro": "Les Gobelins (7) ~170 m",
+ "osm_cuisine": [
+  "thai"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "opening_hours_osm": "Mo-Sa 11:30-15:00, 18:00-22:30",
  "pid": "ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Khonkaen+Udon+Tha%C3%AF%E8%95%89%E5%8F%B6%E6%B3%B0%E9%A4%90&query_place_id=ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
  "lists": [
   "top-100",
   "top-200",
-  "asian"
+  "asian",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Khonkaen+Udon+Thaï蕉叶泰餐&destination_place_id=ChIJf6W7bhNx5kcRzt2KKxn1Jd4",
  "in_lists": [
@@ -33,10 +40,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9995457166",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

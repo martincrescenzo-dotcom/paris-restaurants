@@ -14,6 +14,12 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "lebanese"
+ ],
+ "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-23:00",
+ "late_night": true,
+ "website": "https://www.assanabelparis.com/restaurant/assanabel-republique/",
  "pid": "ChIJHVApmw5u5kcRFxz4fuR4sWQ",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Assanabel+R%C3%A9publique%3A+Cuisine+libanaise&query_place_id=ChIJHVApmw5u5kcRFxz4fuR4sWQ",
@@ -37,5 +43,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5967259477",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

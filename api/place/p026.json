@@ -10,11 +10,16 @@
   "marais",
   "republique"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
+ "website": "https://instinct-paris.com",
  "pid": "ChIJzX94Mqpv5kcR789tzbYvWzc",
- "cl": "top-200",
+ "cl": "arr-3",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+Instinct&query_place_id=ChIJzX94Mqpv5kcR789tzbYvWzc",
  "lists": [
-  "top-200"
+  "top-200",
+  "arr-3"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Bistrot+Instinct&destination_place_id=ChIJzX94Mqpv5kcR789tzbYvWzc",
  "in_lists": [
@@ -22,10 +27,17 @@
    "id": "top-200",
    "name": "BIG MAP TOP 200",
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
+  },
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3373155893",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

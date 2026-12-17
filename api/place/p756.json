@@ -1,0 +1,29 @@
+{
+ "id": "p756",
+ "name": "Made in Italy Capucines",
+ "arr": 2,
+ "addr": "22 Rue des Capucines, 75002 Paris",
+ "lat": 48.8695,
+ "lng": 2.32871,
+ "metro": "Madeleine (12,14,8) ~230 m",
+ "hood": [
+  "opera"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=Made+in+Italy+Capucines+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Made+in+Italy+Capucines",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+}

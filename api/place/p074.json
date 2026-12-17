@@ -11,13 +11,20 @@
  "metro": "Odéon (10,4) ~280 m",
  "hood": [
   "saint-germain-des-pres",
-  "quartier-latin"
+  "quartier-latin",
+  "saint-michel"
  ],
+ "osm_cuisine": [
+  "japanese"
+ ],
+ "outdoor_seating": "no",
+ "opening_hours_osm": "Mo-Sa 11:30-19:00",
  "pid": "ChIJBYerLPlx5kcR4HbxZasUEwY",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=O-Kom%C3%A9+-+Onigiri+Sak%C3%A9+Mochi+-+Epicerie+Japonaise&query_place_id=ChIJBYerLPlx5kcR4HbxZasUEwY",
  "lists": [
-  "japanese"
+  "japanese",
+  "arr-6"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=O-Komé+-+Onigiri+Saké+Mochi+-+Epicerie+Japonaise&destination_place_id=ChIJBYerLPlx5kcR4HbxZasUEwY",
  "in_lists": [
@@ -25,10 +32,17 @@
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "arr-6",
+   "name": "TOP MAP 6 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9887690193",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

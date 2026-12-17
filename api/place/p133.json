@@ -12,11 +12,17 @@
  "hood": [
   "opera"
  ],
+ "osm_cuisine": [
+  "thai"
+ ],
+ "opening_hours_osm": "Mo-Fr 12:00-15:00",
+ "website": "https://www.uglywok.com/",
  "pid": "ChIJ7e_1-cJv5kcR9dTiLd6K_18",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=The+Ugly+Wok&query_place_id=ChIJ7e_1-cJv5kcR9dTiLd6K_18",
  "lists": [
-  "asian"
+  "asian",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=The+Ugly+Wok&destination_place_id=ChIJ7e_1-cJv5kcR9dTiLd6K_18",
  "in_lists": [
@@ -24,10 +30,17 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/6562769648",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

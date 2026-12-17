@@ -13,11 +13,18 @@
   "chatelet-les-halles",
   "louvre-palais-royal"
  ],
+ "osm_cuisine": [
+  "crepe"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "opening_hours_osm": "Su-Mo 12:00-22:00; Tu-Sa 09:30-22:00",
  "pid": "ChIJadj6W_tv5kcRXkz_rc9ZreU",
  "cl": "creperies",
  "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Courtial++la+Cr%C3%AApe&query_place_id=ChIJadj6W_tv5kcRXkz_rc9ZreU",
  "lists": [
-  "creperies"
+  "creperies",
+  "arr-1"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Café+Courtial+la+Crêpe&destination_place_id=ChIJadj6W_tv5kcRXkz_rc9ZreU",
  "in_lists": [
@@ -25,10 +32,17 @@
    "id": "creperies",
    "name": "TOP MAP CREPERIES",
    "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7918282204",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

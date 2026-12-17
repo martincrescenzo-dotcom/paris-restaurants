@@ -6,6 +6,10 @@
  "lat": 48.83278,
  "lng": 2.31805,
  "metro": "Pernety (13) ~170 m",
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "opening_hours_osm": "Mo 12:00-14:30; Tu-Su 12:00-14:30,19:00-22:30",
  "pid": "ChIJWeg4bUtw5kcRBYnpJtzLTEA",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27Arequier&query_place_id=ChIJWeg4bUtw5kcRBYnpJtzLTEA",
@@ -23,5 +27,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5974305587",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

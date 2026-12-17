@@ -6,6 +6,8 @@
  "lat": 48.83226,
  "lng": 2.36874,
  "metro": "Chevaleret (6) ~300 m",
+ "outdoor_seating": "yes",
+ "opening_hours_osm": "Mo-Fr 08:00-20:00",
  "pid": "ChIJeUhAl8Vx5kcRRby12FDm7pk",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=Brasserie+chat+alors&query_place_id=ChIJeUhAl8Vx5kcRRby12FDm7pk",
@@ -23,5 +25,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4382027094",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

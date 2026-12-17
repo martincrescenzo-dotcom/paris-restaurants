@@ -9,6 +9,10 @@
  "hood": [
   "champs-elysees"
  ],
+ "osm_cuisine": [
+  "crepe"
+ ],
+ "website": "https://www.midi12.com/",
  "pid": "ChIJDc1u3opv5kcRd5FIyWrHTk8",
  "cl": "arr-8",
  "maps": "https://www.google.com/maps/search/?api=1&query=Midi12+Champs+Elys%C3%A9es&query_place_id=ChIJDc1u3opv5kcRd5FIyWrHTk8",
@@ -32,5 +36,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13694861401",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

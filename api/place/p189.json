@@ -12,6 +12,9 @@
  "hood": [
   "nation"
  ],
+ "osm_cuisine": [
+  "chinese"
+ ],
  "pid": "ChIJVVmCtXVy5kcRU9QnMDn_5iY",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Ravioli+Chen+Chen&query_place_id=ChIJVVmCtXVy5kcRU9QnMDn_5iY",
@@ -35,5 +38,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12174262341",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

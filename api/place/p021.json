@@ -13,11 +13,17 @@
   "chatelet-les-halles",
   "sentier-montorgueil"
  ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu-Fr 12:00-14:00,18:00-23:00, Sa 18:00-24:00",
+ "late_night": true,
+ "website": "https://www.vinhuit.com",
  "pid": "ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
  "cl": "wine",
  "maps": "https://www.google.com/maps/search/?api=1&query=Vin-Huit+-+Rue+L%C3%A9opold+Bellan&query_place_id=ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
  "lists": [
-  "wine"
+  "wine",
+  "arr-2"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Vin-Huit+-+Rue+Léopold+Bellan&destination_place_id=ChIJsSJ4a7Bv5kcRD7Y0aL1D1I8",
  "in_lists": [
@@ -25,10 +31,17 @@
    "id": "wine",
    "name": "TOP MAP VINS",
    "google_maps_list": "https://maps.app.goo.gl/kBjXrxrsbqbD47ocA"
+  },
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VINS — https://maps.app.goo.gl/kBjXrxrsbqbD47ocA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5180365683",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

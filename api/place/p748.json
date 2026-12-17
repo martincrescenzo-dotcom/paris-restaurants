@@ -1,0 +1,36 @@
+{
+ "id": "p748",
+ "name": "FLUFFY'S - Bakery et brunch",
+ "arr": 2,
+ "addr": "44 Rue de Cléry, 75002 Paris",
+ "lat": 48.8683,
+ "lng": 2.34737,
+ "metro": "Sentier (3) ~110 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "opening_hours_osm": "We-Fr 09:00-18:00; Sa-Su 11:00-18:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=FLUFFY%27S+-+Bakery+et+brunch+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=FLUFFY'S+-+Bakery+et+brunch",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7656125237",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

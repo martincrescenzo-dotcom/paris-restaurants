@@ -13,11 +13,18 @@
   "marais",
   "chatelet-les-halles"
  ],
+ "osm_cuisine": [
+  "crepe",
+  "pancake"
+ ],
+ "wheelchair": "yes",
+ "website": "https://www.creperie-elo.fr/",
  "pid": "ChIJib1UvSpv5kcRMO1kCk6zjb4",
  "cl": "creperies",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Elo&query_place_id=ChIJib1UvSpv5kcRMO1kCk6zjb4",
  "lists": [
-  "creperies"
+  "creperies",
+  "arr-4"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Crêperie+Elo&destination_place_id=ChIJib1UvSpv5kcRMO1kCk6zjb4",
  "in_lists": [
@@ -25,10 +32,17 @@
    "id": "creperies",
    "name": "TOP MAP CREPERIES",
    "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
+  },
+  {
+   "id": "arr-4",
+   "name": "TOP MAP 4 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5363900234",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,32 @@
+{
+ "id": "p887",
+ "name": "Elle&Dee's - Notre-Dame-de-Lorette",
+ "arr": 9,
+ "addr": "1 Rue Bourdaloue, 75009 Paris",
+ "lat": 48.87616,
+ "lng": 2.33845,
+ "metro": "Notre-Dame-de-Lorette (12) ~70 m",
+ "hood": [
+  "pigalle"
+ ],
+ "opening_hours_osm": "Mo-Fr 11:30-15:00,18:45-22:15; Sa,Su 11:30-16:30,17:30-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Elle%26Dee%27s+-+Notre-Dame-de-Lorette+Paris",
+ "cl": "arr-9",
+ "lists": [
+  "arr-9"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Elle&Dee's+-+Notre-Dame-de-Lorette",
+ "in_lists": [
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2485354449",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

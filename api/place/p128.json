@@ -16,7 +16,8 @@
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pho+Saint-Georges&query_place_id=ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
  "lists": [
-  "asian"
+  "asian",
+  "arr-9"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Pho+Saint-Georges&destination_place_id=ChIJy0JJsNpv5kcRKMTlwTDJ_sc",
  "in_lists": [
@@ -24,6 +25,11 @@
    "id": "asian",
    "name": "TOP MAP ASIATIQUE",
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
+  },
+  {
+   "id": "arr-9",
+   "name": "TOP MAP 9 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
  "evidence": [],

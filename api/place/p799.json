@@ -1,0 +1,34 @@
+{
+ "id": "p799",
+ "name": "Terronia",
+ "arr": 5,
+ "addr": "Terronia, 11 Rue des Boulangers, 75005 Paris",
+ "lat": 48.84579,
+ "lng": 2.35389,
+ "metro": "Jussieu (10,7) ~90 m",
+ "hood": [
+  "quartier-latin"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo,Tu,Th-Sa 12:00-14:00,19:00-22:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Terronia+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Terronia",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9667186285",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

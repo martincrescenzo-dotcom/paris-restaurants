@@ -12,6 +12,8 @@
  "hood": [
   "batignolles"
  ],
+ "outdoor_seating": "no",
+ "wheelchair": "limited",
  "pid": "ChIJTSY4lhhv5kcRSw7ZfUxlGN4",
  "cl": "burgers",
  "maps": "https://www.google.com/maps/search/?api=1&query=Les+Fr%C3%A9rots+Burger++bistrot&query_place_id=ChIJTSY4lhhv5kcRSw7ZfUxlGN4",
@@ -35,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/4515215629",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

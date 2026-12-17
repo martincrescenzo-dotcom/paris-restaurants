@@ -1,0 +1,32 @@
+{
+ "id": "p739",
+ "name": "Happy Caffé",
+ "arr": 1,
+ "addr": "214 Rue de Rivoli, 75001 Paris",
+ "lat": 48.8647,
+ "lng": 2.32961,
+ "metro": "Tuileries (1) ~50 m",
+ "hood": [
+  "louvre-palais-royal"
+ ],
+ "wheelchair": "yes",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Happy+Caff%C3%A9+Paris",
+ "cl": "arr-1",
+ "lists": [
+  "arr-1"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Happy+Caffé",
+ "in_lists": [
+  {
+   "id": "arr-1",
+   "name": "TOP MAP 1 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/5133036423",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -6,6 +6,15 @@
  "lat": 48.82792,
  "lng": 2.3308,
  "metro": "Alésia (4) ~270 m",
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "outdoor_seating": "no",
+ "wheelchair": "yes",
+ "diet_vegetarian": "yes",
+ "opening_hours_osm": "Mo-Sa 12:00-15:00,18:00-23:00",
+ "late_night": true,
+ "website": "http://www.momento.rest",
  "pid": "ChIJxUdyvfpx5kcRysE3R-o0sXU",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Azhen&query_place_id=ChIJxUdyvfpx5kcRysE3R-o0sXU",
@@ -23,5 +32,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/2194757220",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

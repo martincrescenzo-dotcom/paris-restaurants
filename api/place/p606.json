@@ -1,6 +1,7 @@
 {
  "id": "p606",
  "name": "Ficelle",
+ "arr": 10,
  "maps": "https://www.google.com/maps/search/?api=1&query=Ficelle+Paris",
  "cl": "arr-10",
  "lists": [

@@ -9,6 +9,25 @@
  "lat": 48.8924,
  "lng": 2.35995,
  "metro": "Marx Dormoy (12) ~210 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "family-run momo spot, calm enough for children",
+   "band": "€",
+   "vibes": [
+    "cozy",
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "vibes": [
+  "cozy",
+  "kids OK"
+ ],
+ "noise": "quiet and calm",
+ "kids": "calm, family-run, kids welcome; a child birthday noted",
+ "evidence_reviews": 2,
  "pid": "ChIJPS_3kFdv5kcR4GwiC7yTM5g",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=TIBET+CORNER&query_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
@@ -35,7 +54,18 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "kids",
+   "conclusion": "calm, family-run, kids welcome; a child birthday noted",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet and calm",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

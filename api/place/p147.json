@@ -13,6 +13,9 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "osm_cuisine": [
+  "french"
+ ],
  "pid": "ChIJT5zam9Vv5kcRHkVDd60OTrs",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Brady+-+Pizzeria+Paris+10&query_place_id=ChIJT5zam9Vv5kcRHkVDd60OTrs",
@@ -36,5 +39,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/13393649228",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

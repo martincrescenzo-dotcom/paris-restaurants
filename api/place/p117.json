@@ -17,6 +17,11 @@
   }
  ],
  "max_group": 14,
+ "osm_cuisine": [
+  "french"
+ ],
+ "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-24:00; Su off",
+ "late_night": true,
  "maps": "https://www.google.com/maps?cid=13303421125804945842",
  "cl": "top-200",
  "lists": [
@@ -39,5 +44,7 @@
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8792927217",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

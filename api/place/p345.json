@@ -6,6 +6,14 @@
  "lat": 48.83312,
  "lng": 2.3243,
  "metro": "Pernety (13) ~430 m",
+ "osm_cuisine": [
+  "fine_dining",
+  "french"
+ ],
+ "wheelchair": "limited",
+ "opening_hours_osm": "Tu-Sa 12:15-15:00,19:30-23:30",
+ "late_night": true,
+ "website": "https://www.kigawa.fr",
  "pid": "ChIJY8JjR7Rx5kcRt-zai-5W7Y0",
  "cl": "arr-14",
  "maps": "https://www.google.com/maps/search/?api=1&query=Kigawa&query_place_id=ChIJY8JjR7Rx5kcRt-zai-5W7Y0",
@@ -23,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7016395688",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

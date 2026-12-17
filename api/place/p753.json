@@ -1,0 +1,34 @@
+{
+ "id": "p753",
+ "name": "MAISON TOTO",
+ "arr": 2,
+ "addr": "5 Rue de la Michodière, 75002 Paris",
+ "lat": 48.86932,
+ "lng": 2.3345,
+ "metro": "Quatre Septembre (3) ~130 m",
+ "hood": [
+  "opera"
+ ],
+ "osm_cuisine": [
+  "sandwich"
+ ],
+ "maps": "https://www.google.com/maps/search/?api=1&query=MAISON+TOTO+Paris",
+ "cl": "arr-2",
+ "lists": [
+  "arr-2"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=MAISON+TOTO",
+ "in_lists": [
+  {
+   "id": "arr-2",
+   "name": "TOP MAP 2 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/12852941929",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

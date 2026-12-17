@@ -1,0 +1,31 @@
+{
+ "id": "p792",
+ "name": "Green Deli",
+ "arr": 5,
+ "addr": "45 Rue Censier, 75005 Paris",
+ "lat": 48.83951,
+ "lng": 2.35074,
+ "metro": "Censier Daubenton (7) ~100 m",
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "opening_hours_osm": "Mo-Su 11:30-21:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Green+Deli+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Green+Deli",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/8116983778",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

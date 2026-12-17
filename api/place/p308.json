@@ -6,6 +6,14 @@
  "lat": 48.8336,
  "lng": 2.37015,
  "metro": "Chevaleret (6) ~210 m",
+ "osm_cuisine": [
+  "regional"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "opening_hours_osm": "Mo 12:00-14:30; Tu 12:00-14:30, 18:00-23:59; We-Th 00:00-00:30, 18:00-23:59; Fr 00:00-02:00, 18:00-23:59; Sa 00:00-02:00",
+ "late_night": true,
+ "website": "https://incubateur-de-fraicheur-restaurant-paris13.eatbu.com/?lang=fr",
  "pid": "ChIJX0Sz2iNy5kcRgJ9WXPmDIXE",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=Incubateur+de+Fra%C3%AEcheur+-BAR-RESTAURANT-TAPAS&query_place_id=ChIJX0Sz2iNy5kcRgJ9WXPmDIXE",
@@ -23,5 +31,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/3711079658",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

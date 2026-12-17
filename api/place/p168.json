@@ -12,6 +12,11 @@
  "hood": [
   "oberkampf"
  ],
+ "osm_cuisine": [
+  "pizza"
+ ],
+ "opening_hours_osm": "Mo-Th 11:30-15:00,18:00-24:00, Fr 11:00-15:00,18:00-24:00, Sa,Su 11:30-15:00,18:00-01:00",
+ "late_night": true,
  "pid": "ChIJb_ib1Ppt5kcRrgHryS8CkwI",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=ARTISANAL+PIZZA&query_place_id=ChIJb_ib1Ppt5kcRrgHryS8CkwI",
@@ -35,5 +40,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9706107764",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

@@ -1,0 +1,31 @@
+{
+ "id": "p794",
+ "name": "Le Duo D & S",
+ "arr": 5,
+ "addr": "3 Rue des Feuillantines, 75005 Paris",
+ "lat": 48.84134,
+ "lng": 2.34307,
+ "metro": "Censier Daubenton (7) ~640 m",
+ "opening_hours_osm": "Mo-Fr 09:00-23:00",
+ "late_night": true,
+ "website": "https://www.leduods.fr",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Le+Duo+D+%26+S+Paris",
+ "cl": "arr-5",
+ "lists": [
+  "arr-5"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Le+Duo+D+&+S",
+ "in_lists": [
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/10807924220",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

@@ -9,11 +9,19 @@
  "lat": 48.84445,
  "lng": 2.35495,
  "metro": "Jussieu (10,7) ~180 m",
+ "osm_cuisine": [
+  "japanese",
+  "poke"
+ ],
+ "opening_hours_osm": "Mo-Sa 11:30-15:00,18:00-23:30",
+ "late_night": true,
+ "website": "https://www.okazaki.fr",
  "pid": "ChIJoxKwXg1x5kcRbcZFRusRhDM",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=Okazaki&query_place_id=ChIJoxKwXg1x5kcRbcZFRusRhDM",
  "lists": [
-  "japanese"
+  "japanese",
+  "arr-5"
  ],
  "directions": "https://www.google.com/maps/dir/?api=1&destination=Okazaki&destination_place_id=ChIJoxKwXg1x5kcRbcZFRusRhDM",
  "in_lists": [
@@ -21,10 +29,17 @@
    "id": "japanese",
    "name": "TOP MAP JAPONAIS",
    "google_maps_list": "https://maps.app.goo.gl/AobvAg8bjKe4M3we7"
+  },
+  {
+   "id": "arr-5",
+   "name": "TOP MAP 5 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9859233495",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

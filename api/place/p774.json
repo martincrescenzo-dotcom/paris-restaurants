@@ -1,0 +1,36 @@
+{
+ "id": "p774",
+ "name": "Santa Lyna",
+ "arr": 3,
+ "addr": "96 Bd de Sébastopol, 75003 Paris",
+ "lat": 48.86671,
+ "lng": 2.35303,
+ "metro": "Réaumur Sébastopol (3,4) ~70 m",
+ "hood": [
+  "chatelet-les-halles",
+  "sentier-montorgueil",
+  "strasbourg-saint-denis"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "limited",
+ "opening_hours_osm": "09:00-17:00",
+ "maps": "https://www.google.com/maps/search/?api=1&query=Santa+Lyna+Paris",
+ "cl": "arr-3",
+ "lists": [
+  "arr-3"
+ ],
+ "directions": "https://www.google.com/maps/dir/?api=1&destination=Santa+Lyna",
+ "in_lists": [
+  {
+   "id": "arr-3",
+   "name": "TOP MAP 3 ARRT",
+   "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
+  }
+ ],
+ "evidence": [],
+ "coordinates_source": "BAN (Etalab open data) geocoding of the address",
+ "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/11904941799",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+}

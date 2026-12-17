@@ -9,6 +9,13 @@
  "lat": 48.83963,
  "lng": 2.33245,
  "metro": "Raspail (4,6) ~140 m",
+ "osm_cuisine": [
+  "chinese"
+ ],
+ "outdoor_seating": "yes",
+ "wheelchair": "no",
+ "opening_hours_osm": "Tu-Sa 12:00-14:30, Mo-Sa 18:00-22:30",
+ "website": "https://yummynoodles.fr/",
  "pid": "ChIJ1SSq7Fpx5kcRMTDSfH9zN9k",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Yummy+Noodles+%E6%B8%94%E7%B1%B3%E9%85%B8%E8%8F%9C%E9%B1%BC+%E5%B7%9D%E8%8F%9C&query_place_id=ChIJ1SSq7Fpx5kcRMTDSfH9zN9k",
@@ -32,5 +39,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/7111581943",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }
