@@ -6,6 +6,51 @@
  "lat": 48.87204,
  "lng": 2.34593,
  "metro": "Grands Boulevards (8,9) ~130 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "business lunches on the lunch menu",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "couples come for the blind tasting menu with pairings",
+   "band": "€€",
+   "vibes": [
+    "quiet",
+    "romantic"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "many small birthday dinners",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "blind tasting menu",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quiet",
+  "romantic"
+ ],
+ "noise": "quiet",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 20,
  "pid": "ChIJOw-KKP9v5kcRi1QDm5ojkXI",
  "cl": "arr-9",
  "maps": "https://www.google.com/maps/search/?api=1&query=BISTROT+KINZO&query_place_id=ChIJOw-KKP9v5kcRi1QDm5ojkXI",
@@ -32,7 +77,33 @@
    "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "business lunches",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays with attentive touches",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "40-80",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

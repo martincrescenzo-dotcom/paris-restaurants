@@ -6,6 +6,31 @@
  "lat": 48.83003,
  "lng": 2.31456,
  "metro": "Plaisance / Vercingétorix (13) ~200 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small Korean spot, solo diners common",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kids mentioned as welcome",
+   "band": "€",
+   "vibes": [
+    "quiet"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quiet"
+ ],
+ "noise": "quiet",
  "osm_cuisine": [
   "korean"
  ],
@@ -32,7 +57,18 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -10,6 +10,33 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "croque-monsieur street food, fast",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quick"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kids kept entertained",
+   "band": "€",
+   "vibes": [
+    "quiet"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quick",
+  "quiet"
+ ],
+ "noise": "quiet",
+ "book_ahead": "no reservations",
  "osm_cuisine": [
   "sandwich"
  ],
@@ -41,7 +68,23 @@
    "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "no reservations",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -12,6 +12,33 @@
  "hood": [
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "birthday group of 8 friends",
+   "sub": "large",
+   "band": "€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "quick lunch between appointments",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quiet"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quiet"
+ ],
+ "max_group": 8,
+ "noise": "quiet",
  "pid": "ChIJa-cJVkdv5kcRJU0sKgX6BAM",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Chefs+%C3%A0+Table&query_place_id=ChIJa-cJVkdv5kcRJU0sKgX6BAM",
@@ -32,7 +59,23 @@
    "google_maps_list": "https://maps.app.goo.gl/sNepwxKuo3ScAdet7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "8",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

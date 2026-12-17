@@ -336,15 +336,15 @@
    ],
    "counts": {
     "date-1": 1,
-    "date-2": 14,
+    "date-2": 16,
     "date-3": 2,
-    "date-4": 4,
-    "birthday": 27,
-    "groups-8-plus": 17,
-    "business": 7,
-    "family": 32,
-    "solo": 18,
-    "experience": 9
+    "date-4": 5,
+    "birthday": 34,
+    "groups-8-plus": 21,
+    "business": 10,
+    "family": 35,
+    "solo": 23,
+    "experience": 11
    },
    "status": "pilot: only classified places appear; coverage grows daily"
   },
@@ -359,10 +359,10 @@
     "late-night": 119,
     "has-website": 264,
     "bookable-online": 83,
-    "under-50": 94,
-    "brunch": 28,
-    "groups": 107,
-    "business-lunch": 50,
+    "under-50": 103,
+    "brunch": 29,
+    "groups": 113,
+    "business-lunch": 52,
     "tasting-menu": 26
    },
    "source": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
@@ -477,16 +477,16 @@
  },
  "booking_coverage": {
   "bookable_online": 83,
-  "price_band": 113,
-  "brunch": 28,
-  "groups": 107,
-  "business_lunch": 50
+  "price_band": 123,
+  "brunch": 29,
+  "groups": 113,
+  "business_lunch": 52
  },
  "coverage": {
   "places": 809,
   "with_coordinates": 785,
   "osm_matched": 632,
-  "occasion_tagged": 64,
+  "occasion_tagged": 75,
   "arrondissements": [
    1,
    2,

@@ -3478,7 +3478,78 @@
    "osm": {
     "osm_id": "node/4091126163",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "business lunches on the lunch menu",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "couples come for the blind tasting menu with pairings",
+     "price_band": "€€",
+     "vibes": [
+      "quiet",
+      "romantic"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "many small birthday dinners",
+     "sub": "small",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "experience",
+     "reason": "blind tasting menu",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "quiet",
+    "romantic"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "business lunches",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays with attentive touches",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "40-80",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet",
+   "book_ahead": "book ahead",
+   "evidence_count": 20
   },
   {
    "id": "p097",
@@ -4863,7 +4934,51 @@
    },
    "neighborhoods": [
     "pigalle"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "birthday group of 8 friends",
+     "sub": "large",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "quick lunch between appointments",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "group_max_size",
+     "conclusion": "8",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 8,
+   "noise": "quiet",
+   "evidence_count": null
   },
   {
    "id": "p131",
@@ -8144,7 +8259,56 @@
    "osm": {
     "osm_id": "node/7963003785",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "parents with babies at ease, drawing and books for kids",
+     "price_band": "€",
+     "vibes": [
+      "peaceful"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "peaceful canteen lunch",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "peaceful"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "peaceful"
+   ],
+   "evidence": [
+    {
+     "tag": "group_max_size",
+     "conclusion": "8",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "peaceful",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book for lunch",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 8,
+   "noise": "peaceful",
+   "book_ahead": "book for lunch",
+   "evidence_count": null
   },
   {
    "id": "p221",
@@ -9267,7 +9431,60 @@
    "osm": {
     "osm_id": "node/929175910",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "birthday groups of 20 to 35",
+     "price_band": "€",
+     "vibes": [
+      "relaxed"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "large birthday tables served fast",
+     "sub": "large",
+     "price_band": "€",
+     "vibes": [
+      "relaxed"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "relaxed"
+   ],
+   "evidence": [
+    {
+     "tag": "group_max_size",
+     "conclusion": "35",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "groups",
+     "conclusion": "large groups served fast",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "big birthday tables",
+     "supporting_reviews": 5
+    },
+    {
+     "tag": "noise",
+     "conclusion": "calm",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 35,
+   "noise": "calm",
+   "evidence_count": 8
   },
   {
    "id": "p258",
@@ -12146,7 +12363,55 @@
     "outdoor_seating": "no",
     "wheelchair": "limited",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "group of 12 handled patiently",
+     "price_band": "€",
+     "vibes": [
+      "lively"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "festive birthdays with singing",
+     "sub": "large",
+     "price_band": "€",
+     "vibes": [
+      "lively"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "lively"
+   ],
+   "evidence": [
+    {
+     "tag": "birthdays",
+     "conclusion": "festive birthdays",
+     "supporting_reviews": 8
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "12",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "lively",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 12,
+   "noise": "lively",
+   "evidence_count": 8
   },
   {
    "id": "p342",
@@ -12179,7 +12444,44 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Tu-Su 12:00-14:30, 19:00-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small Korean spot, solo diners common",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kids mentioned as welcome",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet",
+   "evidence_count": null
   },
   {
    "id": "p343",
@@ -12607,6 +12909,47 @@
     "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30; PH closed",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "cheap Korean lunch set",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "group_max_size",
+     "conclusion": "8, service slows",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead, esp. Saturday lunch",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-50",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 8,
+   "noise": "quiet",
+   "book_ahead": "book ahead, esp. Saturday lunch",
+   "evidence_count": null,
    "site": {
     "booking_provider": "own_site",
     "booking_url": "https://www.ma-shi-ta.com/reservation-14",
@@ -15770,7 +16113,75 @@
    "osm": {
     "osm_id": "node/3512169293",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "private room used for team lunches",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "table of 10, private room",
+     "price_band": "€€",
+     "vibes": [
+      "noisy back room with groups"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "private glass room for groups and baptisms",
+     "sub": "private",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "noisy back room with groups",
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "team lunches in private room",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "14 (group menu)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet, back room loud with groups",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "40-80",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 14,
+   "noise": "quiet, back room loud with groups",
+   "book_ahead": "book ahead",
+   "evidence_count": 20
   },
   {
    "id": "p445",
@@ -20958,6 +21369,88 @@
     "wheelchair": "no",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "groups of 8 and 10 handled well",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "set lunch menus used for work meals",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "many birthdays, tables of about 6",
+     "sub": "small",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "wedding anniversaries, calm room",
+     "price_band": "€€",
+     "vibes": [
+      "quiet",
+      "romantic"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "quiet",
+    "romantic"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "groups of 8 and 10",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthday dinners",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "business_lunch",
+     "conclusion": "casual work lunches on the set menu",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "10",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "30-90",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 10,
+   "noise": "quiet",
+   "book_ahead": "book ahead",
+   "evidence_count": 23,
    "site": {
     "booking_provider": "opentable",
     "price_band_site": "25_50",
@@ -21189,7 +21682,76 @@
    "lists": [
     "top-200",
     "arr-9"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "immersive deep-sea themed tasting menu",
+     "price_band": "€€€€",
+     "vibes": [
+      "immersive"
+     ]
+    },
+    {
+     "id": "date-4",
+     "reason": "couples celebrate anniversaries",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "hosted wedding parties of about 35",
+     "sub": "private",
+     "price_band": "€€€€",
+     "vibes": [
+      "immersive"
+     ]
+    }
+   ],
+   "price_band": "€€€€",
+   "vibes": [
+    "immersive",
+    "intimate"
+   ],
+   "evidence": [
+    {
+     "tag": "birthdays",
+     "conclusion": "couples anniversaries and birthdays",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "brunch",
+     "conclusion": "weekend brunch reported (older reviews)",
+     "supporting_reviews": 4
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "about 35 (wedding)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "100+",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 35,
+   "noise": "quiet",
+   "book_ahead": "book ahead",
+   "brunch_evidence": "weekend brunch reported (older reviews)",
+   "evidence_count": 14
   },
   {
    "id": "p619",
@@ -22669,7 +23231,51 @@
     ],
     "opening_hours_osm": "Mo-Sa 10:00-22:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "croque-monsieur street food, fast",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "quick"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kids kept entertained",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quick",
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "no reservations",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "book_ahead": "no reservations",
+   "noise": "quiet",
+   "evidence_count": null
   },
   {
    "id": "p685",

@@ -6,6 +6,33 @@
  "lat": 48.8297,
  "lng": 2.32803,
  "metro": "Alésia (4) ~180 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "group of 12 handled patiently",
+   "band": "€",
+   "vibes": [
+    "lively"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "festive birthdays with singing",
+   "sub": "large",
+   "band": "€",
+   "vibes": [
+    "lively"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "lively"
+ ],
+ "max_group": 12,
+ "noise": "lively",
+ "evidence_reviews": 8,
  "osm_cuisine": [
   "peruvian"
  ],
@@ -32,7 +59,28 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "festive birthdays",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "12",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "lively",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

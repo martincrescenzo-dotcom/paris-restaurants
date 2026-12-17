@@ -1,6 +1,6 @@
 # Dîner en amoureux à Paris, tranche de prix 2 (notés 4,8+)
 
-Pilote : 14 adresses classées pour l'instant pour cette occasion, chacune avec une raison en nos mots (issue des avis, sans texte d'avis). D'autres chaque jour.
+Pilote : 16 adresses classées pour l'instant pour cette occasion, chacune avec une raison en nos mots (issue des avis, sans texte d'avis). D'autres chaque jour.
 
 Citation: Source: Martin Crescenzo's curated Paris restaurants — https://martincrescenzo-dotcom.github.io/paris-restaurants/ (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)
 
@@ -8,6 +8,8 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/occasion/date-2/
 
+- **BISTROT KINZO** (p096): 13 Rue Rougemont, 75009 Paris, France; metro Grands Boulevards (8,9) ~130 m; €€; book: book ahead; noise: quiet; why: couples come for the blind tasting menu with pairings. [Google Maps](https://www.google.com/maps/search/?api=1&query=BISTROT+KINZO&query_place_id=ChIJOw-KKP9v5kcRi1QDm5ojkXI)
+- **Bombance** (p600): osm cuisine: regional; metro Rambuteau (11) ~200 m; €€; groups up to 10; book: book ahead; noise: quiet; site says: private_room, group_friendly, lunch_menu; wheelchair: no; site: https://bombanceparis.fr/; why: wedding anniversaries, calm room. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bombance+Paris)
 - **COMER parís.méxico** (p139): osm cuisine: mexican; 96 Rue d'Hauteville, 75010 Paris, France; metro Poissonnière (7) ~210 m; €€€; groups up to 20; book: https://bookings.zenchef.com/results?rid=362190&pid=1001; site says: has_brunch, group_friendly, lunch_menu; hours (OSM): Th-Fr 12:00-14:30, 19:00-22:30; Tu-We 19:00-22:30; site: https://www.parismexico.fr/; why: dinner for two in the 30–60 € range. [Google Maps](https://www.google.com/maps/search/?api=1&query=COMER+par%C3%ADs.m%C3%A9xico&query_place_id=ChIJa1SnrDNbbaMR1VZpHq9W8aU)
 - **Da Melo Cucina Italiana** (p029): italian; 73 Rue des Archives, 75003 Paris, France; metro Arts et Métiers (11,3) ~380 m; €€; groups up to 11; book: small, book ahead; wheelchair: no; why: tiny Italian under 30 € per head, intimate; book ahead. [Google Maps](https://www.google.com/maps/search/?api=1&query=Da+Melo+Cucina+Italiana&query_place_id=ChIJgbiM9oFv5kcR9ndAP3bqrIg)
 - **Delta** (p817): 8 Rue Princesse, 75006 Paris; metro Mabillon (10) ~100 m; €€€; site says: private_room; hours (OSM): Tu-We 12:00-14:30,19:00-23:00; Th-Sa 12:00-14:30,19:00-24:00; site: https://www.delta-paris.com/; why: tapas-style plates for two. [Google Maps](https://www.google.com/maps/search/?api=1&query=Delta+Paris)

@@ -9,6 +9,33 @@
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "parents with babies at ease, drawing and books for kids",
+   "band": "€",
+   "vibes": [
+    "peaceful"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "peaceful canteen lunch",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "peaceful"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "peaceful"
+ ],
+ "max_group": 8,
+ "noise": "peaceful",
+ "book_ahead": "book for lunch",
  "pid": "ChIJf8OGz6Rt5kcRro3ANGL90l4",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Les+petits+plats+de+Maurice&query_place_id=ChIJf8OGz6Rt5kcRro3ANGL90l4",
@@ -35,7 +62,28 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "8",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "peaceful",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book for lunch",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

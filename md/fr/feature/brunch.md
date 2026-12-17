@@ -1,4 +1,4 @@
-# Restaurants à Paris avec brunch : 28 adresses
+# Restaurants à Paris avec brunch : 29 adresses
 
 Adresses des listes de Martin, filtrées sur ce que le restaurant indique sur SON site (lien de réservation, prix des menus, brunch, groupes/privatisation, formule midi, menu dégustation) et nos propres tags d'occasion. Non exhaustif.
 
@@ -35,4 +35,5 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/feature/brun
 - **Popu Bistro à Pizza** (p080): italian; osm cuisine: pizza, regional; 12 Rue du Champ de Mars, 75007 Paris, France; metro École Militaire (8) ~180 m; site says: has_brunch, lunch_menu; hours (OSM): Mo-Su 09:30-23:00; site: https://popupizza.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Popu+Bistro+%C3%A0+Pizza&query_place_id=ChIJxQbQmSBw5kcR3YXTtqmlziI)
 - **Restaurant Anne - Place des Vosges, le Pavillon de la Reine** (p768): osm cuisine: french; 28 Pl. des Vosges, 75003 Paris; metro Chemin Vert (8) ~180 m; terrace; book: https://bookings.zenchef.com/results?rid=358340&fullscreen=1; site says: has_brunch, lunch_menu; hours (OSM): Mo-Tu off; We-Sa 12:30-14:00,19:00-21:30; Su 12:30-14:00; site: https://www.pavillon-de-la-reine.com/restaurant-bar. [Google Maps](https://www.google.com/maps/search/?api=1&query=Restaurant+Anne+-+Place+des+Vosges%2C+le+Pavillon+de+la+Reine+Paris)
 - **Restaurant Crocus Paris** (p366): 107 Rue Didot, 75014 Paris, France; metro Plaisance / Vercingétorix (13) ~430 m; €€; book: book ahead; noise: quiet; wheelchair: yes; hours (OSM): Tu-Sa 12:00-14:00,19:00-22:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Restaurant+Crocus+Paris&query_place_id=ChIJRbkdvE1w5kcRSQsmchzUc7A)
+- **Restaurant Quelque part** (p616): €€€€; groups up to 35; book: book ahead; noise: quiet. [Google Maps](https://www.google.com/maps/search/?api=1&query=Restaurant+Quelque+part+Paris)
 - **Rêve de gosse** (p484): 101 Rue Nollet, 75017 Paris, France; metro Pont Cardinet (14) ~190 m; €€; groups up to 12; noise: busy and noisy; terrace; site says: has_brunch, lunch_menu; wheelchair: limited; hours (OSM): Tu-Sa 12:00-15:00, 19:00-23:59. [Google Maps](https://www.google.com/maps/search/?api=1&query=R%C3%AAve+de+gosse&query_place_id=ChIJJ-UL3mlv5kcReaslcLqAr7A)

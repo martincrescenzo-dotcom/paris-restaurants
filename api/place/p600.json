@@ -9,8 +9,44 @@
   "marais",
   "chatelet-les-halles"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups of 8 and 10 handled well",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "set lunch menus used for work meals",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "many birthdays, tables of about 6",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "wedding anniversaries, calm room",
+   "band": "€€",
+   "vibes": [
+    "quiet",
+    "romantic"
+   ]
+  }
+ ],
  "price_band": "€€",
- "price_band_source": "restaurant_website",
+ "price_band_source": "own_classification",
  "price_band_site": "25_50",
  "booking_provider": "opentable",
  "site_signals": [
@@ -18,6 +54,14 @@
   "lunch_menu",
   "private_room"
  ],
+ "vibes": [
+  "quiet",
+  "romantic"
+ ],
+ "max_group": 10,
+ "noise": "quiet",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 23,
  "osm_cuisine": [
   "regional"
  ],
@@ -42,7 +86,43 @@
    "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups of 8 and 10",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "business_lunch",
+   "conclusion": "casual work lunches on the set menu",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "10",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-90",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

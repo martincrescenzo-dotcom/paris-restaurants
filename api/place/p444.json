@@ -6,6 +6,43 @@
  "lat": 48.88524,
  "lng": 2.29321,
  "metro": "Porte de Champerret (3) ~90 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "private room used for team lunches",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "table of 10, private room",
+   "band": "€€",
+   "vibes": [
+    "noisy back room with groups"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "private glass room for groups and baptisms",
+   "sub": "private",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "noisy back room with groups",
+  "quiet"
+ ],
+ "max_group": 14,
+ "noise": "quiet, back room loud with groups",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 20,
  "pid": "ChIJs2-t5DFv5kcRFXfJAOf1YUY",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Champotes&query_place_id=ChIJs2-t5DFv5kcRFXfJAOf1YUY",
@@ -26,7 +63,38 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "team lunches in private room",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "14 (group menu)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet, back room loud with groups",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "40-80",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
