@@ -1,4 +1,4 @@
-# Restaurants in Quartier Latin, Paris: 35 places within ~800 m
+# Restaurants in Quartier Latin, Paris: 34 places within ~800 m
 
 Places from Martin's lists whose address is within about 800 m of Quartier Latin (approximate centre; our own definition, not an official boundary). Nearest metro is shown for each.
 
@@ -9,7 +9,6 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/quartier-latin/
 
 - **Alliance** (p802): 5 Rue de Poissy, 75005 Paris; metro Maubert Mutualité (10) ~370 m; book: https://widget.thefork.com/fr/781aca47-ffa1-483b-9679-aa35e34d2ad3; site says: private_room; hours (OSM): Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed; site: https://www.restaurant-alliance.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Alliance+Paris)
-- **An An** (p789): osm cuisine: vietnamese; 185 Rue St Jacques, 75005 Paris; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Paris)
 - **An An Restaurant Vietnamien** (p047): asian; 185 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs)
 - **Bistro des Lettres** (p048): osm cuisine: french; 52 Bd Saint-Germain, 75005 Paris, France; metro Maubert Mutualité (10) ~120 m; site says: group_friendly; vegetarian: yes; vegan: yes; wheelchair: yes; hours (OSM): Mo-Su 11:45-22:30; site: https://www.bistrodeslettres.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So)
 - **Bobun 210** (p049): asian; 210 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~640 m; wheelchair: limited; hours (OSM): Mo-Sa 11:45-14:30,18:45-22:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bobun+210&query_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU)

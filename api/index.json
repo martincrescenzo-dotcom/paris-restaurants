@@ -66,8 +66,8 @@
   },
   {
    "id": "arrondissement/5",
-   "title": "Best restaurants in Paris 5th (75005): 48 places selected at 4.8+ on Google",
-   "places": 48,
+   "title": "Best restaurants in Paris 5th (75005): 47 places selected at 4.8+ on Google",
+   "places": 47,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/arrondissement/5.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/arrondissement/5/",
@@ -579,8 +579,8 @@
   },
   {
    "id": "neighborhood/quartier-latin",
-   "title": "Restaurants in Quartier Latin, Paris: 35 places within ~800 m",
-   "places": 35,
+   "title": "Restaurants in Quartier Latin, Paris: 34 places within ~800 m",
+   "places": 34,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/neighborhood/quartier-latin.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/quartier-latin.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/quartier-latin/",
@@ -1110,8 +1110,8 @@
   },
   {
    "id": "food/vietnamese",
-   "title": "Paris restaurants serving vietnamese: 20 places (OpenStreetMap cuisine tag)",
-   "places": 20,
+   "title": "Paris restaurants serving vietnamese: 19 places (OpenStreetMap cuisine tag)",
+   "places": 19,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/food/vietnamese.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/vietnamese.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/food/vietnamese/",

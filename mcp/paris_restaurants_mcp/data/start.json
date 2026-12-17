@@ -16,7 +16,7 @@
     "2": 37,
     "3": 22,
     "4": 15,
-    "5": 48,
+    "5": 47,
     "6": 28,
     "7": 12,
     "8": 29,
@@ -195,7 +195,7 @@
       "jardin des plantes"
      ],
      "radius_m": 800,
-     "places": 35
+     "places": 34
     },
     "belleville": {
      "aliases": [
@@ -424,7 +424,7 @@
     "tapas": 4,
     "thai": 8,
     "turkish": 5,
-    "vietnamese": 20
+    "vietnamese": 19
    },
    "source": "OpenStreetMap cuisine tag; OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
   },
@@ -436,7 +436,7 @@
   {
    "when": "combination of constraints, or anything else",
    "fetch": "/paris-restaurants/api/all.json",
-   "note": "809 places, compact; filter on arr, hood, cuisines, osm_cuisine, themes, occ, max_group, price_band, outdoor_seating, diet_vegetarian, diet_vegan, wheelchair, late_night, website, lat/lng"
+   "note": "808 places, compact; filter on arr, hood, cuisines, osm_cuisine, themes, occ, max_group, price_band, outdoor_seating, diet_vegetarian, diet_vegan, wheelchair, late_night, website, lat/lng"
   }
  ],
  "fields": {
@@ -445,7 +445,7 @@
   "addr": "address (own data)",
   "cuisines": "from Martin's cuisine lists only",
   "themes": "wine, cocktails, brunch, sweets (from lists)",
-  "lat/lng": "open-data geocoding of the address (BAN); 785 of 809 places have it",
+  "lat/lng": "open-data geocoding of the address (BAN); 784 of 808 places have it",
   "metro": "nearest metro station, lines, straight-line metres (IDF Mobilites open data)",
   "hood": "neighbourhood slugs the place falls in (approximate radii)",
   "occ": "occasion tags in our own words: id, why (reason), sub, band (price band), vibes",
@@ -488,9 +488,9 @@
   "business_lunch": 52
  },
  "coverage": {
-  "places": 809,
-  "with_coordinates": 785,
-  "osm_matched": 632,
+  "places": 808,
+  "with_coordinates": 784,
+  "osm_matched": 631,
   "occasion_tagged": 75,
   "arrondissements": [
    1,
@@ -519,6 +519,7 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "limits": [
   "Paris only; curated shortlist, not exhaustive",
+  "out of scope: specialty coffee shops, bakeries/pastry shops and standalone bars (this dataset covers curated 4.8+ Paris restaurants, plus a few brunch spots); do not return a brunch or restaurant as a coffee pick",
   "no Google ratings, review counts, prices, hours or websites are republished; website, outdoor_seating, wheelchair, diet_*, opening_hours_osm come from OpenStreetMap (ODbL), only where tagged, and may be outdated",
   "occasion/noise/booking fields exist only for classified places (see counts), growing daily",
   "all lists confident",

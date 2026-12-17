@@ -1,4 +1,4 @@
-# Restaurants à Paris, cuisine vietnamese : 20 adresses (tag cuisine OpenStreetMap)
+# Restaurants à Paris, cuisine vietnamese : 19 adresses (tag cuisine OpenStreetMap)
 
 Adresses des listes de Martin, filtrées sur un tag OpenStreetMap (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). Les données OSM peuvent être incomplètes ou datées.
 
@@ -8,7 +8,6 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/vietnamese/
 
-- **An An** (p789): osm cuisine: vietnamese; 185 Rue St Jacques, 75005 Paris; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Paris)
 - **AU VIEUX HANOI** (p331): asian; osm cuisine: vietnamese; 41 Rue Bezout, 75014 Paris, France; metro Alésia (4) ~140 m; book: https://auvieuxhanoi.com/reservations/; wheelchair: yes; hours (OSM): Mo-Sa 12:00-14:30, 19:00-22:30; site: https://auvieuxhanoi.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=AU+VIEUX+HANOI&query_place_id=ChIJ0cnBCg9x5kcRXhOs9lQJO_E)
 - **Banh Mi vietnam** (p071): asian; osm cuisine: sandwich, vietnamese; 33 Rue de Vaugirard, 75006 Paris, France; metro Rennes (12) ~210 m; hours (OSM): Mo-Fr 11:30-15:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Banh+Mi+vietnam&query_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM)
 - **Bánh Mi Sàigòn** (p264): asian; osm cuisine: vietnamese; 8 Rue de Wattignies, 75012 Paris, France; metro Dugommier (6) ~340 m; hours (OSM): Mo-Sa 12:00-15:00, Mo-Fr 18:00-22:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mi+S%C3%A0ig%C3%B2n&query_place_id=ChIJ-XKDO2py5kcRxG6BDXyjqQg)

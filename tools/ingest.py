@@ -70,7 +70,7 @@ for p in P:
         if len(set(a)) == 1: p["arrondissement"] = a[0]; stats["arr_from_list"] += 1
 # 1b. merge duplicates (same street address + compatible name), e.g. a list copy without place_id
 def addr_key(a):
-    m = re.search(r"75\d{3}", a or ""); st = (a or "").split(",")[0]
+    m = re.search(r"75\d{3}", a or ""); st = re.sub(r"\bste\b", "sainte", re.sub(r"\bst\b", "saint", (a or "").split(",")[0], flags=re.I), flags=re.I)
     return (norm(st), m.group(0)) if m and re.match(r"\s*\d", st) else None
 def nm_ok(a, b):
     na, nb = norm(a), norm(b)
@@ -81,6 +81,7 @@ def merge(keep, dup):
     if not keep.get("place_id") and dup.get("place_id"): keep["place_id"] = dup["place_id"]; keep["maps_url"] = dup.get("maps_url") or keep.get("maps_url")
     if not keep.get("address") and dup.get("address"): keep["address"] = dup["address"]
     if not keep.get("arrondissement") and dup.get("arrondissement"): keep["arrondissement"] = dup["arrondissement"]
+    if not keep.get("osm") and dup.get("osm"): keep["osm"] = dup["osm"]
 rank = lambda p: (0 if p.get("place_id") else 1, -len(p["lists"]), p["id"])
 groups = collections.defaultdict(list)
 for p in P:

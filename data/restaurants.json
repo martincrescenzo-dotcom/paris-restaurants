@@ -1532,7 +1532,8 @@
    "arrondissement": 5,
    "maps_url": "https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs",
    "lists": [
-    "asian"
+    "asian",
+    "arr-5"
    ],
    "place_id": "ChIJGc69W7xx5kcRAvAv71gj8Zs",
    "lat": 48.84535,
@@ -26030,37 +26031,6 @@
      "lunch_menu": true
     },
     "source": "restaurant_website"
-   }
-  },
-  {
-   "id": "p789",
-   "name": "An An",
-   "address": "185 Rue St Jacques, 75005 Paris",
-   "arrondissement": 5,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=An+An+Paris",
-   "lists": [
-    "arr-5"
-   ],
-   "lat": 48.84535,
-   "lng": 2.34261,
-   "coord_source": "BAN (Etalab open data) geocoding of the address",
-   "metro": {
-    "name": "Cluny - La Sorbonne",
-    "lines": [
-     "10"
-    ],
-    "straight_line_m": 650
-   },
-   "neighborhoods": [
-    "quartier-latin"
-   ],
-   "osm": {
-    "osm_id": "node/4040156222",
-    "osm_cuisine": [
-     "vietnamese"
-    ],
-    "outdoor_seating": "no",
-    "osm_type": "restaurant"
    }
   },
   {

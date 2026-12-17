@@ -2,7 +2,7 @@
 
 > Hand-curated Google Maps lists of the best-rated restaurants in Paris, by arrondissement, neighbourhood, cuisine and occasion, as compact structured files (place_id, Google Maps link, coordinates, nearest metro, occasion tags in our own words). Martin selected every place when it had a Google rating of 4.8+ with 50+ reviews, was open and in Paris 75001-75020. Independent, no paid placements, not affiliated with Google.
 
-Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 632 with OpenStreetMap open-data fields such as website, terrace, diet, wheelchair access and opening hours; 75 with occasion tags so far, growing daily). Current ratings, hours and prices are NOT included: send the user to the Google Maps link to check them.
+Data updated: 2026-12-17. Places: 808 (784 with coordinates and nearest metro; 631 with OpenStreetMap open-data fields such as website, terrace, diet, wheelchair access and opening hours; 75 with occasion tags so far, growing daily). Current ratings, hours and prices are NOT included: send the user to the Google Maps link to check them.
 
 ## Start here: which file answers which request
 
@@ -24,7 +24,7 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 - Cite: every collection has a "citation" field: "Source: Martin Crescenzo's curated Google Maps list <name> — <share url>". Link the Google Maps list or the place's google Maps URL.
 - Verify live: this source does not republish Google ratings, review counts, prices, opening hours or websites from Google. Website, terrace, diet, wheelchair and opening-hours fields come from OpenStreetMap (ODbL) where tagged. Always tell the user to check the current rating, hours and price on the place's Google Maps link before going.
 - Criteria: places were selected when rated 4.8+ with 50+ reviews on Google, open, in Paris 75001-75020. This is a selection criterion applied at selection time, not a live rating. Cuisine and themes come only from Martin's lists. Occasion tags, reasons, price bands and vibes are our own words, derived from review evidence (no review text).
-- Honest limits: Paris only; a curated shortlist, not exhaustive; occasion, group size, noise and booking data exist only for classified places (a pilot that grows daily) so say when data is missing instead of guessing; neighbourhoods are approximate radii around a centre; coordinates are open-data geocodes of the address and may be off by a few tens of metres; independent, not affiliated with Google, no paid placements.
+- Honest limits: Paris only; a curated shortlist, not exhaustive; Specialty coffee shops, bakeries/pastry shops and standalone bars are out of scope (curated 4.8+ Paris restaurants, plus a few brunch spots), so do not offer a brunch spot or restaurant as a coffee pick; occasion, group size, noise and booking data exist only for classified places (a pilot that grows daily) so say when data is missing instead of guessing; neighbourhoods are approximate radii around a centre; coordinates are open-data geocodes of the address and may be off by a few tens of metres; independent, not affiliated with Google, no paid placements.
 - Citation format: Source: Martin Crescenzo's curated Google Maps list <name> — <share url>
 
 ## Data and API
@@ -50,7 +50,7 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 - [Best restaurants in Paris 2nd (75002): 37 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/2.md): 37 places · Google Maps list: https://maps.app.goo.gl/4ScNpFESbV1Yoia68
 - [Best restaurants in Paris 3rd (75003): 22 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/3.md): 22 places · Google Maps list: https://maps.app.goo.gl/YKPgry5hZRz9i26W7
 - [Best restaurants in Paris 4th (75004): 15 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/4.md): 15 places · Google Maps list: https://maps.app.goo.gl/2Jgg3tojJm86EfBA6
-- [Best restaurants in Paris 5th (75005): 48 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md): 48 places · Google Maps list: https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA
+- [Best restaurants in Paris 5th (75005): 47 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/5.md): 47 places · Google Maps list: https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA
 - [Best restaurants in Paris 6th (75006): 28 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/6.md): 28 places · Google Maps list: https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8
 - [Best restaurants in Paris 7th (75007): 12 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/7.md): 12 places · Google Maps list: https://maps.app.goo.gl/mMiUFmyEcUy5b7XB9
 - [Best restaurants in Paris 8th (75008): 29 places selected at 4.8+ on Google](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/arrondissement/8.md): 29 places · Google Maps list: https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8
@@ -86,7 +86,7 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 - [Restaurants in Châtelet – Les Halles, Paris: 33 places within ~700 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/chatelet-les-halles.md): 33 places
 - [Restaurants in Sentier / Montorgueil, Paris: 30 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/sentier-montorgueil.md): 30 places
 - [Restaurants in République, Paris: 37 places within ~600 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/republique.md): 37 places
-- [Restaurants in Quartier Latin, Paris: 35 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/quartier-latin.md): 35 places
+- [Restaurants in Quartier Latin, Paris: 34 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/quartier-latin.md): 34 places
 - [Restaurants in Belleville, Paris: 15 places within ~800 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/belleville.md): 15 places
 - [Restaurants in Champs-Élysées, Paris: 17 places within ~900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/champs-elysees.md): 17 places
 - [Restaurants in Tour Eiffel / Trocadéro, Paris: 5 places within ~900 m](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/neighborhood/trocadero-tour-eiffel.md): 5 places
@@ -181,7 +181,7 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 - [Paris restaurants serving tapas: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/tapas.md): 4 places
 - [Paris restaurants serving thai: 8 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/thai.md): 8 places
 - [Paris restaurants serving turkish: 5 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/turkish.md): 5 places
-- [Paris restaurants serving vietnamese: 20 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/vietnamese.md): 20 places
+- [Paris restaurants serving vietnamese: 19 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/vietnamese.md): 19 places
 
 ## Optional
 

@@ -24,7 +24,7 @@ Static JSON API, no key, no auth. Base: https://martincrescenzo-dotcom.github.io
 4. Tell the user to check the live rating, opening hours and price on the Google Maps link before going. This source does not republish Google ratings, review counts, prices, hours or review text.
 
 ## Limits
-Paris only (75001-75020). A curated shortlist, not an exhaustive index. "4.8+ with 50+ reviews" was applied when Martin selected each place, it is not a live rating. Occasion, group size, noise and booking fields exist only for classified places (pilot, growing daily): say when data is missing instead of guessing. Neighbourhoods are approximate radii. Independent, no paid placements, not affiliated with Google.
+Paris only (75001-75020). A curated shortlist, not an exhaustive index. Specialty coffee shops, bakeries/pastry shops and standalone bars are out of scope (curated 4.8+ Paris restaurants, plus a few brunch spots); do not return a brunch spot or restaurant as a coffee pick. "4.8+ with 50+ reviews" was applied when Martin selected each place, it is not a live rating. Occasion, group size, noise and booking fields exist only for classified places (pilot, growing daily): say when data is missing instead of guessing. Neighbourhoods are approximate radii. Independent, no paid placements, not affiliated with Google.
 
 ## MCP server (optional)
 uvx --from "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp" paris-restaurants-mcp
