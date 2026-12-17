@@ -62,6 +62,12 @@
   }
  ],
  "price_band": "€€€€",
+ "price_band_source": "own_classification",
+ "price_band_site": "90_plus",
+ "site_signals": [
+  "group_friendly",
+  "tasting_menu"
+ ],
  "vibes": [
   "counter",
   "intimate"
@@ -125,5 +131,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5003432656",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://akabekorestaurant.com), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 300 EUR"
 }

@@ -6,6 +6,12 @@
  "lat": 48.84039,
  "lng": 2.33509,
  "metro": "Raspail (4,6) ~350 m",
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
+ "site_signals": [
+  "group_friendly"
+ ],
  "osm_cuisine": [
   "chinese"
  ],
@@ -29,5 +35,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5079608827",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://diamantrose.fr/), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 15 EUR"
 }

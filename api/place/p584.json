@@ -9,6 +9,8 @@
  "hood": [
   "nation"
  ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=357782&pid=1001",
+ "booking_provider": "zenchef",
  "osm_cuisine": [
   "mediterranean"
  ],
@@ -43,5 +45,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11005439177",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.kalank-sud.fr/le-restaurant-kalank/), read 2026-12-17",
+ "price_basis": null
 }

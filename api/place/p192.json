@@ -9,6 +9,9 @@
  "hood": [
   "oberkampf"
  ],
+ "site_signals": [
+  "private_room"
+ ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Tu-Sa",
  "website": "https://coinpop.fr/",
@@ -31,5 +34,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/7726940996",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://coinpop.fr/), read 2026-12-17",
+ "price_basis": null
 }

@@ -28,6 +28,7 @@
   }
  ],
  "price_band": "€€€€",
+ "price_band_source": "own_classification",
  "opening_hours_osm": "Tu-Fr 12:00-13:30, Tu-Sa 19:00-21:30",
  "website": "https://www.restaurant-tracé.com",
  "pid": "ChIJlWVr9v9v5kcR2ecnPPpaWF8",

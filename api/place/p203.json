@@ -9,6 +9,10 @@
  "hood": [
   "bastille"
  ],
+ "site_signals": [
+  "group_friendly",
+  "has_brunch"
+ ],
  "osm_cuisine": [
   "cake",
   "coffee_shop",
@@ -39,5 +43,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9368686356",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://thehungryfamily.com/kafkaf/), read 2026-12-17",
+ "price_basis": null
 }

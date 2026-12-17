@@ -13,6 +13,16 @@
   "marais",
   "bastille"
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
+ "booking_url": "https://bookings.zenchef.com/results?rid=357374&pid=1001",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "group_friendly",
+  "private_room",
+  "tasting_menu"
+ ],
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:30,18:00-21:30",
@@ -48,5 +58,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/705299777",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://bbetterparis.fr/), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR"
 }

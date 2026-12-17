@@ -576,9 +576,15 @@
       "schema": {
        "type": "string",
        "enum": [
+        "bookable-online",
+        "brunch",
+        "business-lunch",
+        "groups",
         "has-website",
         "late-night",
         "outdoor-seating",
+        "tasting-menu",
+        "under-50",
         "vegan-options",
         "vegetarian",
         "wheelchair"
@@ -611,9 +617,15 @@
       "schema": {
        "type": "string",
        "enum": [
+        "bookable-online",
+        "brunch",
+        "business-lunch",
+        "groups",
         "has-website",
         "late-night",
         "outdoor-seating",
+        "tasting-menu",
+        "under-50",
         "vegan-options",
         "vegetarian",
         "wheelchair"

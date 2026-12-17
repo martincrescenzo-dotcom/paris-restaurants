@@ -10,6 +10,11 @@
   "canal-saint-martin",
   "oberkampf"
  ],
+ "booking_url": "https://www.deux-restaurant.fr/reservations",
+ "booking_provider": "own_site",
+ "site_signals": [
+  "private_room"
+ ],
  "outdoor_seating": "no",
  "opening_hours_osm": "Tu 19:00-22:00; We-Sa 12:00-15:00,19:00-22:00; Su 12:00-15:00",
  "website": "https://www.deux-restaurant.fr/",
@@ -32,5 +37,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6031800577",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.deux-restaurant.fr/), read 2026-12-17",
+ "price_basis": null
 }

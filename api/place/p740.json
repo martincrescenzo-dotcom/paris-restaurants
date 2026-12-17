@@ -9,6 +9,8 @@
  "hood": [
   "opera"
  ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=367759&pid=1001&fullscreen=1",
+ "booking_provider": "zenchef",
  "osm_cuisine": [
   "sushi"
  ],
@@ -33,5 +35,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13241421412",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.hando-paris.com/vendome), read 2026-12-17",
+ "price_basis": null
 }

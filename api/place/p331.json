@@ -9,6 +9,8 @@
  "lat": 48.82877,
  "lng": 2.32883,
  "metro": "Alésia (4) ~140 m",
+ "booking_url": "https://auvieuxhanoi.com/reservations/",
+ "booking_provider": "own_site",
  "osm_cuisine": [
   "vietnamese"
  ],
@@ -41,5 +43,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/7294855787",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://auvieuxhanoi.com), read 2026-12-17",
+ "price_basis": null
 }

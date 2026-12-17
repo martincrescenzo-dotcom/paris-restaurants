@@ -17,6 +17,7 @@
   }
  ],
  "price_band": "€€",
+ "price_band_source": "own_classification",
  "osm_cuisine": [
   "pizza"
  ],

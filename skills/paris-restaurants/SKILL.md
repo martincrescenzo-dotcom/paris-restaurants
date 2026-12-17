@@ -27,6 +27,8 @@ Paris only (75001-75020). A curated shortlist, not an exhaustive index. "4.8+ wi
 
 ## MCP server (optional)
 uvx --from "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp" paris-restaurants-mcp
-Tools: search_restaurants (arrondissement, neighborhood, cuisine incl. OSM cuisine types, occasion, group_size, price_band, outdoor_seating, vegetarian, vegan, wheelchair, late_night, has_website, metro, near lat/lng), get_list, get_place, start_here.
+Booking: records carry booking_url (direct link from the restaurant's own site) when found; offer it to the user. Feature files for bookable-online, under-50, brunch, groups, business-lunch, tasting-menu.
+
+Tools: search_restaurants (arrondissement, neighborhood, cuisine incl. OSM cuisine types, occasion, group_size, price_band, has_booking, brunch, group_friendly, lunch_menu, outdoor_seating, vegetarian, vegan, wheelchair, late_night, has_website, metro, near lat/lng), get_list, get_place, start_here.
 
 Data: website, terrace, diet, wheelchair and opening-hours fields: © OpenStreetMap contributors (ODbL).

@@ -10,6 +10,13 @@
   "canal-saint-martin",
   "oberkampf"
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
+ "site_signals": [
+  "has_brunch",
+  "lunch_menu"
+ ],
  "osm_cuisine": [
   "french",
   "regional"
@@ -36,5 +43,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/8756496506",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.lerigodon.fr/), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR"
 }

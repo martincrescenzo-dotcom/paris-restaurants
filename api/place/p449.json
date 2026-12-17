@@ -22,6 +22,7 @@
   }
  ],
  "price_band": "€",
+ "price_band_source": "own_classification",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"

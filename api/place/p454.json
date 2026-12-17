@@ -19,6 +19,7 @@
   }
  ],
  "price_band": "€€",
+ "price_band_source": "own_classification",
  "max_group": 15,
  "evidence_reviews": 3,
  "pid": "ChIJDw65z6Rv5kcRUcYNSnmvdPA",

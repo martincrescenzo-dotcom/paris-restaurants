@@ -6,6 +6,15 @@
  "lat": 48.83702,
  "lng": 2.39195,
  "metro": "Dugommier (6) ~280 m",
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
+ "site_signals": [
+  "group_friendly",
+  "has_brunch",
+  "lunch_menu",
+  "private_room"
+ ],
  "osm_cuisine": [
   "arab"
  ],
@@ -30,5 +39,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12697012801",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://berberhygge.fr/), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 18 EUR"
 }

@@ -9,6 +9,11 @@
  "hood": [
   "republique"
  ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=356597&lang=fr&primaryColor=#46adc3",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "has_brunch"
+ ],
  "osm_cuisine": [
   "filipino"
  ],
@@ -35,5 +40,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3254142339",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.bobiparis.com/), read 2026-12-17",
+ "price_basis": null
 }

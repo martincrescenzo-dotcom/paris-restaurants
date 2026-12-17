@@ -17,6 +17,7 @@
   }
  ],
  "price_band": "€€€",
+ "price_band_source": "own_classification",
  "outdoor_seating": "no",
  "wheelchair": "no",
  "opening_hours_osm": "12:00-14:30,18:30-00:30",

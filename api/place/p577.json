@@ -6,6 +6,9 @@
  "lat": 48.8479,
  "lng": 2.40571,
  "metro": "Porte de Vincennes (1) ~190 m",
+ "site_signals": [
+  "lunch_menu"
+ ],
  "osm_cuisine": [
   "italian"
  ],
@@ -29,5 +32,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13855747277",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://becchi.fr/cartes-et-restaurants/), read 2026-12-17",
+ "price_basis": null
 }

@@ -9,6 +9,12 @@
  "hood": [
   "oberkampf"
  ],
+ "booking_url": "https://widget.thefork.com/en/00271e33-9de4-4e12-bd6b-8c6378ea8beb?step=date",
+ "booking_provider": "thefork",
+ "site_signals": [
+  "lunch_menu",
+  "tasting_menu"
+ ],
  "osm_cuisine": [
   "mediterranean"
  ],
@@ -37,5 +43,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3559369222",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://alluma-paris.com), read 2026-12-17",
+ "price_basis": null
 }

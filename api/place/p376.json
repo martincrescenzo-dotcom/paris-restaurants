@@ -9,6 +9,8 @@
  "lat": 48.84699,
  "lng": 2.29884,
  "metro": "La Motte Picquet - Grenelle (10,6,8) ~260 m",
+ "booking_url": "https://chakaiseki-akiyoshi.fr/reserve/",
+ "booking_provider": "own_site",
  "osm_cuisine": [
   "japanese"
  ],
@@ -38,5 +40,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5228002921",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://chakaiseki-akiyoshi.fr), read 2026-12-17",
+ "price_basis": null
 }

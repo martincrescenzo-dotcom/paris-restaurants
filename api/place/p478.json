@@ -28,6 +28,7 @@
   }
  ],
  "price_band": "€€€",
+ "price_band_source": "own_classification",
  "evidence_reviews": 6,
  "outdoor_seating": "no",
  "wheelchair": "yes",

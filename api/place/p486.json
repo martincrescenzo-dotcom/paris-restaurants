@@ -20,6 +20,7 @@
   }
  ],
  "price_band": "€",
+ "price_band_source": "own_classification",
  "pid": "ChIJKdULAVBv5kcRicmEEmQDF9I",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Seoul+Toque&query_place_id=ChIJKdULAVBv5kcRicmEEmQDF9I",

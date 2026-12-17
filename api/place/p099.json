@@ -14,6 +14,9 @@
   "montmartre",
   "pigalle"
  ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
  "osm_cuisine": [
   "kebab"
  ],
@@ -51,5 +54,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4874157926",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.chezcleopatre.fr/), read 2026-12-17",
+ "price_basis": "median of 19 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~17 EUR"
 }

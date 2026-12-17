@@ -131,6 +131,13 @@
     "opening_hours_osm": "Tu-Sa 12:30-14:00, 19:30-22:00",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://omardhiab.com/pages/reserver",
+    "price_band_site": "90_plus",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 168 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -456,6 +463,12 @@
    "osm": {
     "osm_id": "node/11372112840",
     "website": "https://www.maisonmaudain.fr/"
+   },
+   "site": {
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -564,6 +577,15 @@
     ],
     "opening_hours_osm": "12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=363676&pid=1001",
+    "signals": {
+     "private_room": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -597,6 +619,14 @@
      "sushi"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=360895&fullscreen=1",
+    "signals": {
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -706,6 +736,11 @@
     ],
     "opening_hours_osm": "Mo-Tu 18:30-22:30; We-Su 12:00-15:00,18:30-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -1026,6 +1061,13 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Tu-We 12:00-14:00; Th-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -1133,6 +1175,15 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo off; Tu-Su 12:00-14:30,19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://yansai.fr/fr/reservations",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -1168,6 +1219,18 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-14:30,18:00-21:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=357374&pid=1001",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -1208,6 +1271,12 @@
     ],
     "wheelchair": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -1475,6 +1544,12 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "Mo-Su 11:45-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -1689,6 +1764,15 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Tu-Sa 18:00-24:00; Su 12:00-22:30",
     "osm_type": "bar"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.sondelaterre.fr/reservation-groupe/",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -1722,6 +1806,11 @@
     "website": "https://www.le-vent-darmor.com",
     "opening_hours_osm": "Mo-Sa 19:30-22:00, Tu-Sa 12:00-13:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.le-vent-darmor.com/reservation/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2172,6 +2261,11 @@
     "website": "https://www.hando-paris.fr",
     "opening_hours_osm": "19:30-23:00, Mo-Fr 12:00-15:00, Sa-Su 12:30-17:00",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.hando-paris.fr/reserver",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2277,6 +2371,11 @@
     ],
     "opening_hours_osm": "12:00-15:00,19:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 24 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~31 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2490,7 +2589,16 @@
      "supporting_reviews": null
     }
    ],
-   "evidence_count": 3
+   "evidence_count": 3,
+   "site": {
+    "price_band_site": "90_plus",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 300 EUR",
+    "signals": {
+     "group_friendly": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p080",
@@ -2525,6 +2633,13 @@
     ],
     "opening_hours_osm": "Mo-Su 09:30-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "has_brunch": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -2588,6 +2703,11 @@
     ],
     "opening_hours_osm": "Mo-Sa 11:45-14:45,18:30-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median of 49 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -3059,6 +3179,15 @@
     ],
     "opening_hours_osm": "Tu-Sa 19:00-21:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=361839&pid=1001",
+    "signals": {
+     "private_room": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -3096,6 +3225,11 @@
     "outdoor_seating": "yes",
     "opening_hours_osm": "Mo-Sa 11:00-22:30",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median of 19 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~17 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -3350,6 +3484,11 @@
     ],
     "opening_hours_osm": "Mo-Sa 12:00-14:30; Mo-We 19:00-22:30; Th 19:00-23:00; Fr-Sa 18:45-23:00; Su 18:45-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://gaijinramenlab.com/reservation",
+    "source": "restaurant_website"
    }
   },
   {
@@ -3755,6 +3894,12 @@
     "diet_vegan": "no",
     "opening_hours_osm": "Mo,Tu 09:00-18:00, We-Fr 09:00-22:00, Sa 10:00-22:00",
     "osm_type": "cafe"
+   },
+   "site": {
+    "signals": {
+     "has_brunch": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -3961,6 +4106,12 @@
     "opening_hours_osm": "Mo-Th 12:00-14:30,19:00-22:30; Fr 12:00-14:30,19:00-23:15; Sa 12:00-15:15,19:00-23:15; Su 12:00-15:30,19:00-22:30",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -3998,6 +4149,15 @@
     "diet_vegetarian": "no",
     "opening_hours_osm": "Tu-Fr 12:15-14:00, 19:15-22:00; Sa 19:15-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -4210,6 +4370,14 @@
     ],
     "opening_hours_osm": "Mo-Fr 12:00-15:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -4279,6 +4447,12 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo off; Tu-Sa 12:15-13:30,19:30-21:30; Su off",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -4375,6 +4549,11 @@
     "osm_id": "node/13191376717",
     "website": "https://almydan.fr/",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 12 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -4472,7 +4651,19 @@
     }
    ],
    "max_group": 20,
-   "evidence_count": 3
+   "evidence_count": 3,
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=362190&pid=1001",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 28 EUR",
+    "signals": {
+     "has_brunch": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p140",
@@ -4684,6 +4875,11 @@
     "diet_vegetarian": "only",
     "diet_vegan": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 10 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~29 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -4805,7 +5001,11 @@
      "supporting_reviews": 8
     }
    ],
-   "evidence_count": 8
+   "evidence_count": 8,
+   "site": {
+    "booking_provider": "zenchef",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p151",
@@ -4840,6 +5040,15 @@
      "italian"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=357200&pid=1001",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -4929,6 +5138,11 @@
     "osm_id": "node/13195359529",
     "website": "https://naturale-paris.fr/",
     "opening_hours_osm": "Mo-Sa 11:30-22:30"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 15 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -5033,6 +5247,14 @@
     ],
     "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?pid=1001&rid=361076",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -5273,6 +5495,19 @@
     ],
     "opening_hours_osm": "Tu 19:30-22:30; We-Su 12:00-14:00, 19:30-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=361043&pid=1001",
+    "price_band_site": "25_50",
+    "price_basis": "median of 22 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~34 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -5337,6 +5572,15 @@
     "opening_hours_osm": "Tu-Fr 12:00-14:30; Sa 19:30-23:30",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://widget.thefork.com/en/00271e33-9de4-4e12-bd6b-8c6378ea8beb?step=date",
+    "signals": {
+     "lunch_menu": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -5501,6 +5745,11 @@
     ],
     "opening_hours_osm": "Mo-Th,Su 12:00-23:00; Fr-Sa 12:00-24:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.bernadettegalette.fr/reservations",
+    "source": "restaurant_website"
    }
   },
   {
@@ -5706,6 +5955,14 @@
     "wheelchair": "no",
     "opening_hours_osm": "Tu-Sa 12:00-14:00, We-Sa 19:00-22:00, Su 12:00-15:00, Mo closed",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=356597&lang=fr&primaryColor=#46adc3",
+    "signals": {
+     "has_brunch": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -5878,7 +6135,12 @@
    ],
    "vibes": [
     "tasting menu"
-   ]
+   ],
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.chefs-a-table.com/reservation",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p185",
@@ -5948,6 +6210,15 @@
     "opening_hours_osm": "Mo-Su 11:00-23:00",
     "reservation_osm": "recommended",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://chezfunda.fr/fr/booking",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -5983,6 +6254,13 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Tu-Fr 12:00-14:30,19:00-22:30; Sa 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -6079,6 +6357,12 @@
     ],
     "outdoor_seating": "no",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -6144,6 +6428,12 @@
     "outdoor_seating": "yes",
     "opening_hours_osm": "Tu-Sa",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -6249,6 +6539,11 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=361511&fullscreen=1",
+    "source": "restaurant_website"
    }
   },
   {
@@ -6281,6 +6576,14 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Tu 19:00-22:00; We-Sa 12:00-15:00,19:00-22:00; Su 12:00-15:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.deux-restaurant.fr/reservations",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -6376,6 +6679,16 @@
     "opening_hours_osm": "Mo-Sa 12:00-15:00; Mo,Tu,Th,Fr,Sa 19:00-22:00",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.fonglai.fr/reservation",
+    "price_band_site": "25_50",
+    "price_basis": "median of 38 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -6465,6 +6778,16 @@
     "wheelchair": "limited",
     "opening_hours_osm": "Tu-Fr 18:45-22:30; Sa 12:00-14:00,18:45-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=355667&fullscreen=1",
+    "price_band_site": "50_90",
+    "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~79 EUR",
+    "signals": {
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -6504,6 +6827,13 @@
     "diet_vegan": "no",
     "opening_hours_osm": "Mo-Su 09:00-17:00",
     "osm_type": "cafe"
+   },
+   "site": {
+    "signals": {
+     "has_brunch": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -6958,6 +7288,15 @@
     "wheelchair": "no",
     "opening_hours_osm": "Tu-Su 09:30-12:15,12:30-14:45,15:00-19:15,19:30-22:30; Su 10:00-13:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR",
+    "signals": {
+     "has_brunch": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -7047,6 +7386,13 @@
     ],
     "opening_hours_osm": "Tu-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -7104,6 +7450,13 @@
     ],
     "opening_hours_osm": "Tu-Th 12:00-15:00,19:00-23:00; Fr,Sa 12:00-15:00,19:00-24:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -7177,6 +7530,11 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=364490&pid=1001",
+    "source": "restaurant_website"
    }
   },
   {
@@ -7249,6 +7607,11 @@
     "diet_vegan": "only",
     "opening_hours_osm": "Mo-Th 12:00-15:00; Fr-Sa 12:00-15:00, 18:00-21:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median of 22 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -7280,6 +7643,13 @@
     "website": "https://www.musa.paris/",
     "opening_hours_osm": "Mo-Su 18:00-02:00",
     "osm_type": "bar"
+   },
+   "site": {
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -7600,7 +7970,13 @@
      "id": "family",
      "reason": "works for family meals"
     }
-   ]
+   ],
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p240",
@@ -7792,6 +8168,14 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-22:15",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.pandapandagroup.com/reserver",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -7848,6 +8232,13 @@
     "diet_vegan": "only",
     "opening_hours_osm": "Tu 19:00-21:30; We-Sa 12:00-13:30, 19:00-21:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -8142,6 +8533,11 @@
     ],
     "opening_hours_osm": "Mo-Fr 10:30-19:30; Sa 10:30-18:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~18 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -8173,6 +8569,17 @@
     ],
     "opening_hours_osm": "Tu-Sa 11:30-14:30,19:00-22:00; Su 11:30-14:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 18 EUR",
+    "signals": {
+     "has_brunch": true,
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -8206,6 +8613,17 @@
     "wheelchair": "no",
     "opening_hours_osm": "Tu-Fr 12:00-14:00,20:09-22:00; Sa 20:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://widget.thefork.com/00310a09-498f-476f-97ac-9af51e0b99ff",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR",
+    "signals": {
+     "lunch_menu": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -9389,6 +9807,12 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Tu-Fr 12:00-14:30; Tu-Fr 17:30-00:30; Sa 12:00-15:00; Sa 17:30-00:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -9727,6 +10151,11 @@
     "outdoor_seating": "yes",
     "wheelchair": "no",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=376575&pid=1001",
+    "source": "restaurant_website"
    }
   },
   {
@@ -9989,6 +10418,14 @@
     ],
     "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-22:30",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 10 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -10106,6 +10543,15 @@
     "osm_id": "node/9731807748",
     "website": "https://paris.lespetitescantines.org/",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=365237&pid=1001&pax=1",
+    "signals": {
+     "has_brunch": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -10236,6 +10682,11 @@
     "wheelchair": "no",
     "opening_hours_osm": "Tu-Sa 11:45-14:30, 19:00-22:00; Mo 11:45-14:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=360425&pid=1001",
+    "source": "restaurant_website"
    }
   },
   {
@@ -10520,6 +10971,11 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Mo-Sa 12:00-14:30, 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://auvieuxhanoi.com/reservations/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -10967,6 +11423,15 @@
     "wheelchair": "limited",
     "opening_hours_osm": "Tu-Sa 12:15-15:00,19:30-23:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -11093,6 +11558,11 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://www.thefork.fr/restaurant/le-florissant-r485485",
+    "source": "restaurant_website"
    }
   },
   {
@@ -11128,6 +11598,14 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Mo-Su 12:00-14:00,19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -11281,6 +11759,14 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30; PH closed",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.ma-shi-ta.com/reservation-14",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -11312,6 +11798,19 @@
     "diet_vegan": "limited",
     "opening_hours_osm": "Mo-We 12:00-14:00,18:30-22:00; Sa 12:00-14:30,18:30-22:00; Su 11:30-14:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=361037&pid=1001&primaryColor=ffc666",
+    "price_band_site": "50_90",
+    "price_basis": "median of 80 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~51 EUR",
+    "signals": {
+     "has_brunch": true,
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -11384,7 +11883,13 @@
    ],
    "max_group": 9,
    "book_ahead": "fairly small, reserve in advance",
-   "evidence_count": 3
+   "evidence_count": 3,
+   "site": {
+    "signals": {
+     "has_brunch": true
+    },
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p358",
@@ -11418,6 +11923,11 @@
     ],
     "opening_hours_osm": "12:00-14:00,19:00-21:45",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=356054&fullscreen=1",
+    "source": "restaurant_website"
    }
   },
   {
@@ -11736,6 +12246,16 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Tu-Sa 12:00-14:00,19:30-21:30 \"by appointment\"",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=353608&pid=1001&fullscreen=1&lang=fr",
+    "price_band_site": "90_plus",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 98 EUR",
+    "signals": {
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -11926,6 +12446,11 @@
     "website": "https://www.restaurant-alkaram.fr",
     "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 30 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -12017,6 +12542,11 @@
      "japanese"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://chakaiseki-akiyoshi.fr/reserve/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -12048,6 +12578,12 @@
     ],
     "opening_hours_osm": "Tu-Sa 12:00-14:00, 19:00-21:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -12174,6 +12710,15 @@
     "website": "https://www.harpers-restaurant.com/",
     "outdoor_seating": "yes",
     "osm_type": "bar"
+   },
+   "site": {
+    "booking_provider": "opentable",
+    "booking_url": "https://www.opentable.fr/r/harpers-bazar-reservations-paris?restref=364908&lang=fr-FR&ot_source=Restaurant%20website",
+    "signals": {
+     "has_brunch": true,
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -12273,6 +12818,11 @@
     ],
     "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 38 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~34 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -12307,6 +12857,16 @@
     ],
     "opening_hours_osm": "Tu-Su 12:00-14:00; Tu-Fr 19:00-21:45",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://labelleetincelle.fr/reserver",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 33 EUR",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -12578,6 +13138,15 @@
     "website": "https://lesanimes-restaurant.fr/",
     "opening_hours_osm": "We-Fr 12:00-14:00; Tu-Sa 19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "lunch_menu": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -12637,6 +13206,17 @@
     "website": "https://www.maisonpark.com",
     "opening_hours_osm": "Tu-Fr 12:00-14:00,19:00-21:45; Sa 12:30-14:30,19:00-21:45",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=360046",
+    "price_band_site": "25_50",
+    "price_basis": "median of 29 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~44 EUR",
+    "signals": {
+     "lunch_menu": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -12854,6 +13434,10 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Fr 12:00-14:30,19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "source": "restaurant_website"
    }
   },
   {
@@ -12918,6 +13502,14 @@
     ],
     "opening_hours_osm": "Tu-Sa 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -12946,6 +13538,17 @@
     "website": "https://restaurant-goulu.paris",
     "opening_hours_osm": "Mo-Fr 12:15-14:30, Mo-Sa 19:15-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "50_90",
+    "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~60 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -13374,6 +13977,16 @@
     "wheelchair": "no",
     "opening_hours_osm": "Tu-Sa 10:00-12:00,15:00-18:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://module.lafourchette.com/fr_FR/module/8768-9cf2e",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -14367,6 +14980,13 @@
     ],
     "opening_hours_osm": "We 16:00-22:00; Th-Fr 12:30-22:00; Sa-Su 13:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -14398,6 +15018,19 @@
     "diet_vegan": "only",
     "opening_hours_osm": "Tu-Sa 12:00-14:15,18:45-22:30; Su 11:30-15:00; Mo 18:45-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=350060&lang=fr",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 34 EUR",
+    "signals": {
+     "has_brunch": true,
+     "private_room": true,
+     "group_friendly": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -14621,6 +15254,14 @@
     "wheelchair": "limited",
     "opening_hours_osm": "Tu-Sa 12:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -15258,6 +15899,14 @@
     "diet_vegetarian": "no",
     "opening_hours_osm": "Mo-Fr 12:00-14:00; 19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=357677&fullscreen=1",
+    "signals": {
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -15378,6 +16027,14 @@
     "opening_hours_osm": "Mo-Fr 12:00-14:00, We-Fr 19:30-22:00",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.salicorne-batignolles.com/reservation",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -15865,6 +16522,11 @@
     ],
     "opening_hours_osm": "Mo-Sa 12:00-15:00,19:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://amoredafrancesca.fr/fr/booking",
+    "source": "restaurant_website"
    }
   },
   {
@@ -15954,6 +16616,13 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Mo-Th 08:00-00:00; Fr,Sa 08:00-01:30",
     "osm_type": "bar"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -16037,6 +16706,11 @@
     ],
     "opening_hours_osm": "Tu-Th 12:00-14:30,19:30-22:30; Fr 12:00-14:30,19:30-23:00; Sa 12:00-15:00,19:30-23:00; 12:00-15:00,19:30-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=357279&lang=fr&primaryColor=555",
+    "source": "restaurant_website"
    }
   },
   {
@@ -16110,6 +16784,14 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "Tu-Sa 10:00-18:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=360763&pid=1001",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -16175,6 +16857,10 @@
     "website": "https://chezpitoumontmartre.com/",
     "opening_hours_osm": "Tu-Fr 19:00-22:00; Sa 12:00-15:00,19:00-22:00; Su 12:00-15:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "opentable",
+    "source": "restaurant_website"
    }
   },
   {
@@ -16209,6 +16895,14 @@
     ],
     "opening_hours_osm": "Tu 19:00-22:00; We-Sa 12:00-14:00,19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 21 EUR",
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -16272,6 +16966,16 @@
     "website": "https://cremerestaurant.com/",
     "opening_hours_osm": "Tu-Sa 12:00-14:00, 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?fullscreen=1&rid=360520",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 27 EUR",
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -16418,6 +17122,14 @@
     ],
     "outdoor_seating": "no",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://widget.thefork.com/fr/4485653a-4b32-4ab1-a1fb-6e4227405ca4?step=date&utm_source=fricfrac.fr",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -16820,6 +17532,13 @@
     "website": "https://www.lelamarck.fr",
     "opening_hours_osm": "Mo off; Tu,Th-Fr 12:00-14:30,18:30-23:00; We 18:30-23:00; Sa 12:00-15:00,18:30-23:00; Su 11:30-15:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -16852,6 +17571,13 @@
     "website": "https://www.lematre.com",
     "opening_hours_osm": "Mo, Th-Su 12:00-14:00, 19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=372997&pid=1001",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 25 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -17145,6 +17871,16 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Tu-Th 12:00-14:00,19:30-21:30; Fr-Sa 12:00-14:00,19:30-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 24 EUR",
+    "signals": {
+     "private_room": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -17180,6 +17916,15 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-14:30, 19:00-22:30; Su 12:00-15:30, 19:00-22:30",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 16 EUR",
+    "signals": {
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -17245,6 +17990,14 @@
     ],
     "opening_hours_osm": "We-Fr 08:30-15:00; Sa-Su 09:00-16:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=369592",
+    "signals": {
+     "has_brunch": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -17671,6 +18424,10 @@
     "diet_vegan": "only",
     "opening_hours_osm": "Tu-Fr 19:00-21:30; Sa 11:30-15:00,19:00-21:30; Su 11:30-16:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "source": "restaurant_website"
    }
   },
   {
@@ -17769,6 +18526,16 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Tu-We 12:00-14:00; Th-Fr 12:00-14:00, 19:00-22:00; Sa 12:00-15:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=364318&lang=fr",
+    "signals": {
+     "has_brunch": true,
+     "private_room": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -18002,6 +18769,11 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Fr 11:00-15:00,18:30-24:00; Sa,Su 11:00-24:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 64 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~27 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -18180,6 +18952,12 @@
      "italian"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -18332,6 +19110,11 @@
     "diet_vegan": "no",
     "opening_hours_osm": "Mo-Sa 09:00-19:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=357782&pid=1001",
+    "source": "restaurant_website"
    }
   },
   {
@@ -18418,6 +19201,15 @@
     ],
     "opening_hours_osm": "Tu-Su 11:00-22:45",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 17 EUR",
+    "signals": {
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -18505,6 +19297,17 @@
     ],
     "opening_hours_osm": "Tu-Sa 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://module.lafourchette.com/fr_FR/module/312265-773b0",
+    "price_band_site": "25_50",
+    "price_basis": "median of 14 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -18616,7 +19419,12 @@
     }
    ],
    "max_group": 14,
-   "evidence_count": null
+   "evidence_count": null,
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://enat-ethioipia-resto.com/reservations/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p594",
@@ -18846,6 +19654,17 @@
     ],
     "wheelchair": "no",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "opentable",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 30 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -19181,6 +20000,15 @@
     "opening_hours_osm": "Mo-Sa 12:00-22:30; Su 11:15-20:00",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "sevenrooms",
+    "booking_url": "https://www.sevenrooms.com/explore/maslowtemple/reservations/create/search/?venues=maslowtemple%2Cmaslow%2Cfellowparis",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -19436,6 +20264,12 @@
     ],
     "outdoor_seating": "no",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -19652,6 +20486,14 @@
     "outdoor_seating": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-13:30,19:00-21:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "50_90",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 62 EUR",
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -19734,6 +20576,14 @@
     "website": "https://www.milagroparis.com/",
     "opening_hours_osm": "Tu-Fr 12:00-14:30,19:00-22:00; Sa 19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 30 EUR",
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -19766,6 +20616,17 @@
      "french"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://module.lafourchette.com/fr_FR/module/317587-29b37",
+    "price_band_site": "90_plus",
+    "price_basis": "median of 12 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~200 EUR",
+    "signals": {
+     "lunch_menu": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -20200,6 +21061,14 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Tu-Fr 12:15-14:00,19:30-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://restaurant-lesauvage.fr/fr/booking",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -20653,6 +21522,16 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Tu 19:30-22:30; We-Sa 12:00-14:00,19:30-22:30; Su,Mo off",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=381914&pid=1001",
+    "price_band_site": "50_90",
+    "price_basis": "median of 22 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~89 EUR",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -20689,6 +21568,11 @@
     "opening_hours_osm": "Tu-Sa 12:00-14:00, 18:00-22:00",
     "reservation_osm": "recommended",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=348002&lang=fr&type=web&pid=1001&mini=",
+    "source": "restaurant_website"
    }
   },
   {
@@ -20758,6 +21642,15 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "sevenrooms",
+    "booking_url": "https://www.sevenrooms.com/explore/ephemeragroup/reservations/create/search/?venues=wonderwoods%2Cwonderwoodsserris",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -20796,6 +21689,11 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=380950&pid=1001",
+    "source": "restaurant_website"
    }
   },
   {
@@ -20831,6 +21729,11 @@
     ],
     "opening_hours_osm": "Mo-Fr 12:00-15:00,19:00-23:00; We,Th 12:00-14:30,19:00-23:00; Sa,Su 12:00-16:00,19:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 15 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -20862,6 +21765,13 @@
     "website": "https://www.restaurant-eels.com/",
     "opening_hours_osm": "Tu-Sa 12:30-14:30,19:30-22:30; Su,Mo off",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -20930,6 +21840,11 @@
     "website": "https://larchimede.paris/",
     "opening_hours_osm": "Tu-Th 19:00-22:00; Fr 19:00-22:30; Sa 12:00-14:30, 19:00-22:30; Su 12:00-15:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median of 11 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -21028,6 +21943,11 @@
     "wheelchair": "limited",
     "opening_hours_osm": "Mo-Sa 18:00-00:00; Su 12:00-15:00,18:00-00:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=351791",
+    "source": "restaurant_website"
    }
   },
   {
@@ -21066,6 +21986,18 @@
     "opening_hours_osm": "Tu-Sa 11:00-23:00",
     "reservation_osm": "recommended",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://habile.com/reservation",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -21794,6 +22726,17 @@
     "outdoor_seating": "yes",
     "opening_hours_osm": "Mo-Su 00:00-02:00, 16:00-23:59",
     "osm_type": "bar"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.privateaser.com/reservation-bar/top-bar-france",
+    "price_band_site": "under_25",
+    "price_basis": "median of 15 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -22023,6 +22966,11 @@
     ],
     "opening_hours_osm": "Mo-Fr 12:00-15:00; 19:30-23:00; Sa-Su 12:30-17:00; 19:30-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=367759&pid=1001&fullscreen=1",
+    "source": "restaurant_website"
    }
   },
   {
@@ -22147,6 +23095,12 @@
     ],
     "opening_hours_osm": "Tu-Fr 12:00-15:00, Tu 19:00-22:00, We-Sa 19:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "price_band_site": "under_25",
+    "price_basis": "median of 12 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~21 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -22459,6 +23413,16 @@
     "outdoor_seating": "yes",
     "opening_hours_osm": "Tu-We 11:45-15:30,17:00-22:00; Th-Fr 11:45-14:30,17:00-22:00; Sa 11:45-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://maylis.site.bykomdab.com/fr/reserver",
+    "price_band_site": "under_25",
+    "price_basis": "median of 10 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -22526,6 +23490,12 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Tu 11:00-15:00; We-Fr 11:00-15:00, 18:00-00:30; Sa 18:00-00:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -22674,6 +23644,15 @@
     "opening_hours_osm": "Mo-Tu off; We-Sa 12:30-14:00,19:00-21:30; Su 12:30-14:00",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=358340&fullscreen=1",
+    "signals": {
+     "has_brunch": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -22978,6 +23957,11 @@
      "japanese"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://widget.thefork.com/fr/b739f759-2e9d-4921-82a2-13100bc7e209?step=date&utm_source=ilo-restaurant.eatbu.com",
+    "source": "restaurant_website"
    }
   },
   {
@@ -23076,6 +24060,12 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Sa 11:30-14:30,18:00-21:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -23251,6 +24241,15 @@
     "website": "https://www.leduods.fr",
     "opening_hours_osm": "Mo-Fr 09:00-23:00",
     "osm_type": "cafe"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.leduods.fr/reservation-client",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -23425,6 +24424,14 @@
     "website": "https://www.restaurant-alliance.fr/",
     "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://widget.thefork.com/fr/781aca47-ffa1-483b-9679-aa35e34d2ad3",
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -23491,6 +24498,10 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "source": "restaurant_website"
    }
   },
   {
@@ -23782,7 +24793,13 @@
    "price_band": "€€€",
    "vibes": [
     "sharing plates"
-   ]
+   ],
+   "site": {
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p818",
@@ -23876,6 +24893,12 @@
     ],
     "opening_hours_osm": "Tu-Th 19:00-24:00, Fr-Sa 19:00-01:00",
     "osm_type": "bar"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "price_band_site": "under_25",
+    "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -23932,6 +24955,16 @@
     "website": "https://www.restaurantbaillotte.fr",
     "opening_hours_osm": "Tu-Th,Sa,Su 12:00-14:00, Fr 12:00-15:00, Tu-Sa 19:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "price_band_site": "25_50",
+    "price_basis": "median of 9 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~46 EUR",
+    "signals": {
+     "private_room": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -23996,6 +25029,14 @@
     ],
     "opening_hours_osm": "We-Mo 12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 15 EUR",
+    "signals": {
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -24093,6 +25134,12 @@
     ],
     "opening_hours_osm": "Tu-Fr 12:00-16:00,19:00-22:30; Sa 12:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "has_brunch": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -24163,6 +25210,15 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "11:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "opentable",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -24373,6 +25429,15 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Tu-Sa 17:45-01:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://www.le17-45.fr/fr/reservation",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -24458,6 +25523,14 @@
     ],
     "opening_hours_osm": "Tu-Sa 19:30-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "tasting_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -24516,6 +25589,12 @@
     "outdoor_seating": "yes",
     "opening_hours_osm": "Mo-Fr 12:00-14:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "signals": {
+     "private_room": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -24904,6 +25983,11 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Fr 11:00-16:00",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 12 EUR",
+    "source": "restaurant_website"
    }
   },
   {
@@ -25208,6 +26292,15 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Fr 12:00-15:00, 19:00-23:00; Sa-Su 12:00-14:30,18:00-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median of 27 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~22 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -25239,6 +26332,16 @@
     "wheelchair": "no",
     "opening_hours_osm": "10:00-17:00",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://acaiandyou.com/pages/reservations",
+    "signals": {
+     "has_brunch": true,
+     "private_room": true,
+     "group_friendly": true
+    },
+    "source": "restaurant_website"
    }
   },
   {
@@ -25382,6 +26485,15 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Sa 11:30-23:00; Su off",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=353129&fullscreen=1",
+    "signals": {
+     "private_room": true,
+     "lunch_menu": true
+    },
+    "source": "restaurant_website"
    }
   },
   {

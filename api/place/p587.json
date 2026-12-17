@@ -6,6 +6,13 @@
  "lat": 48.85248,
  "lng": 2.40436,
  "metro": "Maraîchers (9) ~130 m",
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
+ "site_signals": [
+  "group_friendly",
+  "lunch_menu"
+ ],
  "osm_cuisine": [
   "lebanese"
  ],
@@ -30,5 +37,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13015767565",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://larochedorient.org/), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 17 EUR"
 }

@@ -9,6 +9,9 @@
  "hood": [
   "saint-germain-des-pres"
  ],
+ "site_signals": [
+  "has_brunch"
+ ],
  "osm_cuisine": [
   "syrian"
  ],
@@ -32,5 +35,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5001825202",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.cooknsaj.com), read 2026-12-17",
+ "price_basis": null
 }

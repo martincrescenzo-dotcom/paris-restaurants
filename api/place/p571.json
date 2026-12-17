@@ -6,6 +6,9 @@
  "lat": 48.88648,
  "lng": 2.38169,
  "metro": "Laumière (5) ~270 m",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
  "osm_cuisine": [
   "korean"
  ],
@@ -32,5 +35,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11862576819",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.petitgangnam.com/), read 2026-12-17",
+ "price_basis": "median of 64 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~27 EUR"
 }

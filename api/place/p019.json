@@ -12,6 +12,11 @@
  "hood": [
   "opera"
  ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=360895&fullscreen=1",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "tasting_menu"
+ ],
  "osm_cuisine": [
   "sushi"
  ],
@@ -41,5 +46,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14017261201",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.27quatre.com/), read 2026-12-17",
+ "price_basis": null
 }

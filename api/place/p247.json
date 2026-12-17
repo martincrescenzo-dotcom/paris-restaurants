@@ -9,6 +9,10 @@
  "lat": 48.85721,
  "lng": 2.37762,
  "metro": "Voltaire (9) ~190 m",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "private_room"
+ ],
  "outdoor_seating": "no",
  "diet_vegan": "only",
  "opening_hours_osm": "Tu 19:00-21:30; We-Sa 12:00-13:30, 19:00-21:30",
@@ -44,5 +48,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10309310643",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.the-friendly-kitchen.com/), read 2026-12-17",
+ "price_basis": null
 }

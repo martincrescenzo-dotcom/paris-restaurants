@@ -11,6 +11,7 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 - Cuisine or theme (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets; ramen and sushi are in japanese): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/<slug>.json
 - Occasion (date-1..date-4 by budget, birthday, groups-8-plus, business, family, solo, experience): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/<slug>.json (pilot: only classified places, each with a reason, price band and vibes)
 - Terrace, vegetarian, vegan options, wheelchair access, late night, own website (OpenStreetMap): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/<slug>.json (outdoor-seating, vegetarian, vegan-options, wheelchair, late-night, has-website)
+- Book online, under ~50 EUR, brunch, groups / private hire, business or set lunch, tasting menu (from each restaurant's own website): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/<slug>.json (bookable-online, under-50, brunch, groups, business-lunch, tasting-menu); records carry booking_url when found
 - Dish or cuisine type (ramen, pizza, korean, lebanese, thai, crepe, seafood, french...; OpenStreetMap cuisine tag): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/food/<slug>.json ; slugs in https://martincrescenzo-dotcom.github.io/paris-restaurants/api/start.json
 - Metro station: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/metro.json
 - Combination of constraints (e.g. brunch in the Marais for 10): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json (compact, filter locally) or all.csv
@@ -135,6 +136,12 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 - [Wheelchair-accessible Paris restaurants: 49 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/wheelchair.md): 49 places
 - [Paris restaurants open after 23:00 (at least one day): 119 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/late-night.md): 119 places
 - [Paris restaurants with their own website (to book direct): 264 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/has-website.md): 264 places
+- [Paris restaurants you can book online (direct booking link): 73 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/bookable-online.md): 73 places
+- [Paris restaurants under about 50 EUR per person: 69 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/under-50.md): 69 places
+- [Paris restaurants serving brunch: 21 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/brunch.md): 21 places
+- [Paris restaurants for groups or private hire: 88 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md): 88 places
+- [Paris restaurants for a business or set lunch: 39 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md): 39 places
+- [Paris restaurants with a tasting menu: 24 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/tasting-menu.md): 24 places
 
 ## By cuisine type (OpenStreetMap tag)
 

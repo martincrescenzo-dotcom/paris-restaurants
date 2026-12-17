@@ -29,6 +29,8 @@
   }
  ],
  "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "booking_provider": "zenchef",
  "evidence_reviews": 8,
  "osm_cuisine": [
   "french"
@@ -72,5 +74,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/2491923386",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.langelusducanal.fr/), read 2026-12-17",
+ "price_basis": null
 }

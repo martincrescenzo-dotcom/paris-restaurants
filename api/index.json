@@ -740,6 +740,60 @@
    "google_maps_list": null
   },
   {
+   "id": "feature/bookable-online",
+   "title": "Paris restaurants you can book online (direct booking link): 73 places",
+   "places": 73,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/bookable-online.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/bookable-online.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/bookable-online/",
+   "google_maps_list": null
+  },
+  {
+   "id": "feature/under-50",
+   "title": "Paris restaurants under about 50 EUR per person: 69 places",
+   "places": 69,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/under-50.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/under-50.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/under-50/",
+   "google_maps_list": null
+  },
+  {
+   "id": "feature/brunch",
+   "title": "Paris restaurants serving brunch: 21 places",
+   "places": 21,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/brunch.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/brunch.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/brunch/",
+   "google_maps_list": null
+  },
+  {
+   "id": "feature/groups",
+   "title": "Paris restaurants for groups or private hire: 88 places",
+   "places": 88,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/groups.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/groups/",
+   "google_maps_list": null
+  },
+  {
+   "id": "feature/business-lunch",
+   "title": "Paris restaurants for a business or set lunch: 39 places",
+   "places": 39,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/business-lunch.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/business-lunch/",
+   "google_maps_list": null
+  },
+  {
+   "id": "feature/tasting-menu",
+   "title": "Paris restaurants with a tasting menu: 24 places",
+   "places": 24,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/tasting-menu.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/tasting-menu.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/tasting-menu/",
+   "google_maps_list": null
+  },
+  {
    "id": "food/african",
    "title": "Paris restaurants serving african: 5 places (OpenStreetMap cuisine tag)",
    "places": 5,

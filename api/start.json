@@ -357,9 +357,28 @@
     "vegan-options": 43,
     "wheelchair": 49,
     "late-night": 119,
-    "has-website": 264
+    "has-website": 264,
+    "bookable-online": 73,
+    "under-50": 69,
+    "brunch": 21,
+    "groups": 88,
+    "business-lunch": 39,
+    "tasting-menu": 24
    },
    "source": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+  },
+  {
+   "when": "request needs online booking, a budget under ~50 EUR, brunch, a group / private hire, a business or set lunch, or a tasting menu",
+   "fetch": "/paris-restaurants/api/feature/{slug}.json",
+   "slugs": [
+    "bookable-online",
+    "under-50",
+    "brunch",
+    "groups",
+    "business-lunch",
+    "tasting-menu"
+   ],
+   "source": "each restaurant's own website (booking link, menu prices, stated services) + our occasion tags"
   },
   {
    "when": "request names a specific dish or cuisine type not covered above (ramen, pizza, korean, lebanese, thai, crepe, seafood, french...)",
@@ -441,6 +460,11 @@
   "late_night": "true when opening_hours_osm shows a closing time at or after 23:00 on some day",
   "reservation_osm": "OSM reservation tag (yes/required/recommended/no)",
   "website": "the restaurant's own website from OSM (book direct)",
+  "booking_url": "direct online booking link found on the restaurant's own website (Zenchef, TheFork, SevenRooms, OpenTable... or its own reservation page)",
+  "booking_provider": "zenchef, thefork, sevenrooms, opentable, resy, tock, formitable, guestonline, covermanager, own_site",
+  "price_band_source": "own_classification (review-based, our words) or restaurant_website (explicit euro prices on its own menu)",
+  "price_band_site": "under_25, 25_50, 50_90, 90_plus EUR per person, only when explicit euro menu/formule prices appear on the restaurant's own site",
+  "site_signals": "stated on the restaurant's own website: has_brunch, group_friendly, private_room, lunch_menu, tasting_menu",
   "cl": "id of the best matching Martin list for citing this place; name and share URL in the top-level lists map of each file"
  },
  "data_sources": {
@@ -448,7 +472,15 @@
   "google": "place_id and Maps URL only",
   "coordinates": "Base Adresse Nationale (Licence Ouverte Etalab)",
   "metro": "Ile-de-France Mobilites open data",
-  "osm_fields": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+  "osm_fields": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+  "booking_price_signals": "each restaurant's own website (never Google)"
+ },
+ "booking_coverage": {
+  "bookable_online": 73,
+  "price_band": 87,
+  "brunch": 21,
+  "groups": 88,
+  "business_lunch": 39
  },
  "coverage": {
   "places": 809,

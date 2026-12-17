@@ -14,6 +14,9 @@
   "gare-de-l-est",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
  "osm_cuisine": [
   "syrian"
  ],
@@ -46,5 +49,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3969301650",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.ledailysyrien.com/), read 2026-12-17",
+ "price_basis": "median of 10 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~29 EUR"
 }

@@ -12,6 +12,8 @@
  "hood": [
   "oberkampf"
  ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=361511&fullscreen=1",
+ "booking_provider": "zenchef",
  "osm_cuisine": [
   "indian"
  ],
@@ -46,5 +48,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3688329411",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.tandoor-club.com/restaurant/delhi-bazaar), read 2026-12-17",
+ "price_basis": null
 }

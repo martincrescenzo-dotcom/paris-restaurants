@@ -10,6 +10,12 @@
   "canal-saint-martin",
   "gare-de-l-est"
  ],
+ "booking_url": "https://www.sevenrooms.com/explore/ephemeragroup/reservations/create/search/?venues=wonderwoods%2Cwonderwoodsserris",
+ "booking_provider": "sevenrooms",
+ "site_signals": [
+  "group_friendly",
+  "private_room"
+ ],
  "osm_cuisine": [
   "barbecue",
   "french"
@@ -36,5 +42,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10871837270",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.ephemera-group.com/jungle-palace-ephemera), read 2026-12-17",
+ "price_basis": null
 }

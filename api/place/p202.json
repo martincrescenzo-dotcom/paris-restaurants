@@ -9,6 +9,14 @@
  "hood": [
   "marais"
  ],
+ "price_band": "€€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "50_90",
+ "booking_url": "https://bookings.zenchef.com/results?rid=355667&fullscreen=1",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "tasting_menu"
+ ],
  "wheelchair": "limited",
  "opening_hours_osm": "Tu-Fr 18:45-22:30; Sa 12:00-14:00,18:45-22:30",
  "website": "https://jjbeaumarchais.com/",
@@ -37,5 +45,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1546164123",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://jjbeaumarchais.com/), read 2026-12-17",
+ "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~79 EUR"
 }

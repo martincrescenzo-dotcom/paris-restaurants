@@ -6,6 +6,9 @@
  "lat": 48.84483,
  "lng": 2.29636,
  "metro": "Commerce (8) ~180 m",
+ "site_signals": [
+  "lunch_menu"
+ ],
  "osm_cuisine": [
   "chinese"
  ],
@@ -30,5 +33,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13620420901",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.cheztonton.fr), read 2026-12-17",
+ "price_basis": null
 }

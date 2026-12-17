@@ -9,6 +9,10 @@
  "hood": [
   "strasbourg-saint-denis"
  ],
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "private_room"
+ ],
  "opening_hours_osm": "Tu-Sa 12:30-14:30,19:30-22:30; Su,Mo off",
  "website": "https://www.restaurant-eels.com/",
  "pid": "ChIJxax0XRRu5kcRltIfk0EGhdU",
@@ -30,5 +34,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3501719728",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.restaurant-eels.com/), read 2026-12-17",
+ "price_basis": null
 }

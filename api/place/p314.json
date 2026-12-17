@@ -6,6 +6,12 @@
  "lat": 48.83165,
  "lng": 2.37602,
  "metro": "Bibliothèque François Mitterrand Emile Durkheim (14) ~200 m",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
+ "site_signals": [
+  "private_room"
+ ],
  "osm_cuisine": [
   "african"
  ],
@@ -30,5 +36,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12121830201",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.savane-mousson.fr/le-bus-paris-13eme/), read 2026-12-17",
+ "price_basis": "median of 10 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR"
 }

@@ -6,6 +6,17 @@
  "lat": 48.83048,
  "lng": 2.3313,
  "metro": "Mouton Duvernet (4) ~140 m",
+ "price_band": "€€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "50_90",
+ "booking_url": "https://bookings.zenchef.com/results?rid=361037&pid=1001&primaryColor=ffc666",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "group_friendly",
+  "has_brunch",
+  "lunch_menu",
+  "private_room"
+ ],
  "diet_vegetarian": "yes",
  "diet_vegan": "limited",
  "opening_hours_osm": "Mo-We 12:00-14:00,18:30-22:00; Sa 12:00-14:30,18:30-22:00; Su 11:30-14:30",
@@ -35,5 +46,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9956811676",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://maisonbinder.fr/), read 2026-12-17",
+ "price_basis": "median of 80 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~51 EUR"
 }

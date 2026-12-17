@@ -9,6 +9,12 @@
  "hood": [
   "pigalle"
  ],
+ "booking_provider": "thefork",
+ "site_signals": [
+  "group_friendly",
+  "private_room",
+  "tasting_menu"
+ ],
  "osm_cuisine": [
   "korean"
  ],
@@ -42,5 +48,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1234207296",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.restaurant-perception.com/), read 2026-12-17",
+ "price_basis": null
 }

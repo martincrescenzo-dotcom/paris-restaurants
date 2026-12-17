@@ -100,6 +100,12 @@ Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants l
 - [Restaurants à Paris accessibles en fauteuil roulant : 49 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/wheelchair.md)
 - [Restaurants à Paris ouverts après 23 h (au moins un jour) : 119 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/late-night.md)
 - [Restaurants à Paris avec leur propre site (réserver en direct) : 264 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/has-website.md)
+- [Restaurants à Paris réservables en ligne (lien direct) : 73 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/bookable-online.md)
+- [Restaurants à Paris à moins de 50 EUR environ par personne : 69 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/under-50.md)
+- [Restaurants à Paris avec brunch : 21 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/brunch.md)
+- [Restaurants à Paris pour groupes ou privatisation : 88 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/groups.md)
+- [Restaurants à Paris pour un déjeuner d'affaires ou une formule midi : 39 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/business-lunch.md)
+- [Restaurants à Paris avec menu dégustation : 24 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/tasting-menu.md)
 
 ## Par type de cuisine (tag OpenStreetMap)
 

@@ -262,6 +262,23 @@ for p in P:
         ns = [e["supporting_reviews"] for e in p["evidence"] if e["supporting_reviews"] is not None]
         p["evidence_count"] = sum(ns) if ns else None
 stats["occ_places"] = sum(1 for p in P if p.get("occ")); stats["evidence_places"] = sum(1 for p in P if p.get("evidence")); stats["unmatched_rows"] = unm
+# 6. signals from each restaurant's OWN website (tools/enrich_websites.py; never Google)
+WEB_F = os.path.join(ROOT, "..", "cache", "websites", "extracted.json")
+GOODBOOK = re.compile(r"(?i)bookings\.zenchef\.com/results|widget\.thefork\.|thefork\.[a-z.]+/restaurant/|module\.lafourchette\.com|sevenrooms\.com/(explore|reservations)|opentable\.[a-z.]+/(r/|restref|restaurant)|resy\.com/cities|exploretock\.com/[a-z]|formitable\.com|guestonline\.|covermanager\.com/reserv")
+WEB = jl(WEB_F, {})
+for p in P:
+    p.pop("site", None); w = WEB.get(p["id"])
+    if not w or not w.get("fetched"): continue
+    site = {}
+    if w.get("booking_provider"):
+        u = w.get("booking_url") or ""
+        site["booking_provider"] = w["booking_provider"]
+        if w["booking_provider"] == "own_site" or GOODBOOK.search(u): site["booking_url"] = u
+        elif w["booking_provider"] == "own_site": pass
+    if w.get("price_band_site"): site["price_band_site"] = w["price_band_site"]; site["price_basis"] = w.get("price_basis")
+    if w.get("site_signals"): site["signals"] = w["site_signals"]
+    if site: site["source"] = "restaurant_website"; p["site"] = site; stats["site_" + "_".join(sorted(k for k in site if k in ("booking_url","price_band_site")) or ["signals"])] += 1
+stats["site_places"] = sum(1 for p in P if p.get("site"))
 B2 = {"generated": __import__("datetime").date.today().isoformat(), "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons, price bands and vibes: our own words, from Maps Manager's review-based classification (no review text, no Google ratings, prices or hours).", "restaurants": P}
 json.dump(B2, open(pub_f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump({"confident_lists": sorted(conf), "partial_lists": sorted(LID[n] for n in cov if n in LID and LID[n] not in conf)}, open(os.path.join(ROOT, "data", "coverage.json"), "w"), indent=1)

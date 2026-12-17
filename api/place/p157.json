@@ -14,6 +14,11 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "booking_url": "https://bookings.zenchef.com/results?pid=1001&rid=361076",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "group_friendly"
+ ],
  "osm_cuisine": [
   "lebanese"
  ],
@@ -45,5 +50,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5967259477",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.assanabelparis.com/restaurant/assanabel-republique/), read 2026-12-17",
+ "price_basis": null
 }

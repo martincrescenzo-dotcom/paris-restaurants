@@ -11,6 +11,11 @@
   "sentier-montorgueil",
   "louvre-palais-royal"
  ],
+ "price_band": "€€€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "90_plus",
+ "booking_url": "https://omardhiab.com/pages/reserver",
+ "booking_provider": "own_site",
  "outdoor_seating": "no",
  "opening_hours_osm": "Tu-Sa 12:30-14:00, 19:30-22:00",
  "reservation_osm": "yes",
@@ -40,5 +45,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 1 ARRT — https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1240426837",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://omardhiab.com/), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 168 EUR"
 }

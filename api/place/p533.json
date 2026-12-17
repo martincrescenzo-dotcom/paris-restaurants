@@ -10,6 +10,11 @@
   "montmartre",
   "pigalle"
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
+ "booking_url": "https://bookings.zenchef.com/results?rid=372997&pid=1001",
+ "booking_provider": "zenchef",
  "opening_hours_osm": "Mo, Th-Su 12:00-14:00, 19:00-22:00",
  "website": "https://www.lematre.com",
  "pid": "ChIJj_jhijJv5kcR9gcsvsbORKQ",
@@ -37,5 +42,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13958082741",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.lematre.com), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 25 EUR"
 }

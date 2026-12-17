@@ -100,6 +100,12 @@ A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. 
 - [Wheelchair-accessible Paris restaurants: 49 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/wheelchair.md)
 - [Paris restaurants open after 23:00 (at least one day): 119 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/late-night.md)
 - [Paris restaurants with their own website (to book direct): 264 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/has-website.md)
+- [Paris restaurants you can book online (direct booking link): 73 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/bookable-online.md)
+- [Paris restaurants under about 50 EUR per person: 69 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/under-50.md)
+- [Paris restaurants serving brunch: 21 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/brunch.md)
+- [Paris restaurants for groups or private hire: 88 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md)
+- [Paris restaurants for a business or set lunch: 39 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md)
+- [Paris restaurants with a tasting menu: 24 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/tasting-menu.md)
 
 ## By cuisine type (OpenStreetMap tag)
 

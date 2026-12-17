@@ -31,6 +31,7 @@
   }
  ],
  "price_band": "€€€",
+ "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "sharing plates"

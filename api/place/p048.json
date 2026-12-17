@@ -9,6 +9,9 @@
  "hood": [
   "quartier-latin"
  ],
+ "site_signals": [
+  "group_friendly"
+ ],
  "osm_cuisine": [
   "french"
  ],
@@ -37,5 +40,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4403798190",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.bistrodeslettres.com), read 2026-12-17",
+ "price_basis": null
 }

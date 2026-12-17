@@ -10,6 +10,11 @@
   "quartier-latin",
   "ile-saint-louis-notre-dame"
  ],
+ "booking_url": "https://widget.thefork.com/fr/781aca47-ffa1-483b-9679-aa35e34d2ad3",
+ "booking_provider": "thefork",
+ "site_signals": [
+  "private_room"
+ ],
  "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed",
  "late_night": true,
  "website": "https://www.restaurant-alliance.fr/",
@@ -31,5 +36,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4399470176",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.restaurant-alliance.fr/), read 2026-12-17",
+ "price_basis": null
 }
