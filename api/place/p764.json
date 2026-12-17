@@ -14,6 +14,10 @@
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "name says banh mi",
+ "osm_cuisine": [
+  "vietnamese"
+ ],
+ "wheelchair": "limited",
  "maps": "https://www.google.com/maps/search/?api=1&query=Loaf+Banh+mi+Corner+Paris",
  "cl": "arr-3",
  "lists": [
@@ -30,5 +34,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "osm_id": "node/9920034718",
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 }

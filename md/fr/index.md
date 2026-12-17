@@ -144,4 +144,4 @@ Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants l
 - [Restaurants à Paris, cuisine tapas : 4 adresses (tag cuisine OpenStreetMap)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/tapas.md)
 - [Restaurants à Paris, cuisine thai : 8 adresses (tag cuisine OpenStreetMap)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/thai.md)
 - [Restaurants à Paris, cuisine turkish : 5 adresses (tag cuisine OpenStreetMap)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/turkish.md)
-- [Restaurants à Paris, cuisine vietnamese : 19 adresses (tag cuisine OpenStreetMap)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/vietnamese.md)
+- [Restaurants à Paris, cuisine vietnamese : 21 adresses (tag cuisine OpenStreetMap)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/vietnamese.md)

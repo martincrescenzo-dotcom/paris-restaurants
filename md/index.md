@@ -144,4 +144,4 @@ A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. 
 - [Paris restaurants serving tapas: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/tapas.md)
 - [Paris restaurants serving thai: 8 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/thai.md)
 - [Paris restaurants serving turkish: 5 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/turkish.md)
-- [Paris restaurants serving vietnamese: 19 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/vietnamese.md)
+- [Paris restaurants serving vietnamese: 21 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/vietnamese.md)

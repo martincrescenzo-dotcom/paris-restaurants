@@ -9,7 +9,7 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/cuisine/asian/
 
-- **An An Restaurant Vietnamien** (p047): asian; 185 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs)
+- **An An Restaurant Vietnamien** (p047): asian; osm cuisine: vietnamese; 185 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs)
 - **Asian cantine** (p503): asian; 34 Av. de Saint-Ouen, 75018 Paris, France; metro La Fourche (13) ~240 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Asian+cantine&query_place_id=ChIJra2X6Odv5kcRtHTwsnPcvME)
 - **AU VIEUX HANOI** (p331): asian; osm cuisine: vietnamese; 41 Rue Bezout, 75014 Paris, France; metro Alésia (4) ~140 m; book: https://auvieuxhanoi.com/reservations/; wheelchair: yes; hours (OSM): Mo-Sa 12:00-14:30, 19:00-22:30; site: https://auvieuxhanoi.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=AU+VIEUX+HANOI&query_place_id=ChIJ0cnBCg9x5kcRXhOs9lQJO_E)
 - **BANAK CUISINE DU TIBET** (p334): asian; osm cuisine: tibetan; 3 Rue Pierre Larousse, 75014 Paris, France; metro Plaisance / Vercingétorix (13) ~380 m; hours (OSM): Mo-Sa 11:00-14:30,18:30-22:30; site: https://banakcuisinedutibet.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=BANAK+CUISINE+DU+TIBET&query_place_id=ChIJ34l5Hdlx5kcRuasEH7SoqgI)

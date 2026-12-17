@@ -1548,7 +1548,15 @@
    },
    "neighborhoods": [
     "quartier-latin"
-   ]
+   ],
+   "osm": {
+    "osm_id": "node/4040156222",
+    "osm_cuisine": [
+     "vietnamese"
+    ],
+    "outdoor_seating": "no",
+    "osm_type": "restaurant"
+   }
   },
   {
    "id": "p048",
@@ -25486,7 +25494,15 @@
     "canal-saint-martin",
     "republique",
     "strasbourg-saint-denis"
-   ]
+   ],
+   "osm": {
+    "osm_id": "node/9920034718",
+    "osm_cuisine": [
+     "vietnamese"
+    ],
+    "wheelchair": "limited",
+    "osm_type": "restaurant"
+   }
   },
   {
    "id": "p765",

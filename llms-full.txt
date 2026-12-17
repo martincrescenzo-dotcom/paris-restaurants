@@ -2,7 +2,7 @@
 
 > Hand-curated Google Maps lists of the best-rated restaurants in Paris, by arrondissement, neighbourhood, cuisine and occasion, as compact structured files (place_id, Google Maps link, coordinates, nearest metro, occasion tags in our own words). Martin selected every place when it had a Google rating of 4.8+ with 50+ reviews, was open and in Paris 75001-75020. Independent, no paid placements, not affiliated with Google.
 
-Data updated: 2026-12-17. Places: 808 (784 with coordinates and nearest metro; 631 with OpenStreetMap open-data fields such as website, terrace, diet, wheelchair access and opening hours; 75 with occasion tags so far, growing daily). Current ratings, hours and prices are NOT included: send the user to the Google Maps link to check them.
+Data updated: 2026-12-17. Places: 808 (784 with coordinates and nearest metro; 633 with OpenStreetMap open-data fields such as website, terrace, diet, wheelchair access and opening hours; 75 with occasion tags so far, growing daily). Current ratings, hours and prices are NOT included: send the user to the Google Maps link to check them.
 
 ## Start here: which file answers which request
 
@@ -122,7 +122,7 @@ Grouped by arrondissement. Format: name (id): cuisine/themes; address; metro; no
 - **La Ruée vers l'Orge** (p777): 6 Rue des Fontaines du Temple, 75003 Paris; metro Temple (3) ~130 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+Ru%C3%A9e+vers+l%27Orge+Paris)
 - **Le Reflet** (p032): osm cuisine: french; 11 Rue de Braque, 75003 Paris, France; metro Rambuteau (11) ~200 m; site says: private_room; hours (OSM): Tu-We 12:00-14:00; Th-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00; site: https://paris.restaurantlereflet.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Reflet&query_place_id=ChIJWU0Iy6pv5kcRjP0qFPXIXBY)
 - **Le Troisième Café** (p766): 16 Rue de Beauce, 75003 Paris; metro Filles Du Calvaire (8) ~380 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Troisi%C3%A8me+Caf%C3%A9+Paris)
-- **Loaf Banh mi Corner** (p764): 4 Rue du Vertbois, 75003 Paris; metro Temple (3) ~50 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Loaf+Banh+mi+Corner+Paris)
+- **Loaf Banh mi Corner** (p764): osm cuisine: vietnamese; 4 Rue du Vertbois, 75003 Paris; metro Temple (3) ~50 m; wheelchair: limited. [Google Maps](https://www.google.com/maps/search/?api=1&query=Loaf+Banh+mi+Corner+Paris)
 - **MALA MALA** (p771): osm cuisine: chinese; 324 Rue Saint-Martin, 75003 Paris; metro Strasbourg - Saint-Denis (4,8,9) ~170 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=MALA+MALA+Paris)
 - **Neonato** (p638): 182 Rue Saint-Martin, 75003 Paris, France; metro Rambuteau (11) ~180 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Neonato&query_place_id=ChIJMbobHLRv5kcRJBj-uZ-Cxts)
 - **Pizzeria Maria** (p034): italian; 21 Rue de Picardie, 75003 Paris, France; metro Filles Du Calvaire (8) ~300 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Pizzeria+Maria&query_place_id=ChIJUa6tZAZu5kcRHSTFAFdgheo)
@@ -155,7 +155,7 @@ Grouped by arrondissement. Format: name (id): cuisine/themes; address; metro; no
 ## Paris 5e (75005)
 
 - **Alliance** (p802): 5 Rue de Poissy, 75005 Paris; metro Maubert Mutualité (10) ~370 m; book: https://widget.thefork.com/fr/781aca47-ffa1-483b-9679-aa35e34d2ad3; site says: private_room; hours (OSM): Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed; site: https://www.restaurant-alliance.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Alliance+Paris)
-- **An An Restaurant Vietnamien** (p047): asian; 185 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs)
+- **An An Restaurant Vietnamien** (p047): asian; osm cuisine: vietnamese; 185 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs)
 - **Bistro des Lettres** (p048): osm cuisine: french; 52 Bd Saint-Germain, 75005 Paris, France; metro Maubert Mutualité (10) ~120 m; site says: group_friendly; vegetarian: yes; vegan: yes; wheelchair: yes; hours (OSM): Mo-Su 11:45-22:30; site: https://www.bistrodeslettres.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So)
 - **Bobun 210** (p049): asian; 210 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~640 m; wheelchair: limited; hours (OSM): Mo-Sa 11:45-14:30,18:45-22:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bobun+210&query_place_id=ChIJxwEBFENx5kcRQr8-al-SrVU)
 - **Burgart** (p800): osm cuisine: burger; 33 Rue Jussieu, 75005 Paris; metro Jussieu (10,7) ~140 m; hours (OSM): Mo-Sa 11:30-22:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Burgart+Paris)

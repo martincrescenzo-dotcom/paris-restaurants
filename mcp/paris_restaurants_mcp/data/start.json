@@ -424,7 +424,7 @@
     "tapas": 4,
     "thai": 8,
     "turkish": 5,
-    "vietnamese": 19
+    "vietnamese": 21
    },
    "source": "OpenStreetMap cuisine tag; OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
   },
@@ -490,7 +490,7 @@
  "coverage": {
   "places": 808,
   "with_coordinates": 784,
-  "osm_matched": 631,
+  "osm_matched": 633,
   "occasion_tagged": 75,
   "arrondissements": [
    1,

@@ -1,4 +1,4 @@
-# Paris restaurants serving vietnamese: 19 places (OpenStreetMap cuisine tag)
+# Paris restaurants serving vietnamese: 21 places (OpenStreetMap cuisine tag)
 
 Places from Martin's lists, filtered on an OpenStreetMap tag (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). OSM data can be incomplete or outdated: a place missing here may still qualify.
 
@@ -8,6 +8,7 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/food/vietnamese/
 
+- **An An Restaurant Vietnamien** (p047): asian; osm cuisine: vietnamese; 185 Rue Saint-Jacques, 75005 Paris, France; metro Cluny - La Sorbonne (10) ~650 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=An+An+Restaurant+Vietnamien&query_place_id=ChIJGc69W7xx5kcRAvAv71gj8Zs)
 - **AU VIEUX HANOI** (p331): asian; osm cuisine: vietnamese; 41 Rue Bezout, 75014 Paris, France; metro Alésia (4) ~140 m; book: https://auvieuxhanoi.com/reservations/; wheelchair: yes; hours (OSM): Mo-Sa 12:00-14:30, 19:00-22:30; site: https://auvieuxhanoi.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=AU+VIEUX+HANOI&query_place_id=ChIJ0cnBCg9x5kcRXhOs9lQJO_E)
 - **Banh Mi vietnam** (p071): asian; osm cuisine: sandwich, vietnamese; 33 Rue de Vaugirard, 75006 Paris, France; metro Rennes (12) ~210 m; hours (OSM): Mo-Fr 11:30-15:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Banh+Mi+vietnam&query_place_id=ChIJr--gFwpx5kcR44dmAvbn8xM)
 - **Bánh Mi Sàigòn** (p264): asian; osm cuisine: vietnamese; 8 Rue de Wattignies, 75012 Paris, France; metro Dugommier (6) ~340 m; hours (OSM): Mo-Sa 12:00-15:00, Mo-Fr 18:00-22:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=B%C3%A1nh+Mi+S%C3%A0ig%C3%B2n&query_place_id=ChIJ-XKDO2py5kcRxG6BDXyjqQg)
@@ -17,6 +18,7 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/food/vietnamese
 - **Cơm Sàigòn** (p267): osm cuisine: asian, vietnamese; 8 Rue de Wattignies, 75012 Paris, France; metro Dugommier (6) ~340 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=C%C6%A1m+S%C3%A0ig%C3%B2n&query_place_id=ChIJxR5yUEhz5kcRfgsX0nbTDp4)
 - **DO & Coco** (p268): osm cuisine: vietnamese; 24 Rue de Cotte, 75012 Paris, France; metro Ledru Rollin (8) ~280 m; wheelchair: no; hours (OSM): Mo-Sa. [Google Maps](https://www.google.com/maps/search/?api=1&query=DO+%26+Coco&query_place_id=ChIJpYL6UQ9y5kcRi0_4fGFspL8)
 - **Hanoi Pho** (p607): osm cuisine: vietnamese; metro Le Peletier (7) ~180 m; €; hours (OSM): Mo-Su 11:00-20:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hanoi+Pho+Paris)
+- **Loaf Banh mi Corner** (p764): osm cuisine: vietnamese; 4 Rue du Vertbois, 75003 Paris; metro Temple (3) ~50 m; wheelchair: limited. [Google Maps](https://www.google.com/maps/search/?api=1&query=Loaf+Banh+mi+Corner+Paris)
 - **Maison My - Banh mi** (p224): asian; osm cuisine: beef_noodle, sandwich, vietnamese; 68 Rue du Chemin Vert, 75011 Paris, France; metro Voltaire (9) ~290 m; vegetarian: yes; vegan: yes; hours (OSM): Mo-Fr 12:00-16:00; site: https://maisonmy.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Maison+My+-+Banh+mi&query_place_id=ChIJQ09Xcw5t5kcRo3ZRD4M16WA)
 - **Maracuja Odéon** (p828): osm cuisine: bubble_tea, sandwich, vietnamese; 6 Rue André Mazet, 75006 Paris; metro Odéon (10,4) ~230 m; hours (OSM): Mo-Sa 11:00-21:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Maracuja+Od%C3%A9on+Paris)
 - **O Saveur Bar** (p287): osm cuisine: thai, vietnamese; 44 Rue Traversière, 75012 Paris, France; metro Ledru Rollin (8) ~250 m; hours (OSM): Mo-Fr 11:30-15:00,18:30-21:00; site: https://o-saveur-bar.com/. [Google Maps](https://www.google.com/maps/search/?api=1&query=O+Saveur+Bar&query_place_id=ChIJTd19ygVy5kcRMb8Qf58-86k)

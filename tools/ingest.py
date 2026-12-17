@@ -159,7 +159,7 @@ def name_match(a, b):
     if not ta or not tb: return False
     ka, kb = "".join(ta), "".join(tb)
     if ka == kb: return True
-    if min(len(ka), len(kb)) >= 5 and (ka in kb or kb in ka): return True
+    if min(len(ka), len(kb)) >= 4 and (kb.startswith(ka) or ka.startswith(kb)): return True
     sa, sb = set(ta), set(tb)
     return len(sa & sb) >= 1 and len(sa & sb) / min(len(sa), len(sb)) >= 0.99 and max(len(x) for x in sa & sb) >= 4
 def near_info(p):
