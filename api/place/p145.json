@@ -14,6 +14,16 @@
   "canal-saint-martin",
   "republique"
  ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
+ "booking_url": "https://www.opentable.fr/restaurant/profile/430875/reserve?restref=430875&lang=fr-FR&ot_source=Restaurant%20website",
+ "booking_provider": "opentable",
+ "site_signals": [
+  "group_friendly",
+  "private_room"
+ ],
+ "website": "https://cuisinehimalaya.com/",
  "pid": "ChIJPUVkEFZt5kcRy1I69XqKN7I",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Cuisine+de+l%27Himalaya&query_place_id=ChIJPUVkEFZt5kcRy1I69XqKN7I",
@@ -49,5 +59,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": "median of 52 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR"
 }

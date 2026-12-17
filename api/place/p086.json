@@ -9,6 +9,55 @@
  "hood": [
   "champs-elysees"
  ],
+ "occ": [
+  {
+   "id": "date-4",
+   "why": "intimate palace dining room, couples celebrate here",
+   "band": "€€€€",
+   "vibes": [
+    "intimate",
+    "piano"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "tasting menus in a tiny seven-table room",
+   "band": "€€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "many small birthday dinners",
+   "sub": "small",
+   "band": "€€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "date-3",
+   "why": "romantic intimate dinners"
+  }
+ ],
+ "price_band": "€€€€",
+ "price_band_source": "own_classification",
+ "price_band_site": "25_50",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "group_friendly",
+  "lunch_menu",
+  "private_room"
+ ],
+ "vibes": [
+  "intimate",
+  "piano"
+ ],
+ "noise": "quiet, piano",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 13,
+ "website": "https://www.orangerieparis.fr/",
  "pid": "ChIJZ8yNJuhv5kcRAcHrclt49NM",
  "cl": "arr-8",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Orangerie&query_place_id=ChIJZ8yNJuhv5kcRAcHrclt49NM",
@@ -35,8 +84,36 @@
    "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "date_night",
+   "conclusion": "romantic intimate dinners",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet, piano",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "100+",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 25 EUR"
 }

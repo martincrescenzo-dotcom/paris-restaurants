@@ -9,7 +9,7 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/wine/
 
-- **CHONBOU - Caviste & Restaurateur** (p100): wine; 5 Rue Jules Lefebvre, 75009 Paris, France; metro Liège (13) ~90 m; terrace. [Google Maps](https://www.google.com/maps/search/?api=1&query=CHONBOU+-+Caviste+%26+Restaurateur&query_place_id=ChIJ2YtjBZlv5kcReSjVlZmRsBs)
+- **CHONBOU - Caviste & Restaurateur** (p100): wine; 5 Rue Jules Lefebvre, 75009 Paris, France; metro Liège (13) ~90 m; terrace; site says: private_room, group_friendly. [Google Maps](https://www.google.com/maps/search/?api=1&query=CHONBOU+-+Caviste+%26+Restaurateur&query_place_id=ChIJ2YtjBZlv5kcReSjVlZmRsBs)
 - **Gare Aux Vins** (p269): wine; osm cuisine: chinese; 26 Bd Diderot, 75012 Paris, France; metro Gare de Lyon (1,14) ~160 m; hours (OSM): Mo 10:00-19:00; Tu-We 10:00-20:00; Th-Fr 10:00-20:30; Sa 10:00-13:00,16:30-20:00; site: https://gareauxvins.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Gare+Aux+Vins&query_place_id=ChIJy5vy_Gpz5kcRcSaNTmqlPxE)
 - **GEGEOR - Caviste & Restaurateur** (p108): wine; 1 Rue Moncey, 75009 Paris, France; metro Liège (13) ~300 m; wheelchair: limited; hours (OSM): Mo-Fr 09:00-23:30; Sa 10:00-20:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=GEGEOR+-+Caviste+%26+Restaurateur&query_place_id=ChIJq6qmE0lu5kcRRG85JVdCEOU)
 - **Les Darons Wine Bar** (p541): wine; 104 Rue Caulaincourt, 75018 Paris, France; metro Lamarck Caulaincourt (12) ~70 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Les+Darons+Wine+Bar&query_place_id=ChIJg-mb4G9v5kcRWsVeuKsy6sk)

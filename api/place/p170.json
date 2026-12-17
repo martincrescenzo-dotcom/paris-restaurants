@@ -6,6 +6,11 @@
  "lat": 48.8573,
  "lng": 2.38505,
  "metro": "Charonne (9) ~250 m",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "group_friendly",
+  "private_room"
+ ],
  "osm_cuisine": [
   "argentinian"
  ],
@@ -13,6 +18,7 @@
  "wheelchair": "no",
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
+ "website": "https://www.ayahuma.fr/",
  "pid": "ChIJM9-35zlt5kcRllSr_L4eSKg",
  "cl": "top-200",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ayahuma+Restaurant&query_place_id=ChIJM9-35zlt5kcRllSr_L4eSKg",
@@ -32,5 +38,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10868173294",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

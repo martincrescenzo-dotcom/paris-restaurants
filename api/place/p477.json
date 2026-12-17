@@ -25,6 +25,10 @@
  ],
  "price_band": "€€",
  "price_band_source": "own_classification",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "lunch_menu"
+ ],
  "vibes": [
   "cozy",
   "kids OK"
@@ -39,6 +43,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "no",
  "opening_hours_osm": "Tu,Th-Sa 12:00-14:30, Tu,Th 19:00-22:00, Fr,Sa 19:00-22:30",
+ "website": "https://www.prima-paris.fr/",
  "pid": "ChIJ7V91Ildv5kcR9QlmCtcVfOg",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Prima+%7C+Pizza+Gourmet&query_place_id=ChIJ7V91Ildv5kcR9QlmCtcVfOg",
@@ -81,5 +86,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11139368788",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

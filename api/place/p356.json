@@ -6,8 +6,27 @@
  "lat": 48.83048,
  "lng": 2.3313,
  "metro": "Mouton Duvernet (4) ~140 m",
- "price_band": "€€€",
- "price_band_source": "restaurant_website",
+ "occ": [
+  {
+   "id": "family",
+   "why": "homey veggie café, kids read comics",
+   "band": "€",
+   "vibes": [
+    "homey"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthdays with an ordered cake, few tables",
+   "sub": "small",
+   "band": "€",
+   "vibes": [
+    "homey"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
  "price_band_site": "50_90",
  "booking_url": "https://bookings.zenchef.com/results?rid=361037&pid=1001&primaryColor=ffc666",
  "booking_provider": "zenchef",
@@ -17,6 +36,13 @@
   "lunch_menu",
   "private_room"
  ],
+ "brunch": "popular veggie brunch",
+ "vibes": [
+  "homey"
+ ],
+ "noise": "quiet",
+ "book_ahead": "book ahead, few tables",
+ "evidence_reviews": 14,
  "diet_vegetarian": "yes",
  "diet_vegan": "limited",
  "opening_hours_osm": "Mo-We 12:00-14:00,18:30-22:00; Sa 12:00-14:30,18:30-22:00; Su 11:30-14:30",
@@ -41,7 +67,33 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "brunch",
+   "conclusion": "popular veggie brunch",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays with cake",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead, few tables",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -226,7 +226,7 @@ def okey(s):
         if t.startswith(pre): return key, sub
     return None, None
 for p in P:
-    for k in ("occ", "price_band", "vibes", "max_group", "noise", "book_ahead", "kids", "evidence", "evidence_count"): p.pop(k, None)
+    for k in ("occ", "price_band", "vibes", "max_group", "noise", "book_ahead", "kids", "evidence", "evidence_count", "brunch_evidence"): p.pop(k, None)
 unm = 0
 for r in tsv("occasions.tsv"):
     p = find(r["place_name"], url=r["maps_url_or_postcode"], index=IX)
@@ -247,7 +247,7 @@ for p in P:
 for r in tsv("evidence.tsv"):
     p = find(r["place_name"], pid=chij(r["place_id"]), url=r["place_id"], index=IX)
     if not p: unm += 1; continue
-    n = int(r["supporting_reviews"]) if (r.get("supporting_reviews") or "").strip().isdigit() else None
+    _m = re.match(r"\s*(\d+)", r.get("supporting_reviews") or ""); n = int(_m.group(1)) if _m else None
     e = {"tag": r["tag"], "conclusion": r["conclusion"].strip(), "supporting_reviews": n}
     p.setdefault("evidence", []).append(e)
     if r["tag"] == "group_max_size":
@@ -257,6 +257,22 @@ for r in tsv("evidence.tsv"):
     elif r["tag"] == "booking_lead_time": p["book_ahead"] = e["conclusion"]
     elif r["tag"] == "kids": p["kids"] = e["conclusion"]
     elif r["tag"] == "price_band" and not p.get("price_band"): p["price_band"] = e["conclusion"]
+    elif r["tag"] == "price_band_eur":
+        nums = [int(x) for x in re.findall(r"\d+", r["conclusion"])]
+        if nums:
+            mid = sum(nums[:2]) / len(nums[:2]); p["_eur_mid"] = mid
+            if not p.get("price_band"): p["price_band"] = "€" if mid < 20 else "€€" if mid <= 40 else "€€€" if mid <= 80 else "€€€€"
+    elif r["tag"] in ("business_lunch", "brunch", "date_night"): p.setdefault("_ev_occ", []).append((r["tag"], e["conclusion"]))
+for p in P:
+    mid = p.pop("_eur_mid", None)
+    for tag, concl in p.pop("_ev_occ", []):
+        p.setdefault("occ", [])
+        if tag == "business_lunch" and not any(o["id"] == "business" for o in p["occ"]): p["occ"].append({"id": "business", "reason": concl})
+        elif tag == "date_night" and mid is not None:
+            k = "date-1" if mid < 30 else "date-2" if mid <= 60 else "date-3" if mid <= 100 else "date-4"
+            if not any(o["id"] == k for o in p["occ"]): p["occ"].append({"id": k, "reason": concl})
+        elif tag == "brunch": p["brunch_evidence"] = concl
+    if not p.get("occ"): p.pop("occ", None)
 for p in P:
     if p.get("evidence"):
         ns = [e["supporting_reviews"] for e in p["evidence"] if e["supporting_reviews"] is not None]
@@ -266,6 +282,7 @@ stats["occ_places"] = sum(1 for p in P if p.get("occ")); stats["evidence_places"
 WEB_F = os.path.join(ROOT, "..", "cache", "websites", "extracted.json")
 GOODBOOK = re.compile(r"(?i)bookings\.zenchef\.com/results|widget\.thefork\.|thefork\.[a-z.]+/restaurant/|module\.lafourchette\.com|sevenrooms\.com/(explore|reservations)|opentable\.[a-z.]+/(r/|restref|restaurant)|resy\.com/cities|exploretock\.com/[a-z]|formitable\.com|guestonline\.|covermanager\.com/reserv")
 WEB = jl(WEB_F, {})
+DISC = jl(os.path.join(ROOT, "..", "cache", "websites", "discovered.json"), {})
 for p in P:
     p.pop("site", None); w = WEB.get(p["id"])
     if not w or not w.get("fetched"): continue
@@ -277,6 +294,7 @@ for p in P:
         elif w["booking_provider"] == "own_site": pass
     if w.get("price_band_site"): site["price_band_site"] = w["price_band_site"]; site["price_basis"] = w.get("price_basis")
     if w.get("site_signals"): site["signals"] = w["site_signals"]
+    if p["id"] in DISC and not (p.get("osm") or {}).get("website"): site["website"] = DISC[p["id"]]
     if site: site["source"] = "restaurant_website"; p["site"] = site; stats["site_" + "_".join(sorted(k for k in site if k in ("booking_url","price_band_site")) or ["signals"])] += 1
 stats["site_places"] = sum(1 for p in P if p.get("site"))
 B2 = {"generated": __import__("datetime").date.today().isoformat(), "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons, price bands and vibes: our own words, from Maps Manager's review-based classification (no review text, no Google ratings, prices or hours).", "restaurants": P}

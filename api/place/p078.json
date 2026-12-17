@@ -13,6 +13,44 @@
   "saint-germain-des-pres",
   "saint-michel"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "ramen and oden at counter seats, easy alone",
+   "sub": "counter",
+   "band": "€",
+   "vibes": [
+    "calm",
+    "quick"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "fast bowls, mostly walk-in",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "calm",
+    "quick"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "families with young kids come often",
+   "band": "€",
+   "vibes": [
+    "calm"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "calm",
+  "quick"
+ ],
+ "noise": "quiet and calm",
+ "book_ahead": "walk-in usually fine",
  "osm_cuisine": [
   "japanese"
  ],
@@ -46,7 +84,23 @@
    "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "noise",
+   "conclusion": "quiet and calm",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "walk-in usually fine",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -9,6 +9,24 @@
  "hood": [
   "belleville"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "crêperie by Parc de Belleville, books for kids",
+   "band": "€",
+   "vibes": [
+    "terrace"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "terrace"
+ ],
+ "noise": "quiet, can get lively",
+ "book_ahead": "walk-in",
+ "evidence_reviews": 3,
  "osm_cuisine": [
   "crepe",
   "french"
@@ -34,7 +52,28 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "small room, not great for groups",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet, can get lively",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "walk-in",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

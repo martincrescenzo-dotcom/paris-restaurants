@@ -9,6 +9,44 @@
  "hood": [
   "saint-lazare"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "privatised for a corporate dinner",
+   "band": "€€€",
+   "vibes": [
+    "elegant",
+    "quiet"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "full privatisation possible",
+   "sub": "private",
+   "band": "€€€",
+   "vibes": [
+    "elegant"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "group of 8 seated",
+   "band": "€€€",
+   "vibes": [
+    "elegant"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "elegant",
+  "quiet"
+ ],
+ "max_group": 8,
+ "noise": "quiet",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 1,
  "outdoor_seating": "yes",
  "wheelchair": "limited",
  "pid": "ChIJ9a63lwxv5kcRIP3lPdJFWuc",
@@ -37,7 +75,33 @@
    "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "corporate privatisation",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "8; full buyout possible",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "50-80",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

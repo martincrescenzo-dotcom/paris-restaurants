@@ -30,6 +30,7 @@
  ],
  "outdoor_seating": "yes",
  "wheelchair": "no",
+ "website": "https://www.instantlibanais.fr/",
  "pid": "ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Instant+Libanais&query_place_id=ChIJD-NBQj5x5kcR69Eg4Fw0JRU",
@@ -67,5 +68,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1145811915",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

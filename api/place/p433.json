@@ -6,6 +6,55 @@
  "lat": 48.84102,
  "lng": 2.26233,
  "metro": "Exelmans (9) ~250 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups of 10 and 20 (set menu for large groups)",
+   "band": "€",
+   "vibes": [
+    "moderate"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "reviewers mention romantic dates",
+   "band": "€",
+   "vibes": [
+    "moderate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "several birthday groups",
+   "sub": "large",
+   "band": "€",
+   "vibes": [
+    "moderate"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly, kids welcome",
+   "band": "€",
+   "vibes": [
+    "moderate"
+   ]
+  },
+  {
+   "id": "date-1",
+   "why": "romantic date mentioned"
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "moderate"
+ ],
+ "max_group": 20,
+ "noise": "moderate",
+ "book_ahead": "book ahead, few seats",
+ "kids": "families with kids",
+ "evidence_reviews": 11,
  "osm_cuisine": [
   "italian"
  ],
@@ -30,7 +79,43 @@
    "google_maps_list": "https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "20",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic date mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays",
+   "supporting_reviews": 5
+  },
+  {
+   "tag": "kids",
+   "conclusion": "families with kids",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead, few seats",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 16 ARRT — https://maps.app.goo.gl/S1Mf4ZY2yEDr9oEw8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

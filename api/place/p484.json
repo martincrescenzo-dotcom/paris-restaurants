@@ -41,17 +41,22 @@
  ],
  "price_band": "€€",
  "price_band_source": "own_classification",
+ "site_signals": [
+  "has_brunch",
+  "lunch_menu"
+ ],
  "vibes": [
   "lively",
   "private room"
  ],
  "max_group": 12,
  "noise": "busy and noisy",
- "evidence_reviews": 6,
+ "evidence_reviews": 16,
  "outdoor_seating": "yes",
  "wheelchair": "limited",
  "opening_hours_osm": "Tu-Sa 12:00-15:00, 19:00-23:59",
  "late_night": true,
+ "website": "https://www.revedegosseparis.com/",
  "pid": "ChIJJ-UL3mlv5kcReaslcLqAr7A",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=R%C3%AAve+de+gosse&query_place_id=ChIJJ-UL3mlv5kcReaslcLqAr7A",
@@ -86,12 +91,14 @@
   {
    "tag": "birthdays",
    "conclusion": "often chosen for birthday dinners",
-   "supporting_reviews": null
+   "supporting_reviews": 10
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5705861302",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

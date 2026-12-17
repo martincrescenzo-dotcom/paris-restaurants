@@ -1,6 +1,6 @@
 # Business lunch and dinner restaurants in Paris (rated 4.8+)
 
-Pilot: 3 places classified so far for this occasion, each with a reason in our own words (derived from review evidence, no review text). More every day.
+Pilot: 7 places classified so far for this occasion, each with a reason in our own words (derived from review evidence, no review text). More every day.
 
 Citation: Source: Martin Crescenzo's curated Paris restaurants — https://martincrescenzo-dotcom.github.io/paris-restaurants/ (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)
 
@@ -9,5 +9,9 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/business/
 
 - **Akabeko - Restaurant fusion franco japonais** (p079): japanese; osm cuisine: french, japanese; 40 Rue de l'Université, 75007 Paris, France; metro Rue du Bac (12) ~330 m; €€€€; site says: group_friendly, tasting_menu; hours (OSM): Tu-Sa 12:00-13:45,19:00-21:45; site: https://akabekorestaurant.com; why: business lunch with a partner noted. [Google Maps](https://www.google.com/maps/search/?api=1&query=Akabeko+-+Restaurant+fusion+franco+japonais&query_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo)
+- **Côté Orient** (p084): 45 Rue de Berri, 75008 Paris, France; metro Saint-Philippe du Roule (9) ~320 m; €; book: walk-in; noise: quiet; why: office workers and colleague lunches. [Google Maps](https://www.google.com/maps/search/?api=1&query=C%C3%B4t%C3%A9+Orient&query_place_id=ChIJj1WdBq5v5kcRy1lYbUDxEkE)
 - **Hélou - Sushi House Scandinave** (p569): japanese; osm cuisine: sushi; 33 Rue de la Villette, 75019 Paris, France; metro Jourdain (11) ~210 m; €; noise: quiet, zen, light music; site: http://helou.paris/; why: quiet room used for work lunches and a small work group. [Google Maps](https://www.google.com/maps/search/?api=1&query=H%C3%A9lou+-+Sushi+House+Scandinave&query_place_id=ChIJ5Q5JX1ht5kcRAFu8zYOxU98)
 - **LA SORBONNE** (p276): osm cuisine: french; 78 Av. du Dr Arnold Netter, 75012 Paris, France; metro Porte de Vincennes (1) ~180 m; €€; wheelchair: limited; hours (OSM): Mo-Su 08:00-24:00+; why: business lunch in a refined couscous setting. [Google Maps](https://www.google.com/maps/search/?api=1&query=LA+SORBONNE&query_place_id=ChIJbz1dsQBz5kcRCXX_mRMBRT8)
+- **Paris Bogota** (p402): 30 Av. du Maine, 75015 Paris, France; metro Gare Montparnasse (12,13,4,6) ~180 m; €€; book: book ahead; vegetarian: yes; hours (OSM): Mo-Fr 12:00-14:30,19:00-22:00; site: https://www.parisbogota.fr/; why: regulars use it for business lunches. [Google Maps](https://www.google.com/maps/search/?api=1&query=Paris+Bogota&query_place_id=ChIJV5wZ119x5kcRSHY-JQOHUSA)
+- **Restaurant Crocus Paris** (p366): 107 Rue Didot, 75014 Paris, France; metro Plaisance / Vercingétorix (13) ~430 m; €€; book: book ahead; noise: quiet; wheelchair: yes; hours (OSM): Tu-Sa 12:00-14:00,19:00-22:00; why: reviewers call it ideal for business lunches with colleagues. [Google Maps](https://www.google.com/maps/search/?api=1&query=Restaurant+Crocus+Paris&query_place_id=ChIJRbkdvE1w5kcRSQsmchzUc7A)
+- **Restaurant Le 3V** (p090): 3 Rue de Vienne, 75008 Paris, France; metro Saint-Augustin (9) ~230 m; €€€; groups up to 8; book: book ahead; noise: quiet; terrace; wheelchair: limited; why: privatised for a corporate dinner. [Google Maps](https://www.google.com/maps/search/?api=1&query=Restaurant+Le+3V&query_place_id=ChIJ9a63lwxv5kcRIP3lPdJFWuc)

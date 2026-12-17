@@ -15,6 +15,36 @@
  "hood": [
   "nation"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "kids love it, patient staff",
+   "band": "€",
+   "vibes": [
+    "quiet",
+    "quick"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "fast-casual, cheap and quick",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quick"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quick",
+  "quiet"
+ ],
+ "noise": "quiet",
+ "book_ahead": "walk-in",
+ "kids": "kids love it",
+ "evidence_reviews": 3,
  "pid": "ChIJu6iiJLJz5kcRSBgHjnmPFfA",
  "cl": "burgers",
  "maps": "https://www.google.com/maps/search/?api=1&query=M.A.D+Waffles+Chicken+Burgers&query_place_id=ChIJu6iiJLJz5kcRSBgHjnmPFfA",
@@ -47,7 +77,28 @@
    "google_maps_list": "https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "kids",
+   "conclusion": "kids love it",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "walk-in",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP BURGERS — https://maps.app.goo.gl/JBvjNA9GQ3hW6mVJ8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

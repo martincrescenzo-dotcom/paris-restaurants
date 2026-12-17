@@ -72,7 +72,7 @@
   "counter",
   "intimate"
  ],
- "evidence_reviews": 3,
+ "evidence_reviews": 13,
  "osm_cuisine": [
   "french",
   "japanese"
@@ -114,7 +114,7 @@
   {
    "tag": "birthday",
    "conclusion": "many anniversary and birthday dinners",
-   "supporting_reviews": null
+   "supporting_reviews": 10
   },
   {
    "tag": "business",

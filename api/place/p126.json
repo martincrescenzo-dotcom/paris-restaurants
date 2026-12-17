@@ -9,12 +9,47 @@
  "hood": [
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "date-4",
+   "why": "couples tasting menus, intimate room",
+   "band": "€€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "tasting-menu restaurant",
+   "band": "€€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "many birthday dinners",
+   "sub": "small",
+   "band": "€€€€",
+   "vibes": [
+    "intimate"
+   ]
+  }
+ ],
+ "price_band": "€€€€",
+ "price_band_source": "own_classification",
  "booking_provider": "thefork",
  "site_signals": [
   "group_friendly",
   "private_room",
   "tasting_menu"
  ],
+ "vibes": [
+  "intimate"
+ ],
+ "noise": "quiet, intimate",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 10,
  "osm_cuisine": [
   "korean"
  ],
@@ -43,7 +78,28 @@
    "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet, intimate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "100+",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

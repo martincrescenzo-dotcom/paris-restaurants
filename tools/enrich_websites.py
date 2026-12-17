@@ -74,6 +74,8 @@ def analyse(pid, url):
 if __name__ == "__main__":
     P = json.load(open(os.path.join(ROOT, "data", "restaurants.json"), encoding="utf-8"))["restaurants"]
     todo = [(p["id"], p["osm"]["website"]) for p in P if (p.get("osm") or {}).get("website")]
+    disc_f = os.path.join(C, "discovered.json"); DISC = json.load(open(disc_f)) if os.path.exists(disc_f) else {}
+    have = {t[0] for t in todo}; todo += [(k, v) for k, v in DISC.items() if k not in have]  # official sites found by web search (restaurant's own domain only)
     with ThreadPoolExecutor(max_workers=12) as ex: res = dict(ex.map(lambda a: analyse(*a), todo))
     json.dump(res, open(os.path.join(C, "extracted.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     from collections import Counter

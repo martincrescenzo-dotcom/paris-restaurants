@@ -43,6 +43,7 @@
  ],
  "book_ahead": "usually full, reserve",
  "evidence_reviews": 3,
+ "website": "https://www.poget-dewitte.com/",
  "pid": "ChIJER28KPdx5kcRk8EsUWBMr3Q",
  "cl": "seafood",
  "maps": "https://www.google.com/maps/search/?api=1&query=Poget+%26+De+Witte&query_place_id=ChIJER28KPdx5kcRk8EsUWBMr3Q",
@@ -83,5 +84,7 @@
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

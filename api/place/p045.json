@@ -13,6 +13,11 @@
   "marais",
   "chatelet-les-halles"
  ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
+ "booking_url": "https://pho-saintmartin.fr/reservation/",
+ "booking_provider": "own_site",
  "osm_cuisine": [
   "vietnamese"
  ],
@@ -21,6 +26,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
  "opening_hours_osm": "We-Mo 11:00-22:30",
+ "website": "https://pho-saintmartin.fr/",
  "pid": "ChIJpe41citv5kcR5-O-UERclxw",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=PHO+SAINT+MARTIN&query_place_id=ChIJpe41citv5kcR5-O-UERclxw",
@@ -46,5 +52,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5353492578",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": "median of 48 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~22 EUR"
 }

@@ -21,6 +21,7 @@
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Su 11:30-02:00",
  "late_night": true,
+ "website": "https://www.lecedreparis.fr/",
  "pid": "ChIJ_2DTyuhx5kcRU223k4_UePM",
  "cl": "middle-eastern",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+C%C3%A8dre&query_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM",
@@ -46,5 +47,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1696042961",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

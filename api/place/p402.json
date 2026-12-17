@@ -9,7 +9,42 @@
  "hood": [
   "montparnasse"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "regulars use it for business lunches",
+   "band": "€€",
+   "vibes": [
+    "cosy veranda"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "small family birthday dinners",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "cosy"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "families with kids for celebrations",
+   "band": "€€",
+   "vibes": [
+    "cosy"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
  "booking_provider": "zenchef",
+ "vibes": [
+  "cosy",
+  "cosy veranda"
+ ],
+ "book_ahead": "book ahead",
+ "evidence_reviews": 13,
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Fr 12:00-14:30,19:00-22:00",
  "website": "https://www.parisbogota.fr/",
@@ -39,7 +74,28 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "regular business-lunch spot",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "family birthdays",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-60",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

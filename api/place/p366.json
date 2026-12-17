@@ -6,6 +6,44 @@
  "lat": 48.82811,
  "lng": 2.31579,
  "metro": "Plaisance / Vercingétorix (13) ~430 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "reviewers call it ideal for business lunches with colleagues",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "romantic dinners mentioned",
+   "band": "€€",
+   "vibes": [
+    "quiet",
+    "romantic"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday tables of about 6",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "quiet"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "brunch": "Saturday brunch",
+ "vibes": [
+  "quiet",
+  "romantic"
+ ],
+ "noise": "quiet",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 12,
  "outdoor_seating": "no",
  "wheelchair": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00",
@@ -35,7 +73,38 @@
    "google_maps_list": "https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "business lunches and colleagues",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic ambience",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "Saturday brunch",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-50",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 14 ARRT — https://maps.app.goo.gl/F7FjWNkw8GPmkdvd7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

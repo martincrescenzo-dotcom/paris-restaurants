@@ -13,6 +13,12 @@
   "canal-saint-martin",
   "republique"
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
+ "booking_url": "https://marcusparis.com/home/reservez-ma-table",
+ "booking_provider": "own_site",
+ "website": "https://marcusparis.com/",
  "pid": "ChIJy4ZPFOJt5kcRxxE6jOjnxE4",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Marcus+Pizze+Amore&query_place_id=ChIJy4ZPFOJt5kcRxxE6jOjnxE4",
@@ -36,5 +42,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": "median of 32 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~29 EUR"
 }

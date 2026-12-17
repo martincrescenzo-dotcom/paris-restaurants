@@ -10,6 +10,7 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "website": "https://www.cutparis.com/",
  "pid": "ChIJiTNEKXFv5kcRH4eirU6dugI",
  "cl": "top-200",
  "maps": "https://www.google.com/maps/search/?api=1&query=CUT+-+Streetfood+%7C+Paris+10&query_place_id=ChIJiTNEKXFv5kcRH4eirU6dugI",
@@ -27,5 +28,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

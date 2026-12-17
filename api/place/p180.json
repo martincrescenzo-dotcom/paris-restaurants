@@ -9,6 +9,7 @@
  "hood": [
   "aligre"
  ],
+ "website": "https://bodegapotxolo.com/",
  "pid": "ChIJNa3Z1ghy5kcRzOrEL3R9qck",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bodega+Potxolo&query_place_id=ChIJNa3Z1ghy5kcRzOrEL3R9qck",
@@ -28,5 +29,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9550128159",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

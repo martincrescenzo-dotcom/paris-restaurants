@@ -8,7 +8,7 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/food/lebanese/
 
-- **Bistrot Beyrouth** (p175): middle-eastern; osm cuisine: lebanese; 103 Rue de Charonne, 75011 Paris, France; metro Charonne (9) ~60 m; wheelchair: no; hours (OSM): Tu-Sa 12:00-23:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bistrot+Beyrouth&query_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c)
+- **Bistrot Beyrouth** (p175): middle-eastern; osm cuisine: lebanese; 103 Rue de Charonne, 75011 Paris, France; metro Charonne (9) ~60 m; book: https://bistrot-beyrouth-paris.fr/fr/booking; site says: private_room; wheelchair: no; hours (OSM): Tu-Sa 12:00-23:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bistrot+Beyrouth&query_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c)
 - **Comme Chez Toi** (p580): osm cuisine: lebanese; 337 Rue des Pyrénées, 75020 Paris, France; metro Jourdain (11) ~480 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Comme+Chez+Toi&query_place_id=ChIJnx0x1hFt5kcRIFLI-_K4Y98)
 - **Cuisi'Nad** (p266): osm cuisine: lebanese; 69 Av. du Dr Arnold Netter, 75012 Paris, France; metro Porte de Vincennes (1) ~240 m; hours (OSM): Mo-Fr 12:00-19:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Cuisi%27Nad&query_place_id=ChIJZ7NoTV5t5kcRTKtmwajX-04)
 - **Hawa Beirut** (p011): middle-eastern; osm cuisine: lebanese; 49 Rue Saint-Sauveur, 75002 Paris, France; metro Sentier (3) ~180 m; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw)

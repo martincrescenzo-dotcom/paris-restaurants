@@ -9,6 +9,11 @@
  "hood": [
   "canal-saint-martin"
  ],
+ "site_signals": [
+  "has_brunch",
+  "private_room"
+ ],
+ "website": "https://www.lesacolytes.paris/",
  "pid": "ChIJkUHWQPZt5kcR4pfe3uHvAKQ",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Les+Acolytes&query_place_id=ChIJkUHWQPZt5kcR4pfe3uHvAKQ",
@@ -32,5 +37,7 @@
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

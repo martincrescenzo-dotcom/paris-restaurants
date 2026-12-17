@@ -9,8 +9,27 @@
  "hood": [
   "oberkampf"
  ],
- "price_band": "€€",
- "price_band_source": "restaurant_website",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "16-seat tasting-menu spot run by a couple",
+   "band": "€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "many birthday dinners, small room",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
  "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?rid=361043&pid=1001",
  "booking_provider": "zenchef",
@@ -20,6 +39,14 @@
   "private_room",
   "tasting_menu"
  ],
+ "brunch": "multi-course brunch",
+ "vibes": [
+  "intimate"
+ ],
+ "max_group": 16,
+ "noise": "quiet",
+ "book_ahead": "book ahead",
+ "evidence_reviews": 20,
  "osm_cuisine": [
   "fine_dining"
  ],
@@ -51,7 +78,38 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "brunch",
+   "conclusion": "multi-course brunch",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "7, about 16 seats",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "50-90",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

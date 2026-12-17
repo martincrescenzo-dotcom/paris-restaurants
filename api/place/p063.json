@@ -10,9 +10,12 @@
   "quartier-latin",
   "saint-michel"
  ],
+ "booking_url": "https://widget.thefork.com/en-GB/f88ac650-6240-44d7-af70-ec84702d74a7",
+ "booking_provider": "thefork",
  "osm_cuisine": [
   "seafood"
  ],
+ "website": "https://ostra.fr/",
  "pid": "ChIJ6YUKZmVx5kcR8wbDeph029E",
  "cl": "arr-5",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ostra+Paris&query_place_id=ChIJ6YUKZmVx5kcR8wbDeph029E",
@@ -38,5 +41,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3085086585",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": null
 }

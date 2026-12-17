@@ -899,7 +899,14 @@
    "neighborhoods": [
     "canal-saint-martin",
     "republique"
-   ]
+   ],
+   "site": {
+    "signals": {
+     "private_room": true
+    },
+    "website": "https://boukan.site.bykomdab.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p028",
@@ -1025,6 +1032,14 @@
    "osm": {
     "osm_id": "node/3209525521",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://restaurantjoon.com/reservation",
+    "price_band_site": "under_25",
+    "price_basis": "median of 38 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~25 EUR",
+    "website": "https://restaurantjoon.com/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -1095,7 +1110,11 @@
    "neighborhoods": [
     "marais",
     "republique"
-   ]
+   ],
+   "site": {
+    "website": "https://pizzeria-maria.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p035",
@@ -1310,6 +1329,15 @@
     "outdoor_seating": "no",
     "wheelchair": "no",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 20 EUR",
+    "signals": {
+     "private_room": true
+    },
+    "website": "https://cestcommealamaison.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -1415,6 +1443,14 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "We-Mo 11:00-22:30",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://pho-saintmartin.fr/reservation/",
+    "price_band_site": "under_25",
+    "price_basis": "median of 48 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~22 EUR",
+    "website": "https://pho-saintmartin.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -1483,7 +1519,11 @@
     }
    ],
    "book_ahead": "usually full, reserve",
-   "evidence_count": 3
+   "evidence_count": 3,
+   "site": {
+    "website": "https://www.poget-dewitte.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p047",
@@ -1729,6 +1769,10 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Su 11:30-02:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "website": "https://www.lecedreparis.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -1859,7 +1903,11 @@
    "price_band": "€",
    "vibes": [
     "quick lunch"
-   ]
+   ],
+   "site": {
+    "website": "https://www.instantlibanais.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p060",
@@ -1955,6 +2003,12 @@
      "seafood"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://widget.thefork.com/en-GB/f88ac650-6240-44d7-af70-ec84702d74a7",
+    "website": "https://ostra.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2046,7 +2100,17 @@
    },
    "neighborhoods": [
     "quartier-latin"
-   ]
+   ],
+   "site": {
+    "booking_provider": "opentable",
+    "price_band_site": "25_50",
+    "price_basis": "median of 11 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~32 EUR",
+    "signals": {
+     "private_room": true
+    },
+    "website": "https://samabistro.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p067",
@@ -2337,6 +2401,10 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Sa 11:30-19:00",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "website": "https://o-kome-onigiri.com/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2413,6 +2481,14 @@
     "wheelchair": "no",
     "opening_hours_osm": "12:00-15:00,19:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "has_brunch": true
+    },
+    "website": "https://www.patang-paris.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2476,7 +2552,62 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Tu-Su 12:00-20:30",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "ramen and oden at counter seats, easy alone",
+     "sub": "counter",
+     "price_band": "€",
+     "vibes": [
+      "calm",
+      "quick"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "fast bowls, mostly walk-in",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "calm",
+      "quick"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "families with young kids come often",
+     "price_band": "€",
+     "vibes": [
+      "calm"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "calm",
+    "quick"
+   ],
+   "evidence": [
+    {
+     "tag": "noise",
+     "conclusion": "quiet and calm",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "walk-in usually fine",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet and calm",
+   "book_ahead": "walk-in usually fine",
+   "evidence_count": null
   },
   {
    "id": "p079",
@@ -2576,7 +2707,7 @@
     {
      "tag": "birthday",
      "conclusion": "many anniversary and birthday dinners",
-     "supporting_reviews": null
+     "supporting_reviews": 10
     },
     {
      "tag": "business",
@@ -2589,7 +2720,7 @@
      "supporting_reviews": null
     }
    ],
-   "evidence_count": 3,
+   "evidence_count": 13,
    "site": {
     "price_band_site": "90_plus",
     "price_basis": "median set-menu/formule price on the restaurant's own website: 300 EUR",
@@ -2766,7 +2897,65 @@
    },
    "neighborhoods": [
     "champs-elysees"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "business",
+     "reason": "office workers and colleague lunches",
+     "price_band": "€",
+     "vibes": [
+      "quiet",
+      "quick"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "quick lunch service",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "quick"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-run, kids welcomed",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quick",
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "colleague and office lunches",
+     "supporting_reviews": 8
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "walk-in",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet",
+   "book_ahead": "walk-in",
+   "evidence_count": 8
   },
   {
    "id": "p085",
@@ -2791,7 +2980,14 @@
    },
    "neighborhoods": [
     "champs-elysees"
-   ]
+   ],
+   "site": {
+    "signals": {
+     "tasting_menu": true
+    },
+    "website": "https://komatsubaki.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p086",
@@ -2817,7 +3013,86 @@
    },
    "neighborhoods": [
     "champs-elysees"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "date-4",
+     "reason": "intimate palace dining room, couples celebrate here",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate",
+      "piano"
+     ]
+    },
+    {
+     "id": "experience",
+     "reason": "tasting menus in a tiny seven-table room",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "many small birthday dinners",
+     "sub": "small",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "date-3",
+     "reason": "romantic intimate dinners"
+    }
+   ],
+   "price_band": "€€€€",
+   "vibes": [
+    "intimate",
+    "piano"
+   ],
+   "evidence": [
+    {
+     "tag": "date_night",
+     "conclusion": "romantic intimate dinners",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthday dinners",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet, piano",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "100+",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet, piano",
+   "book_ahead": "book ahead",
+   "evidence_count": 13,
+   "site": {
+    "booking_provider": "zenchef",
+    "price_band_site": "25_50",
+    "price_basis": "median set-menu/formule price on the restaurant's own website: 25 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "website": "https://www.orangerieparis.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p087",
@@ -2849,6 +3124,10 @@
      "burger"
     ],
     "osm_type": "restaurant"
+   },
+   "site": {
+    "website": "https://ohmyfrenchburger.eatbu.com/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2911,6 +3190,14 @@
    "osm": {
     "osm_id": "node/9997195637",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "tasting_menu": true
+    },
+    "website": "https://www.origines-restaurant.com/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -2943,7 +3230,71 @@
     "outdoor_seating": "yes",
     "wheelchair": "limited",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "privatised for a corporate dinner",
+     "price_band": "€€€",
+     "vibes": [
+      "elegant",
+      "quiet"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "full privatisation possible",
+     "sub": "private",
+     "price_band": "€€€",
+     "vibes": [
+      "elegant"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "group of 8 seated",
+     "price_band": "€€€",
+     "vibes": [
+      "elegant"
+     ]
+    }
+   ],
+   "price_band": "€€€",
+   "vibes": [
+    "elegant",
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "corporate privatisation",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "8; full buyout possible",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "50-80",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 8,
+   "noise": "quiet",
+   "book_ahead": "book ahead",
+   "evidence_count": 1
   },
   {
    "id": "p091",
@@ -2972,6 +3323,15 @@
    "osm": {
     "osm_id": "node/14079390601",
     "osm_type": "bar"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=363374&pid=1001",
+    "signals": {
+     "private_room": true
+    },
+    "website": "https://unplugbar.com/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -3261,6 +3621,15 @@
     "osm_id": "node/12027970369",
     "outdoor_seating": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "website": "https://www.chonbou.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -3421,6 +3790,12 @@
     "osm_id": "node/10604080605",
     "opening_hours_osm": "Su-Fr 12:00-22:30",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~31 EUR",
+    "website": "https://www.fimmina-pizzeria.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -3579,7 +3954,67 @@
    "osm": {
     "osm_id": "node/4133740189",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "sharing plates; a last-minute group of 10 was seated",
+     "price_band": "€€",
+     "vibes": [
+      "loud evenings"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "birthday for 10 with cake arranged",
+     "sub": "large",
+     "price_band": "€€",
+     "vibes": [
+      "loud evenings"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "loud evenings"
+   ],
+   "evidence": [
+    {
+     "tag": "brunch",
+     "conclusion": "strong Sunday brunch",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "groups",
+     "conclusion": "friend groups, sharing plates",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "10",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "calm at brunch, loud evenings",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "30-70",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 10,
+   "noise": "calm at brunch, loud evenings",
+   "book_ahead": "book ahead",
+   "brunch_evidence": "strong Sunday brunch",
+   "evidence_count": 13
   },
   {
    "id": "p110",
@@ -3605,7 +4040,11 @@
    "neighborhoods": [
     "pigalle",
     "saint-lazare"
-   ]
+   ],
+   "site": {
+    "website": "https://greenfarmers-vegan.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p111",
@@ -3703,7 +4142,42 @@
    "osm": {
     "osm_id": "node/10314425574",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "quick healthy gluten-free lunch near Gare du Nord",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "walk-in",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet",
+   "book_ahead": "walk-in",
+   "evidence_count": null
   },
   {
    "id": "p114",
@@ -3761,7 +4235,70 @@
      "french"
     ],
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "table of 11 hosted",
+     "price_band": "€€",
+     "vibes": [
+      "lively at peak"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "private salon for celebrations",
+     "sub": "private",
+     "price_band": "€€",
+     "vibes": [
+      "lively at peak"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family lunches with kids and babies",
+     "price_band": "€€",
+     "vibes": [
+      "lively at peak"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "lively at peak"
+   ],
+   "evidence": [
+    {
+     "tag": "group_max_size",
+     "conclusion": "table of 11, private salon",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "brunch",
+     "conclusion": "brunch offered",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "noise",
+     "conclusion": "loud at peak, calm off-peak",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "40-80",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 11,
+   "noise": "loud at peak, calm off-peak",
+   "book_ahead": "book ahead",
+   "brunch_evidence": "brunch offered",
+   "evidence_count": 2
   },
   {
    "id": "p116",
@@ -4150,6 +4687,62 @@
     "opening_hours_osm": "Tu-Fr 12:15-14:00, 19:15-22:00; Sa 19:15-22:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "date-4",
+     "reason": "couples tasting menus, intimate room",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "experience",
+     "reason": "tasting-menu restaurant",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "many birthday dinners",
+     "sub": "small",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    }
+   ],
+   "price_band": "€€€€",
+   "vibes": [
+    "intimate"
+   ],
+   "evidence": [
+    {
+     "tag": "birthdays",
+     "conclusion": "birthday dinners",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet, intimate",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "100+",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet, intimate",
+   "book_ahead": "book ahead",
+   "evidence_count": 10,
    "site": {
     "booking_provider": "thefork",
     "signals": {
@@ -4303,6 +4896,12 @@
     "diet_vegetarian": "yes",
     "diet_vegan": "no",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "thefork",
+    "booking_url": "https://module.lafourchette.com/fr_FR/module/636905-9d87e?fbclid=IwAR2TWt-Ul8yBx-yjfNWW3AG56kj3_Z_3UzWPZhxn1z9qcq5yC2BJJltB_OM#/4037631/dhp",
+    "website": "https://www.sonoodles.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -4336,6 +4935,16 @@
     ],
     "opening_hours_osm": "Mo-Fr 12:00-14:30,18:30-22:00; Sa 18:30-22:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "price_band_site": "25_50",
+    "price_basis": "median of 18 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~27 EUR",
+    "signals": {
+     "group_friendly": true,
+     "lunch_menu": true
+    },
+    "website": "https://www.soyum.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -4747,7 +5356,11 @@
    "neighborhoods": [
     "canal-saint-martin",
     "strasbourg-saint-denis"
-   ]
+   ],
+   "site": {
+    "website": "https://www.cutparis.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p143",
@@ -4837,7 +5450,19 @@
    "neighborhoods": [
     "canal-saint-martin",
     "republique"
-   ]
+   ],
+   "site": {
+    "booking_provider": "opentable",
+    "booking_url": "https://www.opentable.fr/restaurant/profile/430875/reserve?restref=430875&lang=fr-FR&ot_source=Restaurant%20website",
+    "price_band_site": "under_25",
+    "price_basis": "median of 52 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "website": "https://cuisinehimalaya.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p146",
@@ -4938,7 +5563,15 @@
    },
    "neighborhoods": [
     "canal-saint-martin"
-   ]
+   ],
+   "site": {
+    "signals": {
+     "has_brunch": true,
+     "private_room": true
+    },
+    "website": "https://www.lesacolytes.paris/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p150",
@@ -5075,7 +5708,15 @@
    "neighborhoods": [
     "canal-saint-martin",
     "republique"
-   ]
+   ],
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://marcusparis.com/home/reservez-ma-table",
+    "price_band_site": "25_50",
+    "price_basis": "median of 32 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~29 EUR",
+    "website": "https://marcusparis.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p153",
@@ -5496,6 +6137,66 @@
     "opening_hours_osm": "Tu 19:30-22:30; We-Su 12:00-14:00, 19:30-22:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "16-seat tasting-menu spot run by a couple",
+     "price_band": "€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "many birthday dinners, small room",
+     "sub": "small",
+     "price_band": "€€€",
+     "vibes": [
+      "intimate"
+     ]
+    }
+   ],
+   "price_band": "€€€",
+   "vibes": [
+    "intimate"
+   ],
+   "evidence": [
+    {
+     "tag": "brunch",
+     "conclusion": "multi-course brunch",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthday dinners",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "7, about 16 seats",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "50-90",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 16,
+   "noise": "quiet",
+   "book_ahead": "book ahead",
+   "brunch_evidence": "multi-course brunch",
+   "evidence_count": 20,
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=361043&pid=1001",
@@ -5614,6 +6315,12 @@
     ],
     "opening_hours_osm": "Mo-Th 11:30-15:00,18:00-24:00, Fr 11:00-15:00,18:00-24:00, Sa,Su 11:30-15:00,18:00-01:00",
     "osm_type": "fast_food"
+   },
+   "site": {
+    "price_band_site": "under_25",
+    "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR",
+    "website": "https://artisanalpizza.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -5678,6 +6385,15 @@
     "diet_vegetarian": "yes",
     "diet_vegan": "yes",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true,
+     "group_friendly": true
+    },
+    "website": "https://www.ayahuma.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -5839,6 +6555,15 @@
     "wheelchair": "no",
     "opening_hours_osm": "Tu-Sa 12:00-23:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "own_site",
+    "booking_url": "https://bistrot-beyrouth-paris.fr/fr/booking",
+    "signals": {
+     "private_room": true
+    },
+    "website": "https://bistrot-beyrouth-paris.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -5863,7 +6588,14 @@
    },
    "neighborhoods": [
     "aligre"
-   ]
+   ],
+   "site": {
+    "signals": {
+     "lunch_menu": true
+    },
+    "website": "https://www.chez-pierrot.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p177",
@@ -5991,6 +6723,10 @@
    "osm": {
     "osm_id": "node/9550128159",
     "osm_type": "bar"
+   },
+   "site": {
+    "website": "https://bodegapotxolo.com/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -6050,7 +6786,16 @@
    },
    "neighborhoods": [
     "bastille"
-   ]
+   ],
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=367812&pid=1001",
+    "signals": {
+     "lunch_menu": true
+    },
+    "website": "https://cafe-celeste.paris/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p183",
@@ -6081,6 +6826,14 @@
    "osm": {
     "osm_id": "node/324311338",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "private_room": true
+    },
+    "website": "https://www.cellar-paris.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -6292,6 +7045,11 @@
     "osm_id": "node/3379306263",
     "opening_hours_osm": "We-Su 11:45-24:00",
     "osm_type": "restaurant"
+   },
+   "site": {
+    "booking_provider": "zenchef",
+    "website": "https://www.chezpradel.fr/",
+    "source": "restaurant_website"
    }
   },
   {
@@ -6713,7 +7471,11 @@
    },
    "neighborhoods": [
     "bastille"
-   ]
+   ],
+   "site": {
+    "website": "https://www.giagia.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p201",
@@ -6872,7 +7634,34 @@
     "opening_hours_osm": "Tu 12:30-14:00,19:15-21:00; We,Fr-Sa 12:15-14:00,19:15-21:00",
     "reservation_osm": "required",
     "osm_type": "restaurant"
-   }
+   },
+   "evidence": [
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "kids",
+     "conclusion": "not geared to babies or strollers",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-70",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet",
+   "book_ahead": "book ahead",
+   "kids": "not geared to babies or strollers",
+   "price_band": "€€€",
+   "evidence_count": null
   },
   {
    "id": "p205",
@@ -8047,7 +8836,14 @@
      "reason": "rotisserie, quick solo meal",
      "sub": "quick"
     }
-   ]
+   ],
+   "site": {
+    "signals": {
+     "group_friendly": true
+    },
+    "website": "https://www.rotisserie-cot-cot-gardette.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p242",
@@ -9312,7 +10108,58 @@
    },
    "neighborhoods": [
     "nation"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "family",
+     "reason": "kids love it, patient staff",
+     "price_band": "€",
+     "vibes": [
+      "quiet",
+      "quick"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "fast-casual, cheap and quick",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "quick"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quick",
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "kids",
+     "conclusion": "kids love it",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "walk-in",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids love it",
+   "noise": "quiet",
+   "book_ahead": "walk-in",
+   "evidence_count": 3
   },
   {
    "id": "p282",
@@ -11799,6 +12646,60 @@
     "opening_hours_osm": "Mo-We 12:00-14:00,18:30-22:00; Sa 12:00-14:30,18:30-22:00; Su 11:30-14:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "homey veggie café, kids read comics",
+     "price_band": "€",
+     "vibes": [
+      "homey"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "birthdays with an ordered cake, few tables",
+     "sub": "small",
+     "price_band": "€",
+     "vibes": [
+      "homey"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "homey"
+   ],
+   "evidence": [
+    {
+     "tag": "brunch",
+     "conclusion": "popular veggie brunch",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays with cake",
+     "supporting_reviews": 4
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead, few tables",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet",
+   "book_ahead": "book ahead, few tables",
+   "brunch_evidence": "popular veggie brunch",
+   "evidence_count": 14,
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=361037&pid=1001&primaryColor=ffc666",
@@ -12212,7 +13113,76 @@
     "wheelchair": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "reviewers call it ideal for business lunches with colleagues",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "romantic dinners mentioned",
+     "price_band": "€€",
+     "vibes": [
+      "quiet",
+      "romantic"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "birthday tables of about 6",
+     "sub": "small",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "quiet",
+    "romantic"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "business lunches and colleagues",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "date_night",
+     "conclusion": "romantic ambience",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "brunch",
+     "conclusion": "Saturday brunch",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-50",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet",
+   "book_ahead": "book ahead",
+   "brunch_evidence": "Saturday brunch",
+   "evidence_count": 12
   },
   {
    "id": "p367",
@@ -13435,6 +14405,62 @@
     "opening_hours_osm": "Mo-Fr 12:00-14:30,19:00-22:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "regulars use it for business lunches",
+     "price_band": "€€",
+     "vibes": [
+      "cosy veranda"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "small family birthday dinners",
+     "sub": "small",
+     "price_band": "€€",
+     "vibes": [
+      "cosy"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "families with kids for celebrations",
+     "price_band": "€€",
+     "vibes": [
+      "cosy"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "cosy",
+    "cosy veranda"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "regular business-lunch spot",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "family birthdays",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "30-60",
+     "supporting_reviews": null
+    }
+   ],
+   "book_ahead": "book ahead",
+   "evidence_count": 13,
    "site": {
     "booking_provider": "zenchef",
     "source": "restaurant_website"
@@ -14300,7 +15326,92 @@
     ],
     "outdoor_seating": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "groups of 10 and 20 (set menu for large groups)",
+     "price_band": "€",
+     "vibes": [
+      "moderate"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "reviewers mention romantic dates",
+     "price_band": "€",
+     "vibes": [
+      "moderate"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "several birthday groups",
+     "sub": "large",
+     "price_band": "€",
+     "vibes": [
+      "moderate"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly, kids welcome",
+     "price_band": "€",
+     "vibes": [
+      "moderate"
+     ]
+    },
+    {
+     "id": "date-1",
+     "reason": "romantic date mentioned"
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "moderate"
+   ],
+   "evidence": [
+    {
+     "tag": "group_max_size",
+     "conclusion": "20",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "date_night",
+     "conclusion": "romantic date mentioned",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays",
+     "supporting_reviews": 5
+    },
+    {
+     "tag": "kids",
+     "conclusion": "families with kids",
+     "supporting_reviews": 4
+    },
+    {
+     "tag": "noise",
+     "conclusion": "moderate",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book ahead, few seats",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 20,
+   "kids": "families with kids",
+   "noise": "moderate",
+   "book_ahead": "book ahead, few seats",
+   "evidence_count": 11
   },
   {
    "id": "p434",
@@ -15484,7 +16595,17 @@
    ],
    "max_group": 8,
    "noise": "fairly noisy acoustics",
-   "evidence_count": 7
+   "evidence_count": 7,
+   "site": {
+    "booking_provider": "zenchef",
+    "booking_url": "https://bookings.zenchef.com/results?rid=360486&pid=1001",
+    "signals": {
+     "private_room": true,
+     "lunch_menu": true
+    },
+    "website": "https://www.oya-paris.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p473",
@@ -15689,7 +16810,15 @@
     }
    ],
    "kids": "kids menu, high chairs, family-friendly",
-   "evidence_count": 4
+   "evidence_count": 4,
+   "site": {
+    "booking_provider": "zenchef",
+    "signals": {
+     "lunch_menu": true
+    },
+    "website": "https://www.prima-paris.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p478",
@@ -15752,7 +16881,14 @@
      "supporting_reviews": 2
     }
    ],
-   "evidence_count": 6
+   "evidence_count": 6,
+   "site": {
+    "booking_provider": "zenchef",
+    "price_band_site": "25_50",
+    "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR",
+    "website": "https://www.quatrevingtneuf-paris.fr/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p479",
@@ -15989,12 +17125,20 @@
     {
      "tag": "birthdays",
      "conclusion": "often chosen for birthday dinners",
-     "supporting_reviews": null
+     "supporting_reviews": 10
     }
    ],
    "max_group": 12,
    "noise": "busy and noisy",
-   "evidence_count": 6
+   "evidence_count": 16,
+   "site": {
+    "signals": {
+     "has_brunch": true,
+     "lunch_menu": true
+    },
+    "website": "https://www.revedegosseparis.com/",
+    "source": "restaurant_website"
+   }
   },
   {
    "id": "p485",
@@ -16896,6 +18040,47 @@
     "opening_hours_osm": "Tu 19:00-22:00; We-Sa 12:00-14:00,19:00-22:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "weekly live jazz nights",
+     "price_band": "€€",
+     "vibes": [
+      "convivial",
+      "jazz"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "convivial",
+    "jazz"
+   ],
+   "evidence": [
+    {
+     "tag": "birthdays",
+     "conclusion": "friend birthday celebrations",
+     "supporting_reviews": 6
+    },
+    {
+     "tag": "noise",
+     "conclusion": "calm, loud on jazz nights",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book for dinner",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-60",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "calm, loud on jazz nights",
+   "book_ahead": "book for dinner",
+   "evidence_count": 6,
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median set-menu/formule price on the restaurant's own website: 21 EUR",
@@ -17088,7 +18273,57 @@
    "neighborhoods": [
     "montmartre",
     "pigalle"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "hosted a group dinner of 11",
+     "price_band": "€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "small intimate room, reviewers suggest couples",
+     "price_band": "€",
+     "vibes": [
+      "intimate",
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "intimate",
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "group_max_size",
+     "conclusion": "11",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book for dinner",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 11,
+   "noise": "quiet",
+   "book_ahead": "book for dinner",
+   "evidence_count": null
   },
   {
    "id": "p519",
@@ -19458,7 +20693,46 @@
     ],
     "diet_vegetarian": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "crêperie by Parc de Belleville, books for kids",
+     "price_band": "€",
+     "vibes": [
+      "terrace"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "terrace"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "small room, not great for groups",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet, can get lively",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "walk-in",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet, can get lively",
+   "book_ahead": "walk-in",
+   "evidence_count": 3
   },
   {
    "id": "p595",
@@ -19522,7 +20796,36 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Tu-Sa 12:00-14:30 , 19:00-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "takeaway pizza, quick lunch",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "takeaway"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "takeaway"
+   ],
+   "evidence": [
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "walk-in or order ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "book_ahead": "walk-in or order ahead",
+   "evidence_count": null
   },
   {
    "id": "p597",
@@ -19800,7 +21103,62 @@
     "osm_id": "node/1158018449",
     "opening_hours_osm": "Th-Sa 12:00-14:00,19:30-21:30+; We 19:30-21:30+; Su 12:00-14:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "half portions for children",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "hosted a big mixed-age birthday table",
+     "sub": "large",
+     "price_band": "€€",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "quiet"
+   ],
+   "evidence": [
+    {
+     "tag": "kids",
+     "conclusion": "children welcome, half portions",
+     "supporting_reviews": 5
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "table of about 8 incl. kids",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "book for dinner",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-60",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "children welcome, half portions",
+   "max_group": 8,
+   "noise": "quiet",
+   "book_ahead": "book for dinner",
+   "evidence_count": 5
   },
   {
    "id": "p613",

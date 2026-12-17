@@ -9,12 +9,30 @@
  "hood": [
   "montmartre"
  ],
- "price_band": "€",
- "price_band_source": "restaurant_website",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "weekly live jazz nights",
+   "band": "€€",
+   "vibes": [
+    "convivial",
+    "jazz"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
  "price_band_site": "under_25",
  "site_signals": [
   "lunch_menu"
  ],
+ "vibes": [
+  "convivial",
+  "jazz"
+ ],
+ "noise": "calm, loud on jazz nights",
+ "book_ahead": "book for dinner",
+ "evidence_reviews": 6,
  "osm_cuisine": [
   "french"
  ],
@@ -40,7 +58,28 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "friend birthday celebrations",
+   "supporting_reviews": 6
+  },
+  {
+   "tag": "noise",
+   "conclusion": "calm, loud on jazz nights",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "book for dinner",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-60",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

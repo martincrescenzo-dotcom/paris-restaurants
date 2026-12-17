@@ -9,4 +9,4 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/cuisine/cocktails/
 
-- **Unplug - Cocktails & Tapas** (p091): cocktails; 57 Rue d'Anjou, 75008 Paris, France; metro Saint-Augustin (9) ~100 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Unplug+-+Cocktails+%26+Tapas&query_place_id=ChIJUwJ8XkFv5kcRdZcCr0FyegE)
+- **Unplug - Cocktails & Tapas** (p091): cocktails; 57 Rue d'Anjou, 75008 Paris, France; metro Saint-Augustin (9) ~100 m; book: https://bookings.zenchef.com/results?rid=363374&pid=1001; site says: private_room. [Google Maps](https://www.google.com/maps/search/?api=1&query=Unplug+-+Cocktails+%26+Tapas&query_place_id=ChIJUwJ8XkFv5kcRdZcCr0FyegE)

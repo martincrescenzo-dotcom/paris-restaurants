@@ -12,6 +12,23 @@
  "hood": [
   "nation"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "takeaway pizza, quick lunch",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "takeaway"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "takeaway"
+ ],
+ "book_ahead": "walk-in or order ahead",
  "osm_cuisine": [
   "pizza"
  ],
@@ -50,7 +67,18 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "walk-in or order ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

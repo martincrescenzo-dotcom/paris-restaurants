@@ -12,7 +12,11 @@
  "hood": [
   "opera"
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
  "opening_hours_osm": "Su-Fr 12:00-22:30",
+ "website": "https://www.fimmina-pizzeria.fr/",
  "pid": "ChIJVyS6_vJv5kcRczHAlkqvutE",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Fimmina+-+Pizzeria+Paris+9&query_place_id=ChIJVyS6_vJv5kcRczHAlkqvutE",
@@ -38,5 +42,7 @@
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10604080605",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~31 EUR"
 }
