@@ -10,6 +10,9 @@
   "marais",
   "bastille"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "wheelchair": "yes",
  "opening_hours_osm": "Mo-Sa 11:30-15:30,18:30-22:00",
  "pid": "ChIJU6qQmABz5kcR12OYan9T5EA",

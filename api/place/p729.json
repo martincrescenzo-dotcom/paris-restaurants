@@ -12,9 +12,9 @@
  "hood": [
   "quartier-latin"
  ],
- "osm_cuisine": [
-  "regional"
- ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "on Martin's poke list; name says poke",
  "wheelchair": "no",
  "opening_hours_osm": "Mo-Fr 11:30-20:00; Sa 11:30-15:30",
  "pid": "ChIJOVPMAApx5kcR7mhpciMpp1A",

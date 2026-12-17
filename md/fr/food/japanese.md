@@ -1,4 +1,4 @@
-# Restaurants à Paris, cuisine japanese : 31 adresses (tag cuisine OpenStreetMap)
+# Restaurants à Paris, cuisine japanese : 30 adresses (tag cuisine OpenStreetMap)
 
 Adresses des listes de Martin, filtrées sur un tag OpenStreetMap (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). Les données OSM peuvent être incomplètes ou datées.
 
@@ -21,7 +21,6 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/japanes
 - **KUMA - Marais** (p786): osm cuisine: curry, japanese; 5 Rue des Écouffes, 75004 Paris; metro Saint-Paul (Le Marais) (1) ~240 m; terrace; vegetarian: yes; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=KUMA+-+Marais+Paris)
 - **Le Clos Y** (p392): osm cuisine: french, japanese; 27 Av. du Maine, 75015 Paris, France; metro Gare Montparnasse (12,13,4,6) ~130 m; site: http://leclosy.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Clos+Y&query_place_id=ChIJG-Ypy8xx5kcRHZI1UGyum0E)
 - **Mama No Bento** (p016): japanese; osm cuisine: japanese; 32 Rue Poissonnière, 75002 Paris, France; metro Bonne Nouvelle (8,9) ~90 m; vegetarian: yes; wheelchair: limited; hours (OSM): Mo-Fr 11:30-20:00, Sa 11:30-15:00; PH off. [Google Maps](https://www.google.com/maps/search/?api=1&query=Mama+No+Bento&query_place_id=ChIJw34dx7Nv5kcRp4Pbicj8FFQ)
-- **Mori café** (p227): vegan; osm cuisine: japanese; 2 Rue des Taillandiers, 75011 Paris, France; metro Ledru Rollin (8) ~220 m; terrace; price (own site): under-25 EUR; vegan: only; wheelchair: no; hours (OSM): Mo-Th 12:00-15:00; Fr-Sa 12:00-15:00, 18:00-21:00; site: https://www.moricafeparis.com/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Mori+caf%C3%A9&query_place_id=ChIJsV6fjq9z5kcRPAUi1NQc3SI)
 - **Mosuke par Mory Sacko** (p358): osm cuisine: african, japanese; 11 Rue Raymond Losserand, 75014 Paris, France; metro Gaîté (13) ~260 m; book: https://bookings.zenchef.com/results?rid=356054&fullscreen=1; hours (OSM): 12:00-14:00,19:00-21:45; site: https://www.mosuke-restaurant.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=Mosuke+par+Mory+Sacko&query_place_id=ChIJZf2wJx9x5kcRTD2DAPk3rP0)
 - **Motsuya** (p720): osm cuisine: japanese; 9 Cité Riverin, 75010 Paris, France; metro Jacques Bonsergent (5) ~210 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Motsuya&query_place_id=ChIJVVBK87pv5kcRHrL4rgZNviM)
 - **MOZART SUSHI** (p428): japanese; osm cuisine: japanese; 62 Rue de l'Assomption, 75016 Paris, France; metro Ranelagh (9) ~110 m; hours (OSM): Mo-Fr 11:30-15:00,18:30-22:30; Sa-Su 18:30-22:30; site: https://mozartsushi.business.site. [Google Maps](https://www.google.com/maps/search/?api=1&query=MOZART+SUSHI&query_place_id=ChIJv2SxW4V75kcRDK1UmcmSqLE)

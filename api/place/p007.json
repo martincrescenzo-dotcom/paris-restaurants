@@ -13,6 +13,9 @@
   "chatelet-les-halles",
   "sentier-montorgueil"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; name says banh mi",
  "outdoor_seating": "no",
  "wheelchair": "no",
  "pid": "ChIJX8M8ys1v5kcRPQhEarEQj5M",

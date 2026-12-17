@@ -6,6 +6,9 @@
  "lat": 48.86661,
  "lng": 2.29032,
  "metro": "Boissière (6) ~50 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: bagel; name says bagel",
  "osm_cuisine": [
   "bagel",
   "hot_dog",

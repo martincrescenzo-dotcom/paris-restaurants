@@ -10,6 +10,9 @@
   "gare-de-l-est",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "pid": "ChIJ5ZiYNllv5kcRlaRcQ3cyZ5M",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Zinga&query_place_id=ChIJ5ZiYNllv5kcRlaRcQ3cyZ5M",

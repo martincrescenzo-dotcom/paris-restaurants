@@ -13,6 +13,9 @@
   "saint-lazare",
   "opera"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "on Martin's poke list; name says poke",
  "pid": "ChIJZa38CCRv5kcRAwSmjGiQGgk",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mon+Pok%C3%A9&query_place_id=ChIJZa38CCRv5kcRAwSmjGiQGgk",

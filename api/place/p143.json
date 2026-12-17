@@ -9,6 +9,9 @@
  "lat": 48.87638,
  "lng": 2.34861,
  "metro": "Poissonnière (7) ~80 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "osm_cuisine": [
   "pizza"
  ],

@@ -12,9 +12,9 @@
  "hood": [
   "pigalle"
  ],
- "osm_cuisine": [
-  "lebanese"
- ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says cantine",
  "wheelchair": "limited",
  "diet_vegetarian": "only",
  "diet_vegan": "yes",

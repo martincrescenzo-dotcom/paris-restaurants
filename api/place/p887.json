@@ -9,6 +9,9 @@
  "hood": [
   "pigalle"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "opening_hours_osm": "Mo-Fr 11:30-15:00,18:45-22:15; Sa,Su 11:30-16:30,17:30-22:00",
  "maps": "https://www.google.com/maps/search/?api=1&query=Elle%26Dee%27s+-+Notre-Dame-de-Lorette+Paris",
  "cl": "arr-9",

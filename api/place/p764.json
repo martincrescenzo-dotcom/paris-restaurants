@@ -11,6 +11,9 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says banh mi",
  "maps": "https://www.google.com/maps/search/?api=1&query=Loaf+Banh+mi+Corner+Paris",
  "cl": "arr-3",
  "lists": [

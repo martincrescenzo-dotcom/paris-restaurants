@@ -12,6 +12,9 @@
  "hood": [
   "quartier-latin"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap cuisine: kebab",
  "osm_cuisine": [
   "kebab",
   "lebanese"

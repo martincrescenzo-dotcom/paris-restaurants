@@ -6,6 +6,9 @@
  "lat": 48.8348,
  "lng": 2.36832,
  "metro": "Chevaleret (6) ~20 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "osm_cuisine": [
   "healthy"
  ],

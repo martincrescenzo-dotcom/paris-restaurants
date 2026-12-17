@@ -10,6 +10,9 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "booking_url": "https://bookings.zenchef.com/results?rid=380950&pid=1001",
  "booking_provider": "zenchef",
  "osm_cuisine": [

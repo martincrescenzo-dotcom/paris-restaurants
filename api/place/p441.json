@@ -9,6 +9,9 @@
  "hood": [
   "batignolles"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says street food",
  "opening_hours_osm": "Mo,Tu 19:00-22:30; We-Fr 12:00-15:00,19:00-22:30; Sa 12:00-16:00,19:00-22:30; Su 12:00-16:00",
  "pid": "ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",
  "cl": "arr-17",

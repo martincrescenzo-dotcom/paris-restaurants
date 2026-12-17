@@ -9,6 +9,9 @@
  "hood": [
   "chatelet-les-halles"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "outdoor_seating": "no",
  "opening_hours_osm": "Mo-Fr 12:00-14:30",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Scone+Caf%C3%A9+Paris",

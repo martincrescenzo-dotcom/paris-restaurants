@@ -12,6 +12,9 @@
  "hood": [
   "batignolles"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says cantine",
  "pid": "ChIJra2X6Odv5kcRtHTwsnPcvME",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Asian+cantine&query_place_id=ChIJra2X6Odv5kcRtHTwsnPcvME",

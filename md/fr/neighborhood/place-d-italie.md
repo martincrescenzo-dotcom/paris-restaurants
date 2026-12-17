@@ -8,7 +8,7 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/neighborhood/place-d-italie/
 
-- **Buja Végétarien** (p298): vegan; osm cuisine: thai; 19 Rue du Père Guérin, 75013 Paris, France; metro Place d'Italie - Italie 2 (5,6,7) ~180 m; terrace; vegetarian: only; wheelchair: no; hours (OSM): Mo-Su 11:30-13:30, Mo-Sa 17:30-22:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Buja+V%C3%A9g%C3%A9tarien&query_place_id=ChIJB4j4dERx5kcRTCKWCbIMQyU)
+- **Buja Végétarien** (p298): vegan; 19 Rue du Père Guérin, 75013 Paris, France; metro Place d'Italie - Italie 2 (5,6,7) ~180 m; terrace; vegetarian: only; wheelchair: no; hours (OSM): Mo-Su 11:30-13:30, Mo-Sa 17:30-22:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Buja+V%C3%A9g%C3%A9tarien&query_place_id=ChIJB4j4dERx5kcRTCKWCbIMQyU)
 - **Chefs du Quartier** (p299): osm cuisine: international; 12 Rue du Jura, 75013 Paris, France; metro Les Gobelins (7) ~290 m; wheelchair: no; hours (OSM): Mo-Fr 12:00-15:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chefs+du+Quartier&query_place_id=ChIJya-V6fJx5kcRhweonO-9MdU)
 - **Chez Eugène** (p300): 20 Rue Coypel, 75013 Paris, France; metro Place d'Italie - Italie 2 (5,6,7) ~260 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chez+Eug%C3%A8ne&query_place_id=ChIJuS-yrbFx5kcRhkNqfawimi4)
 - **Chez Mimi** (p301): osm cuisine: vietnamese; 10 Rue Coypel, 75013 Paris, France; metro Place d'Italie - Italie 2 (5,6,7) ~240 m; €; hours (OSM): Mo-Fr 10:30-20:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chez+Mimi&query_place_id=ChIJGQLtxTNx5kcR-ptiI1E2E7g)

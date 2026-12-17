@@ -9,6 +9,9 @@
  "hood": [
   "opera"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; name says traiteur",
  "site_signals": [
   "lunch_menu"
  ],

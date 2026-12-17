@@ -9,6 +9,9 @@
  "hood": [
   "quartier-latin"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "osm_cuisine": [
   "taiwanese"
  ],

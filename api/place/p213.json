@@ -9,6 +9,9 @@
  "hood": [
   "oberkampf"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "pid": "ChIJy3B2w8Ft5kcRpW1F1uBBn5w",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Maison+du+Daya+-+Paris+11&query_place_id=ChIJy3B2w8Ft5kcRpW1F1uBBn5w",

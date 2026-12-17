@@ -10,6 +10,9 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says streetfood",
  "website": "https://www.cutparis.com/",
  "pid": "ChIJiTNEKXFv5kcRH4eirU6dugI",
  "cl": "top-200",

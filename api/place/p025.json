@@ -14,6 +14,9 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says banh mi",
  "pid": "ChIJ2VesSUFv5kcRDRgp2qEKd_U",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=Banh+mi+%26+Bowl+by+LOAF+-+Sandwich+Vietnamien&query_place_id=ChIJ2VesSUFv5kcRDRgp2qEKd_U",

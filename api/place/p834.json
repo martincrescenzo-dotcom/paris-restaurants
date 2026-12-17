@@ -9,6 +9,9 @@
  "hood": [
   "montparnasse"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says sandwicherie",
  "maps": "https://www.google.com/maps/search/?api=1&query=Jeanne+Sandwicherie+Paris",
  "cl": "arr-6",
  "lists": [

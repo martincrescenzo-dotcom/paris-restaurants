@@ -6,6 +6,9 @@
  "lat": 48.84577,
  "lng": 2.40581,
  "metro": "Porte de Vincennes (1) ~240 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "osm_cuisine": [
   "lebanese"
  ],

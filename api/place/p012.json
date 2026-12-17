@@ -12,6 +12,9 @@
  "hood": [
   "sentier-montorgueil"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; on Martin's poke list; name says poke",
  "pid": "ChIJqR4IWfhv5kcRBjDWfNBn3ak",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak",

@@ -10,6 +10,9 @@
   "montmartre",
   "pigalle"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: sandwich",
  "booking_url": "https://widget.thefork.com/fr/4485653a-4b32-4ab1-a1fb-6e4227405ca4?step=date&utm_source=fricfrac.fr",
  "booking_provider": "thefork",
  "site_signals": [

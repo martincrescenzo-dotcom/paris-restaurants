@@ -9,6 +9,9 @@
  "lat": 48.84445,
  "lng": 2.35495,
  "metro": "Jussieu (10,7) ~180 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap cuisine: poke",
  "osm_cuisine": [
   "japanese",
   "poke"

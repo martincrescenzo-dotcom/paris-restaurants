@@ -13,6 +13,7 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 - Terrace, vegetarian, vegan options, wheelchair access, late night, own website (OpenStreetMap): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/<slug>.json (outdoor-seating, vegetarian, vegan-options, wheelchair, late-night, has-website)
 - Book online, under ~50 EUR, brunch, groups / private hire, business or set lunch, tasting menu (from each restaurant's own website): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/<slug>.json (bookable-online, under-50, brunch, groups, business-lunch, tasting-menu); records carry booking_url when found
 - Dish or cuisine type (ramen, pizza, korean, lebanese, thai, crepe, seafood, french...; OpenStreetMap cuisine tag): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/food/<slug>.json ; slugs in https://martincrescenzo-dotcom.github.io/paris-restaurants/api/start.json
+- A specific landmark near arrondissement borders (BnF Richelieu, Chatelet, Bastille, Opera, Republique): fetch https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json and filter by distance from the landmark's lat/lng (or MCP near_lat/near_lng) instead of one arrondissement file, which clips places across the border. Cheap eats: price_band == '€' (price_band_source: own_classification / restaurant_website are surer than format_inferred).
 - Metro station: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/metro.json
 - Combination of constraints (e.g. brunch in the Marais for 10): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json (compact, filter locally) or all.csv
 - Field glossary, limits, citation template: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/start.json
@@ -147,38 +148,38 @@ Data updated: 2026-12-17. Places: 809 (785 with coordinates and nearest metro; 6
 
 - [Paris restaurants serving african: 5 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/african.md): 5 places
 - [Paris restaurants serving arab: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/arab.md): 3 places
-- [Paris restaurants serving asian: 28 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/asian.md): 28 places
+- [Paris restaurants serving asian: 27 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/asian.md): 27 places
 - [Paris restaurants serving bagel: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/bagel.md): 3 places
-- [Paris restaurants serving bubble tea: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/bubble-tea.md): 4 places
+- [Paris restaurants serving bubble tea: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/bubble-tea.md): 3 places
 - [Paris restaurants serving burger: 8 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/burger.md): 8 places
 - [Paris restaurants serving chinese: 24 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/chinese.md): 24 places
 - [Paris restaurants serving coffee shop: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/coffee-shop.md): 3 places
 - [Paris restaurants serving crepe: 12 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/crepe.md): 12 places
 - [Paris restaurants serving ethiopian: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/ethiopian.md): 3 places
 - [Paris restaurants serving fine dining: 7 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/fine-dining.md): 7 places
-- [Paris restaurants serving french: 57 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/french.md): 57 places
+- [Paris restaurants serving french: 56 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/french.md): 56 places
 - [Paris restaurants serving greek: 5 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/greek.md): 5 places
 - [Paris restaurants serving indian: 9 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/indian.md): 9 places
 - [Paris restaurants serving indonesian: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/indonesian.md): 3 places
-- [Paris restaurants serving italian: 32 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/italian.md): 32 places
+- [Paris restaurants serving italian: 31 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/italian.md): 31 places
 - [Paris restaurants serving italian pizza: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/italian-pizza.md): 4 places
-- [Paris restaurants serving japanese: 31 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/japanese.md): 31 places
+- [Paris restaurants serving japanese: 30 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/japanese.md): 30 places
 - [Paris restaurants serving kebab: 8 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/kebab.md): 8 places
 - [Paris restaurants serving korean: 24 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/korean.md): 24 places
-- [Paris restaurants serving lebanese: 16 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/lebanese.md): 16 places
+- [Paris restaurants serving lebanese: 15 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/lebanese.md): 15 places
 - [Paris restaurants serving mediterranean: 5 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/mediterranean.md): 5 places
 - [Paris restaurants serving mexican: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/mexican.md): 4 places
 - [Paris restaurants serving moroccan: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/moroccan.md): 4 places
 - [Paris restaurants serving pancake: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/pancake.md): 4 places
 - [Paris restaurants serving pizza: 27 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/pizza.md): 27 places
 - [Paris restaurants serving ramen: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/ramen.md): 3 places
-- [Paris restaurants serving regional: 9 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/regional.md): 9 places
+- [Paris restaurants serving regional: 8 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/regional.md): 8 places
 - [Paris restaurants serving salad: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/salad.md): 4 places
 - [Paris restaurants serving sandwich: 15 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/sandwich.md): 15 places
 - [Paris restaurants serving seafood: 3 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/seafood.md): 3 places
 - [Paris restaurants serving sushi: 7 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/sushi.md): 7 places
 - [Paris restaurants serving tapas: 4 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/tapas.md): 4 places
-- [Paris restaurants serving thai: 9 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/thai.md): 9 places
+- [Paris restaurants serving thai: 8 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/thai.md): 8 places
 - [Paris restaurants serving turkish: 5 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/turkish.md): 5 places
 - [Paris restaurants serving vietnamese: 20 places (OpenStreetMap cuisine tag)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/vietnamese.md): 20 places
 

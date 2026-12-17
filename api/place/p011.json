@@ -14,6 +14,9 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "osm_cuisine": [
   "lebanese"
  ],

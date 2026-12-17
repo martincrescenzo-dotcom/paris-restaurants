@@ -9,6 +9,9 @@
  "lat": 48.8878,
  "lng": 2.39233,
  "metro": "Porte de Pantin (5) ~80 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; on Martin's poke list; name says poke",
  "osm_cuisine": [
   "asian",
   "bubble_tea"

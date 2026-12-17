@@ -10,6 +10,9 @@
   "batignolles",
   "saint-lazare"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says traiteur",
  "pid": "ChIJexL5Sktu5kcRQlzBNwVrSyg",
  "cl": "arr-8",
  "maps": "https://www.google.com/maps/search/?api=1&query=N%C3%A9f%C3%A9li+Traiteur+Grec&query_place_id=ChIJexL5Sktu5kcRQlzBNwVrSyg",

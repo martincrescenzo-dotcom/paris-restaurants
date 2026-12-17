@@ -16,9 +16,6 @@
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
- "osm_cuisine": [
-  "japanese"
- ],
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "diet_vegan": "only",

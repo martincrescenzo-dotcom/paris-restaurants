@@ -12,9 +12,9 @@
  "hood": [
   "quartier-latin"
  ],
- "osm_cuisine": [
-  "bubble_tea"
- ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; on Martin's poke list; name says poke",
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Sa 11:00-19:00",
  "pid": "ChIJL1iTL3Zx5kcRR8x9DFr5y7w",

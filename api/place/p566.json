@@ -6,6 +6,9 @@
  "lat": 48.88199,
  "lng": 2.37178,
  "metro": "Jaurès (2,5,7bis) ~90 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: kebab",
  "osm_cuisine": [
   "kebab"
  ],

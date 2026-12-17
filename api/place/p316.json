@@ -6,6 +6,9 @@
  "lat": 48.82783,
  "lng": 2.37144,
  "metro": "Olympiades (14) ~320 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "osm_cuisine": [
   "crepe"
  ],

@@ -14,6 +14,9 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "on Martin's poke list; name says poke",
  "pid": "ChIJm07X17tz5kcRxtEORTyDFJE",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Poke+Star%E3%80%8Ahealthy+food%E3%80%8B&query_place_id=ChIJm07X17tz5kcRxtEORTyDFJE",

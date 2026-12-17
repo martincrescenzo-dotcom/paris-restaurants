@@ -9,6 +9,9 @@
  "lat": 48.83723,
  "lng": 2.36012,
  "metro": "Saint-Marcel (5) ~150 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: kebab; name says kebab",
  "osm_cuisine": [
   "kebab"
  ],

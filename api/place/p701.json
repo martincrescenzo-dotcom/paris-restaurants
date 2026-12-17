@@ -10,6 +10,9 @@
   "gare-de-l-est",
   "gare-du-nord"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "outdoor_seating": "no",
  "wheelchair": "yes",
  "pid": "ChIJvep_pxhv5kcRj4xwWBIhlRw",

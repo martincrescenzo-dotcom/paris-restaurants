@@ -10,6 +10,9 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "pid": "ChIJfUgz6eJv5kcRJXWxYBPbWp0",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=Zo%C3%A9+Bouillon+Faubourg+Saint+Martin&query_place_id=ChIJfUgz6eJv5kcRJXWxYBPbWp0",

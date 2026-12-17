@@ -1,4 +1,4 @@
-# Restaurants à Paris, cuisine lebanese : 16 adresses (tag cuisine OpenStreetMap)
+# Restaurants à Paris, cuisine lebanese : 15 adresses (tag cuisine OpenStreetMap)
 
 Adresses des listes de Martin, filtrées sur un tag OpenStreetMap (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). Les données OSM peuvent être incomplètes ou datées.
 
@@ -14,7 +14,6 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/lebanes
 - **Hawa Beirut** (p011): middle-eastern; osm cuisine: lebanese; 49 Rue Saint-Sauveur, 75002 Paris, France; metro Sentier (3) ~180 m; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw)
 - **Iris du liban** (p343): middle-eastern; osm cuisine: lebanese; 14 Rue Mouton-Duvernet, 75014 Paris, France; metro Mouton Duvernet (4) ~110 m; vegetarian: yes; wheelchair: limited. [Google Maps](https://www.google.com/maps/search/?api=1&query=Iris+du+liban&query_place_id=ChIJccZfjtJx5kcRuGUNmbZGHJU)
 - **Kubri** (p206): osm cuisine: lebanese; 108 Rue Amelot, 75011 Paris, France; metro Filles Du Calvaire (8) ~60 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Kubri&query_place_id=ChIJE3_8yTBv5kcRNtfiFlNQ8s8)
-- **La cantine de Sam** (p111): vegan; osm cuisine: lebanese; 50 Rue Catherine de la Rochefoucauld, 75009 Paris, France; metro Saint-Georges (12) ~280 m; vegetarian: only; vegan: yes; wheelchair: limited; hours (OSM): Mo-Sa 11:00-23:00; Su 11:00-16:00; site: https://lacantinedesam.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+cantine+de+Sam&query_place_id=ChIJ-9EC0-xv5kcR-kti5w4dnoE)
 - **La Roche d'Orient** (p587): osm cuisine: lebanese; 77 Rue d'Avron, 75020 Paris, France; metro Maraîchers (9) ~130 m; price (own site): under-25 EUR; site says: group_friendly, lunch_menu; hours (OSM): Tu-Su 11:00-22:45; site: https://larochedorient.org/. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+Roche+d%27Orient&query_place_id=ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ)
 - **Le Cèdre** (p056): middle-eastern; osm cuisine: kebab, lebanese; 6 Rue Mouffetard, 75005 Paris, France; metro Cardinal Lemoine (10) ~280 m; vegetarian: yes; wheelchair: yes; hours (OSM): Mo-Su 11:30-02:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Le+C%C3%A8dre&query_place_id=ChIJ_2DTyuhx5kcRU223k4_UePM)
 - **Madito** (p223): osm cuisine: lebanese; 12 Rue de Candie, 75011 Paris, France; metro Faidherbe Chaligny (8) ~330 m; site says: tasting_menu; hours (OSM): Tu-Th 12:00-15:00,19:00-23:00; Fr,Sa 12:00-15:00,19:00-24:00; site: https://www.madito.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Madito&query_place_id=ChIJOfGrKkxz5kcRYQb45dmDpcQ)

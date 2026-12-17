@@ -9,6 +9,9 @@
  "hood": [
   "oberkampf"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; name says cantine",
  "pid": "ChIJ__9z7Pxt5kcR-57Dz2SqQ9s",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Cantine+Gourmande&query_place_id=ChIJ__9z7Pxt5kcR-57Dz2SqQ9s",

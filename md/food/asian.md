@@ -1,4 +1,4 @@
-# Paris restaurants serving asian: 28 places (OpenStreetMap cuisine tag)
+# Paris restaurants serving asian: 27 places (OpenStreetMap cuisine tag)
 
 Places from Martin's lists, filtered on an OpenStreetMap tag (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). OSM data can be incomplete or outdated: a place missing here may still qualify.
 
@@ -35,4 +35,3 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/food/asian/
 - **Tonton Banh Mi Sandwicherie Vietnamienne** (p249): asian; osm cuisine: asian, sandwich, vietnamese; 53 Rue du Chemin Vert, 75011 Paris, France; metro Saint-Ambroise (9) ~260 m; wheelchair: no; hours (OSM): Mo-Fr 08:30-18:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Tonton+Banh+Mi+Sandwicherie+Vietnamienne&query_place_id=ChIJoQ_olApt5kcRPL3Lhg7BqNo)
 - **Yansai 3 - Restaurant asiatique** (p036): asian; osm cuisine: asian; 88 Rue des Gravilliers, 75003 Paris, France; metro Arts et Métiers (11,3) ~220 m; book: https://yansai.fr/fr/reservations; site says: private_room, group_friendly; wheelchair: no; hours (OSM): Mo off; Tu-Su 12:00-14:30,19:00-22:00; site: https://yansai.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=Yansai+3+-+Restaurant+asiatique&query_place_id=ChIJU_-MsVlv5kcRR6i7seYe0yw)
 - **Yibol** (p825): osm cuisine: asian, pasta; 121 Rue de Sèvres, 75006 Paris; metro Vaneau (10) ~190 m; hours (OSM): Mo-Sa 12:00-15:00,18:30-22:30; site: https://yibol.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=Yibol+Paris)
-- **Yum Sakebar** (p136): japanese; osm cuisine: asian; 48 Rue Catherine de la Rochefoucauld, 75009 Paris, France; metro Saint-Georges (12) ~270 m; vegetarian: yes; vegan: yes; hours (OSM): Mo-Sa 12:00-14:30,19:00-23:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Yum+Sakebar&query_place_id=ChIJk_hmvNpv5kcReca9xRpcXZg)

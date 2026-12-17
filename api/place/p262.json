@@ -9,6 +9,9 @@
  "hood": [
   "aligre"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: kebab",
  "osm_cuisine": [
   "kebab",
   "turkish"

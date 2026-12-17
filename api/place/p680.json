@@ -12,6 +12,9 @@
  "hood": [
   "champs-elysees"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "on Martin's poke list; name says poke",
  "pid": "ChIJy64Lvppl5kcRosF0jgd7FyU",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Oh+My+Poke+Neuilly&query_place_id=ChIJy64Lvppl5kcRosF0jgd7FyU",

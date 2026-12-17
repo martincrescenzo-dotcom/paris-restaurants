@@ -9,6 +9,9 @@
  "hood": [
   "montparnasse"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says cantine",
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "diet_vegetarian": "yes",

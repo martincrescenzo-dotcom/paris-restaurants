@@ -10,9 +10,6 @@
   "chatelet-les-halles",
   "sentier-montorgueil"
  ],
- "osm_cuisine": [
-  "tacos"
- ],
  "outdoor_seating": "yes",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27Atelier+Entrec%C3%B4te+%26+Volaille+Paris",
  "cl": "arr-2",

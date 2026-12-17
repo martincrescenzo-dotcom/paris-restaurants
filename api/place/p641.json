@@ -10,6 +10,9 @@
   "montmartre",
   "pigalle"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "outdoor_seating": "no",
  "pid": "ChIJLWKQEghv5kcR4Iz-xv94O-M",
  "cl": "arr-9",

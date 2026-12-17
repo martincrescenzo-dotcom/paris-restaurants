@@ -15,6 +15,7 @@ Static JSON API, no key, no auth. Base: https://martincrescenzo-dotcom.github.io
    - Cuisine or theme (japanese, italian, asian, middle-eastern, creperies, burgers, indian, seafood, vegan, poke, wine, cocktails, brunch, sweets): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/cuisine/<slug>.json
    - Occasion (date-1..date-4 by budget, birthday, groups-8-plus, business, family, solo, experience): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/<slug>.json. Pilot: 75 places classified so far, each with a reason, price band and vibes; empty or short means not classified yet, say so.
    - Terrace / vegetarian / vegan / wheelchair / late night / own website (OpenStreetMap): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/<slug>.json ; dish or cuisine type (ramen, pizza, korean, lebanese...): https://martincrescenzo-dotcom.github.io/paris-restaurants/api/food/<slug>.json
+   - Landmark near arrondissement borders (BnF Richelieu, Chatelet, Bastille, Opera, Republique): fetch https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json and filter by lat/lng distance from the landmark, not one arrondissement file.
    - Combination of constraints: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json (compact, filter locally) or all.csv
    - One place: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/place/<id>.json (full record, directions link)
 

@@ -10,6 +10,9 @@
   "butte-aux-cailles",
   "place-d-italie"
  ],
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "pid": "ChIJuS-yrbFx5kcRhkNqfawimi4",
  "cl": "arr-13",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Eug%C3%A8ne&query_place_id=ChIJuS-yrbFx5kcRhkNqfawimi4",

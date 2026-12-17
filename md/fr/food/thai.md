@@ -1,4 +1,4 @@
-# Restaurants à Paris, cuisine thai : 9 adresses (tag cuisine OpenStreetMap)
+# Restaurants à Paris, cuisine thai : 8 adresses (tag cuisine OpenStreetMap)
 
 Adresses des listes de Martin, filtrées sur un tag OpenStreetMap (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). Les données OSM peuvent être incomplètes ou datées.
 
@@ -8,7 +8,6 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/thai/
 
-- **Buja Végétarien** (p298): vegan; osm cuisine: thai; 19 Rue du Père Guérin, 75013 Paris, France; metro Place d'Italie - Italie 2 (5,6,7) ~180 m; terrace; vegetarian: only; wheelchair: no; hours (OSM): Mo-Su 11:30-13:30, Mo-Sa 17:30-22:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Buja+V%C3%A9g%C3%A9tarien&query_place_id=ChIJB4j4dERx5kcRTCKWCbIMQyU)
 - **Chez Nelly** (p419): osm cuisine: thai; 39 Rue Jean de la Fontaine, 75016 Paris, France; metro Jasmin (9) ~300 m; wheelchair: no; hours (OSM): Mo-Sa 11:30-21:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chez+Nelly&query_place_id=ChIJETBo1K565kcROMm-q_ENPHY)
 - **Chez Vilay/Au Petit Te** (p844): osm cuisine: thai; 17 Rue Notre Dame de Lorette, 75009 Paris; metro Saint-Georges (12) ~40 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chez+Vilay%2FAu+Petit+Te+Paris)
 - **Khonkaen Udon Thaï蕉叶泰餐** (p054): asian; osm cuisine: thai; 4 Bd de Port-Royal, 75005 Paris, France; metro Les Gobelins (7) ~170 m; terrace; wheelchair: limited; hours (OSM): Mo-Sa 11:30-15:00, 18:00-22:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Khonkaen+Udon+Tha%C3%AF%E8%95%89%E5%8F%B6%E6%B3%B0%E9%A4%90&query_place_id=ChIJf6W7bhNx5kcRzt2KKxn1Jd4)

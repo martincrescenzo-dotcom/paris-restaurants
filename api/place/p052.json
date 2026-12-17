@@ -9,6 +9,9 @@
  "lat": 48.84239,
  "lng": 2.34969,
  "metro": "Place Monge (7) ~190 m",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "osm_cuisine": [
   "burger"
  ],
