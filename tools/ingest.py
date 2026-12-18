@@ -101,7 +101,9 @@ for r in tsv("martin_picks.tsv"):
     (non if r["martin_tag"] == "Non" else ok).add(p["id"] if p else "name:" + norm(r["place_name"]))
 bad = set()
 for r in tsv("occasions_skipped.tsv"):
-    if r["why_skipped"].startswith("row skipped: status"):
+    why = r["why_skipped"].strip().lower()
+    # Maps Manager exclusions: rule-breaking rows, EXCLUDE rows (closed, below 4.8, not a restaurant, ambiguous) and closed places
+    if why.startswith("row skipped: status") or r.get("tag_or_field", "").strip() == "EXCLUDE" or why.startswith("permanently closed"):
         p = find(r["place_name"], index=IX); bad.add(p["id"] if p else "name:" + norm(r["place_name"]))
 drop = {k for k in non | bad}
 stats["non"] = len([1 for k in non if not k.startswith("name:")]); stats["rule_breakers"] = len([1 for k in bad if not k.startswith("name:")]); stats["picks_unmatched"] = len([1 for k in non | bad if k.startswith("name:")])

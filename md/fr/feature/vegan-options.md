@@ -1,4 +1,4 @@
-# Restaurants à Paris avec options véganes : 43 adresses
+# Restaurants à Paris avec options véganes : 42 adresses
 
 Adresses des listes de Martin, filtrées sur un tag OpenStreetMap (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). Les données OSM peuvent être incomplètes ou datées.
 
@@ -10,7 +10,6 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/feature/vega
 
 - **ADN Montmartre** (p495): 14 Rue Muller, 75018 Paris, France; metro Château Rouge (4) ~230 m; vegetarian: only; vegan: yes; hours (OSM): Mo-Tu 12:00-23:59; Th-Sa 12:00-23:59; Su 12:00-16:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo)
 - **Armand Bar & Cantine** (p330): 33 Rue de la Gaité, 75014 Paris, France; metro Gaîté (13) ~90 m; terrace; vegetarian: yes; vegan: yes; wheelchair: no; hours (OSM): Tu-Sa 11:00-24:00; Tu 23:00-24:00 closed, Tu-Fr 15:00-17:30 closed. [Google Maps](https://www.google.com/maps/search/?api=1&query=Armand+Bar+%26+Cantine&query_place_id=ChIJlxJkqstx5kcR8iPyxKeFn6I)
-- **Ayahuma Restaurant** (p170): osm cuisine: argentinian; 74 Rue Léon Frot, 75011 Paris, France; metro Charonne (9) ~250 m; terrace; site says: private_room, group_friendly; vegetarian: yes; vegan: yes; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=Ayahuma+Restaurant&query_place_id=ChIJM9-35zlt5kcRllSr_L4eSKg)
 - **B.Better** (p037): vegan; 26 Rue Beautreillis, 75004 Paris, France; metro Sully Morland (7) ~300 m; book: https://bookings.zenchef.com/results?rid=357374&pid=1001; price (own site): 25-50 EUR; site says: private_room, group_friendly, tasting_menu; vegetarian: yes; vegan: yes; hours (OSM): Tu-Sa 12:00-14:30,18:00-21:30; site: https://bbetterparis.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=B.Better&query_place_id=ChIJXafW7Bpx5kcRLCOtDXT-7SE)
 - **Bistro des Lettres** (p048): osm cuisine: french; 52 Bd Saint-Germain, 75005 Paris, France; metro Maubert Mutualité (10) ~120 m; site says: group_friendly; vegetarian: yes; vegan: yes; wheelchair: yes; hours (OSM): Mo-Su 11:45-22:30; site: https://www.bistrodeslettres.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bistro+des+Lettres&query_place_id=ChIJI7jEef5x5kcRkWRFsJD96So)
 - **Black Pide** (p859): 83 Rue Marguerite de Rochechouart, 75009 Paris; metro Anvers (2) ~150 m; vegetarian: yes; vegan: yes; wheelchair: yes. [Google Maps](https://www.google.com/maps/search/?api=1&query=Black+Pide+Paris)

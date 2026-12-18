@@ -1,4 +1,4 @@
-# Restaurants Sentier / Montorgueil, Paris : 30 adresses dans un rayon d'environ 600 m
+# Restaurants Sentier / Montorgueil, Paris : 29 adresses dans un rayon d'environ 600 m
 
 Adresses des listes de Martin situées à environ 600 m de Sentier / Montorgueil (centre approximatif ; définition maison, pas une limite officielle). Métro le plus proche indiqué.
 
@@ -13,7 +13,6 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/neighborhood
 - **Campelli** (p736): 36 Rue Croix des Petits Champs, 75001 Paris; metro Palais Royal - Musée Du Louvre (1,7) ~330 m; terrace; hours (OSM): Mo-Fr 12:00-14:00, 19:00-22:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Campelli+Paris)
 - **CARIN'O PIZZA** (p008): italian; osm cuisine: pizza; 6 Rue Chénier, 75002 Paris, France; metro Strasbourg - Saint-Denis (4,8,9) ~180 m; wheelchair: no; hours (OSM): Mo-Th 11:30-22:30; Fr,Sa 11:30-23:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=CARIN%27O+PIZZA&query_place_id=ChIJPQLFz2Rv5kcR086L4im0nHo)
 - **FLUFFY'S - Bakery et brunch** (p748): 44 Rue de Cléry, 75002 Paris; metro Sentier (3) ~110 m; wheelchair: yes; hours (OSM): We-Fr 09:00-18:00; Sa-Su 11:00-18:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=FLUFFY%27S+-+Bakery+et+brunch+Paris)
-- **Hawa Beirut** (p011): middle-eastern; osm cuisine: lebanese; 49 Rue Saint-Sauveur, 75002 Paris, France; metro Sentier (3) ~180 m; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw)
 - **Hawaiian poké** (p012): poke; 152 Rue Montmartre, 75002 Paris, France; metro Bourse (3) ~160 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak)
 - **Hélia Grands Boulevards** (p877): osm cuisine: mediterranean, turkish; 3 Rue Rougemont, 75009 Paris; metro Grands Boulevards (8,9) ~90 m; terrace; book: https://bookings.zenchef.com/results?rid=353129&fullscreen=1; site says: private_room, lunch_menu; vegetarian: yes; hours (OSM): Mo-Sa 11:30-23:00; Su off; site: https://restauranthelia.fr. [Google Maps](https://www.google.com/maps/search/?api=1&query=H%C3%A9lia+Grands+Boulevards+Paris)
 - **Immersion Sentier - Lunch | Everyday Brunch | Coffee** (p013): brunch; 106 Rue Montmartre, 75002 Paris, France; metro Sentier (3) ~180 m; wheelchair: limited. [Google Maps](https://www.google.com/maps/search/?api=1&query=Immersion+Sentier+-+Lunch+%7C+Everyday+Brunch+%7C+Coffee&query_place_id=ChIJJef8sBBv5kcRhzKCJcoSqFA)

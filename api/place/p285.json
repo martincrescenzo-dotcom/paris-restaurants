@@ -9,6 +9,27 @@
  "hood": [
   "aligre"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "couple and family birthday dinners",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "intimate",
+  "reservations needed"
+ ],
+ "noise": "quiet (about: calme)",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 4,
  "opening_hours_osm": "We-Sa 12:00-14:00, Tu-Sa 19:30-22:00",
  "pid": "ChIJG_fgM8Vz5kcRyof2L5hfXLA",
  "cl": "arr-12",
@@ -36,7 +57,33 @@
    "google_maps_list": "https://maps.app.goo.gl/ja1GokSznBoD2rTs9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet (about: calme)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "40-50",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 12 ARRT — https://maps.app.goo.gl/ja1GokSznBoD2rTs9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

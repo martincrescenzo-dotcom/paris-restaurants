@@ -10,12 +10,40 @@
   "marais",
   "chatelet-les-halles"
  ],
- "price_band": "€",
- "price_band_source": "restaurant_website",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "hosted a group of 14",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "quiet, romantic tiny bistro",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
  "price_band_site": "under_25",
  "site_signals": [
   "private_room"
  ],
+ "vibes": [
+  "intimate",
+  "reservations needed"
+ ],
+ "max_group": 14,
+ "noise": "quiet/romantic (about)",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 2,
  "outdoor_seating": "no",
  "wheelchair": "no",
  "website": "https://cestcommealamaison.fr/",
@@ -45,12 +73,38 @@
    "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of 14",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "14 (group)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/romantic (about)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 4 ARRT — https://maps.app.goo.gl/2Jgg3tojJm86EfBA6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5373404821",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-17",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-18",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 20 EUR"
 }

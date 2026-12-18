@@ -1,6 +1,6 @@
 {
  "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "read_this_first": "One fetch of the right file below answers most requests. Each file is a list of compact place records; filter locally. Always cite and tell the user to verify live rating, hours and price on the Google Maps link.",
  "route": [
   {
@@ -13,23 +13,23 @@
    "fetch": "/paris-restaurants/api/arrondissement/{1-20}.json",
    "counts": {
     "1": 16,
-    "2": 37,
+    "2": 36,
     "3": 22,
     "4": 15,
-    "5": 47,
+    "5": 46,
     "6": 28,
     "7": 12,
     "8": 29,
-    "9": 100,
+    "9": 99,
     "10": 66,
-    "11": 89,
+    "11": 88,
     "12": 41,
     "13": 32,
     "14": 43,
     "15": 37,
     "16": 24,
     "17": 55,
-    "18": 64,
+    "18": 63,
     "19": 11,
     "20": 24
    }
@@ -46,7 +46,7 @@
       "bas marais"
      ],
      "radius_m": 900,
-     "places": 35
+     "places": 34
     },
     "bastille": {
      "aliases": [
@@ -92,7 +92,7 @@
       "south pigalle"
      ],
      "radius_m": 700,
-     "places": 72
+     "places": 71
     },
     "batignolles": {
      "aliases": [
@@ -167,7 +167,7 @@
       "chatelet-les-halles"
      ],
      "radius_m": 700,
-     "places": 33
+     "places": 32
     },
     "sentier-montorgueil": {
      "aliases": [
@@ -176,7 +176,7 @@
       "etienne marcel"
      ],
      "radius_m": 600,
-     "places": 30
+     "places": 29
     },
     "republique": {
      "aliases": [
@@ -195,7 +195,7 @@
       "jardin des plantes"
      ],
      "radius_m": 800,
-     "places": 34
+     "places": 33
     },
     "belleville": {
      "aliases": [
@@ -270,7 +270,7 @@
       "porte saint-denis"
      ],
      "radius_m": 600,
-     "places": 46
+     "places": 45
     },
     "ile-saint-louis-notre-dame": {
      "aliases": [
@@ -279,7 +279,7 @@
       "notre-dame"
      ],
      "radius_m": 500,
-     "places": 9
+     "places": 8
     },
     "place-d-italie": {
      "aliases": [
@@ -310,7 +310,7 @@
     "japanese": 28,
     "italian": 39,
     "asian": 60,
-    "middle-eastern": 17,
+    "middle-eastern": 16,
     "creperies": 8,
     "burgers": 7,
     "indian": 6,
@@ -341,15 +341,15 @@
    ],
    "counts": {
     "date-1": 1,
-    "date-2": 16,
-    "date-3": 2,
-    "date-4": 5,
-    "birthday": 34,
-    "groups-8-plus": 21,
-    "business": 10,
-    "family": 35,
-    "solo": 23,
-    "experience": 11
+    "date-2": 17,
+    "date-3": 4,
+    "date-4": 7,
+    "birthday": 47,
+    "groups-8-plus": 27,
+    "business": 16,
+    "family": 41,
+    "solo": 27,
+    "experience": 13
    },
    "status": "pilot: only classified places appear; coverage grows daily"
   },
@@ -357,17 +357,17 @@
    "when": "request needs a terrace, vegetarian/vegan options, wheelchair access, late-night opening, or a website to book direct",
    "fetch": "/paris-restaurants/api/feature/{slug}.json",
    "counts": {
-    "outdoor-seating": 120,
-    "vegetarian": 102,
-    "vegan-options": 43,
-    "wheelchair": 49,
-    "late-night": 119,
-    "has-website": 264,
-    "bookable-online": 83,
-    "under-50": 103,
-    "brunch": 29,
-    "groups": 113,
-    "business-lunch": 52,
+    "outdoor-seating": 118,
+    "vegetarian": 101,
+    "vegan-options": 42,
+    "wheelchair": 48,
+    "late-night": 118,
+    "has-website": 262,
+    "bookable-online": 82,
+    "under-50": 113,
+    "brunch": 30,
+    "groups": 116,
+    "business-lunch": 58,
     "tasting-menu": 26
    },
    "source": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
@@ -409,7 +409,7 @@
     "japanese": 30,
     "kebab": 8,
     "korean": 24,
-    "lebanese": 15,
+    "lebanese": 14,
     "mediterranean": 5,
     "mexican": 4,
     "moroccan": 4,
@@ -436,7 +436,7 @@
   {
    "when": "combination of constraints, or anything else",
    "fetch": "/paris-restaurants/api/all.json",
-   "note": "808 places, compact; filter on arr, hood, cuisines, osm_cuisine, themes, occ, max_group, price_band, outdoor_seating, diet_vegetarian, diet_vegan, wheelchair, late_night, website, lat/lng"
+   "note": "800 places, compact; filter on arr, hood, cuisines, osm_cuisine, themes, occ, max_group, price_band, outdoor_seating, diet_vegetarian, diet_vegan, wheelchair, late_night, website, lat/lng"
   }
  ],
  "fields": {
@@ -445,7 +445,7 @@
   "addr": "address (own data)",
   "cuisines": "from Martin's cuisine lists only",
   "themes": "wine, cocktails, brunch, sweets (from lists)",
-  "lat/lng": "open-data geocoding of the address (BAN); 784 of 808 places have it",
+  "lat/lng": "open-data geocoding of the address (BAN); 779 of 800 places have it",
   "metro": "nearest metro station, lines, straight-line metres (IDF Mobilites open data)",
   "hood": "neighbourhood slugs the place falls in (approximate radii)",
   "occ": "occasion tags in our own words: id, why (reason), sub, band (price band), vibes",
@@ -481,17 +481,17 @@
   "booking_price_signals": "each restaurant's own website (never Google)"
  },
  "booking_coverage": {
-  "bookable_online": 83,
-  "price_band": 242,
-  "brunch": 29,
-  "groups": 113,
-  "business_lunch": 52
+  "bookable_online": 82,
+  "price_band": 255,
+  "brunch": 30,
+  "groups": 116,
+  "business_lunch": 58
  },
  "coverage": {
-  "places": 808,
-  "with_coordinates": 784,
-  "osm_matched": 633,
-  "occasion_tagged": 75,
+  "places": 800,
+  "with_coordinates": 779,
+  "osm_matched": 629,
+  "occasion_tagged": 93,
   "arrondissements": [
    1,
    2,

@@ -1,4 +1,4 @@
-# Restaurants à Paris, cuisine lebanese : 15 adresses (tag cuisine OpenStreetMap)
+# Restaurants à Paris, cuisine lebanese : 14 adresses (tag cuisine OpenStreetMap)
 
 Adresses des listes de Martin, filtrées sur un tag OpenStreetMap (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). Les données OSM peuvent être incomplètes ou datées.
 
@@ -11,7 +11,6 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/lebanes
 - **Bistrot Beyrouth** (p175): middle-eastern; osm cuisine: lebanese; 103 Rue de Charonne, 75011 Paris, France; metro Charonne (9) ~60 m; book: https://bistrot-beyrouth-paris.fr/fr/booking; site says: private_room; wheelchair: no; hours (OSM): Tu-Sa 12:00-23:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bistrot+Beyrouth&query_place_id=ChIJiWtVEApy5kcRGNWeyGlkJ4c)
 - **Comme Chez Toi** (p580): osm cuisine: lebanese; 337 Rue des Pyrénées, 75020 Paris, France; metro Jourdain (11) ~480 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Comme+Chez+Toi&query_place_id=ChIJnx0x1hFt5kcRIFLI-_K4Y98)
 - **Cuisi'Nad** (p266): osm cuisine: lebanese; 69 Av. du Dr Arnold Netter, 75012 Paris, France; metro Porte de Vincennes (1) ~240 m; hours (OSM): Mo-Fr 12:00-19:30. [Google Maps](https://www.google.com/maps/search/?api=1&query=Cuisi%27Nad&query_place_id=ChIJZ7NoTV5t5kcRTKtmwajX-04)
-- **Hawa Beirut** (p011): middle-eastern; osm cuisine: lebanese; 49 Rue Saint-Sauveur, 75002 Paris, France; metro Sentier (3) ~180 m; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw)
 - **Iris du liban** (p343): middle-eastern; osm cuisine: lebanese; 14 Rue Mouton-Duvernet, 75014 Paris, France; metro Mouton Duvernet (4) ~110 m; vegetarian: yes; wheelchair: limited. [Google Maps](https://www.google.com/maps/search/?api=1&query=Iris+du+liban&query_place_id=ChIJccZfjtJx5kcRuGUNmbZGHJU)
 - **Kubri** (p206): osm cuisine: lebanese; 108 Rue Amelot, 75011 Paris, France; metro Filles Du Calvaire (8) ~60 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Kubri&query_place_id=ChIJE3_8yTBv5kcRNtfiFlNQ8s8)
 - **La Roche d'Orient** (p587): osm cuisine: lebanese; 77 Rue d'Avron, 75020 Paris, France; metro Maraîchers (9) ~130 m; price (own site): under-25 EUR; site says: group_friendly, lunch_menu; hours (OSM): Tu-Su 11:00-22:45; site: https://larochedorient.org/. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+Roche+d%27Orient&query_place_id=ChIJ1Vjg4Xhy5kcR3pOVIPZeuKQ)

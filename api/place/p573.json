@@ -6,6 +6,42 @@
  "lat": 48.87627,
  "lng": 2.39493,
  "metro": "Place des Fêtes (11,7bis) ~160 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "business lunches and catering for a work group day",
+   "band": "€",
+   "vibes": [
+    "counter"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "catering buffet for a birthday",
+   "sub": "small",
+   "band": "€",
+   "vibes": [
+    "counter"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly, kids menu",
+   "band": "€",
+   "vibes": [
+    "counter",
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "counter",
+  "kids OK"
+ ],
+ "kids": "kids mentioned",
+ "evidence_reviews": 6,
  "pid": "ChIJjxflC9Ft5kcR5CiAYe-Vrgw",
  "cl": "arr-19",
  "maps": "https://www.google.com/maps/search/?api=1&query=Spiceboard&query_place_id=ChIJjxflC9Ft5kcR5CiAYe-Vrgw",
@@ -32,7 +68,33 @@
    "google_maps_list": "https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "business lunch and catering for a work group",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 19 ARRT — https://maps.app.goo.gl/MpXGg1tf2TB9J3zs8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

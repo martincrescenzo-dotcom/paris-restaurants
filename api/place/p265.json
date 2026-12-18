@@ -13,6 +13,39 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "used for lunch with colleagues",
+   "vibes": [
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "small couple birthday dinner",
+   "sub": "small",
+   "vibes": [
+    "cozy"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kids welcome, kids menu",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "brunch": "brunch offered",
+ "vibes": [
+  "cozy",
+  "kids OK",
+  "quick lunch"
+ ],
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 7,
  "osm_cuisine": [
   "crepe"
  ],
@@ -50,7 +83,33 @@
    "google_maps_list": "https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "lunch with colleagues",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "brunch offered",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP CREPERIES — https://maps.app.goo.gl/qCKeXdcqv1E8RA4z7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

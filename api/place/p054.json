@@ -9,6 +9,25 @@
  "lat": 48.83705,
  "lng": 2.35092,
  "metro": "Les Gobelins (7) ~170 m",
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "birthday dinners with a surprise candle dessert",
+   "sub": "small",
+   "band": "€",
+   "vibes": [
+    "intimate"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "intimate"
+ ],
+ "noise": "quiet (about: calme)",
+ "book_ahead": "reservations accepted",
+ "evidence_reviews": 3,
  "osm_cuisine": [
   "thai"
  ],
@@ -47,7 +66,28 @@
    "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet (about: calme)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

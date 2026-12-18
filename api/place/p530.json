@@ -9,6 +9,53 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "used for lunch with colleagues",
+   "band": "€€",
+   "vibes": [
+    "cozy"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "group of 10+ shared mezze",
+   "band": "€€",
+   "vibes": [
+    "sharing plates"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "hosted a privatised birthday party",
+   "sub": "private",
+   "band": "€€",
+   "vibes": [
+    "festive"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly, high chairs",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "cozy",
+  "festive",
+  "kids OK",
+  "sharing plates"
+ ],
+ "max_group": 10,
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 14,
  "outdoor_seating": "no",
  "pid": "ChIJazNCk_9v5kcRcfsTrE_reek",
  "cl": "arr-18",
@@ -30,7 +77,43 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "lunch with colleagues",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "groups",
+   "conclusion": "group of 10+ shared mezze",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays incl. a privatised party; some complaints on birthday bookings",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "10+",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

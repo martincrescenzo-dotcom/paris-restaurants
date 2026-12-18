@@ -1,6 +1,28 @@
 {
  "id": "p603",
  "name": "El Lechón",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "Cuban sandwich counter, quick bites and takeaway",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "counter",
+    "takeaway-leaning",
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "counter",
+  "quick lunch",
+  "takeaway-leaning"
+ ],
+ "max_group": 5,
+ "evidence_reviews": 1,
  "maps": "https://www.google.com/maps/search/?api=1&query=El+Lech%C3%B3n+Paris",
  "cl": "top-100",
  "lists": [
@@ -20,7 +42,23 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "5 (walk-in group)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": null,
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP - TOP 100 RESTAURANTS PARIS — https://maps.app.goo.gl/NMHLEhhiz7vFCcbe9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

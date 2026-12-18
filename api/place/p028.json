@@ -11,6 +11,25 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small counter-service vegetarian lunch spot",
+   "sub": "counter",
+   "band": "€",
+   "vibes": [
+    "counter",
+    "quick lunch"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "counter",
+  "quick lunch"
+ ],
+ "book_ahead": "no reservations",
  "wheelchair": "limited",
  "diet_vegetarian": "only",
  "pid": "ChIJS7juq3dv5kcRnPpYcboCQp8",
@@ -39,7 +58,18 @@
    "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "no reservations",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

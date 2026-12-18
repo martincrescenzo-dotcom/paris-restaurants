@@ -9,9 +9,44 @@
  "lat": 48.84145,
  "lng": 2.29832,
  "metro": "Vaugirard (12) ~300 m",
- "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "name says traiteur",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups of 11, 15 and 21 handled in a small room",
+   "band": "€€",
+   "vibes": [
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthdays noted alongside large group bookings",
+   "sub": "large",
+   "band": "€€",
+   "vibes": [
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kid-friendly",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "kids OK",
+  "reservations needed"
+ ],
+ "max_group": 21,
+ "noise": "quiet (about: calme)",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 9,
  "pid": "ChIJndTz8Alx5kcRt5DrDywfyuU",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Delizia%2C+restaurant+%26+traiteur+Italien+-+Paris+15&query_place_id=ChIJndTz8Alx5kcRt5DrDywfyuU",
@@ -44,7 +79,43 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups of 11, 15 and 21",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "21 (groups of 11 & 15 too)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet (about: calme)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

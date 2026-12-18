@@ -10,12 +10,55 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "gastronomic tasting menu with wine pairings",
+   "band": "€€€€",
+   "vibes": [
+    "tasting menu",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-4",
+   "why": "romantic, quiet room for couples",
+   "band": "€€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "couple birthday dinners with a candle on dessert",
+   "sub": "small",
+   "band": "€€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "date-3",
+   "why": "described as romantic by some reviewers"
+  }
+ ],
+ "price_band": "€€€€",
+ "price_band_source": "own_classification",
  "booking_url": "https://bookings.zenchef.com/results?rid=361839&pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
   "private_room"
  ],
+ "vibes": [
+  "intimate",
+  "reservations needed",
+  "tasting menu"
+ ],
+ "noise": "quiet/romantic (about)",
+ "book_ahead": "booking required",
+ "evidence_reviews": 7,
  "osm_cuisine": [
   "fine_dining"
  ],
@@ -47,12 +90,38 @@
    "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "date_night",
+   "conclusion": "described as romantic by some reviewers",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "couple birthday dinners",
+   "supporting_reviews": 6
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/romantic (about)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking required",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "100+",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14352716424",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.chenapan-restaurant.fr/), read 2026-12-17",
+ "website_signals_source": "the restaurant's own website (https://www.chenapan-restaurant.fr/), read 2026-12-18",
  "price_basis": null
 }

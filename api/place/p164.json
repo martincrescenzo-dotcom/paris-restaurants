@@ -13,6 +13,34 @@
   "canal-saint-martin",
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "small birthday dinners with a candle on dessert",
+   "sub": "small",
+   "band": "€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kids well received",
+   "band": "€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "kids OK"
+ ],
+ "max_group": 6,
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 5,
  "osm_cuisine": [
   "pizza"
  ],
@@ -53,7 +81,38 @@
    "google_maps_list": "https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "6 (family)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

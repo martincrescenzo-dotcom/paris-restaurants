@@ -9,6 +9,32 @@
  "hood": [
   "bastille"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "used for business lunches with clients",
+   "band": "€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners, dessert offered",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "intimate"
+ ],
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 6,
  "osm_cuisine": [
   "argentinian"
  ],
@@ -35,7 +61,33 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "business lunch with clients",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "50-100",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

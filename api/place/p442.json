@@ -6,6 +6,50 @@
  "lat": 48.87792,
  "lng": 2.29158,
  "metro": "Argentine (1) ~310 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "used for business lunches",
+   "band": "€€€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "lunch for 8",
+   "band": "€€€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "small-group birthday dinners",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kids welcome, kids menu and high chairs",
+   "band": "€€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "kids OK"
+ ],
+ "max_group": 8,
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 8,
  "outdoor_seating": "yes",
  "pid": "ChIJ9fbfObFv5kcRcV5IBTyol9Y",
  "cl": "arr-17",
@@ -33,7 +77,43 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "business lunch",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 5
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "8 (lunch for 8); group of 5",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-70",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

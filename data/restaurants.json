@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons, price bands and vibes: our own words, from Maps Manager's review-based classification (no review text, no Google ratings, prices or hours).",
  "restaurants": [
   {
@@ -295,42 +295,6 @@
     "outdoor_seating": "no",
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Th 11:30-22:30; Fr,Sa 11:30-23:00",
-    "osm_type": "fast_food"
-   }
-  },
-  {
-   "id": "p011",
-   "name": "Hawa Beirut",
-   "address": "49 Rue Saint-Sauveur, 75002 Paris, France",
-   "arrondissement": 2,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Hawa+Beirut&query_place_id=ChIJefdti7xv5kcRgz6Tvah0-Xw",
-   "lists": [
-    "top-200",
-    "middle-eastern"
-   ],
-   "place_id": "ChIJefdti7xv5kcRgz6Tvah0-Xw",
-   "lat": 48.86617,
-   "lng": 2.34781,
-   "coord_source": "BAN (Etalab open data) geocoding of the address",
-   "metro": {
-    "name": "Sentier",
-    "lines": [
-     "3"
-    ],
-    "straight_line_m": 180
-   },
-   "neighborhoods": [
-    "chatelet-les-halles",
-    "sentier-montorgueil",
-    "strasbourg-saint-denis"
-   ],
-   "osm": {
-    "osm_id": "node/5955576886",
-    "osm_cuisine": [
-     "lebanese"
-    ],
-    "outdoor_seating": "no",
-    "wheelchair": "no",
     "osm_type": "fast_food"
    }
   },
@@ -941,7 +905,38 @@
     "wheelchair": "limited",
     "diet_vegetarian": "only",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small counter-service vegetarian lunch spot",
+     "sub": "counter",
+     "price_band": "€",
+     "vibes": [
+      "counter",
+      "quick lunch"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "counter",
+    "quick lunch"
+   ],
+   "evidence": [
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "no reservations",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "book_ahead": "no reservations",
+   "evidence_count": null
   },
   {
    "id": "p029",
@@ -1330,6 +1325,62 @@
     "wheelchair": "no",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "hosted a group of 14",
+     "price_band": "€€",
+     "vibes": [
+      "intimate",
+      "reservations needed"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "quiet, romantic tiny bistro",
+     "price_band": "€€",
+     "vibes": [
+      "intimate",
+      "reservations needed"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "group of 14",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "14 (group)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet/romantic (about)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "booking recommended, book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 14,
+   "noise": "quiet/romantic (about)",
+   "book_ahead": "booking recommended, book ahead",
+   "evidence_count": 2,
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median set-menu/formule price on the restaurant's own website: 20 EUR",
@@ -1741,7 +1792,47 @@
     "wheelchair": "limited",
     "opening_hours_osm": "Mo-Sa 11:30-15:00, 18:00-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "birthday dinners with a surprise candle dessert",
+     "sub": "small",
+     "price_band": "€",
+     "vibes": [
+      "intimate"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "intimate"
+   ],
+   "evidence": [
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet (about: calme)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "reservations accepted",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet (about: calme)",
+   "book_ahead": "reservations accepted",
+   "evidence_count": 3
   },
   {
    "id": "p056",
@@ -1781,50 +1872,6 @@
    },
    "site": {
     "website": "https://www.lecedreparis.fr/",
-    "source": "restaurant_website"
-   }
-  },
-  {
-   "id": "p057",
-   "name": "Le Son de la Terre",
-   "address": "2 Port Montebello, 75005 Paris, France",
-   "arrondissement": 5,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Le+Son+de+la+Terre&query_place_id=ChIJSYqUIpRx5kcRRav_z3ZSZyM",
-   "lists": [
-    "top-200",
-    "arr-5"
-   ],
-   "place_id": "ChIJSYqUIpRx5kcRRav_z3ZSZyM",
-   "lat": 48.8515,
-   "lng": 2.35109,
-   "coord_source": "BAN (Etalab open data) geocoding of the address",
-   "metro": {
-    "name": "Maubert Mutualité",
-    "lines": [
-     "10"
-    ],
-    "straight_line_m": 260
-   },
-   "neighborhoods": [
-    "marais",
-    "quartier-latin",
-    "ile-saint-louis-notre-dame"
-   ],
-   "osm": {
-    "osm_id": "way/1312436612",
-    "website": "https://www.sondelaterre.fr/",
-    "outdoor_seating": "yes",
-    "wheelchair": "yes",
-    "opening_hours_osm": "Tu-Sa 18:00-24:00; Su 12:00-22:30",
-    "osm_type": "bar"
-   },
-   "site": {
-    "booking_provider": "own_site",
-    "booking_url": "https://www.sondelaterre.fr/reservation-groupe/",
-    "signals": {
-     "private_room": true,
-     "group_friendly": true
-    },
     "source": "restaurant_website"
    }
   },
@@ -2110,6 +2157,45 @@
    "neighborhoods": [
     "quartier-latin"
    ],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small counter spot, mostly quick meals and takeaway",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "counter",
+      "takeaway-leaning",
+      "quick lunch"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "counter",
+    "quick lunch",
+    "takeaway-leaning"
+   ],
+   "evidence": [
+    {
+     "tag": "kids",
+     "conclusion": "kids mentioned",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "4 (family)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids mentioned",
+   "max_group": 4,
+   "evidence_count": 2,
    "site": {
     "booking_provider": "opentable",
     "price_band_site": "25_50",
@@ -3375,30 +3461,6 @@
    }
   },
   {
-   "id": "p094",
-   "name": "Au 88 bar à salades & patates au four garnies",
-   "address": "88 Rue Blanche, 75009 Paris, France",
-   "arrondissement": 9,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Au+88+bar+%C3%A0+salades+%26+patates+au+four+garnies&query_place_id=ChIJpxj5jLNv5kcRuynGpt5td0I",
-   "lists": [
-    "top-200"
-   ],
-   "place_id": "ChIJpxj5jLNv5kcRuynGpt5td0I",
-   "lat": 48.88256,
-   "lng": 2.33207,
-   "coord_source": "BAN (Etalab open data) geocoding of the address",
-   "metro": {
-    "name": "Blanche",
-    "lines": [
-     "2"
-    ],
-    "straight_line_m": 150
-   },
-   "neighborhoods": [
-    "pigalle"
-   ]
-  },
-  {
    "id": "p095",
    "name": "Bacini",
    "address": "27 Rue de Douai, 75009 Paris, France",
@@ -3620,6 +3682,75 @@
     "opening_hours_osm": "Tu-Sa 19:00-21:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "gastronomic tasting menu with wine pairings",
+     "price_band": "€€€€",
+     "vibes": [
+      "tasting menu",
+      "reservations needed"
+     ]
+    },
+    {
+     "id": "date-4",
+     "reason": "romantic, quiet room for couples",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate",
+      "reservations needed"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "couple birthday dinners with a candle on dessert",
+     "sub": "small",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "date-3",
+     "reason": "described as romantic by some reviewers"
+    }
+   ],
+   "price_band": "€€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed",
+    "tasting menu"
+   ],
+   "evidence": [
+    {
+     "tag": "date_night",
+     "conclusion": "described as romantic by some reviewers",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "couple birthday dinners",
+     "supporting_reviews": 6
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet/romantic (about)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "booking required",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "100+",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet/romantic (about)",
+   "book_ahead": "booking required",
+   "evidence_count": 7,
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=361839&pid=1001",
@@ -6081,7 +6212,73 @@
     "wheelchair": "no",
     "opening_hours_osm": "Tu-Fr 12:00-14:00, Th,Fr 19:30-22:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "hosted a work team meal",
+     "price_band": "€",
+     "vibes": [
+      "lively"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "booked group of 12",
+     "price_band": "€",
+     "vibes": [
+      "lively"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "family birthday dinners",
+     "sub": "small",
+     "price_band": "€",
+     "vibes": [
+      "lively"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "lively"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "work team meal",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "groups",
+     "conclusion": "booked group of 12, work team meal",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 5
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "12 (booked group), also 8-person order",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "reservations accepted",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 12,
+   "book_ahead": "reservations accepted",
+   "evidence_count": 11
   },
   {
    "id": "p161",
@@ -6225,7 +6422,66 @@
     "opening_hours_osm": "We-Fr 12:00-14:30, 19:00-22:30; Sa-Su 12:30-14:30, 19:00-22:30",
     "reservation_osm": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "small birthday dinners with a candle on dessert",
+     "sub": "small",
+     "price_band": "€",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kids well received",
+     "price_band": "€",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "kids OK"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "groups mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "kids",
+     "conclusion": "kids mentioned",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "6 (family)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "reservations accepted",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids mentioned",
+   "max_group": 6,
+   "book_ahead": "reservations accepted",
+   "evidence_count": 5
   },
   {
    "id": "p165",
@@ -6479,48 +6735,6 @@
    }
   },
   {
-   "id": "p170",
-   "name": "Ayahuma Restaurant",
-   "address": "74 Rue Léon Frot, 75011 Paris, France",
-   "arrondissement": 11,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Ayahuma+Restaurant&query_place_id=ChIJM9-35zlt5kcRllSr_L4eSKg",
-   "lists": [
-    "top-200"
-   ],
-   "place_id": "ChIJM9-35zlt5kcRllSr_L4eSKg",
-   "lat": 48.8573,
-   "lng": 2.38505,
-   "coord_source": "BAN (Etalab open data) geocoding of the address",
-   "metro": {
-    "name": "Charonne",
-    "lines": [
-     "9"
-    ],
-    "straight_line_m": 250
-   },
-   "neighborhoods": [],
-   "osm": {
-    "osm_id": "node/10868173294",
-    "osm_cuisine": [
-     "argentinian"
-    ],
-    "outdoor_seating": "yes",
-    "wheelchair": "no",
-    "diet_vegetarian": "yes",
-    "diet_vegan": "yes",
-    "osm_type": "restaurant"
-   },
-   "site": {
-    "booking_provider": "zenchef",
-    "signals": {
-     "private_room": true,
-     "group_friendly": true
-    },
-    "website": "https://www.ayahuma.fr/",
-    "source": "restaurant_website"
-   }
-  },
-  {
    "id": "p171",
    "name": "BENTI - Restaurant tunisien Paris 11",
    "address": "31 Rue Léon Frot, 75011 Paris, France",
@@ -6753,7 +6967,59 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-23:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "used for business lunches with clients",
+     "price_band": "€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "birthday dinners, dessert offered",
+     "sub": "small",
+     "price_band": "€€€",
+     "vibes": [
+      "intimate"
+     ]
+    }
+   ],
+   "price_band": "€€€",
+   "vibes": [
+    "intimate"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "business lunch with clients",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "groups",
+     "conclusion": "groups mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 4
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "booking recommended, book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "50-100",
+     "supporting_reviews": null
+    }
+   ],
+   "book_ahead": "booking recommended, book ahead",
+   "evidence_count": 6
   },
   {
    "id": "p178",
@@ -9770,7 +10036,67 @@
     ],
     "diet_vegetarian": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "used for lunch with colleagues",
+     "vibes": [
+      "quick lunch"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "small couple birthday dinner",
+     "sub": "small",
+     "vibes": [
+      "cozy"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kids welcome, kids menu",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "cozy",
+    "kids OK",
+    "quick lunch"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "lunch with colleagues",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "brunch",
+     "conclusion": "brunch offered",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "kids",
+     "conclusion": "kids mentioned",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "reservations accepted",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids mentioned",
+   "book_ahead": "reservations accepted",
+   "brunch_evidence": "brunch offered",
+   "evidence_count": 7
   },
   {
    "id": "p266",
@@ -9933,7 +10259,86 @@
     "website": "https://www.huthopi.fr",
     "opening_hours_osm": "Mo-Tu 19:30-21:30; We-Fr 12:00-14:00,19:30-21:30; Sa-Su off",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "modern French tasting menu",
+     "price_band": "€€€€",
+     "vibes": [
+      "tasting menu",
+      "reservations needed"
+     ]
+    },
+    {
+     "id": "date-4",
+     "reason": "couples celebrate wedding anniversaries",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "couple and family birthday dinners",
+     "sub": "small",
+     "price_band": "€€€€",
+     "vibes": [
+      "intimate"
+     ]
+    },
+    {
+     "id": "date-3",
+     "reason": "described as romantic by some reviewers"
+    }
+   ],
+   "price_band": "€€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed",
+    "tasting menu"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "groups mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "date_night",
+     "conclusion": "described as romantic by some reviewers",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays and wedding anniversaries",
+     "supporting_reviews": 10
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "7 (group)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet/romantic (about)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "booking recommended, book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "100+",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 7,
+   "noise": "quiet/romantic (about)",
+   "book_ahead": "booking recommended, book ahead",
+   "evidence_count": 12
   },
   {
    "id": "p271",
@@ -10517,7 +10922,54 @@
     "osm_id": "node/4430517689",
     "opening_hours_osm": "We-Sa 12:00-14:00, Tu-Sa 19:30-22:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "couple and family birthday dinners",
+     "sub": "small",
+     "price_band": "€€€",
+     "vibes": [
+      "intimate",
+      "reservations needed"
+     ]
+    }
+   ],
+   "price_band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "groups mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet (about: calme)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "booking recommended, book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "40-50",
+     "supporting_reviews": null
+    }
+   ],
+   "noise": "quiet (about: calme)",
+   "book_ahead": "booking recommended, book ahead",
+   "evidence_count": 4
   },
   {
    "id": "p286",
@@ -13683,7 +14135,37 @@
     "diet_vegan": "no",
     "opening_hours_osm": "Tu-Su 11:30-14:30, 18:00-23:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "takeaway-only pizza shop",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "takeaway-leaning",
+      "quick lunch"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "quick lunch",
+    "takeaway-leaning"
+   ],
+   "evidence": [
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "evidence_count": 1
   },
   {
    "id": "p371",
@@ -14248,7 +14730,81 @@
     ],
     "straight_line_m": 300
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "groups of 11, 15 and 21 handled in a small room",
+     "price_band": "€€",
+     "vibes": [
+      "reservations needed"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "birthdays noted alongside large group bookings",
+     "sub": "large",
+     "price_band": "€€",
+     "vibes": [
+      "reservations needed"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kid-friendly",
+     "price_band": "€€",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "kids OK",
+    "reservations needed"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "groups of 11, 15 and 21",
+     "supporting_reviews": 4
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 4
+    },
+    {
+     "tag": "kids",
+     "conclusion": "kids mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "21 (groups of 11 & 15 too)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "noise",
+     "conclusion": "quiet (about: calme)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "booking recommended, book ahead",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids mentioned",
+   "max_group": 21,
+   "noise": "quiet (about: calme)",
+   "book_ahead": "booking recommended, book ahead",
+   "evidence_count": 9
   },
   {
    "id": "p387",
@@ -16059,7 +16615,87 @@
     "osm_id": "node/2793359092",
     "outdoor_seating": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "used for business lunches",
+     "price_band": "€€€",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "lunch for 8",
+     "price_band": "€€€",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "small-group birthday dinners",
+     "sub": "small",
+     "price_band": "€€€",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kids welcome, kids menu and high chairs",
+     "price_band": "€€€",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "price_band": "€€€",
+   "vibes": [
+    "kids OK"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "business lunch",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "groups",
+     "conclusion": "groups mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 5
+    },
+    {
+     "tag": "kids",
+     "conclusion": "kids mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "8 (lunch for 8); group of 5",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "reservations accepted",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "30-70",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids mentioned",
+   "max_group": 8,
+   "book_ahead": "reservations accepted",
+   "evidence_count": 8
   },
   {
    "id": "p443",
@@ -18094,38 +18730,6 @@
    }
   },
   {
-   "id": "p502",
-   "name": "Ardi Concept Store",
-   "address": "10-12 All. Lydia Becker, 75018 Paris, France",
-   "arrondissement": 18,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Ardi+Concept+Store&query_place_id=ChIJT12Ozq9v5kcRFRGAf-22aq8",
-   "lists": [
-    "top-200",
-    "arr-18"
-   ],
-   "place_id": "ChIJT12Ozq9v5kcRFRGAf-22aq8",
-   "lat": 48.89713,
-   "lng": 2.35676,
-   "coord_source": "BAN (Etalab open data) geocoding of the address",
-   "metro": {
-    "name": "Porte de La Chapelle",
-    "lines": [
-     "12"
-    ],
-    "straight_line_m": 200
-   },
-   "neighborhoods": [],
-   "osm": {
-    "osm_id": "node/10931143319",
-    "website": "https://agencemediapalestine.fr/blog/2020/07/03/ardi-le-premier-concept-store-aux-saveurs-palestiniennes-a-paris/",
-    "osm_cuisine": [
-     "palestinian"
-    ],
-    "opening_hours_osm": "Mo-Su 09:00-14:30, 18:00-22:00",
-    "osm_type": "restaurant"
-   }
-  },
-  {
    "id": "p503",
    "name": "Asian cantine",
    "address": "34 Av. de Saint-Ouen, 75018 Paris, France",
@@ -18310,7 +18914,57 @@
     ],
     "opening_hours_osm": "Mo-Fr 12:00-14:30,19:15-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "whole room hired privately for a birthday",
+     "sub": "private",
+     "price_band": "€€",
+     "vibes": [
+      "private room",
+      "reservations needed"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "private hire of the whole 20-seat room",
+     "price_band": "€€",
+     "vibes": [
+      "private room"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "private room",
+    "reservations needed"
+   ],
+   "evidence": [
+    {
+     "tag": "birthdays",
+     "conclusion": "full-room birthday hire",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "~20 (private hire of whole room for birthday)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "reservations accepted",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 20,
+   "book_ahead": "reservations accepted",
+   "evidence_count": 3
   },
   {
    "id": "p509",
@@ -19128,7 +19782,90 @@
     "osm_id": "node/6498942028",
     "outdoor_seating": "no",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "used for lunch with colleagues",
+     "price_band": "€€",
+     "vibes": [
+      "cozy"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "group of 10+ shared mezze",
+     "price_band": "€€",
+     "vibes": [
+      "sharing plates"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "hosted a privatised birthday party",
+     "sub": "private",
+     "price_band": "€€",
+     "vibes": [
+      "festive"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly, high chairs",
+     "price_band": "€€",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "price_band": "€€",
+   "vibes": [
+    "cozy",
+    "festive",
+    "kids OK",
+    "sharing plates"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "lunch with colleagues",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "groups",
+     "conclusion": "group of 10+ shared mezze",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays incl. a privatised party; some complaints on birthday bookings",
+     "supporting_reviews": 8
+    },
+    {
+     "tag": "kids",
+     "conclusion": "kids mentioned",
+     "supporting_reviews": 3
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "10+",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "booking_lead_time",
+     "conclusion": "reservations accepted",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "20-30",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids mentioned",
+   "max_group": 10,
+   "book_ahead": "reservations accepted",
+   "evidence_count": 14
   },
   {
    "id": "p531",
@@ -20491,7 +21228,69 @@
    "osm": {
     "osm_id": "node/9896838365",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "business lunches and catering for a work group day",
+     "price_band": "€",
+     "vibes": [
+      "counter"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "catering buffet for a birthday",
+     "sub": "small",
+     "price_band": "€",
+     "vibes": [
+      "counter"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly, kids menu",
+     "price_band": "€",
+     "vibes": [
+      "counter",
+      "kids OK"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "counter",
+    "kids OK"
+   ],
+   "evidence": [
+    {
+     "tag": "business_lunch",
+     "conclusion": "business lunch and catering for a work group",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "groups",
+     "conclusion": "groups mentioned",
+     "supporting_reviews": 2
+    },
+    {
+     "tag": "birthdays",
+     "conclusion": "birthdays mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "kids",
+     "conclusion": "kids mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "kids": "kids mentioned",
+   "evidence_count": 6
   },
   {
    "id": "p574",
@@ -21492,7 +22291,45 @@
    "lists": [
     "top-100",
     "top-200"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "Cuban sandwich counter, quick bites and takeaway",
+     "sub": "quick",
+     "price_band": "€",
+     "vibes": [
+      "counter",
+      "takeaway-leaning",
+      "quick lunch"
+     ]
+    }
+   ],
+   "price_band": "€",
+   "vibes": [
+    "counter",
+    "quick lunch",
+    "takeaway-leaning"
+   ],
+   "evidence": [
+    {
+     "tag": "groups",
+     "conclusion": "groups mentioned",
+     "supporting_reviews": 1
+    },
+    {
+     "tag": "group_max_size",
+     "conclusion": "5 (walk-in group)",
+     "supporting_reviews": null
+    },
+    {
+     "tag": "price_band_eur",
+     "conclusion": "10-20",
+     "supporting_reviews": null
+    }
+   ],
+   "max_group": 5,
+   "evidence_count": 1
   },
   {
    "id": "p604",
@@ -21568,16 +22405,6 @@
    "lists": [
     "top-200",
     "arr-9"
-   ]
-  },
-  {
-   "id": "p610",
-   "name": "Le 17.45 Paris Chemin Vert - Planches à composer",
-   "address": "",
-   "arrondissement": null,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Le+17.45+Paris+Chemin+Vert+-+Planches+%C3%A0+composer+Paris",
-   "lists": [
-    "top-200"
    ]
   },
   {
@@ -22363,28 +23190,6 @@
     "top-100",
     "arr-2"
    ]
-  },
-  {
-   "id": "p651",
-   "name": "Le JOÜY",
-   "address": null,
-   "arrondissement": null,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Le+JO%C3%9CY&query_place_id=ChIJf71uEelv5kcRH7g2q0_PQOI",
-   "lists": [
-    "top-200"
-   ],
-   "place_id": "ChIJf71uEelv5kcRH7g2q0_PQOI"
-  },
-  {
-   "id": "p652",
-   "name": "loov Resto",
-   "address": null,
-   "arrondissement": null,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=loov+Resto&query_place_id=ChIJeygrY8Fv5kcRB9QnXQBkKQc",
-   "lists": [
-    "top-200"
-   ],
-   "place_id": "ChIJeygrY8Fv5kcRB9QnXQBkKQc"
   },
   {
    "id": "p653",
