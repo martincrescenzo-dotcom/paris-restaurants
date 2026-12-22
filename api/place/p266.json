@@ -6,9 +6,36 @@
  "lat": 48.84577,
  "lng": 2.40581,
  "metro": "Porte de Vincennes (1) ~240 m",
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "home-style Lebanese birthday dinners and party catering",
+   "sub": "small",
+   "band": "€",
+   "vibes": [
+    "calm",
+    "catering available"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "calm neighborhood spot for solo dining or takeaway",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "small room",
+    "takeaway-leaning"
+   ]
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "calm",
+  "catering available",
+  "small room",
+  "takeaway-leaning"
+ ],
  "osm_cuisine": [
   "lebanese"
  ],

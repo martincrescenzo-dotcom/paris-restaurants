@@ -10,8 +10,40 @@
   "quartier-latin",
   "saint-michel"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "oyster bar for a solo lunch",
+   "sub": "counter",
+   "band": "€€",
+   "vibes": [
+    "counter",
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners celebrated",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "lively"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
  "booking_url": "https://widget.thefork.com/en-GB/f88ac650-6240-44d7-af70-ec84702d74a7",
  "booking_provider": "thefork",
+ "vibes": [
+  "counter",
+  "lively",
+  "quick lunch"
+ ],
+ "noise": "lively",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 5,
  "osm_cuisine": [
   "seafood"
  ],
@@ -36,12 +68,43 @@
    "google_maps_list": "https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of friends",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "noise",
+   "conclusion": "lively",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-40",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 5 ARRT — https://maps.app.goo.gl/imQ2GsuJ2QzKwRSQA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3085086585",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
  "price_basis": null
 }

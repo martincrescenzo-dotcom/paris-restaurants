@@ -9,9 +9,24 @@
  "lat": 48.83603,
  "lng": 2.38569,
  "metro": "Cour Saint-Emilion (14) ~310 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick casual naan meal near Bercy, strong takeaway feel",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "small room",
+    "takeaway-leaning"
+   ]
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "small room",
+  "takeaway-leaning"
+ ],
  "osm_cuisine": [
   "indian"
  ],

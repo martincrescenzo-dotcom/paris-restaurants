@@ -13,6 +13,34 @@
   "chatelet-les-halles",
   "louvre-palais-royal"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "Japanese wagyu grill, special-occasion meal",
+   "band": "€€€€",
+   "vibes": [
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners, private room available",
+   "sub": "small",
+   "band": "€€€€",
+   "vibes": [
+    "private room"
+   ]
+  }
+ ],
+ "price_band": "€€€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "private room",
+  "reservations needed"
+ ],
+ "noise": "quiet/calm",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 8,
  "osm_cuisine": [
   "japanese"
  ],
@@ -44,7 +72,28 @@
    "google_maps_list": "https://maps.app.goo.gl/HRmjaRLrDoTyuYgK9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/calm",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "100+",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

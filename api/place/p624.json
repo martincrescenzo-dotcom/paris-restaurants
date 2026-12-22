@@ -2,6 +2,49 @@
  "id": "p624",
  "name": "Assanabel",
  "arr": 6,
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "large group mezze dinners handled smoothly",
+   "band": "€€€",
+   "vibes": [
+    "reservations advised"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthdays and wedding anniversaries celebrated",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "reservations advised"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family dinners with children welcomed",
+   "band": "€€€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "cosy elegant Saint-Germain banquettes for couple dinners",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations advised"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "intimate",
+  "kids OK",
+  "reservations advised"
+ ],
  "maps": "https://www.google.com/maps/search/?api=1&query=Assanabel+Paris",
  "cl": "arr-6",
  "lists": [

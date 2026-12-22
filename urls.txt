@@ -189,8 +189,6 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/food/burger/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/burger/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/food/chinese/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/chinese/
-https://martincrescenzo-dotcom.github.io/paris-restaurants/food/coffee-shop/
-https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/coffee-shop/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/food/crepe/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/crepe/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/food/ethiopian/
@@ -444,8 +442,6 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/burger.md
 https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/burger.md
 https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/chinese.md
 https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/chinese.md
-https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/coffee-shop.md
-https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/coffee-shop.md
 https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/crepe.md
 https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/food/crepe.md
 https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/ethiopian.md

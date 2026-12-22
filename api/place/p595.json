@@ -10,6 +10,25 @@
   "oberkampf",
   "belleville"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "hosted a group of 10",
+   "band": "€",
+   "vibes": [
+    "lively"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "brunch": "Sunday brunch formula offered",
+ "vibes": [
+  "lively"
+ ],
+ "max_group": 10,
+ "noise": "moderate (lively at lunch)",
+ "evidence_reviews": 6,
  "pid": "ChIJAba3GExt5kcRkAhEcRaOXog",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Savy+Savy&query_place_id=ChIJAba3GExt5kcRkAhEcRaOXog",
@@ -30,7 +49,33 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of 10",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "Sunday brunch formula offered",
+   "supporting_reviews": 5
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "10",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate (lively at lunch)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

@@ -12,9 +12,52 @@
  "hood": [
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "birthday group of 12, larger second room",
+   "band": "€",
+   "vibes": [
+    "cozy"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday for 12 with homemade cakes arranged with the owner",
+   "sub": "large",
+   "band": "€",
+   "vibes": [
+    "cozy",
+    "festive"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "vegetarian Lebanese canteen for a quick lunch",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "date-1",
+   "why": "described as romantic by some reviewers"
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "name says cantine",
+ "price_band_source": "own_classification",
+ "brunch": "brunch formula on the terrace",
+ "vibes": [
+  "cozy",
+  "festive",
+  "quick lunch"
+ ],
+ "max_group": 12,
+ "noise": "moderate",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 12,
  "wheelchair": "limited",
  "diet_vegetarian": "only",
  "diet_vegan": "yes",
@@ -47,7 +90,53 @@
    "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "birthday group of 12, larger second room",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "brunch formula on the terrace",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "described as romantic by some reviewers",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday for 12 with homemade cakes",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "small room for 2-3 plus larger room; ~12 (birthday for 12)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

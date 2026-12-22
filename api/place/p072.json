@@ -6,11 +6,31 @@
  "lat": 48.8492,
  "lng": 2.32224,
  "metro": "Vaneau (10) ~80 m",
- "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "handroll counter, chefs prepare in view",
+   "sub": "counter",
+   "band": "€€€",
+   "vibes": [
+    "counter"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "described as romantic by some reviewers"
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
  "booking_url": "https://www.hando-paris.fr/reserver",
  "booking_provider": "own_site",
+ "vibes": [
+  "counter"
+ ],
+ "noise": "moderate",
+ "book_ahead": "reservations accepted",
+ "evidence_reviews": 3,
  "opening_hours_osm": "19:30-23:00, Mo-Fr 12:00-15:00, Sa-Su 12:30-17:00",
  "late_night": true,
  "website": "https://www.hando-paris.fr",
@@ -34,12 +54,43 @@
    "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "described as romantic by some reviewers",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "small tables / counter seats",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-80",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11950573763",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.hando-paris.fr), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (https://www.hando-paris.fr), read 2026-12-22",
  "price_basis": null
 }

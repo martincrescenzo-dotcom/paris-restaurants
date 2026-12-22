@@ -1,6 +1,42 @@
 {
  "id": "p613",
  "name": "Musa Belleville",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups of 14 to 30 hosted",
+   "band": "€€",
+   "vibes": [
+    "lively",
+    "sharing plates",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "many birthday evenings and celebrations for big groups",
+   "sub": "large",
+   "band": "€€",
+   "vibes": [
+    "lively",
+    "festive"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "brunch": "Sunday brunch mentioned in older reviews",
+ "vibes": [
+  "festive",
+  "lively",
+  "reservations needed",
+  "sharing plates"
+ ],
+ "max_group": 30,
+ "noise": "lively",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 22,
  "maps": "https://www.google.com/maps/search/?api=1&query=Musa+Belleville+Paris",
  "cl": "top-200",
  "lists": [
@@ -14,7 +50,48 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups of 14 to 30",
+   "supporting_reviews": 6
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "Sunday brunch mentioned in older reviews",
+   "supporting_reviews": 5
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "many birthday evenings, groups of 14",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "14-30 (groups of 14, 15, 20, 30 reported; private dining room)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "lively",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-40",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": null,
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

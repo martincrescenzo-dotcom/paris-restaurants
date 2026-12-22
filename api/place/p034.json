@@ -13,6 +13,41 @@
   "marais",
   "republique"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "friend and family birthday dinners, heart-shaped pizzas on request",
+   "sub": "small",
+   "band": "€",
+   "vibes": [
+    "intimate",
+    "festive"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly tiny pizzeria, kids mentioned often",
+   "band": "€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-1",
+   "why": "described as romantic by some reviewers"
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "festive",
+  "intimate",
+  "kids OK"
+ ],
+ "noise": "quiet/moderate",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 19,
  "website": "https://pizzeria-maria.fr/",
  "pid": "ChIJUa6tZAZu5kcRHSTFAFdgheo",
  "cl": "italian",
@@ -40,10 +75,46 @@
    "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "described as romantic by some reviewers",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "friend and family birthday dinners",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 5
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
  "price_basis": null
 }

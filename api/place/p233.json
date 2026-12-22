@@ -6,6 +6,51 @@
  "lat": 48.8565,
  "lng": 2.378,
  "metro": "Voltaire (9) ~210 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups up to 20 and more",
+   "band": "€€€",
+   "vibes": [
+    "lively",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners, private dining room",
+   "sub": "private",
+   "band": "€€€",
+   "vibes": [
+    "private room",
+    "festive"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "cosy fusion room with cocktails",
+   "band": "€€€",
+   "vibes": [
+    "cozy",
+    "sharing plates"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "brunch": "cosy calm brunch",
+ "vibes": [
+  "cozy",
+  "festive",
+  "lively",
+  "private room",
+  "reservations needed",
+  "sharing plates"
+ ],
+ "max_group": 20,
+ "noise": "medium",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 8,
  "pid": "ChIJYTlnkv1t5kcRCRMYO7I03wE",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Petit+Nuage+Paris&query_place_id=ChIJYTlnkv1t5kcRCRMYO7I03wE",
@@ -32,7 +77,43 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups of 5 to 20 and more",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "cosy calm brunch",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinner",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "20+",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "medium",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-70",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -9,8 +9,50 @@
  "hood": [
   "nation"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "chef-driven five-step tasting menu",
+   "band": "€€€",
+   "vibes": [
+    "tasting menu",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "many birthday dinners with chef gestures",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "festive"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "calm intimate Mediterranean room",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
  "booking_url": "https://bookings.zenchef.com/results?rid=357782&pid=1001",
  "booking_provider": "zenchef",
+ "vibes": [
+  "festive",
+  "intimate",
+  "reservations needed",
+  "tasting menu"
+ ],
+ "noise": "low (calm, intimate)",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 11,
  "osm_cuisine": [
   "mediterranean"
  ],
@@ -40,12 +82,48 @@
    "google_maps_list": "https://maps.app.goo.gl/hmDuR3grNiN5RBv2A"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups or couples; privatisation not confirmed",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic per listing",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "many birthday dinners",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "noise",
+   "conclusion": "low (calm, intimate)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-80",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 20 ARRT — https://maps.app.goo.gl/hmDuR3grNiN5RBv2A",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11005439177",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.kalank-sud.fr/le-restaurant-kalank/), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (https://www.kalank-sud.fr/le-restaurant-kalank/), read 2026-12-22",
  "price_basis": null
 }

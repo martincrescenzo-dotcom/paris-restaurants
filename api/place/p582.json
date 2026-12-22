@@ -9,9 +9,40 @@
  "lat": 48.8569,
  "lng": 2.39789,
  "metro": "Alexandre Dumas (2) ~250 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "families with children welcomed, kids menu available",
+   "band": "€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "party of eight with children accommodated smoothly",
+   "band": "€",
+   "vibes": [
+    "reservations advised"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday meals and treats celebrated",
+   "sub": "small",
+   "band": "€",
+   "vibes": [
+    "casual festive"
+   ]
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "casual festive",
+  "kids OK",
+  "reservations advised"
+ ],
  "osm_cuisine": [
   "pizza"
  ],

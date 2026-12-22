@@ -10,6 +10,30 @@
   "canal-saint-martin",
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "birthday meals for friends and family at a large table",
+   "sub": "large",
+   "band": "€€",
+   "vibes": [
+    "lively",
+    "festive",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "festive",
+  "lively",
+  "reservations needed"
+ ],
+ "max_group": 8,
+ "noise": "lively",
+ "book_ahead": "reservations accepted",
+ "evidence_reviews": 8,
  "osm_cuisine": [
   "indian"
  ],
@@ -39,7 +63,38 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of 7, large birthday table",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays for friends and family",
+   "supporting_reviews": 6
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "7-8+ (group of 7 reported; large table for a birthday)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "lively",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

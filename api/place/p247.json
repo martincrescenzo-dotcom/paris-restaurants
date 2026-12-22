@@ -9,10 +9,60 @@
  "lat": 48.85721,
  "lng": 2.37762,
  "metro": "Voltaire (9) ~190 m",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "refined vegan tasting menu with wine pairings",
+   "band": "€€€",
+   "vibes": [
+    "tasting menu",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "romantic per listing, partner dinners mentioned",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "couple and family birthday dinners, candle dessert offered",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly, good for kids",
+   "band": "€€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "site_signals": [
   "private_room"
  ],
+ "brunch": "Saturday brunch mentioned in older reviews",
+ "vibes": [
+  "intimate",
+  "kids OK",
+  "reservations needed",
+  "tasting menu"
+ ],
+ "noise": "quiet/moderate (one very-noisy, hot room report)",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 23,
  "outdoor_seating": "no",
  "diet_vegan": "only",
  "opening_hours_osm": "Tu 19:00-21:30; We-Sa 12:00-13:30, 19:00-21:30",
@@ -43,12 +93,53 @@
    "google_maps_list": "https://maps.app.goo.gl/sR3n5po1Jz7Kcr826"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups incl. a group of colleagues",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "Saturday brunch mentioned in older reviews",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic per listing; partner dinner mentioned",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "couple and family birthday dinners",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/moderate (one very-noisy, hot room report)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-70",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10309310643",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.the-friendly-kitchen.com/), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (https://www.the-friendly-kitchen.com/), read 2026-12-22",
  "price_basis": null
 }

@@ -1,6 +1,29 @@
 {
  "id": "p604",
  "name": "ELENI (TZEFERAKOS)",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small family Greek spot for a calm quick lunch",
+   "sub": "quick",
+   "band": "€€",
+   "vibes": [
+    "quick lunch",
+    "cozy"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "cozy",
+  "quick lunch"
+ ],
+ "max_group": 4,
+ "noise": "calm/moderate",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 2,
  "maps": "https://www.google.com/maps/search/?api=1&query=ELENI+%28TZEFERAKOS%29+Paris",
  "cl": "top-200",
  "lists": [
@@ -14,7 +37,38 @@
    "google_maps_list": "https://maps.app.goo.gl/GPxZp1MpB1X13qE89"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "small tables (~4)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "calm/moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": null,
  "citation": "Source: Martin Crescenzo's curated Google Maps list BIG MAP TOP 200 — https://maps.app.goo.gl/GPxZp1MpB1X13qE89",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

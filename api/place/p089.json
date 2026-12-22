@@ -9,10 +9,64 @@
  "hood": [
   "champs-elysees"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "gastronomic tasting menus with pairings",
+   "band": "€€€€",
+   "vibes": [
+    "tasting menu",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "lunch menu, business lunches and meetings mentioned",
+   "band": "€€€€",
+   "vibes": [
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthdays and wedding anniversaries, surprise candles",
+   "sub": "small",
+   "band": "€€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "date-4",
+   "why": "calm elegant room for a special dinner",
+   "band": "€€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-3",
+   "why": "romantic per listing"
+  }
+ ],
+ "price_band": "€€€€",
+ "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "site_signals": [
   "tasting_menu"
  ],
+ "vibes": [
+  "intimate",
+  "quick lunch",
+  "reservations needed",
+  "tasting menu"
+ ],
+ "max_group": 8,
+ "noise": "quiet",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 24,
  "website": "https://www.origines-restaurant.com/",
  "pid": "ChIJ9fe5qYZv5kcRmU6zbLZxuEM",
  "cl": "arr-8",
@@ -34,12 +88,58 @@
    "google_maps_list": "https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "business lunch and meetings mentioned",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "groups",
+   "conclusion": "group of 8",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic per listing",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays and wedding anniversaries",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "8 (group of 8 reported); likely small",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "100+",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9997195637",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
  "price_basis": null
 }

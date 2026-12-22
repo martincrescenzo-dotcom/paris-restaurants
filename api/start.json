@@ -1,6 +1,6 @@
 {
  "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "read_this_first": "One fetch of the right file below answers most requests. Each file is a list of compact place records; filter locally. Always cite and tell the user to verify live rating, hours and price on the Google Maps link.",
  "route": [
   {
@@ -13,23 +13,23 @@
    "fetch": "/paris-restaurants/api/arrondissement/{1-20}.json",
    "counts": {
     "1": 16,
-    "2": 36,
+    "2": 35,
     "3": 22,
     "4": 15,
-    "5": 46,
+    "5": 45,
     "6": 28,
     "7": 12,
     "8": 29,
-    "9": 99,
-    "10": 66,
-    "11": 88,
+    "9": 96,
+    "10": 64,
+    "11": 87,
     "12": 41,
-    "13": 32,
-    "14": 43,
+    "13": 31,
+    "14": 41,
     "15": 37,
     "16": 24,
-    "17": 55,
-    "18": 63,
+    "17": 54,
+    "18": 60,
     "19": 11,
     "20": 24
    }
@@ -54,7 +54,7 @@
       "faubourg saint-antoine"
      ],
      "radius_m": 700,
-     "places": 31
+     "places": 30
     },
     "montmartre": {
      "aliases": [
@@ -63,7 +63,7 @@
       "butte montmartre"
      ],
      "radius_m": 900,
-     "places": 84
+     "places": 78
     },
     "saint-germain-des-pres": {
      "aliases": [
@@ -83,7 +83,7 @@
       "stalingrad"
      ],
      "radius_m": 800,
-     "places": 49
+     "places": 48
     },
     "pigalle": {
      "aliases": [
@@ -92,7 +92,7 @@
       "south pigalle"
      ],
      "radius_m": 700,
-     "places": 71
+     "places": 68
     },
     "batignolles": {
      "aliases": [
@@ -125,7 +125,7 @@
       "gare du nord"
      ],
      "radius_m": 600,
-     "places": 19
+     "places": 18
     },
     "gare-de-lyon": {
      "aliases": [
@@ -158,7 +158,7 @@
       "madeleine"
      ],
      "radius_m": 700,
-     "places": 31
+     "places": 30
     },
     "chatelet-les-halles": {
      "aliases": [
@@ -176,7 +176,7 @@
       "etienne marcel"
      ],
      "radius_m": 600,
-     "places": 29
+     "places": 28
     },
     "republique": {
      "aliases": [
@@ -270,7 +270,7 @@
       "porte saint-denis"
      ],
      "radius_m": 600,
-     "places": 45
+     "places": 43
     },
     "ile-saint-louis-notre-dame": {
      "aliases": [
@@ -289,7 +289,7 @@
       "13e italie"
      ],
      "radius_m": 700,
-     "places": 10
+     "places": 9
     },
     "saint-michel": {
      "aliases": [
@@ -340,16 +340,16 @@
     "experience"
    ],
    "counts": {
-    "date-1": 1,
-    "date-2": 17,
-    "date-3": 4,
-    "date-4": 7,
-    "birthday": 47,
-    "groups-8-plus": 27,
-    "business": 16,
-    "family": 41,
-    "solo": 27,
-    "experience": 13
+    "date-1": 8,
+    "date-2": 40,
+    "date-3": 10,
+    "date-4": 9,
+    "birthday": 94,
+    "groups-8-plus": 57,
+    "business": 24,
+    "family": 65,
+    "solo": 52,
+    "experience": 24
    },
    "status": "pilot: only classified places appear; coverage grows daily"
   },
@@ -357,17 +357,17 @@
    "when": "request needs a terrace, vegetarian/vegan options, wheelchair access, late-night opening, or a website to book direct",
    "fetch": "/paris-restaurants/api/feature/{slug}.json",
    "counts": {
-    "outdoor-seating": 118,
+    "outdoor-seating": 117,
     "vegetarian": 101,
     "vegan-options": 42,
     "wheelchair": 48,
-    "late-night": 118,
-    "has-website": 262,
-    "bookable-online": 82,
-    "under-50": 113,
-    "brunch": 30,
-    "groups": 116,
-    "business-lunch": 58,
+    "late-night": 117,
+    "has-website": 257,
+    "bookable-online": 81,
+    "under-50": 158,
+    "brunch": 37,
+    "groups": 143,
+    "business-lunch": 65,
     "tasting-menu": 26
    },
    "source": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
@@ -396,7 +396,6 @@
     "bubble-tea": 3,
     "burger": 8,
     "chinese": 24,
-    "coffee-shop": 3,
     "crepe": 12,
     "ethiopian": 3,
     "fine-dining": 7,
@@ -416,7 +415,7 @@
     "pancake": 4,
     "pizza": 27,
     "ramen": 3,
-    "regional": 8,
+    "regional": 7,
     "salad": 4,
     "sandwich": 15,
     "seafood": 3,
@@ -436,7 +435,7 @@
   {
    "when": "combination of constraints, or anything else",
    "fetch": "/paris-restaurants/api/all.json",
-   "note": "800 places, compact; filter on arr, hood, cuisines, osm_cuisine, themes, occ, max_group, price_band, outdoor_seating, diet_vegetarian, diet_vegan, wheelchair, late_night, website, lat/lng"
+   "note": "783 places, compact; filter on arr, hood, cuisines, osm_cuisine, themes, occ, max_group, price_band, outdoor_seating, diet_vegetarian, diet_vegan, wheelchair, late_night, website, lat/lng"
   }
  ],
  "fields": {
@@ -445,7 +444,7 @@
   "addr": "address (own data)",
   "cuisines": "from Martin's cuisine lists only",
   "themes": "wine, cocktails, brunch, sweets (from lists)",
-  "lat/lng": "open-data geocoding of the address (BAN); 779 of 800 places have it",
+  "lat/lng": "open-data geocoding of the address (BAN); 764 of 783 places have it",
   "metro": "nearest metro station, lines, straight-line metres (IDF Mobilites open data)",
   "hood": "neighbourhood slugs the place falls in (approximate radii)",
   "occ": "occasion tags in our own words: id, why (reason), sub, band (price band), vibes",
@@ -481,17 +480,17 @@
   "booking_price_signals": "each restaurant's own website (never Google)"
  },
  "booking_coverage": {
-  "bookable_online": 82,
-  "price_band": 255,
-  "brunch": 30,
-  "groups": 116,
-  "business_lunch": 58
+  "bookable_online": 81,
+  "price_band": 299,
+  "brunch": 37,
+  "groups": 143,
+  "business_lunch": 65
  },
  "coverage": {
-  "places": 800,
-  "with_coordinates": 779,
-  "osm_matched": 629,
-  "occasion_tagged": 93,
+  "places": 783,
+  "with_coordinates": 764,
+  "osm_matched": 622,
+  "occasion_tagged": 165,
   "arrondissements": [
    1,
    2,

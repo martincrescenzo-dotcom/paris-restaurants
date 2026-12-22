@@ -9,6 +9,31 @@
  "hood": [
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "crêperie for a simple lunch",
+   "sub": "quick",
+   "vibes": [
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "welcomed with children",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "kids OK",
+  "quick lunch"
+ ],
+ "noise": "calm",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 2,
  "osm_cuisine": [
   "crepe"
  ],
@@ -35,7 +60,23 @@
    "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "noise",
+   "conclusion": "calm",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

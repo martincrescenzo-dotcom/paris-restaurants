@@ -12,9 +12,26 @@
  "hood": [
   "sentier-montorgueil"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "poke bowl shop for a quick lunch",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quick lunch",
+    "takeaway-leaning"
+   ]
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food; on Martin's poke list; name says poke",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quick lunch",
+  "takeaway-leaning"
+ ],
+ "noise": "moderate",
+ "book_ahead": "reservations accepted",
  "pid": "ChIJqR4IWfhv5kcRBjDWfNBn3ak",
  "cl": "poke",
  "maps": "https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak",
@@ -41,7 +58,28 @@
    "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "small tables / counter",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POKE — https://maps.app.goo.gl/KHt474SiHrsKtGSC9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

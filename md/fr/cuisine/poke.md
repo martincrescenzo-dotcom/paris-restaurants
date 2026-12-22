@@ -10,7 +10,7 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/cuisine/poke/
 
 - **Cozy poke** (p682): poke; 44 Bd de Magenta, 75010 Paris, France; metro Château d'Eau / Mairie du 10e (4) ~260 m; hours (OSM): Mo-Sa 11:30-15:00; site: https://cozypoke.ojscafe.com/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Cozy+poke&query_place_id=ChIJmX-_Ti5v5kcRK9I5YVBzqBE)
-- **Hawaiian poké** (p012): poke; 152 Rue Montmartre, 75002 Paris, France; metro Bourse (3) ~160 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak)
+- **Hawaiian poké** (p012): poke; 152 Rue Montmartre, 75002 Paris, France; metro Bourse (3) ~160 m; €; book: reservations accepted; noise: moderate. [Google Maps](https://www.google.com/maps/search/?api=1&query=Hawaiian+pok%C3%A9&query_place_id=ChIJqR4IWfhv5kcRBjDWfNBn3ak)
 - **Mon Poké** (p730): poke; 12 Rue Vignon, 75009 Paris, France; metro Madeleine (12,14,8) ~80 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Mon+Pok%C3%A9&query_place_id=ChIJZa38CCRv5kcRAwSmjGiQGgk)
 - **OAHU Restaurant sushi poke bowl bubble tea** (p230): poke; 1 Rue Léon Frot, 75011 Paris, France; metro Rue des Boulets (9) ~170 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=OAHU+Restaurant+sushi+poke+bowl+bubble+tea&query_place_id=ChIJhxHqao1z5kcRdF7eo8JDff8)
 - **Oh My Poke Neuilly** (p680): poke; 22 Rue Washington, 75008 Paris, France; metro George V (1) ~220 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Oh+My+Poke+Neuilly&query_place_id=ChIJy64Lvppl5kcRosF0jgd7FyU)

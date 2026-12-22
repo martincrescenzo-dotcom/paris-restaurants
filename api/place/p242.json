@@ -9,6 +9,33 @@
  "hood": [
   "marais"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "used for a lunch with colleagues",
+   "band": "€€"
+  },
+  {
+   "id": "birthday",
+   "why": "venue and private room booked for birthday parties",
+   "sub": "private",
+   "band": "€€",
+   "vibes": [
+    "private room",
+    "festive"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "festive",
+  "private room"
+ ],
+ "noise": "quiet (very low per survey)",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 7,
  "osm_cuisine": [
   "korean"
  ],
@@ -38,7 +65,43 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "lunch with colleagues",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays incl. venue booked for birthdays",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet (very low per survey)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

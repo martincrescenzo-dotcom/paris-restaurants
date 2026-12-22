@@ -9,14 +9,63 @@
  "hood": [
   "marais"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "accepts groups of 8 to 10, colleagues included",
+   "band": "€€€",
+   "vibes": [
+    "lively",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners and lunches, partner birthdays",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "festive"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "creative seasonal tasting menus",
+   "band": "€€€",
+   "vibes": [
+    "tasting menu",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-3",
+   "why": "green cozy room suited to couples",
+   "band": "€€€",
+   "vibes": [
+    "cozy",
+    "reservations needed"
+   ]
+  }
+ ],
  "price_band": "€€€",
- "price_band_source": "restaurant_website",
+ "price_band_source": "own_classification",
  "price_band_site": "50_90",
  "booking_url": "https://bookings.zenchef.com/results?rid=355667&fullscreen=1",
  "booking_provider": "zenchef",
  "site_signals": [
   "tasting_menu"
  ],
+ "vibes": [
+  "cozy",
+  "festive",
+  "lively",
+  "reservations needed",
+  "tasting menu"
+ ],
+ "max_group": 10,
+ "noise": "moderate/lively",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 12,
  "wheelchair": "limited",
  "opening_hours_osm": "Tu-Fr 18:45-22:30; Sa 12:00-14:00,18:45-22:30",
  "website": "https://jjbeaumarchais.com/",
@@ -40,12 +89,43 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups of 8 to 10 incl. colleagues",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners and lunches",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "8-10 (groups of 8-10 accepted)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate/lively",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "40-80",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1546164123",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://jjbeaumarchais.com/), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (https://jjbeaumarchais.com/), read 2026-12-22",
  "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~79 EUR"
 }

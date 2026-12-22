@@ -10,6 +10,55 @@
   "oberkampf",
   "belleville"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "recommended for lunch with colleagues",
+   "band": "€",
+   "vibes": [
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "large groups and a birthday of about 20, private hire possible",
+   "band": "€",
+   "vibes": [
+    "lively"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "karaoke birthday parties of up to about 20",
+   "sub": "large",
+   "band": "€",
+   "vibes": [
+    "lively",
+    "festive"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "good for kids",
+   "band": "€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "festive",
+  "kids OK",
+  "lively",
+  "quick lunch"
+ ],
+ "max_group": 20,
+ "noise": "lively in the evening (karaoke, high noise per review); quieter at lunch",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 18,
  "osm_cuisine": [
   "asian"
  ],
@@ -35,7 +84,48 @@
    "google_maps_list": "https://maps.app.goo.gl/cuP3RyFogdRha5ei6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "recommended for lunch with colleagues",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "groups",
+   "conclusion": "large groups, farewell party, birthday of about 20",
+   "supporting_reviews": 6
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "karaoke birthday parties, private hire possible",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "~20 (birthday) + private hire",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "lively in the evening (karaoke, high noise per review); quieter at lunch",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 11 ARRT — https://maps.app.goo.gl/cuP3RyFogdRha5ei6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

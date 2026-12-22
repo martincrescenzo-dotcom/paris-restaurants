@@ -9,6 +9,41 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "date-2",
+   "why": "calm romantic ambiance, small decorated room",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-run, families with kids praised",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-1",
+   "why": "calm romantic ambiance"
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "intimate",
+  "kids OK",
+  "reservations needed"
+ ],
+ "max_group": 4,
+ "noise": "calm/moderate",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 7,
  "osm_cuisine": [
   "afghan"
  ],
@@ -37,7 +72,48 @@
    "google_maps_list": "https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "calm romantic ambiance",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "4 (small room, ideal groups of 4)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "calm/moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 17 ARRT — https://maps.app.goo.gl/rUo2N6fGq8AU4eSL9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

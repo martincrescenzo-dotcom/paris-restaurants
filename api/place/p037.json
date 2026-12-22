@@ -13,8 +13,41 @@
   "marais",
   "bastille"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "group formula and cellar room for groups",
+   "band": "€€",
+   "vibes": [
+    "sharing plates",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday bookings, cellar privatisation possible",
+   "sub": "private",
+   "band": "€€",
+   "vibes": [
+    "private room",
+    "festive"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "vegan tapas and cocktails for a couple dinner",
+   "band": "€€",
+   "vibes": [
+    "cozy"
+   ]
+  },
+  {
+   "id": "date-1",
+   "why": "described as romantic by some reviewers"
+  }
+ ],
  "price_band": "€€",
- "price_band_source": "restaurant_website",
+ "price_band_source": "own_classification",
  "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?rid=357374&pid=1001",
  "booking_provider": "zenchef",
@@ -23,6 +56,18 @@
   "private_room",
   "tasting_menu"
  ],
+ "vibes": [
+  "cozy",
+  "festive",
+  "private room",
+  "reservations needed",
+  "sharing plates"
+ ],
+ "max_group": 12,
+ "noise": "moderate",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 8,
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:30,18:00-21:30",
@@ -53,12 +98,53 @@
    "google_maps_list": "https://maps.app.goo.gl/2Jgg3tojJm86EfBA6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group formula and cellar room for groups",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "described as romantic by some reviewers",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday bookings",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "8-12 (cellar room / privatisation possible)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/705299777",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://bbetterparis.fr/), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (https://bbetterparis.fr/), read 2026-12-22",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR"
 }

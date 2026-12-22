@@ -11,10 +11,39 @@
   "quartier-latin",
   "saint-michel"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "birthday dinners with a welcome drink",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "festive"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "families with small children",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "site_signals": [
   "has_brunch"
  ],
+ "vibes": [
+  "festive",
+  "kids OK"
+ ],
+ "noise": "medium (waits, busy)",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 5,
  "osm_cuisine": [
   "indian"
  ],
@@ -48,12 +77,38 @@
    "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "noise",
+   "conclusion": "medium (waits, busy)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6097105389",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
  "price_basis": null
 }

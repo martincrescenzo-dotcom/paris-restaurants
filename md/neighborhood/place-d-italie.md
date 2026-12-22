@@ -1,4 +1,4 @@
-# Restaurants in Place d'Italie, Paris: 10 places within ~700 m
+# Restaurants in Place d'Italie, Paris: 9 places within ~700 m
 
 Places from Martin's lists whose address is within about 700 m of Place d'Italie (approximate centre; our own definition, not an official boundary). Nearest metro is shown for each.
 
@@ -15,6 +15,5 @@ Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/pl
 - **Il était un square** (p307): osm cuisine: burger, tartare; 54 Rue Corvisart, 75013 Paris, France; metro Corvisart (6) ~220 m; terrace; vegetarian: yes; wheelchair: limited; hours (OSM): Mo-Sa 12:00-15:00,19:30-22:00; site: http://www.iletaitunsquare.com/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Il+%C3%A9tait+un+square&query_place_id=ChIJwUSAAJRx5kcRhtFv4x-CYs4)
 - **Ishin Sushi** (p309): japanese; osm cuisine: japanese, sushi; 61 Rue Pascal, 75013 Paris, France; metro Les Gobelins (7) ~350 m; hours (OSM): Mo-Su 11:00-23:00; site: https://www.ishinsushi.com/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Ishin+Sushi&query_place_id=ChIJz5DroZRx5kcRAow67Qu1T40)
 - **Lancetta** (p313): osm cuisine: italian; 26 Rue Bobillot, 75013 Paris, France; metro Corvisart (6) ~230 m; hours (OSM): Mo-Sa 19:00-23:00, Tu-Sa 12:00-14:30; site: https://lancetta.eatbu.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Lancetta&query_place_id=ChIJASxHw1tx5kcRazhEw6tmluU)
-- **Les Petites Cantines Paris** (p318): 94 Bd Vincent Auriol, 75013 Paris, France; metro Nationale (6) ~80 m; book: https://bookings.zenchef.com/results?rid=365237&pid=1001&pax=1; site says: has_brunch, group_friendly; site: https://paris.lespetitescantines.org/. [Google Maps](https://www.google.com/maps/search/?api=1&query=Les+Petites+Cantines+Paris&query_place_id=ChIJeSn884dx5kcRwN76tUUbr68)
 - **Marso & co** (p320): 16 Rue Vulpian, 75013 Paris, France; metro Glacière (6) ~220 m; terrace; vegetarian: yes; wheelchair: limited; hours (OSM): Mo-Fr 12:00-14:00,19:00-21:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Marso+%26+co&query_place_id=ChIJQSSMGnRx5kcRbs3Jd6p9uSk)
 - **SOCOA - Bar a Tapas** (p326): osm cuisine: tapas; 112 Av. d'Ivry, 75013 Paris, France; metro Tolbiac (7) ~250 m; terrace; wheelchair: yes; hours (OSM): Tu-Sa 18:30-23:00; site: https://socoaparis.fr/. [Google Maps](https://www.google.com/maps/search/?api=1&query=SOCOA+-+Bar+a+Tapas&query_place_id=ChIJc4qHJyVx5kcR-aVo1GRDJy4)

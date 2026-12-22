@@ -10,6 +10,48 @@
   "marais",
   "republique"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "set lunch formula, a business lunch mentioned",
+   "band": "€€€",
+   "vibes": [
+    "quick lunch"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday celebrations with welcoming staff",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "festive"
+   ]
+  },
+  {
+   "id": "date-3",
+   "why": "romantic two-floor bistronomic room",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "brunch": "brunch mentioned, not a core service",
+ "vibes": [
+  "festive",
+  "intimate",
+  "quick lunch",
+  "reservations needed"
+ ],
+ "max_group": 8,
+ "noise": "moderate",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 24,
  "osm_cuisine": [
   "french"
  ],
@@ -34,7 +76,58 @@
    "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "business_lunch",
+   "conclusion": "one business lunch mention, set lunch formula",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "groups",
+   "conclusion": "group of 7",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "brunch mentioned, not a core service",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic per listing",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday celebrations",
+   "supporting_reviews": 8
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "7-8 (group of 7 hosted)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "40-100",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 3 ARRT — https://maps.app.goo.gl/YKPgry5hZRz9i26W7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -6,6 +6,37 @@
  "lat": 48.87398,
  "lng": 2.34745,
  "metro": "Cadet (7) ~310 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "build-your-own malatang bowl for a quick weekday lunch",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "quick lunch",
+    "counter"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kids menu, done with children",
+   "band": "€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "counter",
+  "kids OK",
+  "quick lunch"
+ ],
+ "noise": "low-medium",
+ "book_ahead": "no reservations",
+ "kids": "kids mentioned",
+ "evidence_reviews": 1,
  "osm_cuisine": [
   "chinese"
  ],
@@ -30,7 +61,28 @@
    "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "noise",
+   "conclusion": "low-medium",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "no reservations",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "10-20",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

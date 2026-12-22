@@ -10,6 +10,25 @@
   "opera",
   "louvre-palais-royal"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "hosted a group of 10",
+   "band": "€€",
+   "vibes": [
+    "sharing plates"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "sharing plates"
+ ],
+ "max_group": 10,
+ "noise": "quiet/moderate (low per survey)",
+ "book_ahead": "reservations accepted",
+ "evidence_reviews": 2,
  "osm_cuisine": [
   "spanish"
  ],
@@ -37,7 +56,38 @@
    "google_maps_list": "https://maps.app.goo.gl/4ScNpFESbV1Yoia68"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of 10",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "10",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/moderate (low per survey)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 2 ARRT — https://maps.app.goo.gl/4ScNpFESbV1Yoia68",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

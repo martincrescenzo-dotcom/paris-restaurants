@@ -13,6 +13,46 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "hosted a group of 10",
+   "band": "€€",
+   "vibes": [
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners, semi-private downstairs space",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly per listing, kids mentioned",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "intimate",
+  "kids OK",
+  "reservations needed"
+ ],
+ "max_group": 10,
+ "noise": "quiet/moderate",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 9,
  "osm_cuisine": [
   "pizza"
  ],
@@ -46,7 +86,43 @@
    "google_maps_list": "https://maps.app.goo.gl/YKPgry5hZRz9i26W7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of 10",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners, semi-private downstairs space",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "10",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ITALIEN — https://maps.app.goo.gl/VyiiwuYFKD4PtJvCA",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

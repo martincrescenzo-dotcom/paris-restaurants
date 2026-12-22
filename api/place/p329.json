@@ -9,6 +9,34 @@
  "lat": 48.83693,
  "lng": 2.34701,
  "metro": "Les Gobelins (7) ~420 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "family friendly Korean room with a kids menu",
+   "band": "€€",
+   "vibes": [
+    "calm",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "peaceful midday Korean lunch set",
+   "sub": "quick",
+   "band": "€€",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reservations accepted"
+ ],
  "osm_cuisine": [
   "korean"
  ],

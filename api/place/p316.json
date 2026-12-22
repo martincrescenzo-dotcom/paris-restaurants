@@ -6,9 +6,28 @@
  "lat": 48.82783,
  "lng": 2.37144,
  "metro": "Olympiades (14) ~320 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "takeaway-only Tunisian street food",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "takeaway-leaning",
+    "quick lunch"
+   ]
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quick lunch",
+  "takeaway-leaning"
+ ],
+ "max_group": 10,
+ "book_ahead": "no reservations",
+ "kids": "kids mentioned",
+ "evidence_reviews": 3,
  "osm_cuisine": [
   "crepe"
  ],
@@ -42,7 +61,33 @@
    "google_maps_list": "https://maps.app.goo.gl/YMUmGje3HYJRvyqt8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "takeaway order for 10",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "10 (takeaway order)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "no reservations",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "1-10",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 13 ARRT — https://maps.app.goo.gl/YMUmGje3HYJRvyqt8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -9,9 +9,25 @@
  "lat": 48.88341,
  "lng": 2.36823,
  "metro": "Stalingrad (2,5,7) ~130 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "cheap Indian canteen, takeaway-heavy",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "takeaway-leaning",
+    "quick lunch"
+   ]
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "quick lunch",
+  "takeaway-leaning"
+ ],
+ "book_ahead": "reservations accepted",
  "wheelchair": "yes",
  "diet_vegetarian": "yes",
  "diet_vegan": "no",
@@ -43,7 +59,23 @@
    "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "group_max_size",
+   "conclusion": "small tables",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "1-10",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP INDIEN — https://maps.app.goo.gl/8GWeRNAP48yNSxRc9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -10,6 +10,61 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups of 10 and 20 for events",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "full privatisation for a birthday",
+   "sub": "private",
+   "band": "€€€",
+   "vibes": [
+    "private room",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "couple and birthday dinners",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-3",
+   "why": "romantic semi-gastronomic room, suited to couples",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "romantic dinners"
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "intimate",
+  "private room",
+  "reservations needed"
+ ],
+ "max_group": 20,
+ "noise": "quiet/moderate (loud when full or with groups of 6-8 per reviews)",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 14,
  "pid": "ChIJt9g4Dm9v5kcRYLT0JlW5V_g",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Chaise+Haute&query_place_id=ChIJt9g4Dm9v5kcRYLT0JlW5V_g",
@@ -30,7 +85,43 @@
    "google_maps_list": "https://maps.app.goo.gl/Q3v63iftHGm5smgq8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups of 10 and 20 for events",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic dinners",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners, anniversaries, one full privatisation",
+   "supporting_reviews": 10
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "20 (event/reception); full privatisation for birthday",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet/moderate (loud when full or with groups of 6-8 per reviews)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "40-80",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 18 ARRT — https://maps.app.goo.gl/Q3v63iftHGm5smgq8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."

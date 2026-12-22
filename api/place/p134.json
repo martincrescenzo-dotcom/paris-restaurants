@@ -6,6 +6,58 @@
  "lat": 48.87347,
  "lng": 2.3437,
  "metro": "Grands Boulevards (8,9) ~250 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "birthday for 9 and a family of about ten",
+   "band": "€€",
+   "vibes": [
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday booked for 9 people",
+   "sub": "large",
+   "band": "€€",
+   "vibes": [
+    "festive"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "families with children praised",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "small calm pinsa room with a romantic note",
+   "band": "€€",
+   "vibes": [
+    "cozy"
+   ]
+  },
+  {
+   "id": "date-1",
+   "why": "small calm romantic atmosphere"
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "cozy",
+  "festive",
+  "kids OK",
+  "reservations needed"
+ ],
+ "max_group": 10,
+ "noise": "calm",
+ "book_ahead": "booking recommended, book ahead",
+ "kids": "kids mentioned",
+ "evidence_reviews": 8,
  "osm_cuisine": [
   "italian"
  ],
@@ -36,7 +88,48 @@
    "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "friends groups, birthday for 9",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "small calm romantic atmosphere",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday for 9",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "10 (family of about ten with children; 9-person birthday)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "calm",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

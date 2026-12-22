@@ -9,9 +9,43 @@
  "hood": [
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "birthday dinners with a candle on dessert",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "festive"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "tiny warm trattoria for couple dinners",
+   "band": "€€€",
+   "vibes": [
+    "intimate",
+    "cozy",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
  "site_signals": [
   "private_room"
  ],
+ "vibes": [
+  "cozy",
+  "festive",
+  "intimate",
+  "reservations needed"
+ ],
+ "noise": "moderate",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 10,
  "osm_cuisine": [
   "italian"
  ],
@@ -44,12 +78,53 @@
    "google_maps_list": "https://maps.app.goo.gl/jxayRYASqNZyDcym9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "described as romantic by some reviewers",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday dinners, candle on dessert",
+   "supporting_reviews": 7
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "small tables (tiny room)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-60",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 9 ARRT — https://maps.app.goo.gl/jxayRYASqNZyDcym9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/8819008438",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://viaemilia.fr), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (https://viaemilia.fr), read 2026-12-22",
  "price_basis": null
 }

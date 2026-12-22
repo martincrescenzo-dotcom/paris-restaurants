@@ -6,12 +6,50 @@
  "lat": 48.83349,
  "lng": 2.2946,
  "metro": "Convention (12) ~420 m",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "bistronomic tasting menu, adaptable to allergies",
+   "band": "€€€",
+   "vibes": [
+    "tasting menu",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "described as romantic by a reviewer",
+   "band": "€€€",
+   "vibes": [
+    "intimate"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners with a candle on dessert",
+   "sub": "small",
+   "band": "€€€",
+   "vibes": [
+    "intimate"
+   ]
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
   "private_room",
   "tasting_menu"
  ],
+ "vibes": [
+  "intimate",
+  "reservations needed",
+  "tasting menu"
+ ],
+ "noise": "quiet (low per survey; can get noisy with big groups)",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 5,
  "opening_hours_osm": "We-Fr 12:00-14:00; Tu-Sa 19:00-22:00",
  "website": "https://lesanimes-restaurant.fr/",
  "pid": "ChIJjWQrEoJx5kcRAWHy5u8oILA",
@@ -34,12 +72,43 @@
    "google_maps_list": "https://maps.app.goo.gl/9nU54hgXJCV8c9xT6"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "groups mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "date_night",
+   "conclusion": "romantic atmosphere mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthdays mentioned",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "noise",
+   "conclusion": "quiet (low per survey; can get noisy with big groups)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "30-70",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 15 ARRT — https://maps.app.goo.gl/9nU54hgXJCV8c9xT6",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11224787960",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://lesanimes-restaurant.fr/), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (https://lesanimes-restaurant.fr/), read 2026-12-22",
  "price_basis": null
 }

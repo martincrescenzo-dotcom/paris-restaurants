@@ -9,6 +9,22 @@
  "lat": 48.83081,
  "lng": 2.33075,
  "metro": "Mouton Duvernet (4) ~80 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm neighborhood sushi spot suited to solo meals or takeaway",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "takeaway-leaning"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "takeaway-leaning"
+ ],
  "osm_cuisine": [
   "japanese",
   "sushi"

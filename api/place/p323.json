@@ -9,6 +9,34 @@
  "lat": 48.82397,
  "lng": 2.36801,
  "metro": "Porte d'Ivry (7) ~310 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm family-run Vietnamese spot for lunch breaks",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "small room",
+    "book advised"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "quiet room noted for a pleasant work lunch",
+   "band": "€",
+   "vibes": [
+    "small room",
+    "reservations advised"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "book advised",
+  "reservations advised",
+  "small room"
+ ],
  "osm_cuisine": [
   "asian"
  ],

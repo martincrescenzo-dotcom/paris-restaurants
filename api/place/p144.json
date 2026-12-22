@@ -13,6 +13,34 @@
   "gare-de-l-est",
   "gare-du-nord"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "solo lunch break spot with homemade Japanese curry",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "tiny room",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "tiny one-owner kitchen with eclectic Japanese pop-culture decor",
+   "band": "€",
+   "vibes": [
+    "tiny room",
+    "quirky"
+   ]
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "book ahead",
+  "quirky",
+  "tiny room"
+ ],
  "pid": "ChIJvRrnqohv5kcRw52g9tqv3nc",
  "cl": "japanese",
  "maps": "https://www.google.com/maps/search/?api=1&query=IKA+-+Restaurant+Curry+Japonais+Paris+10&query_place_id=ChIJvRrnqohv5kcRw52g9tqv3nc",

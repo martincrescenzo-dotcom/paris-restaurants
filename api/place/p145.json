@@ -14,8 +14,35 @@
   "canal-saint-martin",
   "republique"
  ],
- "price_band": "€",
- "price_band_source": "restaurant_website",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "group of 9 and a birthday party of 14",
+   "band": "€€",
+   "vibes": [
+    "lively"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday party of 14 handled",
+   "sub": "large",
+   "band": "€€",
+   "vibes": [
+    "festive"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly, kids enjoyed it",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
  "price_band_site": "under_25",
  "booking_url": "https://www.opentable.fr/restaurant/profile/430875/reserve?restref=430875&lang=fr-FR&ot_source=Restaurant%20website",
  "booking_provider": "opentable",
@@ -23,6 +50,16 @@
   "group_friendly",
   "private_room"
  ],
+ "vibes": [
+  "festive",
+  "kids OK",
+  "lively"
+ ],
+ "max_group": 14,
+ "noise": "moderate",
+ "book_ahead": "reservations accepted",
+ "kids": "kids mentioned",
+ "evidence_reviews": 4,
  "website": "https://cuisinehimalaya.com/",
  "pid": "ChIJPUVkEFZt5kcRy1I69XqKN7I",
  "cl": "asian",
@@ -56,10 +93,46 @@
    "google_maps_list": "https://maps.app.goo.gl/8GWeRNAP48yNSxRc9"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of 9, birthday party of 14",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday party of 14",
+   "supporting_reviews": 2
+  },
+  {
+   "tag": "kids",
+   "conclusion": "kids mentioned",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "9-14 (group of 9; birthday of 14)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "moderate",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "reservations accepted",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP ASIATIQUE — https://maps.app.goo.gl/sNepwxKuo3ScAdet7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
  "price_basis": "median of 52 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR"
 }

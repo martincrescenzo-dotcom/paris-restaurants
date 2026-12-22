@@ -9,6 +9,46 @@
  "hood": [
   "montparnasse"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "surprise birthday celebrations",
+   "sub": "small",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "festive"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "simple intimate Japanese room",
+   "band": "€€",
+   "vibes": [
+    "intimate",
+    "reservations needed"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "high chairs, family-friendly",
+   "band": "€€",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "festive",
+  "intimate",
+  "kids OK",
+  "reservations needed"
+ ],
+ "noise": "low (calm)",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 5,
  "osm_cuisine": [
   "japanese",
   "sushi"
@@ -34,7 +74,33 @@
    "google_maps_list": "https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group of friends",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "surprise birthdays",
+   "supporting_reviews": 4
+  },
+  {
+   "tag": "noise",
+   "conclusion": "low (calm)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-40",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 6 ARRT — https://maps.app.goo.gl/M7PiDJ2NPQ52NrjD8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",

@@ -12,9 +12,24 @@
  "hood": [
   "gare-du-nord"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "casual wood-fired neighborhood pizza, takeaway friendly",
+   "sub": "quick",
+   "band": "€",
+   "vibes": [
+    "walk-in",
+    "takeaway-leaning"
+   ]
+  }
+ ],
  "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "price_band_source": "own_classification",
+ "vibes": [
+  "takeaway-leaning",
+  "walk-in"
+ ],
  "osm_cuisine": [
   "pizza"
  ],

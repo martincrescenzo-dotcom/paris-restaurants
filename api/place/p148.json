@@ -9,10 +9,44 @@
  "hood": [
   "canal-saint-martin"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "birthday party in a privatised room",
+   "sub": "private",
+   "band": "€€",
+   "vibes": [
+    "private room",
+    "festive"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "group lunches, private room for parties",
+   "band": "€€",
+   "vibes": [
+    "lively",
+    "private room",
+    "reservations needed"
+   ]
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "own_classification",
  "site_signals": [
   "has_brunch",
   "private_room"
  ],
+ "brunch": "brunch praised, open all day",
+ "vibes": [
+  "festive",
+  "lively",
+  "private room",
+  "reservations needed"
+ ],
+ "noise": "medium (music/concerts)",
+ "book_ahead": "booking recommended, book ahead",
+ "evidence_reviews": 11,
  "website": "https://www.lesacolytes.paris/",
  "pid": "ChIJkUHWQPZt5kcR4pfe3uHvAKQ",
  "cl": "arr-10",
@@ -34,10 +68,46 @@
    "google_maps_list": "https://maps.app.goo.gl/JP9FsichqBeqfmfc7"
   }
  ],
- "evidence": [],
+ "evidence": [
+  {
+   "tag": "groups",
+   "conclusion": "group lunch, private room for parties",
+   "supporting_reviews": 1
+  },
+  {
+   "tag": "brunch",
+   "conclusion": "brunch praised, open all day",
+   "supporting_reviews": 7
+  },
+  {
+   "tag": "birthdays",
+   "conclusion": "birthday party in privatised room",
+   "supporting_reviews": 3
+  },
+  {
+   "tag": "group_max_size",
+   "conclusion": "large (private room, pizzas and champagne for party)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "noise",
+   "conclusion": "medium (music/concerts)",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "booking_lead_time",
+   "conclusion": "booking recommended, book ahead",
+   "supporting_reviews": null
+  },
+  {
+   "tag": "price_band_eur",
+   "conclusion": "20-30",
+   "supporting_reviews": null
+  }
+ ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 10 ARRT — https://maps.app.goo.gl/JP9FsichqBeqfmfc7",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-18",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
  "price_basis": null
 }
