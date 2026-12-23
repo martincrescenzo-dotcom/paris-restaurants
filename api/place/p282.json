@@ -14,7 +14,6 @@
    "id": "solo",
    "why": "quick casual naan meal near Bercy, strong takeaway feel",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "small room",
     "takeaway-leaning"
@@ -22,11 +21,13 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "small room",
   "takeaway-leaning"
  ],
+ "noise": "calm",
  "osm_cuisine": [
   "indian"
  ],

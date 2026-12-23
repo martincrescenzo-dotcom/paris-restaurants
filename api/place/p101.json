@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "full private hire for events of 30 to 40 guests",
-   "band": "€",
    "vibes": [
     "private room"
    ]
@@ -22,23 +21,19 @@
    "id": "birthday",
    "why": "privatisations of 30 and 40 guests, including a surprise birthday",
    "sub": "private",
-   "band": "€",
    "vibes": [
     "private room",
     "festive"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "private room"
  ],
  "max_group": 40,
- "noise": "quiet (very low per survey; terrace on busy street)",
+ "noise": "quiet",
  "book_ahead": "reservations accepted",
- "evidence_reviews": 6,
  "pid": "ChIJQ4ip7b1v5kcRPPk2wOrtPwU",
  "cl": "arr-9",
  "maps": "https://www.google.com/maps/search/?api=1&query=Daqi+Daia&query_place_id=ChIJQ4ip7b1v5kcRPPk2wOrtPwU",
@@ -62,33 +57,23 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of friends; private hire for 30 to 40",
-   "supporting_reviews": 1
+   "conclusion": "group of friends, private hire for 30 to 40"
   },
   {
    "tag": "birthdays",
-   "conclusion": "privatised birthday events",
-   "supporting_reviews": 5
+   "conclusion": "privatised birthday events"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "40 (full privatisation)",
-   "supporting_reviews": null
+   "conclusion": "40"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet (very low per survey; terrace on busy street)",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

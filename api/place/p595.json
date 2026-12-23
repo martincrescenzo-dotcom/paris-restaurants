@@ -14,21 +14,17 @@
   {
    "id": "groups-8-plus",
    "why": "hosted a group of 10",
-   "band": "€",
    "vibes": [
     "lively"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "brunch": "Sunday brunch formula offered",
  "vibes": [
   "lively"
  ],
  "max_group": 10,
- "noise": "moderate (lively at lunch)",
- "evidence_reviews": 6,
+ "noise": "moderate",
  "pid": "ChIJAba3GExt5kcRkAhEcRaOXog",
  "cl": "arr-20",
  "maps": "https://www.google.com/maps/search/?api=1&query=Savy+Savy&query_place_id=ChIJAba3GExt5kcRkAhEcRaOXog",
@@ -52,28 +48,19 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 10",
-   "supporting_reviews": 1
+   "conclusion": "group of 10"
   },
   {
    "tag": "brunch",
-   "conclusion": "Sunday brunch formula offered",
-   "supporting_reviews": 5
+   "conclusion": "Sunday brunch formula offered"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "10",
-   "supporting_reviews": null
+   "conclusion": "10"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate (lively at lunch)",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

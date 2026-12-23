@@ -13,7 +13,6 @@
   {
    "id": "experience",
    "why": "creative multi-course tasting menus",
-   "band": "€€€€",
    "vibes": [
     "tasting menu",
     "private room",
@@ -24,7 +23,6 @@
    "id": "birthday",
    "why": "birthday lunches and dinners for a small table",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "tasting menu",
     "private room",
@@ -35,7 +33,6 @@
    "id": "birthday",
    "why": "private dining room available",
    "sub": "private",
-   "band": "€€€€",
    "vibes": [
     "tasting menu",
     "private room",
@@ -43,14 +40,11 @@
    ]
   }
  ],
- "price_band": "€€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "counter",
   "private room",
   "tasting menu"
  ],
- "evidence_reviews": 4,
  "pid": "ChIJ660fev5x5kcRpI1e5zXVhr8",
  "cl": "arr-6",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ambos+Restaurant&query_place_id=ChIJ660fev5x5kcRpI1e5zXVhr8",
@@ -74,13 +68,11 @@
  "evidence": [
   {
    "tag": "birthday",
-   "conclusion": "birthday lunches and dinners",
-   "supporting_reviews": 4
+   "conclusion": "birthday lunches and dinners"
   },
   {
    "tag": "groups",
-   "conclusion": "private dining room available",
-   "supporting_reviews": null
+   "conclusion": "private dining room available"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

@@ -13,8 +13,7 @@
  "occ": [
   {
    "id": "groups-8-plus",
-   "why": "sharing plates; a last-minute group of 10 was seated",
-   "band": "€€",
+   "why": "sharing plates, a last-minute group of 10 was seated",
    "vibes": [
     "loud evenings"
    ]
@@ -23,14 +22,11 @@
    "id": "birthday",
    "why": "birthday for 10 with cake arranged",
    "sub": "large",
-   "band": "€€",
    "vibes": [
     "loud evenings"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "brunch": "strong Sunday brunch",
  "vibes": [
   "loud evenings"
@@ -38,7 +34,6 @@
  "max_group": 10,
  "noise": "calm at brunch, loud evenings",
  "book_ahead": "book ahead",
- "evidence_reviews": 13,
  "pid": "ChIJcTa2sO9v5kcR6mPKRPR5BgA",
  "cl": "arr-9",
  "maps": "https://www.google.com/maps/search/?api=1&query=GOSIER&query_place_id=ChIJcTa2sO9v5kcR6mPKRPR5BgA",
@@ -68,33 +63,23 @@
  "evidence": [
   {
    "tag": "brunch",
-   "conclusion": "strong Sunday brunch",
-   "supporting_reviews": 10
+   "conclusion": "strong Sunday brunch"
   },
   {
    "tag": "groups",
-   "conclusion": "friend groups, sharing plates",
-   "supporting_reviews": 3
+   "conclusion": "friend groups, sharing plates"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "10",
-   "supporting_reviews": null
+   "conclusion": "10"
   },
   {
    "tag": "noise",
-   "conclusion": "calm at brunch, loud evenings",
-   "supporting_reviews": null
+   "conclusion": "calm at brunch, loud evenings"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "30-70",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

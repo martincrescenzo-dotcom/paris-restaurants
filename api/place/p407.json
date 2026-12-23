@@ -12,12 +12,9 @@
  "occ": [
   {
    "id": "family",
-   "why": "suits a family meal",
-   "band": "€€"
+   "why": "suits a family meal"
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "osm_cuisine": [
   "pizza"
  ],

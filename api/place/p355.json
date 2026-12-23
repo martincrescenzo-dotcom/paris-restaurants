@@ -11,14 +11,11 @@
    "id": "solo",
    "why": "cheap Korean lunch set",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quiet"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "booking_url": "https://www.ma-shi-ta.com/reservation-14",
  "booking_provider": "own_site",
  "site_signals": [
@@ -60,23 +57,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "8, service slows",
-   "supporting_reviews": null
+   "conclusion": "8, service slows"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead, esp. Saturday lunch",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-50",
-   "supporting_reviews": null
+   "conclusion": "book ahead, esp. Saturday lunch"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -84,6 +73,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10068830267",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.ma-shi-ta.com), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.ma-shi-ta.com), read 2026-12-24",
  "price_basis": null
 }

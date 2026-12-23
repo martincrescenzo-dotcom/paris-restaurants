@@ -11,22 +11,18 @@
    "id": "birthday",
    "why": "small room used for birthday lunches and anniversaries",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "cozy",
     "reservations needed"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "cozy",
   "reservations needed"
  ],
  "max_group": 5,
- "book_ahead": "small, reserve ahead; seats fill fast",
- "evidence_reviews": 4,
+ "book_ahead": "small, reserve ahead, seats fill fast",
  "osm_cuisine": [
   "korean"
  ],
@@ -54,18 +50,15 @@
  "evidence": [
   {
    "tag": "birthday",
-   "conclusion": "birthday lunches and anniversaries in a small room",
-   "supporting_reviews": 4
+   "conclusion": "birthday lunches and anniversaries in a small room"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "small, reserve ahead; seats fill fast",
-   "supporting_reviews": null
+   "conclusion": "small, reserve ahead, seats fill fast"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "small room; largest group noted about 5",
-   "supporting_reviews": null
+   "conclusion": "small room, largest group noted about 5"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

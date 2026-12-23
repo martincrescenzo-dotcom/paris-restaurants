@@ -13,25 +13,19 @@
  "occ": [
   {
    "id": "date-2",
-   "why": "canal-side dinner for two in the 30–60 € range",
-   "band": "€€€"
+   "why": "canal-side dinner for two in the 30–60 € range"
   },
   {
    "id": "birthday",
    "why": "works for a small birthday table",
-   "sub": "small",
-   "band": "€€€"
+   "sub": "small"
   },
   {
    "id": "family",
-   "why": "suits a family meal",
-   "band": "€€€"
+   "why": "suits a family meal"
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "booking_provider": "zenchef",
- "evidence_reviews": 8,
  "osm_cuisine": [
   "french"
  ],
@@ -66,8 +60,7 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "popular for birthday dinners",
-   "supporting_reviews": 8
+   "conclusion": "popular for birthday dinners"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -75,6 +68,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/2491923386",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.langelusducanal.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.langelusducanal.fr/), read 2026-12-24",
  "price_basis": null
 }

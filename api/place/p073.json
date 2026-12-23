@@ -14,7 +14,6 @@
    "id": "birthday",
    "why": "surprise birthday celebrations",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "intimate",
     "festive"
@@ -23,7 +22,6 @@
   {
    "id": "date-2",
    "why": "simple intimate Japanese room",
-   "band": "€€",
    "vibes": [
     "intimate",
     "reservations needed"
@@ -32,23 +30,19 @@
   {
    "id": "family",
    "why": "high chairs, family-friendly",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "intimate",
   "kids OK",
   "reservations needed"
  ],
- "noise": "low (calm)",
+ "noise": "low",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 5,
  "osm_cuisine": [
   "japanese",
   "sushi"
@@ -77,28 +71,19 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of friends",
-   "supporting_reviews": 1
+   "conclusion": "group of friends"
   },
   {
    "tag": "birthdays",
-   "conclusion": "surprise birthdays",
-   "supporting_reviews": 4
+   "conclusion": "surprise birthdays"
   },
   {
    "tag": "noise",
-   "conclusion": "low (calm)",
-   "supporting_reviews": null
+   "conclusion": "low"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-40",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

@@ -41,7 +41,6 @@
  "max_group": 8,
  "noise": "lively",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 17,
  "pid": "ChIJ81Z3EIhv5kcR-eurCHPgU14",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=adraba&query_place_id=ChIJ81Z3EIhv5kcR-eurCHPgU14",
@@ -65,38 +64,31 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 6, book ahead for groups",
-   "supporting_reviews": 2
+   "conclusion": "group of 6, book ahead for groups"
   },
   {
    "tag": "brunch",
-   "conclusion": "Sunday brunch",
-   "supporting_reviews": 4
+   "conclusion": "Sunday brunch"
   },
   {
    "tag": "date_night",
-   "conclusion": "described as romantic by some reviewers",
-   "supporting_reviews": 1
+   "conclusion": "suits a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "frequent birthday dinners",
-   "supporting_reviews": 10
+   "conclusion": "frequent birthday dinners"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "6-8 (group of 6 reported; private dining room)",
-   "supporting_reviews": null
+   "conclusion": "6-8"
   },
   {
    "tag": "noise",
-   "conclusion": "lively",
-   "supporting_reviews": null
+   "conclusion": "lively"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

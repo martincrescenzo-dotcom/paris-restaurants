@@ -17,7 +17,6 @@
   {
    "id": "groups-8-plus",
    "why": "group formula and cellar room for groups",
-   "band": "€€",
    "vibes": [
     "sharing plates",
     "reservations needed"
@@ -27,7 +26,6 @@
    "id": "birthday",
    "why": "birthday bookings, cellar privatisation possible",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "private room",
     "festive"
@@ -36,18 +34,13 @@
   {
    "id": "date-2",
    "why": "vegan tapas and cocktails for a couple dinner",
-   "band": "€€",
    "vibes": [
     "cozy"
    ]
-  },
-  {
-   "id": "date-1",
-   "why": "described as romantic by some reviewers"
   }
  ],
  "price_band": "€€",
- "price_band_source": "own_classification",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?rid=357374&pid=1001",
  "booking_provider": "zenchef",
@@ -66,8 +59,7 @@
  "max_group": 12,
  "noise": "moderate",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 8,
+ "kids": "families come with kids",
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:30,18:00-21:30",
@@ -101,43 +93,31 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group formula and cellar room for groups",
-   "supporting_reviews": 3
+   "conclusion": "group formula and cellar room for groups"
   },
   {
    "tag": "date_night",
-   "conclusion": "described as romantic by some reviewers",
-   "supporting_reviews": 1
+   "conclusion": "suits a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday bookings",
-   "supporting_reviews": 3
+   "conclusion": "birthday bookings"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "8-12 (cellar room / privatisation possible)",
-   "supporting_reviews": null
+   "conclusion": "8-12"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -145,6 +125,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/705299777",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://bbetterparis.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://bbetterparis.fr/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 29 EUR"
 }

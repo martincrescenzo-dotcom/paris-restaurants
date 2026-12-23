@@ -14,15 +14,12 @@
    "id": "solo",
    "why": "takeaway sushi counter with about two tables",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "takeaway-leaning",
     "quick lunch"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"
@@ -56,8 +53,7 @@
  "evidence": [
   {
    "tag": "solo",
-   "conclusion": "takeaway counter with about two tables",
-   "supporting_reviews": null
+   "conclusion": "takeaway counter with about two tables"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

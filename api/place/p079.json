@@ -16,7 +16,6 @@
   {
    "id": "date-4",
    "why": "romantic omakase counter above 100 €",
-   "band": "€€€€",
    "vibes": [
     "counter",
     "intimate"
@@ -25,7 +24,6 @@
   {
    "id": "experience",
    "why": "omakase by the chef, a night out in itself",
-   "band": "€€€€",
    "vibes": [
     "counter",
     "intimate"
@@ -35,7 +33,6 @@
    "id": "birthday",
    "why": "small anniversary and birthday dinners at the counter",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "counter",
     "intimate"
@@ -44,7 +41,6 @@
   {
    "id": "business",
    "why": "business lunch with a partner noted",
-   "band": "€€€€",
    "vibes": [
     "counter",
     "intimate"
@@ -54,7 +50,6 @@
    "id": "solo",
    "why": "counter seats facing the kitchen suit one diner",
    "sub": "counter",
-   "band": "€€€€",
    "vibes": [
     "counter",
     "intimate"
@@ -62,7 +57,7 @@
   }
  ],
  "price_band": "€€€€",
- "price_band_source": "own_classification",
+ "price_band_source": "restaurant_website",
  "price_band_site": "90_plus",
  "site_signals": [
   "group_friendly",
@@ -72,7 +67,6 @@
   "counter",
   "intimate"
  ],
- "evidence_reviews": 13,
  "osm_cuisine": [
   "french",
   "japanese"
@@ -108,23 +102,19 @@
  "evidence": [
   {
    "tag": "date",
-   "conclusion": "romantic, quiet omakase counter",
-   "supporting_reviews": 2
+   "conclusion": "romantic, quiet omakase counter"
   },
   {
    "tag": "birthday",
-   "conclusion": "many anniversary and birthday dinners",
-   "supporting_reviews": 10
+   "conclusion": "many anniversary and birthday dinners"
   },
   {
    "tag": "business",
-   "conclusion": "business lunch with a partner",
-   "supporting_reviews": 1
+   "conclusion": "business lunch with a partner"
   },
   {
    "tag": "solo",
-   "conclusion": "counter seats facing the kitchen",
-   "supporting_reviews": null
+   "conclusion": "counter seats facing the kitchen"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -132,6 +122,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5003432656",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://akabekorestaurant.com), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://akabekorestaurant.com), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 300 EUR"
 }

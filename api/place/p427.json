@@ -6,6 +6,22 @@
  "lat": 48.85127,
  "lng": 2.27736,
  "metro": "Mirabeau (10) ~570 m",
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "surprise and friend birthday dinners arranged with the chef",
+   "sub": "small",
+   "vibes": [
+    "small room",
+    "book ahead"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "small room"
+ ],
+ "max_group": 5,
  "opening_hours_osm": "Tu-Th 20:00-22:15; Fr-Sa 12:00-14:00, 20:00-22:15",
  "pid": "ChIJT0FCDRNx5kcRCtEcyjH1PQ8",
  "cl": "arr-16",

@@ -9,18 +9,14 @@
  "occ": [
   {
    "id": "family",
-   "why": "small place for a family meal; not suited to big groups",
-   "band": "€"
+   "why": "small place for a family meal, not suited to big groups"
   },
   {
    "id": "birthday",
    "why": "fits a small birthday table",
-   "sub": "small",
-   "band": "€"
+   "sub": "small"
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "pid": "ChIJKdULAVBv5kcRicmEEmQDF9I",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Seoul+Toque&query_place_id=ChIJKdULAVBv5kcRicmEEmQDF9I",
@@ -44,8 +40,7 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "not suited to groups",
-   "supporting_reviews": null
+   "conclusion": "not suited to groups"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

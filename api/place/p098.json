@@ -14,7 +14,6 @@
   {
    "id": "experience",
    "why": "gastronomic tasting menu with wine pairings",
-   "band": "€€€€",
    "vibes": [
     "tasting menu",
     "reservations needed"
@@ -23,7 +22,6 @@
   {
    "id": "date-4",
    "why": "romantic, quiet room for couples",
-   "band": "€€€€",
    "vibes": [
     "intimate",
     "reservations needed"
@@ -33,18 +31,11 @@
    "id": "birthday",
    "why": "couple birthday dinners with a candle on dessert",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
-  },
-  {
-   "id": "date-3",
-   "why": "described as romantic by some reviewers"
   }
  ],
- "price_band": "€€€€",
- "price_band_source": "own_classification",
  "booking_url": "https://bookings.zenchef.com/results?rid=361839&pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
@@ -56,9 +47,8 @@
   "reservations needed",
   "tasting menu"
  ],
- "noise": "quiet/romantic (about)",
+ "noise": "quiet/romantic",
  "book_ahead": "booking required",
- "evidence_reviews": 7,
  "osm_cuisine": [
   "fine_dining"
  ],
@@ -93,28 +83,19 @@
  "evidence": [
   {
    "tag": "date_night",
-   "conclusion": "described as romantic by some reviewers",
-   "supporting_reviews": 1
+   "conclusion": "suits a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "couple birthday dinners",
-   "supporting_reviews": 6
+   "conclusion": "couple birthday dinners"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet/romantic (about)",
-   "supporting_reviews": null
+   "conclusion": "quiet/romantic"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking required",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "100+",
-   "supporting_reviews": null
+   "conclusion": "booking required"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -122,6 +103,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14352716424",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.chenapan-restaurant.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.chenapan-restaurant.fr/), read 2026-12-24",
  "price_basis": null
 }

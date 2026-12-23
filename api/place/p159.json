@@ -13,7 +13,6 @@
   {
    "id": "business",
    "why": "hosted a work team meal",
-   "band": "€",
    "vibes": [
     "lively"
    ]
@@ -21,7 +20,6 @@
   {
    "id": "groups-8-plus",
    "why": "booked group of 12",
-   "band": "€",
    "vibes": [
     "lively"
    ]
@@ -30,20 +28,16 @@
    "id": "birthday",
    "why": "family birthday dinners",
    "sub": "small",
-   "band": "€",
    "vibes": [
     "lively"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "lively"
  ],
  "max_group": 12,
  "book_ahead": "reservations accepted",
- "evidence_reviews": 11,
  "osm_cuisine": [
   "vietnamese"
  ],
@@ -80,33 +74,23 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "work team meal",
-   "supporting_reviews": 3
+   "conclusion": "work team meal"
   },
   {
    "tag": "groups",
-   "conclusion": "booked group of 12, work team meal",
-   "supporting_reviews": 3
+   "conclusion": "booked group of 12, work team meal"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 5
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "12 (booked group), also 8-person order",
-   "supporting_reviews": null
+   "conclusion": "12 (booked group), also 8-person order"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

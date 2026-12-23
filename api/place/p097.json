@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "a group of 12 handled well",
-   "band": "€",
    "vibes": [
     "reservations needed"
    ]
@@ -22,7 +21,6 @@
    "id": "birthday",
    "why": "birthday dinners celebrated",
    "sub": "small",
-   "band": "€",
    "vibes": [
     "festive"
    ]
@@ -31,15 +29,12 @@
    "id": "solo",
    "why": "Syrian sandwich formula for a quick lunch",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "takeaway-leaning"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "quick lunch",
@@ -49,7 +44,6 @@
  "max_group": 12,
  "noise": "calm",
  "book_ahead": "reservations accepted",
- "evidence_reviews": 4,
  "pid": "ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
  "cl": "arr-9",
  "maps": "https://www.google.com/maps/search/?api=1&query=Brocart&query_place_id=ChIJg2Jc0F1v5kcRq0ZjmD_MYRs",
@@ -73,33 +67,23 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 12",
-   "supporting_reviews": 1
+   "conclusion": "group of 12"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners",
-   "supporting_reviews": 3
+   "conclusion": "birthday dinners"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "12 (group of 12 reported)",
-   "supporting_reviews": null
+   "conclusion": "12"
   },
   {
    "tag": "noise",
-   "conclusion": "calm",
-   "supporting_reviews": null
+   "conclusion": "calm"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

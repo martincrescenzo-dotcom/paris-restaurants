@@ -16,15 +16,12 @@
  "occ": [
   {
    "id": "date-2",
-   "why": "tiny Italian under 30 € per head, intimate; book ahead",
-   "band": "€€",
+   "why": "tiny Italian under 30 € per head, intimate, book ahead",
    "vibes": [
     "intimate"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate"
  ],
@@ -60,13 +57,11 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "tiny; one group of 11 seen once",
-   "supporting_reviews": null
+   "conclusion": "tiny, one group of 11 seen once"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "small, book ahead",
-   "supporting_reviews": null
+   "conclusion": "small, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

@@ -13,7 +13,6 @@
   {
    "id": "date-4",
    "why": "intimate palace dining room, couples celebrate here",
-   "band": "€€€€",
    "vibes": [
     "intimate",
     "piano"
@@ -22,7 +21,6 @@
   {
    "id": "experience",
    "why": "tasting menus in a tiny seven-table room",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
@@ -31,18 +29,13 @@
    "id": "birthday",
    "why": "many small birthday dinners",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
-  },
-  {
-   "id": "date-3",
-   "why": "romantic intimate dinners"
   }
  ],
- "price_band": "€€€€",
- "price_band_source": "own_classification",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_provider": "zenchef",
  "site_signals": [
@@ -56,7 +49,6 @@
  ],
  "noise": "quiet, piano",
  "book_ahead": "book ahead",
- "evidence_reviews": 13,
  "website": "https://www.orangerieparis.fr/",
  "pid": "ChIJZ8yNJuhv5kcRAcHrclt49NM",
  "cl": "arr-8",
@@ -87,33 +79,24 @@
  "evidence": [
   {
    "tag": "date_night",
-   "conclusion": "romantic intimate dinners",
-   "supporting_reviews": 3
+   "conclusion": "romantic intimate dinners"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners",
-   "supporting_reviews": 10
+   "conclusion": "birthday dinners"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet, piano",
-   "supporting_reviews": null
+   "conclusion": "quiet, piano"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "100+",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP 8 ARRT — https://maps.app.goo.gl/QbHhZTXXbeqi9kqm8",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 25 EUR"
 }

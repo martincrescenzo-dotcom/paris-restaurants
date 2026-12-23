@@ -12,17 +12,14 @@
  "occ": [
   {
    "id": "solo",
-   "why": "deli counter for a quick bite; also does catering",
+   "why": "deli counter for a quick bite, also does catering",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "takeaway-leaning",
     "quick lunch"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"

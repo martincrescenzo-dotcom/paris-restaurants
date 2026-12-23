@@ -14,20 +14,16 @@
    "id": "solo",
    "why": "takeaway-only pizza shop",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "takeaway-leaning",
     "quick lunch"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"
  ],
- "evidence_reviews": 1,
  "osm_cuisine": [
   "italian",
   "italian_pizza",
@@ -74,13 +70,7 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 1
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "used for birthdays"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

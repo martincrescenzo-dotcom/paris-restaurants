@@ -14,23 +14,19 @@
   {
    "id": "groups-8-plus",
    "why": "hosted a group dinner of 11",
-   "band": "€",
    "vibes": [
     "intimate"
    ]
   },
   {
    "id": "date-2",
-   "why": "small intimate room, reviewers suggest couples",
-   "band": "€",
+   "why": "small intimate room, suits couples",
    "vibes": [
     "intimate",
     "quiet"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "quiet"
@@ -61,23 +57,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "11",
-   "supporting_reviews": null
+   "conclusion": "11"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book for dinner",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "book for dinner"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

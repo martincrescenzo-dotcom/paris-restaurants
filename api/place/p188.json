@@ -14,7 +14,6 @@
   {
    "id": "groups-8-plus",
    "why": "a group of 14 served well",
-   "band": "€€",
    "vibes": [
     "lively",
     "reservations needed"
@@ -24,7 +23,6 @@
    "id": "birthday",
    "why": "birthday dinners with warm staff",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "festive"
    ]
@@ -32,14 +30,11 @@
   {
    "id": "family",
    "why": "families with kids returning",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "vibes": [
   "festive",
@@ -48,10 +43,9 @@
   "reservations needed"
  ],
  "max_group": 14,
- "noise": "medium (busy, esp weekends)",
+ "noise": "medium",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 7,
+ "kids": "families come with kids",
  "opening_hours_osm": "We-Su 11:45-24:00",
  "late_night": true,
  "website": "https://www.chezpradel.fr/",
@@ -78,38 +72,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 14",
-   "supporting_reviews": 1
+   "conclusion": "group of 14"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners",
-   "supporting_reviews": 5
+   "conclusion": "birthday dinners"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "14",
-   "supporting_reviews": null
+   "conclusion": "14"
   },
   {
    "tag": "noise",
-   "conclusion": "medium (busy, esp weekends)",
-   "supporting_reviews": null
+   "conclusion": "medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "30-40",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -117,6 +100,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3379306263",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": null
 }

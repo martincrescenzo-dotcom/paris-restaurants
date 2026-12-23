@@ -7,7 +7,6 @@
    "id": "solo",
    "why": "sandwich shop, quick bites and takeaway",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "counter",
     "takeaway-leaning",
@@ -17,24 +16,20 @@
   {
    "id": "business",
    "why": "catered a team lunch for an HR department",
-   "band": "€",
    "vibes": [
     "takeaway-leaning"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "counter",
   "quick lunch",
   "takeaway-leaning"
  ],
  "max_group": 28,
- "noise": "quiet (low per survey)",
+ "noise": "quiet",
  "book_ahead": "no reservations",
- "kids": "kids mentioned",
- "evidence_reviews": 3,
+ "kids": "families come with kids",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ficelle+Paris",
  "cl": "arr-10",
  "lists": [
@@ -57,38 +52,27 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "catered team lunch for an HR department",
-   "supporting_reviews": 1
+   "conclusion": "catered team lunch for an HR department"
   },
   {
    "tag": "groups",
-   "conclusion": "catering for office and group lunches",
-   "supporting_reviews": 1
+   "conclusion": "catering for office and group lunches"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "28 (catered team lunch)",
-   "supporting_reviews": null
+   "conclusion": "28"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet (low per survey)",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "no reservations",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "no reservations"
   }
  ],
  "coordinates_source": null,

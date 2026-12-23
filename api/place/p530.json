@@ -13,7 +13,6 @@
   {
    "id": "business",
    "why": "used for lunch with colleagues",
-   "band": "€€",
    "vibes": [
     "cozy"
    ]
@@ -21,7 +20,6 @@
   {
    "id": "groups-8-plus",
    "why": "group of 10+ shared mezze",
-   "band": "€€",
    "vibes": [
     "sharing plates"
    ]
@@ -30,7 +28,6 @@
    "id": "birthday",
    "why": "hosted a privatised birthday party",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "festive"
    ]
@@ -38,14 +35,11 @@
   {
    "id": "family",
    "why": "family-friendly, high chairs",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "cozy",
   "festive",
@@ -54,8 +48,7 @@
  ],
  "max_group": 10,
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 14,
+ "kids": "families come with kids",
  "outdoor_seating": "no",
  "pid": "ChIJazNCk_9v5kcRcfsTrE_reek",
  "cl": "arr-18",
@@ -80,38 +73,27 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "lunch with colleagues",
-   "supporting_reviews": 1
+   "conclusion": "lunch with colleagues"
   },
   {
    "tag": "groups",
-   "conclusion": "group of 10+ shared mezze",
-   "supporting_reviews": 2
+   "conclusion": "group of 10+ shared mezze"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays incl. a privatised party; some complaints on birthday bookings",
-   "supporting_reviews": 8
+   "conclusion": "birthdays incl. a privatised party, some complaints on birthday bookings"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 3
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "10+",
-   "supporting_reviews": null
+   "conclusion": "10+"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

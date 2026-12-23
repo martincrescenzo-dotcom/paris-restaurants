@@ -44,8 +44,7 @@
   "quick lunch"
  ],
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 7,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "crepe"
  ],
@@ -86,28 +85,23 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "lunch with colleagues",
-   "supporting_reviews": 1
+   "conclusion": "lunch with colleagues"
   },
   {
    "tag": "brunch",
-   "conclusion": "brunch offered",
-   "supporting_reviews": 3
+   "conclusion": "brunch offered"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 1
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

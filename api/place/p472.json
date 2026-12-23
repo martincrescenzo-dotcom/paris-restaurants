@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "table of 8 and a larger group noted",
-   "band": "€€€",
    "vibes": [
     "sharing plates",
     "intimate"
@@ -23,15 +22,12 @@
    "id": "birthday",
    "why": "intimate birthday dinners",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "sharing plates",
     "intimate"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "booking_url": "https://bookings.zenchef.com/results?rid=360486&pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
@@ -44,7 +40,6 @@
  ],
  "max_group": 8,
  "noise": "fairly noisy acoustics",
- "evidence_reviews": 7,
  "outdoor_seating": "no",
  "wheelchair": "yes",
  "website": "https://www.oya-paris.com/",
@@ -77,18 +72,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "table of 8 and a larger group",
-   "supporting_reviews": 3
+   "conclusion": "table of 8 and a larger group"
   },
   {
    "tag": "birthday",
-   "conclusion": "birthday dinners, intimate setting",
-   "supporting_reviews": 4
+   "conclusion": "birthday dinners, intimate setting"
   },
   {
    "tag": "noise",
-   "conclusion": "fairly noisy acoustics",
-   "supporting_reviews": null
+   "conclusion": "fairly noisy acoustics"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -96,6 +88,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3812591363",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": null
 }

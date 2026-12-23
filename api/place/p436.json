@@ -10,7 +10,6 @@
   {
    "id": "groups-8-plus",
    "why": "tables of about 9 noted",
-   "band": "€€",
    "vibes": [
     "intimate",
     "kids OK"
@@ -19,7 +18,6 @@
   {
    "id": "family",
    "why": "great with toddlers, kids menu",
-   "band": "€€",
    "vibes": [
     "intimate",
     "kids OK"
@@ -28,7 +26,6 @@
   {
    "id": "date-2",
    "why": "intimate dinner for two, around 20–30 €",
-   "band": "€€",
    "vibes": [
     "intimate",
     "kids OK"
@@ -38,22 +35,18 @@
    "id": "birthday",
    "why": "birthday table of about 9",
    "sub": "large",
-   "band": "€€",
    "vibes": [
     "intimate",
     "kids OK"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "kids OK"
  ],
  "max_group": 9,
  "kids": "great with toddlers, kids menu",
- "evidence_reviews": 4,
  "osm_cuisine": [
   "asian"
  ],
@@ -87,18 +80,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "tables of about 9",
-   "supporting_reviews": null
+   "conclusion": "tables of about 9"
   },
   {
    "tag": "kids",
-   "conclusion": "great with toddlers, kids menu",
-   "supporting_reviews": 3
+   "conclusion": "great with toddlers, kids menu"
   },
   {
    "tag": "date",
-   "conclusion": "Valentine dinner, intimate warm room",
-   "supporting_reviews": 1
+   "conclusion": "Valentine dinner, intimate warm room"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

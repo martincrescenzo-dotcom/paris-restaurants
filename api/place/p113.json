@@ -14,14 +14,11 @@
    "id": "solo",
    "why": "quick healthy gluten-free lunch near Gare du Nord",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quiet"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "quiet"
  ],
@@ -50,18 +47,11 @@
  "evidence": [
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "walk-in",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "walk-in"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

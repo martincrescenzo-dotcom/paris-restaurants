@@ -9,7 +9,6 @@
   {
    "id": "family",
    "why": "half portions for children",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
@@ -18,14 +17,11 @@
    "id": "birthday",
    "why": "hosted a big mixed-age birthday table",
    "sub": "large",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "quiet"
  ],
@@ -33,7 +29,6 @@
  "noise": "quiet",
  "book_ahead": "book for dinner",
  "kids": "children welcome, half portions",
- "evidence_reviews": 5,
  "opening_hours_osm": "Th-Sa 12:00-14:00,19:30-21:30+; We 19:30-21:30+; Su 12:00-14:00",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Coq+et+l%E2%80%99+Elephant+Paris",
  "cl": "arr-5",
@@ -57,28 +52,19 @@
  "evidence": [
   {
    "tag": "kids",
-   "conclusion": "children welcome, half portions",
-   "supporting_reviews": 5
+   "conclusion": "children welcome, half portions"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "table of about 8 incl. kids",
-   "supporting_reviews": null
+   "conclusion": "table of about 8 incl. kids"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book for dinner",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-60",
-   "supporting_reviews": null
+   "conclusion": "book for dinner"
   }
  ],
  "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",

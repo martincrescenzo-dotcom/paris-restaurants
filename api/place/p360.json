@@ -14,7 +14,6 @@
    "id": "solo",
    "why": "quick banh mi lunch formula, counter and takeaway oriented",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "takeaway-leaning"
@@ -22,11 +21,14 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; name says banh mi",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"
  ],
+ "max_group": 2,
+ "noise": "calm",
  "osm_cuisine": [
   "asian"
  ],

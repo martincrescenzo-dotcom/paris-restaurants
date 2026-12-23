@@ -10,7 +10,6 @@
   {
    "id": "experience",
    "why": "Franco-Korean carte blanche menu, chef interaction",
-   "band": "€€€",
    "vibes": [
     "tasting menu",
     "reservations needed"
@@ -20,7 +19,6 @@
    "id": "birthday",
    "why": "birthday dinners for partners and parents",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
@@ -28,15 +26,14 @@
   {
    "id": "date-3",
    "why": "calm refined room, a special-occasion address",
-   "band": "€€€",
    "vibes": [
     "intimate",
     "reservations needed"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?rid=360046",
  "booking_provider": "zenchef",
@@ -51,7 +48,6 @@
  ],
  "noise": "calm",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 7,
  "opening_hours_osm": "Tu-Fr 12:00-14:00,19:00-21:45; Sa 12:30-14:30,19:00-21:45",
  "website": "https://www.maisonpark.com",
  "pid": "ChIJ8-JdtgFx5kcRRMlsUCwBDvg",
@@ -76,29 +72,16 @@
  ],
  "evidence": [
   {
-   "tag": "date_night",
-   "conclusion": "romantic per listing",
-   "supporting_reviews": null
-  },
-  {
    "tag": "birthdays",
-   "conclusion": "birthday dinners for family",
-   "supporting_reviews": 7
+   "conclusion": "birthday dinners for family"
   },
   {
    "tag": "noise",
-   "conclusion": "calm",
-   "supporting_reviews": null
+   "conclusion": "calm"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "40-90",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -106,6 +89,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9983272387",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.maisonpark.com), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.maisonpark.com), read 2026-12-24",
  "price_basis": "median of 29 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~44 EUR"
 }

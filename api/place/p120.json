@@ -15,23 +15,19 @@
    "id": "solo",
    "why": "cheap quick lunch set with dumplings",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "takeaway-leaning"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"
  ],
  "noise": "moderate",
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 2,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "asian",
   "chinese"
@@ -62,28 +58,19 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 1
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

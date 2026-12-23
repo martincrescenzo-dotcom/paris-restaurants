@@ -38,6 +38,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5001826046",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.restaurantbaillotte.fr), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.restaurantbaillotte.fr), read 2026-12-24",
  "price_basis": "median of 9 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~46 EUR"
 }

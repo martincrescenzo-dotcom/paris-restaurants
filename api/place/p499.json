@@ -14,7 +14,6 @@
    "id": "birthday",
    "why": "frequent birthdays with a candle",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "festive"
    ]
@@ -22,7 +21,6 @@
   {
    "id": "groups-8-plus",
    "why": "group of 8 managed",
-   "band": "€€€",
    "vibes": [
     "reservations needed"
    ]
@@ -30,7 +28,6 @@
   {
    "id": "date-2",
    "why": "calm modern room, creative French cooking",
-   "band": "€€€",
    "vibes": [
     "intimate",
     "reservations needed"
@@ -39,14 +36,11 @@
   {
    "id": "family",
    "why": "families with children welcomed",
-   "band": "€€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "intimate",
@@ -56,8 +50,7 @@
  "max_group": 8,
  "noise": "quiet",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 14,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "french"
  ],
@@ -84,38 +77,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 8",
-   "supporting_reviews": 2
+   "conclusion": "group of 8"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays with a candle",
-   "supporting_reviews": 10
+   "conclusion": "birthdays with a candle"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "8 (group of 8 reported)",
-   "supporting_reviews": null
+   "conclusion": "8"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-70",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

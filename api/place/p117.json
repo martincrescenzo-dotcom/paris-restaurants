@@ -38,8 +38,7 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "downstairs room, group of about 14",
-   "supporting_reviews": null
+   "conclusion": "downstairs room, group of about 14"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

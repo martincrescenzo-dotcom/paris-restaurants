@@ -9,6 +9,21 @@
  "hood": [
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small takeaway-first Korean bibimbap lunch spot",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "takeaway-leaning"
+   ]
+  }
+ ],
+ "vibes": [
+  "takeaway-leaning",
+  "walk-in"
+ ],
  "osm_cuisine": [
   "korean"
  ],

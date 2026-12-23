@@ -13,14 +13,14 @@
   {
    "id": "family",
    "why": "family visits noted, warm small room",
-   "band": "€",
    "vibes": [
     "cozy"
    ]
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "cozy"
  ],

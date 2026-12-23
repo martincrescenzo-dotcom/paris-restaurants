@@ -6,7 +6,6 @@
    "id": "solo",
    "why": "Cuban sandwich counter, quick bites and takeaway",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "counter",
     "takeaway-leaning",
@@ -14,15 +13,12 @@
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "counter",
   "quick lunch",
   "takeaway-leaning"
  ],
  "max_group": 5,
- "evidence_reviews": 1,
  "maps": "https://www.google.com/maps/search/?api=1&query=El+Lech%C3%B3n+Paris",
  "cl": "top-100",
  "lists": [
@@ -45,18 +41,11 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "5 (walk-in group)",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "5"
   }
  ],
  "coordinates_source": null,

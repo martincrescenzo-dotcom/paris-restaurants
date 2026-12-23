@@ -1,6 +1,29 @@
 {
  "id": "p628",
  "name": "Chef Jean Yves",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "intimate chef-led Asia-Europe tasting menu with storytelling",
+   "vibes": [
+    "tasting menu",
+    "reservation obligatory"
+   ]
+  },
+  {
+   "id": "date-4",
+   "why": "calm intimate high-end tasting room for special-occasion evenings",
+   "vibes": [
+    "intimate",
+    "reservation obligatory"
+   ]
+  }
+ ],
+ "vibes": [
+  "intimate",
+  "reservation obligatory",
+  "tasting menu"
+ ],
  "maps": "https://www.google.com/maps/search/?api=1&query=Chef+Jean+Yves+Paris",
  "cl": "top-100",
  "lists": [

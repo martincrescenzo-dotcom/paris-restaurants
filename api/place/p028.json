@@ -16,15 +16,12 @@
    "id": "solo",
    "why": "small counter-service vegetarian lunch spot",
    "sub": "counter",
-   "band": "€",
    "vibes": [
     "counter",
     "quick lunch"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "counter",
   "quick lunch"
@@ -61,13 +58,7 @@
  "evidence": [
   {
    "tag": "booking_lead_time",
-   "conclusion": "no reservations",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "no reservations"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

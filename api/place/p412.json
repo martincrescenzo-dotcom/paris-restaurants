@@ -11,7 +11,6 @@
    "id": "birthday",
    "why": "frequent family and personal birthday dinners",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "refined",
     "reservations recommended"
@@ -20,20 +19,19 @@
   {
    "id": "date-2",
    "why": "refined calm Auteuil bistronomy with cocktails and romantic setting",
-   "band": "€€",
    "vibes": [
     "intimate",
     "reservations recommended"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "refined",
   "reservations recommended"
  ],
+ "max_group": 4,
+ "noise": "calm",
  "pid": "ChIJO9utbgB75kcRgzc5E2mdknI",
  "cl": "arr-16",
  "maps": "https://www.google.com/maps/search/?api=1&query=Alegria&query_place_id=ChIJO9utbgB75kcRgzc5E2mdknI",

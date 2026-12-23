@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "groups of 11, 15 and 21 handled in a small room",
-   "band": "€€",
    "vibes": [
     "reservations needed"
    ]
@@ -22,7 +21,6 @@
    "id": "birthday",
    "why": "birthdays noted alongside large group bookings",
    "sub": "large",
-   "band": "€€",
    "vibes": [
     "reservations needed"
    ]
@@ -30,23 +28,22 @@
   {
    "id": "family",
    "why": "kid-friendly",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says traiteur",
  "vibes": [
   "kids OK",
   "reservations needed"
  ],
  "max_group": 21,
- "noise": "quiet (about: calme)",
+ "noise": "quiet",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 9,
+ "kids": "families come with kids",
  "pid": "ChIJndTz8Alx5kcRt5DrDywfyuU",
  "cl": "italian",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Delizia%2C+restaurant+%26+traiteur+Italien+-+Paris+15&query_place_id=ChIJndTz8Alx5kcRt5DrDywfyuU",
@@ -82,38 +79,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups of 11, 15 and 21",
-   "supporting_reviews": 4
+   "conclusion": "groups of 11, 15 and 21"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 4
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "21 (groups of 11 & 15 too)",
-   "supporting_reviews": null
+   "conclusion": "21"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet (about: calme)",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

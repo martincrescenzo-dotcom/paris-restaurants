@@ -43,7 +43,6 @@
  "max_group": 10,
  "noise": "quiet",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 13,
  "opening_hours_osm": "We-Su 19:00-23:00",
  "late_night": true,
  "pid": "ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
@@ -69,33 +68,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups of 10",
-   "supporting_reviews": 2
+   "conclusion": "groups of 10"
   },
   {
    "tag": "date_night",
-   "conclusion": "described as romantic by some reviewers",
-   "supporting_reviews": 1
+   "conclusion": "suits a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners with candles",
-   "supporting_reviews": 10
+   "conclusion": "birthday dinners with candles"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "10 (groups of 10 reported)",
-   "supporting_reviews": null
+   "conclusion": "10"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

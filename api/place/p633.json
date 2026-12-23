@@ -9,6 +9,21 @@
  "hood": [
   "opera"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick casual Hainanese chicken rice near Reaumur",
+   "sub": "quick",
+   "vibes": [
+    "quick service",
+    "counter and tables"
+   ]
+  }
+ ],
+ "vibes": [
+  "counter and tables",
+  "quick service"
+ ],
  "pid": "ChIJ6TJW64Zv5kcRX0x1tbXBzPo",
  "cl": "arr-2",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ha%C3%AFnan+chicken+rice&query_place_id=ChIJ6TJW64Zv5kcRX0x1tbXBzPo",

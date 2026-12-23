@@ -9,6 +9,21 @@
  "hood": [
   "quartier-latin"
  ],
+ "occ": [
+  {
+   "id": "date-3",
+   "why": "calm trendy Peruvian dining room in the Latin Quarter for evening dinners",
+   "vibes": [
+    "calm",
+    "reservation mandatory"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "reservation mandatory"
+ ],
+ "noise": "calm",
  "opening_hours_osm": "Tu-Sa 11:00-15:00,18:00-21:00",
  "pid": "ChIJH7wpyu9x5kcRLNkT7_YNegs",
  "cl": "arr-5",

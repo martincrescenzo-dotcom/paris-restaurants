@@ -15,7 +15,6 @@
    "id": "solo",
    "why": "small Vietnamese takeaway, cheap and quick",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "takeaway-leaning",
     "quick lunch"
@@ -23,7 +22,8 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"

@@ -13,14 +13,11 @@
   {
    "id": "date-2",
    "why": "tapas-style plates for two",
-   "band": "€€€",
    "vibes": [
     "sharing plates"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "site_signals": [
   "private_room"
  ],
@@ -49,6 +46,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/8121110502",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.delta-paris.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.delta-paris.com/), read 2026-12-24",
  "price_basis": null
 }

@@ -13,7 +13,6 @@
   {
    "id": "date-2",
    "why": "basement cave suggested for a romantic dinner",
-   "band": "€€€",
    "vibes": [
     "intimate",
     "reservations needed"
@@ -23,14 +22,11 @@
    "id": "birthday",
    "why": "partner and family birthday celebrated",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "site_signals": [
   "private_room"
@@ -39,9 +35,8 @@
   "intimate",
   "reservations needed"
  ],
- "noise": "medium (noise mention once)",
+ "noise": "medium",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 3,
  "website": "https://www.cellar-paris.fr/",
  "pid": "ChIJ-6DSZf1t5kcRecR2VfaJ28c",
  "cl": "arr-11",
@@ -72,33 +67,23 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "small groups in the cave",
-   "supporting_reviews": 1
+   "conclusion": "small groups in the cave"
   },
   {
    "tag": "date_night",
-   "conclusion": "suggested for a romantic dinner",
-   "supporting_reviews": 1
+   "conclusion": "suggested for a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "partner and family birthday",
-   "supporting_reviews": 1
+   "conclusion": "partner and family birthday"
   },
   {
    "tag": "noise",
-   "conclusion": "medium (noise mention once)",
-   "supporting_reviews": null
+   "conclusion": "medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "30-70",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -106,6 +91,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/324311338",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": null
 }

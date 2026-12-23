@@ -13,15 +13,14 @@
   {
    "id": "experience",
    "why": "weekly live jazz nights",
-   "band": "€€",
    "vibes": [
     "convivial",
     "jazz"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
  "site_signals": [
   "lunch_menu"
@@ -32,7 +31,6 @@
  ],
  "noise": "calm, loud on jazz nights",
  "book_ahead": "book for dinner",
- "evidence_reviews": 6,
  "osm_cuisine": [
   "french"
  ],
@@ -61,23 +59,15 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "friend birthday celebrations",
-   "supporting_reviews": 6
+   "conclusion": "friend birthday celebrations"
   },
   {
    "tag": "noise",
-   "conclusion": "calm, loud on jazz nights",
-   "supporting_reviews": null
+   "conclusion": "calm, loud on jazz nights"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book for dinner",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-60",
-   "supporting_reviews": null
+   "conclusion": "book for dinner"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -85,6 +75,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3650150775",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.cocotte-et-tire-bouchon.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.cocotte-et-tire-bouchon.com/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 21 EUR"
 }

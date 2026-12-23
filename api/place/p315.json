@@ -6,6 +6,21 @@
  "lat": 48.82772,
  "lng": 2.37378,
  "metro": "Bibliothèque François Mitterrand Emile Durkheim (14) ~320 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick organic salad and quiche lunch bar, takeaway-first",
+   "sub": "quick",
+   "vibes": [
+    "quick lunch",
+    "takeaway-leaning"
+   ]
+  }
+ ],
+ "vibes": [
+  "quick lunch",
+  "takeaway-leaning"
+ ],
  "outdoor_seating": "yes",
  "wheelchair": "yes",
  "opening_hours_osm": "Mo-Fr 11:30-15:00",

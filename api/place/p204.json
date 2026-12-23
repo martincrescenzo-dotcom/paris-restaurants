@@ -9,8 +9,6 @@
  "hood": [
   "bastille"
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "noise": "quiet",
  "book_ahead": "book ahead",
  "kids": "not geared to babies or strollers",
@@ -51,23 +49,15 @@
  "evidence": [
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   },
   {
    "tag": "kids",
-   "conclusion": "not geared to babies or strollers",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-70",
-   "supporting_reviews": null
+   "conclusion": "not geared to babies or strollers"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

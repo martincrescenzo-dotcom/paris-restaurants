@@ -14,7 +14,6 @@
    "id": "solo",
    "why": "small focaccia counter with counter service, quick bites",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "counter",
     "quick lunch"
@@ -22,14 +21,14 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "counter",
   "quick lunch"
  ],
  "book_ahead": "no reservations",
- "kids": "kids mentioned",
- "evidence_reviews": 1,
+ "kids": "families come with kids",
  "pid": "ChIJN1c3neFv5kcR_0IR9Oed93s",
  "cl": "arr-9",
  "maps": "https://www.google.com/maps/search/?api=1&query=Focaccia+Mia&query_place_id=ChIJN1c3neFv5kcR_0IR9Oed93s",
@@ -53,18 +52,11 @@
  "evidence": [
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "no reservations",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "no reservations"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

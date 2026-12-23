@@ -14,7 +14,6 @@
    "id": "solo",
    "why": "Lebanese sandwich and plate shop for a lunch break",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "takeaway-leaning"
@@ -22,15 +21,15 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"
  ],
  "noise": "calm",
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 2,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "lebanese"
  ],
@@ -71,23 +70,15 @@
  "evidence": [
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "noise",
-   "conclusion": "calm",
-   "supporting_reviews": null
+   "conclusion": "calm"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

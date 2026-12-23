@@ -15,7 +15,6 @@
    "id": "solo",
    "why": "croque-monsieur street food, fast",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick"
    ]
@@ -23,14 +22,14 @@
   {
    "id": "family",
    "why": "kids kept entertained",
-   "band": "€",
    "vibes": [
     "quiet"
    ]
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: sandwich",
  "vibes": [
   "quick",
   "quiet"
@@ -71,18 +70,11 @@
  "evidence": [
   {
    "tag": "booking_lead_time",
-   "conclusion": "no reservations",
-   "supporting_reviews": null
+   "conclusion": "no reservations"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

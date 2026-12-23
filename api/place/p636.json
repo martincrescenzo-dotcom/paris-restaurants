@@ -9,6 +9,27 @@
  "hood": [
   "champs-elysees"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "calm cosy Breton creperie welcoming families near the Champs-Elysees",
+   "vibes": [
+    "reservations recommended for lunch"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "warm solo or quick midday galette lunch",
+   "sub": "quick",
+   "vibes": [
+    "reservations recommended for lunch"
+   ]
+  }
+ ],
+ "vibes": [
+  "reservations recommended for lunch"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "crepe"
  ],

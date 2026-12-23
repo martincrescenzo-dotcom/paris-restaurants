@@ -19,7 +19,6 @@
    "id": "birthday",
    "why": "small oyster bar used for birthday celebrations",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "cozy",
     "reservations needed"
@@ -28,21 +27,17 @@
   {
    "id": "family",
    "why": "family meal with grandmother noted",
-   "band": "€€€",
    "vibes": [
     "cozy",
     "reservations needed"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "cozy",
   "reservations needed"
  ],
  "book_ahead": "usually full, reserve",
- "evidence_reviews": 3,
  "website": "https://www.poget-dewitte.com/",
  "pid": "ChIJER28KPdx5kcRk8EsUWBMr3Q",
  "cl": "seafood",
@@ -73,18 +68,16 @@
  "evidence": [
   {
    "tag": "birthday",
-   "conclusion": "birthday celebrations in a small oyster bar",
-   "supporting_reviews": 3
+   "conclusion": "birthday celebrations in a small oyster bar"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "usually full, reserve",
-   "supporting_reviews": null
+   "conclusion": "usually full, reserve"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": null
 }

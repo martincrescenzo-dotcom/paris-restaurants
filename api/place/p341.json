@@ -10,7 +10,6 @@
   {
    "id": "groups-8-plus",
    "why": "group of 12 handled patiently",
-   "band": "€",
    "vibes": [
     "lively"
    ]
@@ -19,20 +18,16 @@
    "id": "birthday",
    "why": "festive birthdays with singing",
    "sub": "large",
-   "band": "€",
    "vibes": [
     "lively"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "lively"
  ],
  "max_group": 12,
  "noise": "lively",
- "evidence_reviews": 8,
  "osm_cuisine": [
   "peruvian"
  ],
@@ -62,23 +57,15 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "festive birthdays",
-   "supporting_reviews": 8
+   "conclusion": "festive birthdays"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "12",
-   "supporting_reviews": null
+   "conclusion": "12"
   },
   {
    "tag": "noise",
-   "conclusion": "lively",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "lively"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

@@ -14,7 +14,6 @@
   {
    "id": "groups-8-plus",
    "why": "a group of 11 well served",
-   "band": "€",
    "vibes": [
     "lively"
    ]
@@ -22,7 +21,6 @@
   {
    "id": "family",
    "why": "families with three kids praised",
-   "band": "€",
    "vibes": [
     "kids OK"
    ]
@@ -31,14 +29,11 @@
    "id": "solo",
    "why": "cheap Korean lunch formula",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "kids OK",
   "lively",
@@ -47,8 +42,7 @@
  "max_group": 11,
  "noise": "low-medium",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 4,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "asian"
  ],
@@ -75,38 +69,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 11",
-   "supporting_reviews": 1
+   "conclusion": "group of 11"
   },
   {
    "tag": "birthdays",
-   "conclusion": "one birthday",
-   "supporting_reviews": 1
+   "conclusion": "one birthday"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "11",
-   "supporting_reviews": null
+   "conclusion": "11"
   },
   {
    "tag": "noise",
-   "conclusion": "low-medium",
-   "supporting_reviews": null
+   "conclusion": "low-medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

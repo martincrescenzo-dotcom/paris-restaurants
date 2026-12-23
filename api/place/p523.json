@@ -14,7 +14,6 @@
    "id": "solo",
    "why": "quick Egyptian street food, easy for one",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "lively",
     "quick lunch"
@@ -23,7 +22,6 @@
   {
    "id": "family",
    "why": "family visits noted",
-   "band": "€",
    "vibes": [
     "lively",
     "quick lunch"
@@ -31,7 +29,8 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says falafel",
  "vibes": [
   "lively",
   "quick lunch"

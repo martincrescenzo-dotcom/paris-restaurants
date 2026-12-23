@@ -228,6 +228,18 @@ def okey(s):
                           ("groupes", "groups-8-plus", None), ("business", "business", None), ("famille", "family", None), ("solocomptoir", "solo", "counter"), ("solorapide", "solo", "quick"), ("experience", "experience", None)]:
         if t.startswith(pre): return key, sub
     return None, None
+# Publication rules: no Google counts, prices, attributes or reviewer-attributed text ever reach the public files.
+# The export's price bands and price_band_eur come from Google's price field, so they are not published; bands come only from restaurants' own websites or the venue format (build.py).
+PRIVATE_TAGS = {"price_band", "price_band_eur", "about_attributes", "occasion_summary"}
+def own_words(t):
+    t = re.sub(r"\((?:[^()]*\b(?:reviews?|reviewers?|reports?|reported|mention\w*|about|listing)\b[^()]*)\)", "", t or "", flags=re.I)
+    parts = [x.strip() for x in re.split(r"[;,]", t) if x.strip() and not re.search(r"\b(per listing|listing|per about|google|about tab)\b|\d[.,]\d|\brating\b", x, re.I)]
+    t = ", ".join(parts)
+    for a, b in ((r"described as romantic by (some|a) reviewers?", "suits a romantic dinner"), (r"reviewers call it ideal for", "suits"), (r"reviewers (mention|suggest)", "suits"), (r"mentioned in older reviews", "served in the past, check first"), (r"^kids mentioned$", "families come with kids"), (r"^kids mentioned", "families come with kids"), (r"^groups mentioned", "takes groups"), (r"^birthdays mentioned", "used for birthdays"), (r"\b(noise )?mention(ed|s)?( once)?\b", ""), (r"\b(per|in|by|from) (some |several |older |recent )?(reviews?|reviewers?)\b", ""), (r"\s+([,.])", r"\1")):
+        t = re.sub(a, b, t, flags=re.I)
+    t = re.sub(r"\s{2,}", " ", t).strip(" ,;()")
+    if t.count("(") != t.count(")"): t = re.sub(r"\s*\([^)]*$", "", t).replace(")", "") if t.count("(") > t.count(")") else t.replace(")", "")
+    return None if not t or re.search(r"\breview", t, re.I) else t
 for p in P:
     for k in ("occ", "price_band", "vibes", "max_group", "noise", "book_ahead", "kids", "evidence", "evidence_count", "brunch_evidence"): p.pop(k, None)
 unm = 0
@@ -235,9 +247,10 @@ for r in tsv("occasions.tsv"):
     p = find(r["place_name"], url=r["maps_url_or_postcode"], index=IX)
     k, sub = okey(r["occasion_list"])
     if not p or not k: unm += 1; continue
-    o = {"id": k, "reason": r["reason"].strip()}
+    why = own_words(r["reason"])
+    if not why: stats["occ_dropped_listing_only"] += 1; continue
+    o = {"id": k, "reason": why}
     if sub: o["sub"] = sub
-    if r.get("price_band"): o["price_band"] = r["price_band"].strip()
     if r.get("vibe_tags"): o["vibes"] = [v.strip() for v in r["vibe_tags"].split(",") if v.strip()]
     p.setdefault("occ", [])
     if not any(x["id"] == k and x.get("sub") == sub for x in p["occ"]): p["occ"].append(o)
@@ -248,38 +261,33 @@ for p in P:
         v = sorted({x for o in p["occ"] for x in o.get("vibes", [])})
         if v: p["vibes"] = v
 for r in tsv("evidence.tsv"):
-    p = find(r["place_name"], pid=chij(r["place_id"]), url=r["place_id"], index=IX)
+    pid, name = r["place_id"] or "", r["place_name"] or ""; tag, text = r["tag"], r["conclusion"] or ""
+    if name.startswith("http") or re.fullmatch(r"75\d{3}", name): pid, name = name, pid  # later batches write name first
+    if tag in PRIVATE_TAGS: continue
+    p = find(name, pid=chij(pid), url=pid, pc=pid if re.fullmatch(r"75\d{3}", pid) else None, index=IX)
     if not p: unm += 1; continue
-    _m = re.match(r"\s*(\d+)", r.get("supporting_reviews") or ""); n = int(_m.group(1)) if _m else None
-    e = {"tag": r["tag"], "conclusion": r["conclusion"].strip(), "supporting_reviews": n}
-    p.setdefault("evidence", []).append(e)
-    if r["tag"] == "group_max_size":
-        nums = [int(x) for x in re.findall(r"\d+", r["conclusion"])]
+    if tag == "vibe_and_logistics":
+        m = re.search(r"group size: *(?:up to )?(\d+)", text)
+        if m and not p.get("max_group"): p["max_group"] = int(m.group(1))
+        m = re.search(r"noise: *(very quiet|quiet|calm|moderate/lively|moderate|lively|loud)\b", text)
+        if m and not p.get("noise"): p["noise"] = m.group(1)
+        continue
+    c = own_words(text)
+    if not c: continue
+    p.setdefault("evidence", []).append({"tag": tag, "conclusion": c})
+    if tag == "group_max_size":
+        nums = [int(x) for x in re.findall(r"\d+", c)]
         if nums: p["max_group"] = max(nums)
-    elif r["tag"] == "noise": p["noise"] = e["conclusion"]
-    elif r["tag"] == "booking_lead_time": p["book_ahead"] = e["conclusion"]
-    elif r["tag"] == "kids": p["kids"] = e["conclusion"]
-    elif r["tag"] == "price_band" and not p.get("price_band"): p["price_band"] = e["conclusion"]
-    elif r["tag"] == "price_band_eur":
-        nums = [int(x) for x in re.findall(r"\d+", r["conclusion"])]
-        if nums:
-            mid = sum(nums[:2]) / len(nums[:2]); p["_eur_mid"] = mid
-            if not p.get("price_band"): p["price_band"] = "€" if mid < 20 else "€€" if mid <= 40 else "€€€" if mid <= 80 else "€€€€"
-    elif r["tag"] in ("business_lunch", "brunch", "date_night"): p.setdefault("_ev_occ", []).append((r["tag"], e["conclusion"]))
+    elif tag == "noise": p["noise"] = c
+    elif tag == "booking_lead_time": p["book_ahead"] = c
+    elif tag == "kids": p["kids"] = c
+    elif tag in ("business_lunch", "brunch"): p.setdefault("_ev_occ", []).append((tag, c))
 for p in P:
-    mid = p.pop("_eur_mid", None)
     for tag, concl in p.pop("_ev_occ", []):
         p.setdefault("occ", [])
         if tag == "business_lunch" and not any(o["id"] == "business" for o in p["occ"]): p["occ"].append({"id": "business", "reason": concl})
-        elif tag == "date_night" and mid is not None:
-            k = "date-1" if mid < 30 else "date-2" if mid <= 60 else "date-3" if mid <= 100 else "date-4"
-            if not any(o["id"] == k for o in p["occ"]): p["occ"].append({"id": k, "reason": concl})
         elif tag == "brunch": p["brunch_evidence"] = concl
     if not p.get("occ"): p.pop("occ", None)
-for p in P:
-    if p.get("evidence"):
-        ns = [e["supporting_reviews"] for e in p["evidence"] if e["supporting_reviews"] is not None]
-        p["evidence_count"] = sum(ns) if ns else None
 stats["occ_places"] = sum(1 for p in P if p.get("occ")); stats["evidence_places"] = sum(1 for p in P if p.get("evidence")); stats["unmatched_rows"] = unm
 # 6. signals from each restaurant's OWN website (tools/enrich_websites.py; never Google)
 WEB_F = os.path.join(ROOT, "..", "cache", "websites", "extracted.json")
@@ -300,7 +308,7 @@ for p in P:
     if p["id"] in DISC and not (p.get("osm") or {}).get("website"): site["website"] = DISC[p["id"]]
     if site: site["source"] = "restaurant_website"; p["site"] = site; stats["site_" + "_".join(sorted(k for k in site if k in ("booking_url","price_band_site")) or ["signals"])] += 1
 stats["site_places"] = sum(1 for p in P if p.get("site"))
-B2 = {"generated": __import__("datetime").date.today().isoformat(), "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons, price bands and vibes: our own words, from Maps Manager's review-based classification (no review text, no Google ratings, prices or hours).", "restaurants": P}
+B2 = {"generated": __import__("datetime").date.today().isoformat(), "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons and vibes: our own words (no review text or counts, no Google ratings, prices, hours or attributes). Price bands: restaurants' own websites or venue format only.", "restaurants": P}
 json.dump(B2, open(pub_f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump({"confident_lists": sorted(conf), "partial_lists": sorted(LID[n] for n in cov if n in LID and LID[n] not in conf)}, open(os.path.join(ROOT, "data", "coverage.json"), "w"), indent=1)
 print(dict(stats), "| places public:", len(P))

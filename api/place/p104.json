@@ -16,7 +16,6 @@
   {
    "id": "business",
    "why": "weekday lunches with colleagues",
-   "band": "€€",
    "vibes": [
     "quick lunch",
     "reservations needed"
@@ -24,15 +23,14 @@
   }
  ],
  "price_band": "€€",
- "price_band_source": "own_classification",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "vibes": [
   "quick lunch",
   "reservations needed"
  ],
- "noise": "medium (busy even weekdays)",
+ "noise": "medium",
  "book_ahead": "reservations accepted",
- "evidence_reviews": 5,
  "opening_hours_osm": "Su-Fr 12:00-22:30",
  "website": "https://www.fimmina-pizzeria.fr/",
  "pid": "ChIJVyS6_vJv5kcRczHAlkqvutE",
@@ -58,28 +56,19 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "weekday lunches with colleagues",
-   "supporting_reviews": 4
+   "conclusion": "weekday lunches with colleagues"
   },
   {
    "tag": "birthdays",
-   "conclusion": "one birthday",
-   "supporting_reviews": 1
+   "conclusion": "one birthday"
   },
   {
    "tag": "noise",
-   "conclusion": "medium (busy even weekdays)",
-   "supporting_reviews": null
+   "conclusion": "medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -87,6 +76,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10604080605",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~31 EUR"
 }

@@ -9,6 +9,41 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "frequent birthday parties arranged with the owner for groups",
+   "sub": "large",
+   "vibes": [
+    "festive",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "group of ten handled smoothly in a festive Pigalle venue",
+   "vibes": [
+    "festive",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "lively cabaret, drag shows, blind tests, and cocktails",
+   "vibes": [
+    "lively",
+    "loud"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "festive",
+  "lively",
+  "loud"
+ ],
+ "max_group": 10,
+ "noise": "lively",
  "outdoor_seating": "yes",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Cancan+Pigalle+Paris",
  "cl": "arr-9",

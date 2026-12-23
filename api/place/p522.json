@@ -14,7 +14,6 @@
    "id": "birthday",
    "why": "very frequent birthday dinners with friends and family",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "lively",
     "reservations recommended"
@@ -23,7 +22,6 @@
   {
    "id": "date-2",
    "why": "romantic evening atmosphere in a warm Montmartre trattoria",
-   "band": "€€",
    "vibes": [
     "reservations recommended"
    ]
@@ -31,18 +29,17 @@
   {
    "id": "groups-8-plus",
    "why": "convivial family-style Italian tables for friends and birthdays",
-   "band": "€€",
    "vibes": [
     "reservations recommended"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "lively",
   "reservations recommended"
  ],
+ "max_group": 6,
+ "noise": "lively",
  "osm_cuisine": [
   "italian"
  ],

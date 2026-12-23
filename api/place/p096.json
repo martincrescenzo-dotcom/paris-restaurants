@@ -10,7 +10,6 @@
   {
    "id": "business",
    "why": "business lunches on the lunch menu",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
@@ -18,7 +17,6 @@
   {
    "id": "date-2",
    "why": "couples come for the blind tasting menu with pairings",
-   "band": "€€",
    "vibes": [
     "quiet",
     "romantic"
@@ -28,7 +26,6 @@
    "id": "birthday",
    "why": "many small birthday dinners",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
@@ -36,21 +33,17 @@
   {
    "id": "experience",
    "why": "blind tasting menu",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "quiet",
   "romantic"
  ],
  "noise": "quiet",
  "book_ahead": "book ahead",
- "evidence_reviews": 20,
  "pid": "ChIJOw-KKP9v5kcRi1QDm5ojkXI",
  "cl": "arr-9",
  "maps": "https://www.google.com/maps/search/?api=1&query=BISTROT+KINZO&query_place_id=ChIJOw-KKP9v5kcRi1QDm5ojkXI",
@@ -80,28 +73,19 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "business lunches",
-   "supporting_reviews": 10
+   "conclusion": "business lunches"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays with attentive touches",
-   "supporting_reviews": 10
+   "conclusion": "birthdays with attentive touches"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "40-80",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

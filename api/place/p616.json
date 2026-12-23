@@ -6,7 +6,6 @@
   {
    "id": "experience",
    "why": "immersive deep-sea themed tasting menu",
-   "band": "€€€€",
    "vibes": [
     "immersive"
    ]
@@ -14,7 +13,6 @@
   {
    "id": "date-4",
    "why": "couples celebrate anniversaries",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
@@ -23,15 +21,12 @@
    "id": "birthday",
    "why": "hosted wedding parties of about 35",
    "sub": "private",
-   "band": "€€€€",
    "vibes": [
     "immersive"
    ]
   }
  ],
- "price_band": "€€€€",
- "price_band_source": "own_classification",
- "brunch": "weekend brunch reported (older reviews)",
+ "brunch": "weekend brunch reported",
  "vibes": [
   "immersive",
   "intimate"
@@ -39,7 +34,6 @@
  "max_group": 35,
  "noise": "quiet",
  "book_ahead": "book ahead",
- "evidence_reviews": 14,
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Quelque+part+Paris",
  "cl": "arr-9",
  "lists": [
@@ -62,33 +56,23 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "couples anniversaries and birthdays",
-   "supporting_reviews": 10
+   "conclusion": "couples anniversaries and birthdays"
   },
   {
    "tag": "brunch",
-   "conclusion": "weekend brunch reported (older reviews)",
-   "supporting_reviews": 4
+   "conclusion": "weekend brunch reported"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "about 35 (wedding)",
-   "supporting_reviews": null
+   "conclusion": "about 35"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "100+",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": null,

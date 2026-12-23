@@ -9,6 +9,40 @@
  "hood": [
   "marais"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "large lively Marais brasserie welcoming groups of friends",
+   "vibes": [
+    "busy",
+    "book ahead for weekends"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "popular Marais brasserie for birthday brunches and group celebrations",
+   "sub": "large",
+   "vibes": [
+    "busy",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly brasserie welcoming children for Sunday meals and brunch",
+   "vibes": [
+    "kids OK",
+    "brunch reservation recommended"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "book ahead for weekends",
+  "brunch reservation recommended",
+  "busy",
+  "kids OK"
+ ],
  "osm_cuisine": [
   "french"
  ],

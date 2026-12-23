@@ -6,6 +6,40 @@
  "lat": 48.84095,
  "lng": 2.33757,
  "metro": "Raspail (4,6) ~550 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "calm neighbourhood Chinese noodle house with shareable dishes for young children",
+   "vibes": [
+    "calm",
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "calm cosy Saint-Michel room suited to a quiet couple dinner",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "easy solo or quick midday noodle lunch",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "walk-in or book"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reservations accepted",
+  "walk-in or book"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "chinese"
  ],

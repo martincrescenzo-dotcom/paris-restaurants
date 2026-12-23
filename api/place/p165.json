@@ -13,7 +13,6 @@
   {
    "id": "experience",
    "why": "16-seat tasting-menu spot run by a couple",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
@@ -22,14 +21,13 @@
    "id": "birthday",
    "why": "many birthday dinners, small room",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?rid=361043&pid=1001",
  "booking_provider": "zenchef",
@@ -46,7 +44,6 @@
  "max_group": 16,
  "noise": "quiet",
  "book_ahead": "book ahead",
- "evidence_reviews": 20,
  "osm_cuisine": [
   "fine_dining"
  ],
@@ -81,33 +78,23 @@
  "evidence": [
   {
    "tag": "brunch",
-   "conclusion": "multi-course brunch",
-   "supporting_reviews": 10
+   "conclusion": "multi-course brunch"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners",
-   "supporting_reviews": 10
+   "conclusion": "birthday dinners"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "7, about 16 seats",
-   "supporting_reviews": null
+   "conclusion": "7, about 16 seats"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "50-90",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -115,6 +102,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6575669658",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://acmeparis11.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://acmeparis11.fr/), read 2026-12-24",
  "price_basis": "median of 22 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~34 EUR"
 }

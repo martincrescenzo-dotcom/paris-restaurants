@@ -18,7 +18,6 @@
    "id": "solo",
    "why": "ramen and oden at counter seats, easy alone",
    "sub": "counter",
-   "band": "€",
    "vibes": [
     "calm",
     "quick"
@@ -28,7 +27,6 @@
    "id": "solo",
    "why": "fast bowls, mostly walk-in",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "calm",
     "quick"
@@ -37,14 +35,14 @@
   {
    "id": "family",
    "why": "families with young kids come often",
-   "band": "€",
    "vibes": [
     "calm"
    ]
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "calm",
   "quick"
@@ -87,18 +85,11 @@
  "evidence": [
   {
    "tag": "noise",
-   "conclusion": "quiet and calm",
-   "supporting_reviews": null
+   "conclusion": "quiet and calm"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "walk-in usually fine",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "walk-in usually fine"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

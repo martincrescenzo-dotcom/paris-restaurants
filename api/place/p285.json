@@ -14,22 +14,18 @@
    "id": "birthday",
    "why": "couple and family birthday dinners",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate",
     "reservations needed"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "reservations needed"
  ],
- "noise": "quiet (about: calme)",
+ "noise": "quiet",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 4,
  "opening_hours_osm": "We-Sa 12:00-14:00, Tu-Sa 19:30-22:00",
  "pid": "ChIJG_fgM8Vz5kcRyof2L5hfXLA",
  "cl": "arr-12",
@@ -60,28 +56,19 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 3
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet (about: calme)",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "40-50",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

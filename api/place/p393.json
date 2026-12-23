@@ -10,7 +10,6 @@
   {
    "id": "experience",
    "why": "bistronomic tasting menu, adaptable to allergies",
-   "band": "€€€",
    "vibes": [
     "tasting menu",
     "reservations needed"
@@ -18,8 +17,7 @@
   },
   {
    "id": "date-2",
-   "why": "described as romantic by a reviewer",
-   "band": "€€€",
+   "why": "suits a romantic dinner",
    "vibes": [
     "intimate"
    ]
@@ -28,14 +26,11 @@
    "id": "birthday",
    "why": "birthday dinners with a candle on dessert",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
@@ -47,9 +42,8 @@
   "reservations needed",
   "tasting menu"
  ],
- "noise": "quiet (low per survey; can get noisy with big groups)",
+ "noise": "quiet",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 5,
  "opening_hours_osm": "We-Fr 12:00-14:00; Tu-Sa 19:00-22:00",
  "website": "https://lesanimes-restaurant.fr/",
  "pid": "ChIJjWQrEoJx5kcRAWHy5u8oILA",
@@ -75,33 +69,23 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "date_night",
-   "conclusion": "romantic atmosphere mentioned",
-   "supporting_reviews": 1
+   "conclusion": "romantic atmosphere"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 3
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet (low per survey; can get noisy with big groups)",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "30-70",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -109,6 +93,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11224787960",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://lesanimes-restaurant.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://lesanimes-restaurant.fr/), read 2026-12-24",
  "price_basis": null
 }

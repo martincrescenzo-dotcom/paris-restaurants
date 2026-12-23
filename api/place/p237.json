@@ -15,7 +15,6 @@
    "id": "birthday",
    "why": "birthday meals for friends and family at a large table",
    "sub": "large",
-   "band": "€€",
    "vibes": [
     "lively",
     "festive",
@@ -23,8 +22,6 @@
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "lively",
@@ -33,7 +30,6 @@
  "max_group": 8,
  "noise": "lively",
  "book_ahead": "reservations accepted",
- "evidence_reviews": 8,
  "osm_cuisine": [
   "indian"
  ],
@@ -66,33 +62,23 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 7, large birthday table",
-   "supporting_reviews": 2
+   "conclusion": "group of 7, large birthday table"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays for friends and family",
-   "supporting_reviews": 6
+   "conclusion": "birthdays for friends and family"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "7-8+ (group of 7 reported; large table for a birthday)",
-   "supporting_reviews": null
+   "conclusion": "7-8+"
   },
   {
    "tag": "noise",
-   "conclusion": "lively",
-   "supporting_reviews": null
+   "conclusion": "lively"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

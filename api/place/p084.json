@@ -13,7 +13,6 @@
   {
    "id": "business",
    "why": "office workers and colleague lunches",
-   "band": "€",
    "vibes": [
     "quiet",
     "quick"
@@ -23,7 +22,6 @@
    "id": "solo",
    "why": "quick lunch service",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick"
    ]
@@ -31,21 +29,17 @@
   {
    "id": "family",
    "why": "family-run, kids welcomed",
-   "band": "€",
    "vibes": [
     "quiet"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "quick",
   "quiet"
  ],
  "noise": "quiet",
  "book_ahead": "walk-in",
- "evidence_reviews": 8,
  "pid": "ChIJj1WdBq5v5kcRy1lYbUDxEkE",
  "cl": "arr-8",
  "maps": "https://www.google.com/maps/search/?api=1&query=C%C3%B4t%C3%A9+Orient&query_place_id=ChIJj1WdBq5v5kcRy1lYbUDxEkE",
@@ -75,23 +69,15 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "colleague and office lunches",
-   "supporting_reviews": 8
+   "conclusion": "colleague and office lunches"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "walk-in",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "walk-in"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

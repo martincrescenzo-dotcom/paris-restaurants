@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "table of 11 hosted",
-   "band": "€€",
    "vibes": [
     "lively at peak"
    ]
@@ -22,7 +21,6 @@
    "id": "birthday",
    "why": "private salon for celebrations",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "lively at peak"
    ]
@@ -30,14 +28,11 @@
   {
    "id": "family",
    "why": "family lunches with kids and babies",
-   "band": "€€",
    "vibes": [
     "lively at peak"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "brunch": "brunch offered",
  "vibes": [
   "lively at peak"
@@ -45,7 +40,6 @@
  "max_group": 11,
  "noise": "loud at peak, calm off-peak",
  "book_ahead": "book ahead",
- "evidence_reviews": 2,
  "osm_cuisine": [
   "french"
  ],
@@ -72,28 +66,19 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "table of 11, private salon",
-   "supporting_reviews": null
+   "conclusion": "table of 11, private salon"
   },
   {
    "tag": "brunch",
-   "conclusion": "brunch offered",
-   "supporting_reviews": 2
+   "conclusion": "brunch offered"
   },
   {
    "tag": "noise",
-   "conclusion": "loud at peak, calm off-peak",
-   "supporting_reviews": null
+   "conclusion": "loud at peak, calm off-peak"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "40-80",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

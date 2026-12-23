@@ -9,16 +9,14 @@
  "occ": [
   {
    "id": "business",
-   "why": "reviewers call it ideal for business lunches with colleagues",
-   "band": "€€",
+   "why": "suits business lunches with colleagues",
    "vibes": [
     "quiet"
    ]
   },
   {
    "id": "date-2",
-   "why": "romantic dinners mentioned",
-   "band": "€€",
+   "why": "romantic dinners",
    "vibes": [
     "quiet",
     "romantic"
@@ -28,14 +26,11 @@
    "id": "birthday",
    "why": "birthday tables of about 6",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "brunch": "Saturday brunch",
  "vibes": [
   "quiet",
@@ -43,7 +38,6 @@
  ],
  "noise": "quiet",
  "book_ahead": "book ahead",
- "evidence_reviews": 12,
  "outdoor_seating": "no",
  "wheelchair": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00",
@@ -76,33 +70,23 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "business lunches and colleagues",
-   "supporting_reviews": 10
+   "conclusion": "business lunches and colleagues"
   },
   {
    "tag": "date_night",
-   "conclusion": "romantic ambience",
-   "supporting_reviews": 1
+   "conclusion": "romantic ambience"
   },
   {
    "tag": "brunch",
-   "conclusion": "Saturday brunch",
-   "supporting_reviews": 1
+   "conclusion": "Saturday brunch"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-50",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

@@ -5,7 +5,6 @@
   {
    "id": "groups-8-plus",
    "why": "groups of 14 to 30 hosted",
-   "band": "€€",
    "vibes": [
     "lively",
     "sharing plates",
@@ -16,16 +15,13 @@
    "id": "birthday",
    "why": "many birthday evenings and celebrations for big groups",
    "sub": "large",
-   "band": "€€",
    "vibes": [
     "lively",
     "festive"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
- "brunch": "Sunday brunch mentioned in older reviews",
+ "brunch": "Sunday brunch served in the past, check first",
  "vibes": [
   "festive",
   "lively",
@@ -35,8 +31,7 @@
  "max_group": 30,
  "noise": "lively",
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 22,
+ "kids": "families come with kids",
  "maps": "https://www.google.com/maps/search/?api=1&query=Musa+Belleville+Paris",
  "cl": "top-200",
  "lists": [
@@ -53,43 +48,31 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups of 14 to 30",
-   "supporting_reviews": 6
+   "conclusion": "groups of 14 to 30"
   },
   {
    "tag": "brunch",
-   "conclusion": "Sunday brunch mentioned in older reviews",
-   "supporting_reviews": 5
+   "conclusion": "Sunday brunch served in the past, check first"
   },
   {
    "tag": "birthdays",
-   "conclusion": "many birthday evenings, groups of 14",
-   "supporting_reviews": 10
+   "conclusion": "many birthday evenings, groups of 14"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "14-30 (groups of 14, 15, 20, 30 reported; private dining room)",
-   "supporting_reviews": null
+   "conclusion": "14-30"
   },
   {
    "tag": "noise",
-   "conclusion": "lively",
-   "supporting_reviews": null
+   "conclusion": "lively"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-40",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": null,

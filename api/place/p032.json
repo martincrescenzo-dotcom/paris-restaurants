@@ -14,7 +14,6 @@
   {
    "id": "groups-8-plus",
    "why": "hosted groups of 16 to 17",
-   "band": "€€€",
    "vibes": [
     "reservations needed"
    ]
@@ -23,7 +22,6 @@
    "id": "birthday",
    "why": "family birthdays and a wedding anniversary",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
@@ -31,14 +29,11 @@
   {
    "id": "family",
    "why": "family-friendly with high chairs",
-   "band": "€€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "booking_provider": "zenchef",
  "site_signals": [
   "private_room"
@@ -51,8 +46,7 @@
  "max_group": 17,
  "noise": "quiet",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 8,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "french"
  ],
@@ -82,38 +76,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups of 16 to 17",
-   "supporting_reviews": 3
+   "conclusion": "groups of 16 to 17"
   },
   {
    "tag": "birthdays",
-   "conclusion": "family birthday, a 60th birthday event",
-   "supporting_reviews": 4
+   "conclusion": "family birthday, a 60th birthday event"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "16-17 (groups hosted)",
-   "supporting_reviews": null
+   "conclusion": "16-17"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-60",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -121,6 +104,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/7069198192",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://paris.restaurantlereflet.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://paris.restaurantlereflet.fr/), read 2026-12-24",
  "price_basis": null
 }

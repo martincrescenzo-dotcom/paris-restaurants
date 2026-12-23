@@ -13,8 +13,7 @@
  "occ": [
   {
    "id": "business",
-   "why": "set lunch formula, a business lunch mentioned",
-   "band": "€€€",
+   "why": "set lunch formula, a business lunch",
    "vibes": [
     "quick lunch"
    ]
@@ -23,7 +22,6 @@
    "id": "birthday",
    "why": "birthday celebrations with welcoming staff",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "festive"
    ]
@@ -31,16 +29,13 @@
   {
    "id": "date-3",
    "why": "romantic two-floor bistronomic room",
-   "band": "€€€",
    "vibes": [
     "intimate",
     "reservations needed"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
- "brunch": "brunch mentioned, not a core service",
+ "brunch": "brunch, not a core service",
  "vibes": [
   "festive",
   "intimate",
@@ -50,8 +45,7 @@
  "max_group": 8,
  "noise": "moderate",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 24,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "french"
  ],
@@ -79,53 +73,35 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "one business lunch mention, set lunch formula",
-   "supporting_reviews": 8
+   "conclusion": "one business lunch, set lunch formula"
   },
   {
    "tag": "groups",
-   "conclusion": "group of 7",
-   "supporting_reviews": 2
+   "conclusion": "group of 7"
   },
   {
    "tag": "brunch",
-   "conclusion": "brunch mentioned, not a core service",
-   "supporting_reviews": 4
-  },
-  {
-   "tag": "date_night",
-   "conclusion": "romantic per listing",
-   "supporting_reviews": null
+   "conclusion": "brunch, not a core service"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday celebrations",
-   "supporting_reviews": 8
+   "conclusion": "birthday celebrations"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "7-8 (group of 7 hosted)",
-   "supporting_reviews": null
+   "conclusion": "7-8"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "40-100",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

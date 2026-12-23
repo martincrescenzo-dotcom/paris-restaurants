@@ -14,7 +14,6 @@
   {
    "id": "business",
    "why": "recommended for lunch with colleagues",
-   "band": "€",
    "vibes": [
     "quick lunch"
    ]
@@ -22,7 +21,6 @@
   {
    "id": "groups-8-plus",
    "why": "large groups and a birthday of about 20, private hire possible",
-   "band": "€",
    "vibes": [
     "lively"
    ]
@@ -31,7 +29,6 @@
    "id": "birthday",
    "why": "karaoke birthday parties of up to about 20",
    "sub": "large",
-   "band": "€",
    "vibes": [
     "lively",
     "festive"
@@ -40,14 +37,11 @@
   {
    "id": "family",
    "why": "good for kids",
-   "band": "€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "kids OK",
@@ -55,10 +49,9 @@
   "quick lunch"
  ],
  "max_group": 20,
- "noise": "lively in the evening (karaoke, high noise per review); quieter at lunch",
+ "noise": "lively in the evening, quieter at lunch",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 18,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "asian"
  ],
@@ -87,43 +80,31 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "recommended for lunch with colleagues",
-   "supporting_reviews": 1
+   "conclusion": "recommended for lunch with colleagues"
   },
   {
    "tag": "groups",
-   "conclusion": "large groups, farewell party, birthday of about 20",
-   "supporting_reviews": 6
+   "conclusion": "large groups, farewell party, birthday of about 20"
   },
   {
    "tag": "birthdays",
-   "conclusion": "karaoke birthday parties, private hire possible",
-   "supporting_reviews": 10
+   "conclusion": "karaoke birthday parties, private hire possible"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "~20 (birthday) + private hire",
-   "supporting_reviews": null
+   "conclusion": "~20 (birthday) + private hire"
   },
   {
    "tag": "noise",
-   "conclusion": "lively in the evening (karaoke, high noise per review); quieter at lunch",
-   "supporting_reviews": null
+   "conclusion": "lively in the evening, quieter at lunch"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

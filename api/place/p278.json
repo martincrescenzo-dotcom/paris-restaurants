@@ -18,7 +18,6 @@
   {
    "id": "date-2",
    "why": "dinner for two in the 30–60 € range",
-   "band": "€€€",
    "vibes": [
     "counter"
    ]
@@ -27,7 +26,6 @@
    "id": "birthday",
    "why": "can be privatised for a celebration",
    "sub": "private",
-   "band": "€€€",
    "vibes": [
     "counter"
    ]
@@ -36,18 +34,14 @@
    "id": "solo",
    "why": "counter seats suit a solo diner",
    "sub": "counter",
-   "band": "€€€",
    "vibes": [
     "counter"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "counter"
  ],
- "evidence_reviews": 4,
  "osm_cuisine": [
   "seafood"
  ],
@@ -80,8 +74,7 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "used for birthday meals",
-   "supporting_reviews": 4
+   "conclusion": "used for birthday meals"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

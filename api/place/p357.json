@@ -10,7 +10,6 @@
   {
    "id": "groups-8-plus",
    "why": "hosted a dinner group of 9",
-   "band": "€€",
    "vibes": [
     "cozy",
     "kids OK"
@@ -19,15 +18,12 @@
   {
    "id": "family",
    "why": "family-friendly, calm room",
-   "band": "€€",
    "vibes": [
     "cozy",
     "kids OK"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "site_signals": [
   "has_brunch"
  ],
@@ -37,7 +33,6 @@
  ],
  "max_group": 9,
  "book_ahead": "fairly small, reserve in advance",
- "evidence_reviews": 3,
  "outdoor_seating": "no",
  "wheelchair": "no",
  "diet_vegan": "only",
@@ -66,13 +61,11 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "dinner group of 9 hosted",
-   "supporting_reviews": 3
+   "conclusion": "dinner group of 9 hosted"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "fairly small, reserve in advance",
-   "supporting_reviews": null
+   "conclusion": "fairly small, reserve in advance"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -80,6 +73,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/7496768885",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.maisonsukoon.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.maisonsukoon.com/), read 2026-12-24",
  "price_basis": null
 }

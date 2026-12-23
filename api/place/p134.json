@@ -10,7 +10,6 @@
   {
    "id": "groups-8-plus",
    "why": "birthday for 9 and a family of about ten",
-   "band": "€€",
    "vibes": [
     "reservations needed"
    ]
@@ -19,7 +18,6 @@
    "id": "birthday",
    "why": "birthday booked for 9 people",
    "sub": "large",
-   "band": "€€",
    "vibes": [
     "festive"
    ]
@@ -27,7 +25,6 @@
   {
    "id": "family",
    "why": "families with children praised",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
@@ -35,18 +32,11 @@
   {
    "id": "date-2",
    "why": "small calm pinsa room with a romantic note",
-   "band": "€€",
    "vibes": [
     "cozy"
    ]
-  },
-  {
-   "id": "date-1",
-   "why": "small calm romantic atmosphere"
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "cozy",
   "festive",
@@ -56,8 +46,7 @@
  "max_group": 10,
  "noise": "calm",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 8,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "italian"
  ],
@@ -91,43 +80,31 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "friends groups, birthday for 9",
-   "supporting_reviews": 2
+   "conclusion": "friends groups, birthday for 9"
   },
   {
    "tag": "date_night",
-   "conclusion": "small calm romantic atmosphere",
-   "supporting_reviews": 1
+   "conclusion": "small calm romantic atmosphere"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday for 9",
-   "supporting_reviews": 3
+   "conclusion": "birthday for 9"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "10 (family of about ten with children; 9-person birthday)",
-   "supporting_reviews": null
+   "conclusion": "10"
   },
   {
    "tag": "noise",
-   "conclusion": "calm",
-   "supporting_reviews": null
+   "conclusion": "calm"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

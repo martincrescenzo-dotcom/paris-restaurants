@@ -14,20 +14,16 @@
    "id": "birthday",
    "why": "birthday dinners with a surprise candle dessert",
    "sub": "small",
-   "band": "€",
    "vibes": [
     "intimate"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate"
  ],
- "noise": "quiet (about: calme)",
+ "noise": "quiet",
  "book_ahead": "reservations accepted",
- "evidence_reviews": 3,
  "osm_cuisine": [
   "thai"
  ],
@@ -69,23 +65,15 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 3
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet (about: calme)",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

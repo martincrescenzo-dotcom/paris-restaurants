@@ -14,14 +14,11 @@
    "id": "solo",
    "why": "small spot for a quick solo meal",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "quick lunch"
  ],
@@ -54,8 +51,7 @@
  "evidence": [
   {
    "tag": "booking_lead_time",
-   "conclusion": "small, book ahead",
-   "supporting_reviews": null
+   "conclusion": "small, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

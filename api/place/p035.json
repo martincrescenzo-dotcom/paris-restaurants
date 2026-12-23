@@ -17,7 +17,6 @@
   {
    "id": "groups-8-plus",
    "why": "hosted a group of 10",
-   "band": "€€",
    "vibes": [
     "reservations needed"
    ]
@@ -26,7 +25,6 @@
    "id": "birthday",
    "why": "birthday dinners, semi-private downstairs space",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "intimate",
     "reservations needed"
@@ -34,15 +32,12 @@
   },
   {
    "id": "family",
-   "why": "family-friendly per listing, kids mentioned",
-   "band": "€€",
+   "why": "families come with kids",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "kids OK",
@@ -51,8 +46,7 @@
  "max_group": 10,
  "noise": "quiet/moderate",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 9,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "pizza"
  ],
@@ -89,38 +83,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 10",
-   "supporting_reviews": 3
+   "conclusion": "group of 10"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners, semi-private downstairs space",
-   "supporting_reviews": 4
+   "conclusion": "birthday dinners, semi-private downstairs space"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "10",
-   "supporting_reviews": null
+   "conclusion": "10"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet/moderate",
-   "supporting_reviews": null
+   "conclusion": "quiet/moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

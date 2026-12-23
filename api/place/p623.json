@@ -11,6 +11,29 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "date-2",
+   "why": "tiny intimate three-table room with warm romantic feel",
+   "vibes": [
+    "intimate",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "grandma-style French home cooking where the owner cooks and entertains",
+   "vibes": [
+    "tiny room",
+    "book ahead"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "intimate",
+  "tiny room"
+ ],
  "pid": "ChIJZUHe-g5u5kcRwdKX01SNJKE",
  "cl": "arr-10",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Petite+Rose+des+Sables&query_place_id=ChIJZUHe-g5u5kcRwdKX01SNJKE",

@@ -14,14 +14,14 @@
    "id": "solo",
    "why": "quick casual stop for one",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch"
    ]
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "quick lunch"
  ],

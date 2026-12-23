@@ -9,6 +9,41 @@
  "hood": [
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "private dining room and bar privatisation option for birthday events",
+   "sub": "private",
+   "vibes": [
+    "lively",
+    "book ahead for privatisation"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "frequent birthday gatherings in a lively Pigalle bar-restaurant",
+   "sub": "large",
+   "vibes": [
+    "lively",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "private dining room and festive bar setting suited to groups",
+   "vibes": [
+    "lively",
+    "book ahead for groups"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead for groups",
+  "book ahead for privatisation",
+  "lively",
+  "reservations accepted"
+ ],
+ "noise": "lively",
  "opening_hours_osm": "Mo 12:00-14:30; Tu-Th 11:30-14:30, 18:00-24:00; Fr 00:00-02:00, 18:00-24:00; Sa 00:00-02:00, 17:00-24:00; Su 00:00-02:00",
  "late_night": true,
  "pid": "ChIJk8s95NNv5kcR7JDpq8-ducA",

@@ -13,7 +13,6 @@
   {
    "id": "business",
    "why": "used for business lunches with clients",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
@@ -22,19 +21,15 @@
    "id": "birthday",
    "why": "birthday dinners, dessert offered",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate"
  ],
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 6,
  "osm_cuisine": [
   "argentinian"
  ],
@@ -64,28 +59,19 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "business lunch with clients",
-   "supporting_reviews": 1
+   "conclusion": "business lunch with clients"
   },
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 4
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "50-100",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

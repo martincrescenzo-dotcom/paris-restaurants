@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "full or partial privatisation for about 20",
-   "band": "€€",
    "vibes": [
     "sharing plates",
     "lively",
@@ -24,7 +23,6 @@
    "id": "birthday",
    "why": "can be privatised for a birthday, about 20–21 guests",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "sharing plates",
     "lively",
@@ -34,7 +32,6 @@
   {
    "id": "date-2",
    "why": "date-friendly sharing plates around 20–30 €",
-   "band": "€€",
    "vibes": [
     "sharing plates",
     "lively",
@@ -44,7 +41,6 @@
   {
    "id": "family",
    "why": "good for families, high chairs",
-   "band": "€€",
    "vibes": [
     "sharing plates",
     "lively",
@@ -52,15 +48,12 @@
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "kids OK",
   "lively",
   "sharing plates"
  ],
  "max_group": 21,
- "evidence_reviews": 9,
  "pid": "ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=Sosso+Restaurant&query_place_id=ChIJGWdcN2Rv5kcR9KV3NFyTg_I",
@@ -90,18 +83,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "full privatisation for about 20–21, partial about 20",
-   "supporting_reviews": null
+   "conclusion": "full privatisation for about 20–21, partial about 20"
   },
   {
    "tag": "birthday",
-   "conclusion": "birthdays, including privatised parties",
-   "supporting_reviews": 8
+   "conclusion": "birthdays, including privatised parties"
   },
   {
    "tag": "date",
-   "conclusion": "described as good for a date",
-   "supporting_reviews": 1
+   "conclusion": "described as good for a date"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

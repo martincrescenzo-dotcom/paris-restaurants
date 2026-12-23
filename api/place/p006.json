@@ -17,7 +17,6 @@
   {
    "id": "experience",
    "why": "Japanese wagyu grill, special-occasion meal",
-   "band": "€€€€",
    "vibes": [
     "reservations needed"
    ]
@@ -26,21 +25,17 @@
    "id": "birthday",
    "why": "birthday dinners, private room available",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "private room"
    ]
   }
  ],
- "price_band": "€€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "private room",
   "reservations needed"
  ],
  "noise": "quiet/calm",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 8,
  "osm_cuisine": [
   "japanese"
  ],
@@ -75,23 +70,15 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners",
-   "supporting_reviews": 8
+   "conclusion": "birthday dinners"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet/calm",
-   "supporting_reviews": null
+   "conclusion": "quiet/calm"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "100+",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

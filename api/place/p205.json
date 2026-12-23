@@ -14,7 +14,6 @@
    "id": "birthday",
    "why": "birthday dinners with friends celebrated",
    "sub": "small",
-   "band": "€",
    "vibes": [
     "lively",
     "reservations accepted"
@@ -23,7 +22,6 @@
   {
    "id": "experience",
    "why": "immersive futuristic decor with generous Khmer dishes",
-   "band": "€",
    "vibes": [
     "trendy",
     "lively"
@@ -32,20 +30,18 @@
   {
    "id": "family",
    "why": "family lunches welcomed, kids enjoy the decor",
-   "band": "€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "kids OK",
   "lively",
   "reservations accepted",
   "trendy"
  ],
+ "max_group": 6,
  "pid": "ChIJkWrquqZt5kcR1a76-YQCaP8",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=KOW+Paris+-+Restaurant+Cambodgien&query_place_id=ChIJkWrquqZt5kcR1a76-YQCaP8",

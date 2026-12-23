@@ -10,7 +10,6 @@
   {
    "id": "family",
    "why": "homey veggie café, kids read comics",
-   "band": "€",
    "vibes": [
     "homey"
    ]
@@ -19,14 +18,13 @@
    "id": "birthday",
    "why": "birthdays with an ordered cake, few tables",
    "sub": "small",
-   "band": "€",
    "vibes": [
     "homey"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band": "€€€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "50_90",
  "booking_url": "https://bookings.zenchef.com/results?rid=361037&pid=1001&primaryColor=ffc666",
  "booking_provider": "zenchef",
@@ -42,7 +40,6 @@
  ],
  "noise": "quiet",
  "book_ahead": "book ahead, few tables",
- "evidence_reviews": 14,
  "diet_vegetarian": "yes",
  "diet_vegan": "limited",
  "opening_hours_osm": "Mo-We 12:00-14:00,18:30-22:00; Sa 12:00-14:30,18:30-22:00; Su 11:30-14:30",
@@ -70,28 +67,19 @@
  "evidence": [
   {
    "tag": "brunch",
-   "conclusion": "popular veggie brunch",
-   "supporting_reviews": 10
+   "conclusion": "popular veggie brunch"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays with cake",
-   "supporting_reviews": 4
+   "conclusion": "birthdays with cake"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead, few tables",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "book ahead, few tables"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -99,6 +87,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9956811676",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://maisonbinder.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://maisonbinder.fr/), read 2026-12-24",
  "price_basis": "median of 80 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~51 EUR"
 }

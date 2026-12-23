@@ -9,11 +9,48 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "refined tasting lunches suited to professional meals",
+   "vibes": [
+    "reservation obligatory"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "group of fourteen handled smoothly",
+   "vibes": [
+    "reservation obligatory"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners for up to ten guests",
+   "sub": "large",
+   "vibes": [
+    "reservation obligatory"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "gastronomic Mediterranean tasting menus with chef table visits",
+   "vibes": [
+    "tasting menu",
+    "reservation obligatory"
+   ]
+  }
+ ],
  "booking_url": "https://bookings.zenchef.com/results?rid=357677&fullscreen=1",
  "booking_provider": "zenchef",
  "site_signals": [
   "tasting_menu"
  ],
+ "vibes": [
+  "reservation obligatory",
+  "tasting menu"
+ ],
+ "max_group": 14,
  "osm_cuisine": [
   "french"
  ],
@@ -48,6 +85,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3743926821",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.rooster-restaurant.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.rooster-restaurant.com/), read 2026-12-24",
  "price_basis": null
 }

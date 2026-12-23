@@ -13,7 +13,6 @@
   {
    "id": "date-4",
    "why": "couples tasting menus, intimate room",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
@@ -21,7 +20,6 @@
   {
    "id": "experience",
    "why": "tasting-menu restaurant",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
@@ -30,14 +28,11 @@
    "id": "birthday",
    "why": "many birthday dinners",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
   }
  ],
- "price_band": "€€€€",
- "price_band_source": "own_classification",
  "booking_provider": "thefork",
  "site_signals": [
   "group_friendly",
@@ -49,7 +44,6 @@
  ],
  "noise": "quiet, intimate",
  "book_ahead": "book ahead",
- "evidence_reviews": 10,
  "osm_cuisine": [
   "korean"
  ],
@@ -81,23 +75,15 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners",
-   "supporting_reviews": 10
+   "conclusion": "birthday dinners"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet, intimate",
-   "supporting_reviews": null
+   "conclusion": "quiet, intimate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "100+",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -105,6 +91,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1234207296",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.restaurant-perception.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.restaurant-perception.com/), read 2026-12-24",
  "price_basis": null
 }

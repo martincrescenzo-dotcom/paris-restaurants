@@ -13,22 +13,18 @@
   {
    "id": "family",
    "why": "family-run momo spot, calm enough for children",
-   "band": "€",
    "vibes": [
     "cozy",
     "kids OK"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "cozy",
   "kids OK"
  ],
  "noise": "quiet and calm",
- "kids": "calm, family-run, kids welcome; a child birthday noted",
- "evidence_reviews": 2,
+ "kids": "calm, family-run, kids welcome, a child birthday noted",
  "pid": "ChIJPS_3kFdv5kcR4GwiC7yTM5g",
  "cl": "asian",
  "maps": "https://www.google.com/maps/search/?api=1&query=TIBET+CORNER&query_place_id=ChIJPS_3kFdv5kcR4GwiC7yTM5g",
@@ -58,13 +54,11 @@
  "evidence": [
   {
    "tag": "kids",
-   "conclusion": "calm, family-run, kids welcome; a child birthday noted",
-   "supporting_reviews": 2
+   "conclusion": "calm, family-run, kids welcome, a child birthday noted"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet and calm",
-   "supporting_reviews": null
+   "conclusion": "quiet and calm"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

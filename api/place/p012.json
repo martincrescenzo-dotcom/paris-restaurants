@@ -17,7 +17,6 @@
    "id": "solo",
    "why": "poke bowl shop for a quick lunch",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "takeaway-leaning"
@@ -25,7 +24,8 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food; on Martin's poke list; name says poke",
  "vibes": [
   "quick lunch",
   "takeaway-leaning"
@@ -61,23 +61,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "small tables / counter",
-   "supporting_reviews": null
+   "conclusion": "small tables / counter"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

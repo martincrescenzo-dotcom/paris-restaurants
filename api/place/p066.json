@@ -17,7 +17,6 @@
    "id": "solo",
    "why": "small counter spot, mostly quick meals and takeaway",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "counter",
     "takeaway-leaning",
@@ -25,8 +24,8 @@
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_provider": "opentable",
  "site_signals": [
@@ -38,8 +37,7 @@
   "takeaway-leaning"
  ],
  "max_group": 4,
- "kids": "kids mentioned",
- "evidence_reviews": 2,
+ "kids": "families come with kids",
  "website": "https://samabistro.com/",
  "pid": "ChIJf8M-gExx5kcRQhE3-sG2wac",
  "cl": "middle-eastern",
@@ -76,23 +74,16 @@
  "evidence": [
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "4 (family)",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "4"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": "median of 11 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~32 EUR"
 }

@@ -10,7 +10,6 @@
   {
    "id": "business",
    "why": "used for business lunches",
-   "band": "€€€",
    "vibes": [
     "kids OK"
    ]
@@ -18,7 +17,6 @@
   {
    "id": "groups-8-plus",
    "why": "lunch for 8",
-   "band": "€€€",
    "vibes": [
     "kids OK"
    ]
@@ -27,7 +25,6 @@
    "id": "birthday",
    "why": "small-group birthday dinners",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "kids OK"
    ]
@@ -35,21 +32,17 @@
   {
    "id": "family",
    "why": "kids welcome, kids menu and high chairs",
-   "band": "€€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "kids OK"
  ],
  "max_group": 8,
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 8,
+ "kids": "families come with kids",
  "outdoor_seating": "yes",
  "pid": "ChIJ9fbfObFv5kcRcV5IBTyol9Y",
  "cl": "arr-17",
@@ -80,38 +73,27 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "business lunch",
-   "supporting_reviews": 1
+   "conclusion": "business lunch"
   },
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 5
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "8 (lunch for 8); group of 5",
-   "supporting_reviews": null
+   "conclusion": "8 (lunch for 8), group of 5"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "30-70",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

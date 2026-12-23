@@ -14,17 +14,16 @@
    "id": "solo",
    "why": "calm neighborhood sushi spot suited to solo meals or takeaway",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "takeaway-leaning"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "takeaway-leaning"
  ],
+ "max_group": 4,
+ "noise": "calm",
  "osm_cuisine": [
   "japanese",
   "sushi"

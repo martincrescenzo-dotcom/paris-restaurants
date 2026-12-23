@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "a group of 23 handled well",
-   "band": "€",
    "vibes": [
     "lively"
    ]
@@ -21,7 +20,6 @@
   {
    "id": "family",
    "why": "kids menu, children loved it",
-   "band": "€",
    "vibes": [
     "kids OK"
    ]
@@ -30,7 +28,6 @@
    "id": "solo",
    "why": "burger counter for a quick bite",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "takeaway-leaning"
@@ -38,7 +35,8 @@
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "kids OK",
   "lively",
@@ -48,8 +46,7 @@
  "max_group": 23,
  "noise": "low-medium",
  "book_ahead": "no reservations",
- "kids": "kids mentioned",
- "evidence_reviews": 4,
+ "kids": "families come with kids",
  "pid": "ChIJYVhH66Rv5kcR7BH8q6HHUKs",
  "cl": "burgers",
  "maps": "https://www.google.com/maps/search/?api=1&query=burger+47&query_place_id=ChIJYVhH66Rv5kcR7BH8q6HHUKs",
@@ -79,33 +76,23 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of 23, student groups",
-   "supporting_reviews": 3
+   "conclusion": "group of 23, student groups"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "23",
-   "supporting_reviews": null
+   "conclusion": "23"
   },
   {
    "tag": "noise",
-   "conclusion": "low-medium",
-   "supporting_reviews": null
+   "conclusion": "low-medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "no reservations",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "no reservations"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

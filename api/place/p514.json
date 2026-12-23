@@ -14,7 +14,6 @@
    "id": "birthday",
    "why": "surprise birthday booked well ahead",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "intimate",
     "reservations needed"
@@ -23,7 +22,6 @@
   {
    "id": "date-2",
    "why": "small tapas plates for a couple dinner",
-   "band": "€€",
    "vibes": [
     "cozy",
     "sharing plates"
@@ -32,7 +30,6 @@
   {
    "id": "groups-8-plus",
    "why": "a small group of about ten hosted",
-   "band": "€€",
    "vibes": [
     "reservations needed"
    ]
@@ -40,14 +37,13 @@
   {
    "id": "family",
    "why": "dinner with children",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
  "price_band": "€€",
- "price_band_source": "own_classification",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?fullscreen=1&rid=360520",
  "booking_provider": "zenchef",
@@ -62,10 +58,9 @@
   "sharing plates"
  ],
  "max_group": 10,
- "noise": "low-medium (some noise mentions)",
+ "noise": "low-medium",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 8,
+ "kids": "families come with kids",
  "opening_hours_osm": "Tu-Sa 12:00-14:00, 19:00-22:30",
  "website": "https://cremerestaurant.com/",
  "pid": "ChIJlzZ5eiFv5kcRTu7djqaJZUw",
@@ -91,38 +86,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "group of academics, about ten",
-   "supporting_reviews": 2
+   "conclusion": "group of academics, about ten"
   },
   {
    "tag": "birthdays",
-   "conclusion": "surprise birthday booked ahead",
-   "supporting_reviews": 5
+   "conclusion": "surprise birthday booked ahead"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "about 10 (small venue)",
-   "supporting_reviews": null
+   "conclusion": "about 10"
   },
   {
    "tag": "noise",
-   "conclusion": "low-medium (some noise mentions)",
-   "supporting_reviews": null
+   "conclusion": "low-medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -130,6 +114,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1657974487",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://cremerestaurant.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://cremerestaurant.com/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 27 EUR"
 }

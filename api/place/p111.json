@@ -16,7 +16,6 @@
   {
    "id": "groups-8-plus",
    "why": "birthday group of 12, larger second room",
-   "band": "€",
    "vibes": [
     "cozy"
    ]
@@ -25,7 +24,6 @@
    "id": "birthday",
    "why": "birthday for 12 with homemade cakes arranged with the owner",
    "sub": "large",
-   "band": "€",
    "vibes": [
     "cozy",
     "festive"
@@ -35,18 +33,14 @@
    "id": "solo",
    "why": "vegetarian Lebanese canteen for a quick lunch",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch"
    ]
-  },
-  {
-   "id": "date-1",
-   "why": "described as romantic by some reviewers"
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "name says cantine",
  "brunch": "brunch formula on the terrace",
  "vibes": [
   "cozy",
@@ -56,8 +50,7 @@
  "max_group": 12,
  "noise": "moderate",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 12,
+ "kids": "families come with kids",
  "wheelchair": "limited",
  "diet_vegetarian": "only",
  "diet_vegan": "yes",
@@ -93,48 +86,35 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "birthday group of 12, larger second room",
-   "supporting_reviews": 2
+   "conclusion": "birthday group of 12, larger second room"
   },
   {
    "tag": "brunch",
-   "conclusion": "brunch formula on the terrace",
-   "supporting_reviews": 2
+   "conclusion": "brunch formula on the terrace"
   },
   {
    "tag": "date_night",
-   "conclusion": "described as romantic by some reviewers",
-   "supporting_reviews": 3
+   "conclusion": "suits a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday for 12 with homemade cakes",
-   "supporting_reviews": 3
+   "conclusion": "birthday for 12 with homemade cakes"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 2
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "small room for 2-3 plus larger room; ~12 (birthday for 12)",
-   "supporting_reviews": null
+   "conclusion": "small room for 2-3 plus larger room, ~12"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

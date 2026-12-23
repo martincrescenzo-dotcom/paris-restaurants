@@ -10,6 +10,37 @@
   "chatelet-les-halles",
   "louvre-palais-royal"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "high-end gastronomic fine dining at Cheval Blanc Paris for milestone evenings",
+   "vibes": [
+    "reservation mandatory weeks ahead"
+   ]
+  },
+  {
+   "id": "date-4",
+   "why": "calm romantic luxury dining room for special-occasion dinners",
+   "vibes": [
+    "intimate",
+    "reservation mandatory"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "frequent milestone birthday dinners in an intimate fine-dining setting",
+   "sub": "small",
+   "vibes": [
+    "reservation mandatory weeks ahead"
+   ]
+  }
+ ],
+ "vibes": [
+  "intimate",
+  "reservation mandatory",
+  "reservation mandatory weeks ahead"
+ ],
+ "noise": "calm",
  "pid": "ChIJ1YFmqNZv5kcRBAVR2JH8pEo",
  "cl": "arr-1",
  "maps": "https://www.google.com/maps/search/?api=1&query=Pl%C3%A9nitude&query_place_id=ChIJ1YFmqNZv5kcRBAVR2JH8pEo",

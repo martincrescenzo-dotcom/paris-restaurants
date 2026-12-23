@@ -13,7 +13,6 @@
   {
    "id": "date-2",
    "why": "calm romantic ambiance, small decorated room",
-   "band": "€€",
    "vibes": [
     "intimate",
     "reservations needed"
@@ -22,18 +21,11 @@
   {
    "id": "family",
    "why": "family-run, families with kids praised",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
-  },
-  {
-   "id": "date-1",
-   "why": "calm romantic ambiance"
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "kids OK",
@@ -42,8 +34,7 @@
  "max_group": 4,
  "noise": "calm/moderate",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 7,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "afghan"
  ],
@@ -75,43 +66,31 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "date_night",
-   "conclusion": "calm romantic ambiance",
-   "supporting_reviews": 2
+   "conclusion": "calm romantic ambiance"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays mentioned",
-   "supporting_reviews": 1
+   "conclusion": "used for birthdays"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 3
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "4 (small room, ideal groups of 4)",
-   "supporting_reviews": null
+   "conclusion": "4"
   },
   {
    "tag": "noise",
-   "conclusion": "calm/moderate",
-   "supporting_reviews": null
+   "conclusion": "calm/moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

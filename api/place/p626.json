@@ -2,6 +2,27 @@
  "id": "p626",
  "name": "Kiké",
  "arr": 2,
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small casual Taiwanese spot for quick lunch breaks",
+   "sub": "quick",
+   "vibes": [
+    "walk-in OK"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kid-friendly room with welcoming owner",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "kids OK",
+  "walk-in OK"
+ ],
  "maps": "https://www.google.com/maps/search/?api=1&query=Kik%C3%A9+Paris",
  "cl": "arr-2",
  "lists": [

@@ -1,6 +1,29 @@
 {
  "id": "p630",
  "name": "El Chalten Paris Bastille",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "counter-service Argentine empanadas near Bastille",
+   "sub": "counter",
+   "vibes": [
+    "casual",
+    "counter service"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "warm casual family-friendly neighbourhood spot",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "casual",
+  "counter service",
+  "kids OK"
+ ],
  "maps": "https://www.google.com/maps/search/?api=1&query=El+Chalten+Paris+Bastille+Paris",
  "cl": "top-100",
  "lists": [

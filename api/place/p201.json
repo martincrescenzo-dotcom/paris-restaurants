@@ -9,6 +9,38 @@
  "hood": [
   "bastille"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "genuine weekday work lunches noted in a warm Sardinian room",
+   "vibes": [
+    "reservations advised for dinner"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-run Sardinian spot with kids menu and family visits",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "counter seating and solo dining popular",
+   "sub": "counter",
+   "vibes": [
+    "small room",
+    "counter"
+   ]
+  }
+ ],
+ "vibes": [
+  "counter",
+  "kids OK",
+  "reservations advised for dinner",
+  "small room"
+ ],
+ "noise": "moderate",
  "osm_cuisine": [
   "indian"
  ],

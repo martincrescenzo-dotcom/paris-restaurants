@@ -57,8 +57,7 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "groups up to about 20, private room",
-   "supporting_reviews": null
+   "conclusion": "groups up to about 20, private room"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

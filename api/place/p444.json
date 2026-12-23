@@ -10,7 +10,6 @@
   {
    "id": "business",
    "why": "private room used for team lunches",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
@@ -18,7 +17,6 @@
   {
    "id": "groups-8-plus",
    "why": "table of 10, private room",
-   "band": "€€",
    "vibes": [
     "noisy back room with groups"
    ]
@@ -27,14 +25,11 @@
    "id": "birthday",
    "why": "private glass room for groups and baptisms",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "noisy back room with groups",
   "quiet"
@@ -42,7 +37,6 @@
  "max_group": 14,
  "noise": "quiet, back room loud with groups",
  "book_ahead": "book ahead",
- "evidence_reviews": 20,
  "pid": "ChIJs2-t5DFv5kcRFXfJAOf1YUY",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Champotes&query_place_id=ChIJs2-t5DFv5kcRFXfJAOf1YUY",
@@ -66,33 +60,23 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "team lunches in private room",
-   "supporting_reviews": 10
+   "conclusion": "team lunches in private room"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays",
-   "supporting_reviews": 10
+   "conclusion": "birthdays"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "14 (group menu)",
-   "supporting_reviews": null
+   "conclusion": "14"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet, back room loud with groups",
-   "supporting_reviews": null
+   "conclusion": "quiet, back room loud with groups"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "40-80",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

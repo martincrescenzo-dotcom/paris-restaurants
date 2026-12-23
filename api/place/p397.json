@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "tables of 8 to 9 handled well",
-   "band": "€€",
    "vibes": [
     "lively"
    ]
@@ -22,7 +21,6 @@
    "id": "birthday",
    "why": "frequent birthday dinners",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "festive"
    ]
@@ -30,23 +28,15 @@
   {
    "id": "family",
    "why": "family meals, kids welcomed",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
   },
   {
    "id": "date-2",
-   "why": "romantic couple dinners mentioned",
-   "band": "€€"
-  },
-  {
-   "id": "date-1",
    "why": "romantic couple dinners"
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "kids OK",
@@ -55,8 +45,7 @@
  "max_group": 9,
  "noise": "moderate",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 18,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "italian"
  ],
@@ -85,43 +74,31 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "tables of 8 to 9",
-   "supporting_reviews": 1
+   "conclusion": "tables of 8 to 9"
   },
   {
    "tag": "date_night",
-   "conclusion": "romantic couple dinners",
-   "supporting_reviews": 2
+   "conclusion": "romantic couple dinners"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners incl. a table of 8",
-   "supporting_reviews": 9
+   "conclusion": "birthday dinners incl. a table of 8"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 6
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "8-9 (tables of 8-9 handled)",
-   "supporting_reviews": null
+   "conclusion": "8-9"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

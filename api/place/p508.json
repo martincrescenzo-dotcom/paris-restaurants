@@ -14,7 +14,6 @@
    "id": "birthday",
    "why": "whole room hired privately for a birthday",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "private room",
     "reservations needed"
@@ -23,21 +22,17 @@
   {
    "id": "groups-8-plus",
    "why": "private hire of the whole 20-seat room",
-   "band": "€€",
    "vibes": [
     "private room"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "private room",
   "reservations needed"
  ],
  "max_group": 20,
  "book_ahead": "reservations accepted",
- "evidence_reviews": 3,
  "osm_cuisine": [
   "french",
   "regional"
@@ -72,23 +67,15 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "full-room birthday hire",
-   "supporting_reviews": 3
+   "conclusion": "full-room birthday hire"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "~20 (private hire of whole room for birthday)",
-   "supporting_reviews": null
+   "conclusion": "~20"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

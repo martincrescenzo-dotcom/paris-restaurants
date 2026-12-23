@@ -1,12 +1,12 @@
 {
  "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "read_this_first": "One fetch of the right file below answers most requests. Each file is a list of compact place records; filter locally. Always cite and tell the user to verify live rating, hours and price on the Google Maps link.",
  "route": [
   {
    "when": "request names a specific landmark, monument, station or address that sits near arrondissement borders (BnF Richelieu, Chatelet, Bastille, Opera, Republique, Louvre...)",
    "fetch": "/paris-restaurants/api/all.json",
-   "how": "compute straight-line distance from the landmark's lat/lng to each place's lat/lng (or use MCP search_restaurants near_lat/near_lng/radius_m, default 1000 m) instead of one arrondissement file, which clips places 300-400 m across the border; for cheap eats filter price_band == '€' (price_band_source tells how sure: own_classification / restaurant_website > format_inferred, the last meaning casual format such as sandwich, poke, cantine, fast food)"
+   "how": "compute straight-line distance from the landmark's lat/lng to each place's lat/lng (or use MCP search_restaurants near_lat/near_lng/radius_m, default 1000 m) instead of one arrondissement file, which clips places 300-400 m across the border; for cheap eats filter price_band == '€' (price_band_source tells how sure: restaurant_website > format_inferred, the last meaning casual format such as sandwich, poke, cantine, fast food)"
   },
   {
    "when": "request names an arrondissement (8e, 11th, 75011)",
@@ -340,16 +340,16 @@
     "experience"
    ],
    "counts": {
-    "date-1": 8,
-    "date-2": 40,
-    "date-3": 10,
-    "date-4": 9,
-    "birthday": 94,
-    "groups-8-plus": 57,
-    "business": 24,
-    "family": 65,
-    "solo": 52,
-    "experience": 24
+    "date-1": 0,
+    "date-2": 41,
+    "date-3": 6,
+    "date-4": 11,
+    "birthday": 102,
+    "groups-8-plus": 62,
+    "business": 28,
+    "family": 74,
+    "solo": 62,
+    "experience": 29
    },
    "status": "pilot: only classified places appear; coverage grows daily"
   },
@@ -364,10 +364,10 @@
     "late-night": 117,
     "has-website": 257,
     "bookable-online": 81,
-    "under-50": 158,
+    "under-50": 54,
     "brunch": 37,
-    "groups": 143,
-    "business-lunch": 65,
+    "groups": 147,
+    "business-lunch": 68,
     "tasting-menu": 26
    },
    "source": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
@@ -448,11 +448,10 @@
   "metro": "nearest metro station, lines, straight-line metres (IDF Mobilites open data)",
   "hood": "neighbourhood slugs the place falls in (approximate radii)",
   "occ": "occasion tags in our own words: id, why (reason), sub, band (price band), vibes",
-  "price_band": "our own band from typical spend per person: EUR under 20, EUR EUR 20-40, EUR EUR EUR 40-80, EUR EUR EUR EUR over 80 (shown as euro signs)",
-  "max_group": "largest group seen (from review evidence)",
+  "price_band": "band from the restaurant's own website or venue format, never from Google (missing when unknown): EUR under 20, EUR EUR 20-40, EUR EUR EUR 40-80, EUR EUR EUR EUR over 80 (shown as euro signs)",
+  "max_group": "group size known to fit; confirm with the restaurant",
   "noise": "own-words conclusion",
   "book_ahead": "own-words conclusion",
-  "evidence_reviews": "count of supporting reviews, when recorded",
   "pid": "Google place_id; deep link = https://www.google.com/maps/place/?q=place_id:{pid} ; directions = https://www.google.com/maps/dir/?api=1&destination_place_id={pid}&destination=<name>",
   "maps": "Maps search URL, only when no pid",
   "osm_cuisine": "OpenStreetMap cuisine tag(s), when the place matched an OSM venue (name match within 45 m)",
@@ -466,7 +465,7 @@
   "website": "the restaurant's own website from OSM (book direct)",
   "booking_url": "direct online booking link found on the restaurant's own website (Zenchef, TheFork, SevenRooms, OpenTable... or its own reservation page)",
   "booking_provider": "zenchef, thefork, sevenrooms, opentable, resy, tock, formitable, guestonline, covermanager, own_site",
-  "price_band_source": "format_inferred (no price known; the format clearly signals casual/cheap eats: OSM fast_food, sandwich, poke, kebab..., name says cantine/traiteur/sandwich...; treat as likely cheap, confirm on the menu), own_classification (review-based, our words) or restaurant_website (explicit euro prices on its own menu)",
+  "price_band_source": "format_inferred (no price known; the format clearly signals casual/cheap eats: OSM fast_food, sandwich, poke, kebab..., name says cantine/traiteur/sandwich...; treat as likely cheap, confirm on the menu), restaurant_website (explicit euro prices on its own menu)",
   "price_band_site": "under_25, 25_50, 50_90, 90_plus EUR per person, only when explicit euro menu/formule prices appear on the restaurant's own site",
   "site_signals": "stated on the restaurant's own website: has_brunch, group_friendly, private_room, lunch_menu, tasting_menu",
   "cl": "id of the best matching Martin list for citing this place; name and share URL in the top-level lists map of each file"
@@ -481,16 +480,16 @@
  },
  "booking_coverage": {
   "bookable_online": 81,
-  "price_band": 299,
+  "price_band": 188,
   "brunch": 37,
-  "groups": 143,
-  "business_lunch": 65
+  "groups": 147,
+  "business_lunch": 68
  },
  "coverage": {
   "places": 783,
   "with_coordinates": 764,
   "osm_matched": 622,
-  "occasion_tagged": 165,
+  "occasion_tagged": 187,
   "arrondissements": [
    1,
    2,

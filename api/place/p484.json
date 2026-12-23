@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "basement room that took a group of about 12",
-   "band": "€€",
    "vibes": [
     "private room",
     "lively"
@@ -23,7 +22,6 @@
    "id": "birthday",
    "why": "room can be privatised for a celebration",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "private room",
     "lively"
@@ -32,15 +30,12 @@
   {
    "id": "family",
    "why": "family-friendly, busy room",
-   "band": "€€",
    "vibes": [
     "private room",
     "lively"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "site_signals": [
   "has_brunch",
   "lunch_menu"
@@ -51,7 +46,6 @@
  ],
  "max_group": 12,
  "noise": "busy and noisy",
- "evidence_reviews": 16,
  "outdoor_seating": "yes",
  "wheelchair": "limited",
  "opening_hours_osm": "Tu-Sa 12:00-15:00, 19:00-23:59",
@@ -80,18 +74,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "group of about 12 in the basement room, privatised",
-   "supporting_reviews": 6
+   "conclusion": "group of about 12 in the basement room, privatised"
   },
   {
    "tag": "noise",
-   "conclusion": "busy and noisy",
-   "supporting_reviews": null
+   "conclusion": "busy and noisy"
   },
   {
    "tag": "birthdays",
-   "conclusion": "often chosen for birthday dinners",
-   "supporting_reviews": 10
+   "conclusion": "often chosen for birthday dinners"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -99,6 +90,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5705861302",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": null
 }

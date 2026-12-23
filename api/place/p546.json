@@ -14,7 +14,6 @@
    "id": "birthday",
    "why": "many birthdays, candle and chef gesture",
    "sub": "small",
-   "band": "€€€",
    "vibes": [
     "intimate",
     "festive"
@@ -23,22 +22,21 @@
   {
    "id": "date-2",
    "why": "short creative bistro menu, candlelit feel",
-   "band": "€€€",
    "vibes": [
     "intimate",
     "reservations needed"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
   "private_room"
  ],
- "brunch": "brunch mentioned",
+ "brunch": "brunch",
  "vibes": [
   "festive",
   "intimate",
@@ -46,8 +44,7 @@
  ],
  "noise": "calm",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 13,
+ "kids": "families come with kids",
  "wheelchair": "yes",
  "opening_hours_osm": "Tu-Th 12:00-14:00,19:30-21:30; Fr-Sa 12:00-14:00,19:30-22:00",
  "website": "https://www.meha.paris/",
@@ -74,38 +71,23 @@
  "evidence": [
   {
    "tag": "brunch",
-   "conclusion": "brunch mentioned",
-   "supporting_reviews": 1
-  },
-  {
-   "tag": "date_night",
-   "conclusion": "romantic per listing",
-   "supporting_reviews": null
+   "conclusion": "brunch"
   },
   {
    "tag": "birthdays",
-   "conclusion": "several birthdays, candle and chef gesture",
-   "supporting_reviews": 11
+   "conclusion": "several birthdays, candle and chef gesture"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "noise",
-   "conclusion": "calm",
-   "supporting_reviews": null
+   "conclusion": "calm"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-60",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -113,6 +95,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12118567694",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.meha.paris/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.meha.paris/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 24 EUR"
 }

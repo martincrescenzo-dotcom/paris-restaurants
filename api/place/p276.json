@@ -10,7 +10,6 @@
   {
    "id": "business",
    "why": "business lunch in a refined couscous setting",
-   "band": "€€",
    "vibes": [
     "cozy"
    ]
@@ -18,19 +17,15 @@
   {
    "id": "family",
    "why": "kids menus, families with children",
-   "band": "€€",
    "vibes": [
     "cozy"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "cozy"
  ],
  "kids": "kids menus, families with children",
- "evidence_reviews": 5,
  "osm_cuisine": [
   "french"
  ],
@@ -60,13 +55,11 @@
  "evidence": [
   {
    "tag": "business",
-   "conclusion": "business lunch in a refined setting",
-   "supporting_reviews": 1
+   "conclusion": "business lunch in a refined setting"
   },
   {
    "tag": "kids",
-   "conclusion": "kids menus, families with children",
-   "supporting_reviews": 4
+   "conclusion": "kids menus, families with children"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

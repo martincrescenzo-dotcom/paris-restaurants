@@ -8,12 +8,47 @@
  "hood": [
   "chatelet-les-halles"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "shareable vegetarian plates suited to groups of friends",
+   "vibes": [
+    "lively",
+    "book ahead for groups"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday celebrations in a lively Seine-side room",
+   "sub": "small",
+   "vibes": [
+    "lively",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly terrace and dining room welcoming children",
+   "vibes": [
+    "kids OK",
+    "brunch popular"
+   ]
+  }
+ ],
  "booking_url": "https://www.sevenrooms.com/explore/maslowtemple/reservations/create/search/?venues=maslowtemple%2Cmaslow%2Cfellowparis",
  "booking_provider": "sevenrooms",
  "site_signals": [
   "group_friendly",
   "private_room"
  ],
+ "vibes": [
+  "book ahead",
+  "book ahead for groups",
+  "brunch popular",
+  "kids OK",
+  "lively"
+ ],
+ "noise": "lively",
  "outdoor_seating": "yes",
  "diet_vegetarian": "only",
  "diet_vegan": "yes",
@@ -45,6 +80,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3481937893",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://maslow-restaurants.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://maslow-restaurants.com/), read 2026-12-24",
  "price_basis": null
 }

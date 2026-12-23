@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "downstairs room for about 20",
-   "band": "€€",
    "vibes": [
     "private room",
     "sharing plates"
@@ -23,7 +22,6 @@
    "id": "birthday",
    "why": "downstairs room can be privatised for a celebration",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "private room",
     "sharing plates"
@@ -32,15 +30,15 @@
   {
    "id": "family",
    "why": "bao and small dishes work for family tables",
-   "band": "€€",
    "vibes": [
     "private room",
     "sharing plates"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
+ "price_band": "€",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "private room",
   "sharing plates"
@@ -78,8 +76,7 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "downstairs room for about 20",
-   "supporting_reviews": null
+   "conclusion": "downstairs room for about 20"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

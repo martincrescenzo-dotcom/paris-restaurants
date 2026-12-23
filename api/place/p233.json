@@ -10,7 +10,6 @@
   {
    "id": "groups-8-plus",
    "why": "groups up to 20 and more",
-   "band": "€€€",
    "vibes": [
     "lively",
     "reservations needed"
@@ -20,7 +19,6 @@
    "id": "birthday",
    "why": "birthday dinners, private dining room",
    "sub": "private",
-   "band": "€€€",
    "vibes": [
     "private room",
     "festive"
@@ -29,15 +27,12 @@
   {
    "id": "date-2",
    "why": "cosy fusion room with cocktails",
-   "band": "€€€",
    "vibes": [
     "cozy",
     "sharing plates"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "brunch": "cosy calm brunch",
  "vibes": [
   "cozy",
@@ -50,7 +45,6 @@
  "max_group": 20,
  "noise": "medium",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 8,
  "pid": "ChIJYTlnkv1t5kcRCRMYO7I03wE",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=Petit+Nuage+Paris&query_place_id=ChIJYTlnkv1t5kcRCRMYO7I03wE",
@@ -80,38 +74,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups of 5 to 20 and more",
-   "supporting_reviews": 2
+   "conclusion": "groups of 5 to 20 and more"
   },
   {
    "tag": "brunch",
-   "conclusion": "cosy calm brunch",
-   "supporting_reviews": 2
+   "conclusion": "cosy calm brunch"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinner",
-   "supporting_reviews": 4
+   "conclusion": "birthday dinner"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "20+",
-   "supporting_reviews": null
+   "conclusion": "20+"
   },
   {
    "tag": "noise",
-   "conclusion": "medium",
-   "supporting_reviews": null
+   "conclusion": "medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "30-70",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

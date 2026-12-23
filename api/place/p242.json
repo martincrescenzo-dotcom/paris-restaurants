@@ -12,30 +12,25 @@
  "occ": [
   {
    "id": "business",
-   "why": "used for a lunch with colleagues",
-   "band": "€€"
+   "why": "used for a lunch with colleagues"
   },
   {
    "id": "birthday",
    "why": "venue and private room booked for birthday parties",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "private room",
     "festive"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "vibes": [
   "festive",
   "private room"
  ],
- "noise": "quiet (very low per survey)",
+ "noise": "quiet",
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 7,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "korean"
  ],
@@ -68,38 +63,27 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "lunch with colleagues",
-   "supporting_reviews": 1
+   "conclusion": "lunch with colleagues"
   },
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays incl. venue booked for birthdays",
-   "supporting_reviews": 4
+   "conclusion": "birthdays incl. venue booked for birthdays"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet (very low per survey)",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

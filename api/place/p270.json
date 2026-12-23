@@ -14,7 +14,6 @@
   {
    "id": "experience",
    "why": "modern French tasting menu",
-   "band": "€€€€",
    "vibes": [
     "tasting menu",
     "reservations needed"
@@ -23,7 +22,6 @@
   {
    "id": "date-4",
    "why": "couples celebrate wedding anniversaries",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
@@ -32,27 +30,19 @@
    "id": "birthday",
    "why": "couple and family birthday dinners",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
-  },
-  {
-   "id": "date-3",
-   "why": "described as romantic by some reviewers"
   }
  ],
- "price_band": "€€€€",
- "price_band_source": "own_classification",
  "vibes": [
   "intimate",
   "reservations needed",
   "tasting menu"
  ],
  "max_group": 7,
- "noise": "quiet/romantic (about)",
+ "noise": "quiet/romantic",
  "book_ahead": "booking recommended, book ahead",
- "evidence_reviews": 12,
  "opening_hours_osm": "Mo-Tu 19:30-21:30; We-Fr 12:00-14:00,19:30-21:30; Sa-Su off",
  "website": "https://www.huthopi.fr",
  "pid": "ChIJcxnwAjpz5kcRwBq06XXVJ0M",
@@ -84,38 +74,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 1
+   "conclusion": "takes groups"
   },
   {
    "tag": "date_night",
-   "conclusion": "described as romantic by some reviewers",
-   "supporting_reviews": 1
+   "conclusion": "suits a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays and wedding anniversaries",
-   "supporting_reviews": 10
+   "conclusion": "birthdays and wedding anniversaries"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "7 (group)",
-   "supporting_reviews": null
+   "conclusion": "7"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet/romantic (about)",
-   "supporting_reviews": null
+   "conclusion": "quiet/romantic"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "100+",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

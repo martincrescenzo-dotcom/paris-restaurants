@@ -12,12 +12,9 @@
  "occ": [
   {
    "id": "date-3",
-   "why": "dinner for two, listed in the 60–100 € date band (place itself priced about 40–70 €)",
-   "band": "€€€"
+   "why": "dinner for two, listed in the 60–100 € date band"
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
  "outdoor_seating": "no",
  "wheelchair": "no",
  "opening_hours_osm": "12:00-14:30,18:30-00:30",

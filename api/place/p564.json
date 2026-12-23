@@ -9,8 +9,7 @@
  "occ": [
   {
    "id": "date-2",
-   "why": "festive cocktails and shared plates with date-night mentions",
-   "band": "€€",
+   "why": "festive cocktails and shared plates with date-night",
    "vibes": [
     "lively",
     "reservations accepted"
@@ -20,7 +19,6 @@
    "id": "birthday",
    "why": "festive birthday dinners with friends",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "lively",
     "reservations accepted"
@@ -29,15 +27,12 @@
   {
    "id": "groups-8-plus",
    "why": "festive shared-plate format suited to groups",
-   "band": "€€",
    "vibes": [
     "lively",
     "reservations accepted"
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "booking_url": "https://bookings.zenchef.com/results?rid=364318&lang=fr",
  "booking_provider": "zenchef",
  "site_signals": [
@@ -79,6 +74,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12825468201",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.comitecaribe.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.comitecaribe.com/), read 2026-12-24",
  "price_basis": null
 }

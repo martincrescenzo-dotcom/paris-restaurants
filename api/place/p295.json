@@ -10,7 +10,6 @@
   {
    "id": "groups-8-plus",
    "why": "hosted a privatised birthday group of about 20",
-   "band": "€€",
    "vibes": [
     "lively"
    ]
@@ -19,7 +18,6 @@
    "id": "birthday",
    "why": "privatised for birthday parties, free private hire for groups",
    "sub": "private",
-   "band": "€€",
    "vibes": [
     "private room",
     "festive",
@@ -27,8 +25,6 @@
    ]
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "site_signals": [
   "lunch_menu"
  ],
@@ -38,10 +34,9 @@
   "private room"
  ],
  "max_group": 20,
- "noise": "moderate/lively (stand-up shows in basement on weeknights)",
+ "noise": "moderate/lively",
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 3,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "fusion"
  ],
@@ -72,38 +67,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "privatised birthday group of about 20",
-   "supporting_reviews": 1
+   "conclusion": "privatised birthday group of about 20"
   },
   {
    "tag": "birthdays",
-   "conclusion": "privatised birthday parties",
-   "supporting_reviews": 1
+   "conclusion": "privatised birthday parties"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "~20 (privatised birthday)",
-   "supporting_reviews": null
+   "conclusion": "~20"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate/lively (stand-up shows in basement on weeknights)",
-   "supporting_reviews": null
+   "conclusion": "moderate/lively"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -111,6 +95,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12786058672",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://zaizaicafe.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://zaizaicafe.fr/), read 2026-12-24",
  "price_basis": null
 }

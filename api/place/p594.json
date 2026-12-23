@@ -13,20 +13,16 @@
   {
    "id": "family",
    "why": "crêperie by Parc de Belleville, books for kids",
-   "band": "€",
    "vibes": [
     "terrace"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "terrace"
  ],
  "noise": "quiet, can get lively",
  "book_ahead": "walk-in",
- "evidence_reviews": 3,
  "osm_cuisine": [
   "crepe",
   "french"
@@ -55,23 +51,15 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "small room, not great for groups",
-   "supporting_reviews": 3
+   "conclusion": "small room, not great for groups"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet, can get lively",
-   "supporting_reviews": null
+   "conclusion": "quiet, can get lively"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "walk-in",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "walk-in"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

@@ -11,7 +11,6 @@
    "id": "solo",
    "why": "build-your-own malatang bowl for a quick weekday lunch",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "counter"
@@ -20,14 +19,11 @@
   {
    "id": "family",
    "why": "kids menu, done with children",
-   "band": "€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "counter",
   "kids OK",
@@ -35,8 +31,7 @@
  ],
  "noise": "low-medium",
  "book_ahead": "no reservations",
- "kids": "kids mentioned",
- "evidence_reviews": 1,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "chinese"
  ],
@@ -64,23 +59,15 @@
  "evidence": [
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "noise",
-   "conclusion": "low-medium",
-   "supporting_reviews": null
+   "conclusion": "low-medium"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "no reservations",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "no reservations"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

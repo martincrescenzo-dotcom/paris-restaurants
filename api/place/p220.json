@@ -13,7 +13,6 @@
   {
    "id": "family",
    "why": "parents with babies at ease, drawing and books for kids",
-   "band": "€",
    "vibes": [
     "peaceful"
    ]
@@ -22,14 +21,11 @@
    "id": "solo",
    "why": "peaceful canteen lunch",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "peaceful"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "peaceful"
  ],
@@ -65,23 +61,15 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "8",
-   "supporting_reviews": null
+   "conclusion": "8"
   },
   {
    "tag": "noise",
-   "conclusion": "peaceful",
-   "supporting_reviews": null
+   "conclusion": "peaceful"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book for lunch",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "book for lunch"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

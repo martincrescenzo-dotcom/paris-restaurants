@@ -9,16 +9,14 @@
  "occ": [
   {
    "id": "groups-8-plus",
-   "why": "groups of 10 and 20 (set menu for large groups)",
-   "band": "€",
+   "why": "groups of 10 and 20",
    "vibes": [
     "moderate"
    ]
   },
   {
    "id": "date-2",
-   "why": "reviewers mention romantic dates",
-   "band": "€",
+   "why": "suits romantic dates",
    "vibes": [
     "moderate"
    ]
@@ -27,7 +25,6 @@
    "id": "birthday",
    "why": "several birthday groups",
    "sub": "large",
-   "band": "€",
    "vibes": [
     "moderate"
    ]
@@ -35,18 +32,11 @@
   {
    "id": "family",
    "why": "family-friendly, kids welcome",
-   "band": "€",
    "vibes": [
     "moderate"
    ]
-  },
-  {
-   "id": "date-1",
-   "why": "romantic date mentioned"
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "moderate"
  ],
@@ -54,7 +44,6 @@
  "noise": "moderate",
  "book_ahead": "book ahead, few seats",
  "kids": "families with kids",
- "evidence_reviews": 11,
  "osm_cuisine": [
   "italian"
  ],
@@ -82,38 +71,27 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "20",
-   "supporting_reviews": null
+   "conclusion": "20"
   },
   {
    "tag": "date_night",
-   "conclusion": "romantic date mentioned",
-   "supporting_reviews": 2
+   "conclusion": "romantic date"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays",
-   "supporting_reviews": 5
+   "conclusion": "birthdays"
   },
   {
    "tag": "kids",
-   "conclusion": "families with kids",
-   "supporting_reviews": 4
+   "conclusion": "families with kids"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate",
-   "supporting_reviews": null
+   "conclusion": "moderate"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead, few seats",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "book ahead, few seats"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

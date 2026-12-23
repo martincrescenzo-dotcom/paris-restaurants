@@ -9,12 +9,38 @@
  "hood": [
   "opera"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm weekday Moroccan couscous and tajine lunch near Bourse, takeaway-oriented",
+   "sub": "quick",
+   "vibes": [
+    "weekday lunch",
+    "small dining room"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "popular for weekday work lunches and office catering near Bourse",
+   "vibes": [
+    "reservations accepted",
+    "advance notice for catering"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food; name says traiteur",
  "site_signals": [
   "lunch_menu"
  ],
+ "vibes": [
+  "advance notice for catering",
+  "reservations accepted",
+  "small dining room",
+  "weekday lunch"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "moroccan"
  ],
@@ -46,6 +72,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10967994826",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.letraiteurdelabourse.fr), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.letraiteurdelabourse.fr), read 2026-12-24",
  "price_basis": null
 }

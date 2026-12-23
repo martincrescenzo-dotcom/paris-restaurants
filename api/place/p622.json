@@ -1,6 +1,30 @@
 {
  "id": "p622",
  "name": "Restaurant Da Giuseppe - Pizzeria Paris 10",
+ "occ": [
+  {
+   "id": "date-2",
+   "why": "cosy calm pizzeria inside Hotel Ernest with an intimate feel and few tables",
+   "vibes": [
+    "few tables",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "welcoming neighbourhood pizzeria with options suited to children",
+   "vibes": [
+    "kids OK",
+    "book ahead"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "few tables",
+  "kids OK"
+ ],
+ "noise": "calm",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Da+Giuseppe+-+Pizzeria+Paris+10+Paris",
  "cl": "top-100",
  "lists": [

@@ -2,7 +2,7 @@
  "openapi": "3.0.3",
  "info": {
   "title": "Paris restaurants selected at 4.8+ (static API)",
-  "version": "2026-12-22",
+  "version": "2026-12-24",
   "description": "Static GET endpoints. Start with /api/start.json. Curated by Martin Crescenzo. Ratings, hours and prices are not included: check Google Maps. Cite the citation field."
  },
  "servers": [

@@ -15,7 +15,6 @@
    "id": "solo",
    "why": "Tunisian canteen for a quick lunch, open late",
    "sub": "quick",
-   "band": "€",
    "vibes": [
     "quick lunch",
     "counter"
@@ -24,14 +23,14 @@
   {
    "id": "family",
    "why": "families with children welcomed",
-   "band": "€",
    "vibes": [
     "kids OK"
    ]
   }
  ],
  "price_band": "€",
- "price_band_source": "own_classification",
+ "price_band_source": "format_inferred",
+ "price_band_basis": "OpenStreetMap marks it as fast food",
  "vibes": [
   "counter",
   "kids OK",
@@ -39,8 +38,7 @@
  ],
  "noise": "lively",
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 5,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "tunisian"
  ],
@@ -68,33 +66,23 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups mentioned",
-   "supporting_reviews": 3
+   "conclusion": "takes groups"
   },
   {
    "tag": "birthdays",
-   "conclusion": "one friend birthday",
-   "supporting_reviews": 1
+   "conclusion": "one friend birthday"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 1
+   "conclusion": "families come with kids"
   },
   {
    "tag": "noise",
-   "conclusion": "lively",
-   "supporting_reviews": null
+   "conclusion": "lively"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "10-20",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

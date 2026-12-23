@@ -14,7 +14,6 @@
   {
    "id": "groups-8-plus",
    "why": "seats groups up to about 16",
-   "band": "€€€",
    "vibes": [
     "private room"
    ]
@@ -23,7 +22,6 @@
    "id": "birthday",
    "why": "long-table birthday for roughly 16",
    "sub": "large",
-   "band": "€€€",
    "vibes": [
     "private room"
    ]
@@ -32,7 +30,6 @@
    "id": "birthday",
    "why": "whole venue can be bought out for up to about 20",
    "sub": "private",
-   "band": "€€€",
    "vibes": [
     "private room"
    ]
@@ -40,7 +37,6 @@
   {
    "id": "date-2",
    "why": "dinner for two in the 30–60 € range",
-   "band": "€€€",
    "vibes": [
     "private room"
    ]
@@ -48,14 +44,13 @@
   {
    "id": "experience",
    "why": "distinct concept worth a dedicated outing",
-   "band": "€€€",
    "vibes": [
     "private room"
    ]
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?rid=362190&pid=1001",
  "booking_provider": "zenchef",
@@ -68,7 +63,6 @@
   "private room"
  ],
  "max_group": 20,
- "evidence_reviews": 3,
  "osm_cuisine": [
   "mexican"
  ],
@@ -97,13 +91,11 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "groups up to about 16, buyout up to about 20",
-   "supporting_reviews": null
+   "conclusion": "groups up to about 16, buyout up to about 20"
   },
   {
    "tag": "birthdays",
-   "conclusion": "some birthday groups",
-   "supporting_reviews": 3
+   "conclusion": "some birthday groups"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -111,6 +103,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3501719729",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.parismexico.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://www.parismexico.fr/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 28 EUR"
 }

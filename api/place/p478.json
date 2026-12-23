@@ -12,26 +12,22 @@
  "occ": [
   {
    "id": "date-2",
-   "why": "bistro dinner for two in the 30–60 € range",
-   "band": "€€€"
+   "why": "bistro dinner for two in the 30–60 € range"
   },
   {
    "id": "family",
-   "why": "suits a family meal",
-   "band": "€€€"
+   "why": "suits a family meal"
   },
   {
    "id": "birthday",
    "why": "small birthday table",
-   "sub": "small",
-   "band": "€€€"
+   "sub": "small"
   }
  ],
- "price_band": "€€€",
- "price_band_source": "own_classification",
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_provider": "zenchef",
- "evidence_reviews": 6,
  "outdoor_seating": "no",
  "wheelchair": "yes",
  "website": "https://www.quatrevingtneuf-paris.fr/",
@@ -58,13 +54,7 @@
  "evidence": [
   {
    "tag": "birthdays",
-   "conclusion": "used for birthday meals",
-   "supporting_reviews": 4
-  },
-  {
-   "tag": "date_night",
-   "conclusion": "some reviewers describe it as romantic",
-   "supporting_reviews": 2
+   "conclusion": "used for birthday meals"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -72,6 +62,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/8334280598",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
  "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR"
 }

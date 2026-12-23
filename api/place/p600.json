@@ -13,7 +13,6 @@
   {
    "id": "groups-8-plus",
    "why": "groups of 8 and 10 handled well",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
@@ -21,7 +20,6 @@
   {
    "id": "business",
    "why": "set lunch menus used for work meals",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
@@ -30,7 +28,6 @@
    "id": "birthday",
    "why": "many birthdays, tables of about 6",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "quiet"
    ]
@@ -38,7 +35,6 @@
   {
    "id": "date-2",
    "why": "wedding anniversaries, calm room",
-   "band": "€€",
    "vibes": [
     "quiet",
     "romantic"
@@ -46,7 +42,7 @@
   }
  ],
  "price_band": "€€",
- "price_band_source": "own_classification",
+ "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "booking_provider": "opentable",
  "site_signals": [
@@ -61,7 +57,6 @@
  "max_group": 10,
  "noise": "quiet",
  "book_ahead": "book ahead",
- "evidence_reviews": 23,
  "osm_cuisine": [
   "regional"
  ],
@@ -89,38 +84,27 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "groups of 8 and 10",
-   "supporting_reviews": 3
+   "conclusion": "groups of 8 and 10"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners",
-   "supporting_reviews": 10
+   "conclusion": "birthday dinners"
   },
   {
    "tag": "business_lunch",
-   "conclusion": "casual work lunches on the set menu",
-   "supporting_reviews": 10
+   "conclusion": "casual work lunches on the set menu"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "10",
-   "supporting_reviews": null
+   "conclusion": "10"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "30-90",
-   "supporting_reviews": null
+   "conclusion": "book ahead"
   }
  ],
  "coordinates_source": "OpenStreetMap (ODbL) position of the unique same-name venue in Paris",
@@ -128,6 +112,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3264216609",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://bombanceparis.fr/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://bombanceparis.fr/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 30 EUR"
 }

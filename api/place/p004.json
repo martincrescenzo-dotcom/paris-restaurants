@@ -15,7 +15,6 @@
   {
    "id": "experience",
    "why": "chef-driven creative tasting menus",
-   "band": "€€€€",
    "vibes": [
     "tasting menu",
     "reservations needed"
@@ -25,7 +24,6 @@
    "id": "birthday",
    "why": "birthdays and wedding anniversaries",
    "sub": "small",
-   "band": "€€€€",
    "vibes": [
     "intimate"
    ]
@@ -33,20 +31,15 @@
   {
    "id": "date-4",
    "why": "hushed intimate room suited to couples",
-   "band": "€€€€",
    "vibes": [
     "intimate",
     "cozy",
     "reservations needed"
    ]
-  },
-  {
-   "id": "date-3",
-   "why": "described as romantic by some reviewers"
   }
  ],
  "price_band": "€€€€",
- "price_band_source": "own_classification",
+ "price_band_source": "restaurant_website",
  "price_band_site": "90_plus",
  "booking_url": "https://omardhiab.com/pages/reserver",
  "booking_provider": "own_site",
@@ -59,8 +52,7 @@
  "max_group": 4,
  "noise": "quiet",
  "book_ahead": "booking recommended, book ahead",
- "kids": "kids mentioned",
- "evidence_reviews": 16,
+ "kids": "families come with kids",
  "outdoor_seating": "no",
  "opening_hours_osm": "Tu-Sa 12:30-14:00, 19:30-22:00",
  "reservation_osm": "yes",
@@ -88,38 +80,27 @@
  "evidence": [
   {
    "tag": "date_night",
-   "conclusion": "described as romantic by some reviewers",
-   "supporting_reviews": 1
+   "conclusion": "suits a romantic dinner"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthdays and wedding anniversaries",
-   "supporting_reviews": 10
+   "conclusion": "birthdays and wedding anniversaries"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 5
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "small tables / couples & 4",
-   "supporting_reviews": null
+   "conclusion": "small tables / couples & 4"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet",
-   "supporting_reviews": null
+   "conclusion": "quiet"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "booking recommended, book ahead",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "100+",
-   "supporting_reviews": null
+   "conclusion": "booking recommended, book ahead"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -127,6 +108,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1240426837",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://omardhiab.com/), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://omardhiab.com/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 168 EUR"
 }

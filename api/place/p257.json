@@ -14,7 +14,6 @@
   {
    "id": "groups-8-plus",
    "why": "birthday groups of 20 to 35",
-   "band": "€",
    "vibes": [
     "relaxed"
    ]
@@ -23,20 +22,16 @@
    "id": "birthday",
    "why": "large birthday tables served fast",
    "sub": "large",
-   "band": "€",
    "vibes": [
     "relaxed"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "relaxed"
  ],
  "max_group": 35,
  "noise": "calm",
- "evidence_reviews": 8,
  "pid": "ChIJIxE8lWNz5kcRo1QxEWMozy8",
  "cl": "arr-12",
  "maps": "https://www.google.com/maps/search/?api=1&query=Au+Cochon+Volant&query_place_id=ChIJIxE8lWNz5kcRo1QxEWMozy8",
@@ -60,28 +55,19 @@
  "evidence": [
   {
    "tag": "group_max_size",
-   "conclusion": "35",
-   "supporting_reviews": null
+   "conclusion": "35"
   },
   {
    "tag": "groups",
-   "conclusion": "large groups served fast",
-   "supporting_reviews": 3
+   "conclusion": "large groups served fast"
   },
   {
    "tag": "birthdays",
-   "conclusion": "big birthday tables",
-   "supporting_reviews": 5
+   "conclusion": "big birthday tables"
   },
   {
    "tag": "noise",
-   "conclusion": "calm",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "calm"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

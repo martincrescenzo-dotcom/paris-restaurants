@@ -10,9 +10,32 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "casual street-food creperie near Rue Blanche popular for solo stops",
+   "sub": "quick",
+   "vibes": [
+    "walk-in OK",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kid-friendly creperie appreciated by visiting families",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food",
+ "vibes": [
+  "kids OK",
+  "reservations accepted",
+  "walk-in OK"
+ ],
  "outdoor_seating": "no",
  "pid": "ChIJLWKQEghv5kcR4Iz-xv94O-M",
  "cl": "arr-9",

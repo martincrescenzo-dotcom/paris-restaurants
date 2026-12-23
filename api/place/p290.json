@@ -59,8 +59,7 @@
  "evidence": [
   {
    "tag": "groups",
-   "conclusion": "big table available, size not noted",
-   "supporting_reviews": null
+   "conclusion": "big table available, size not noted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",

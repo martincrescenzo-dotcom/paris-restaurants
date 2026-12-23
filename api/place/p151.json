@@ -14,7 +14,6 @@
   {
    "id": "business",
    "why": "recommended for lunch with colleagues",
-   "band": "€€",
    "vibes": [
     "lively",
     "quick lunch"
@@ -23,7 +22,6 @@
   {
    "id": "groups-8-plus",
    "why": "hosted groups of about 10 to 25",
-   "band": "€€",
    "vibes": [
     "lively",
     "sharing plates"
@@ -33,7 +31,6 @@
    "id": "birthday",
    "why": "birthday dinners with a candle on dessert",
    "sub": "small",
-   "band": "€€",
    "vibes": [
     "festive"
    ]
@@ -41,7 +38,6 @@
   {
    "id": "family",
    "why": "family-friendly, kids menu and high chairs, family groups welcomed",
-   "band": "€€",
    "vibes": [
     "kids OK"
    ]
@@ -49,18 +45,11 @@
   {
    "id": "date-2",
    "why": "couple dinner after the theatre",
-   "band": "€€",
    "vibes": [
     "lively"
    ]
-  },
-  {
-   "id": "date-1",
-   "why": "romantic atmosphere mentioned"
   }
  ],
- "price_band": "€€",
- "price_band_source": "own_classification",
  "booking_url": "https://bookings.zenchef.com/results?rid=357200&pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
@@ -75,10 +64,9 @@
   "sharing plates"
  ],
  "max_group": 25,
- "noise": "moderate/lively (several high-noise reports; cramped tables)",
+ "noise": "moderate/lively",
  "book_ahead": "reservations accepted",
- "kids": "kids mentioned",
- "evidence_reviews": 18,
+ "kids": "families come with kids",
  "osm_cuisine": [
   "italian"
  ],
@@ -106,48 +94,35 @@
  "evidence": [
   {
    "tag": "business_lunch",
-   "conclusion": "recommended for lunch with colleagues",
-   "supporting_reviews": 1
+   "conclusion": "recommended for lunch with colleagues"
   },
   {
    "tag": "groups",
-   "conclusion": "groups of about 10 to 25",
-   "supporting_reviews": 5
+   "conclusion": "groups of about 10 to 25"
   },
   {
    "tag": "date_night",
-   "conclusion": "romantic atmosphere mentioned",
-   "supporting_reviews": 1
+   "conclusion": "romantic atmosphere"
   },
   {
    "tag": "birthdays",
-   "conclusion": "birthday dinners with candle dessert",
-   "supporting_reviews": 4
+   "conclusion": "birthday dinners with candle dessert"
   },
   {
    "tag": "kids",
-   "conclusion": "kids mentioned",
-   "supporting_reviews": 7
+   "conclusion": "families come with kids"
   },
   {
    "tag": "group_max_size",
-   "conclusion": "25 (with children)",
-   "supporting_reviews": null
+   "conclusion": "25"
   },
   {
    "tag": "noise",
-   "conclusion": "moderate/lively (several high-noise reports; cramped tables)",
-   "supporting_reviews": null
+   "conclusion": "moderate/lively"
   },
   {
    "tag": "booking_lead_time",
-   "conclusion": "reservations accepted",
-   "supporting_reviews": null
-  },
-  {
-   "tag": "price_band_eur",
-   "conclusion": "20-30",
-   "supporting_reviews": null
+   "conclusion": "reservations accepted"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
@@ -155,6 +130,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1980680438",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://maisonpinsa.com), read 2026-12-22",
+ "website_signals_source": "the restaurant's own website (https://maisonpinsa.com), read 2026-12-24",
  "price_basis": null
 }

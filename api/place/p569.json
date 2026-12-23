@@ -16,7 +16,6 @@
   {
    "id": "business",
    "why": "quiet room used for work lunches and a small work group",
-   "band": "€",
    "vibes": [
     "cozy",
     "quick lunch"
@@ -24,22 +23,18 @@
   },
   {
    "id": "family",
-   "why": "family sharing platters; parents bring kids",
-   "band": "€",
+   "why": "family sharing platters, parents bring kids",
    "vibes": [
     "cozy",
     "quick lunch"
    ]
   }
  ],
- "price_band": "€",
- "price_band_source": "own_classification",
  "vibes": [
   "cozy",
   "quick lunch"
  ],
  "noise": "quiet, zen, light music",
- "evidence_reviews": 3,
  "osm_cuisine": [
   "sushi"
  ],
@@ -74,13 +69,11 @@
  "evidence": [
   {
    "tag": "business",
-   "conclusion": "used for work lunches and remote work",
-   "supporting_reviews": 3
+   "conclusion": "used for work lunches and remote work"
   },
   {
    "tag": "noise",
-   "conclusion": "quiet, zen, light music",
-   "supporting_reviews": null
+   "conclusion": "quiet, zen, light music"
   }
  ],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
