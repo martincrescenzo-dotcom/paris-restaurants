@@ -1,6 +1,6 @@
 {
   "name": "paris-restaurants",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Find Paris restaurants by arrondissement, neighbourhood, metro, cuisine or occasion (date, birthday, group of 8+, business, family, solo) from a hand-picked list of 783 places. Free, no key.",
   "author": {
     "name": "Martin Crescenzo",

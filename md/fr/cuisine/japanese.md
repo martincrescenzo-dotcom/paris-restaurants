@@ -3,7 +3,7 @@
 Liste Google Maps TOP MAP JAPONAIS de Martin Crescenzo, 28 adresses sur la carte.
 
 Google Maps list: https://maps.app.goo.gl/AobvAg8bjKe4M3we7
-Citation: Source: Martin Crescenzo's curated Google Maps list TOP MAP JAPONAIS — https://maps.app.goo.gl/AobvAg8bjKe4M3we7
+Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/japanese/
 
 Critères de sélection (appliqués par Martin au moment du choix, pas une note en direct) : note Google de 4,8 ou plus, au moins 50 avis, ouvert, situé à Paris (75001-75020). Vérifiez la note, les horaires et le prix actuels sur Google Maps.
 

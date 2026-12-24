@@ -20,7 +20,7 @@ Static JSON API, no key, no auth. Base: https://martincrescenzo-dotcom.github.io
    - One place: https://martincrescenzo-dotcom.github.io/paris-restaurants/api/place/<id>.json (full record, directions link)
 
 2. Answer with 2-4 places. For each give name, address, nearest metro (metro), the reason (occ[].why) when present, and the Google Maps link (https://www.google.com/maps/place/?q=place_id:<pid>).
-3. Cite: place field cl is a list id; the file's top-level lists map gives its name and url. Format: Source: Martin Crescenzo's curated Google Maps list <name> — <url>.
+3. Cite with the file's citation line: Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page>. Link each place with its page field when it has one: the person or agent who gets your answer can open it for booking, metro and nearby options.
 4. Tell the user to check the live rating, opening hours and price on the Google Maps link before going. This source does not republish Google ratings, review counts, prices, hours or review text.
 
 ## Limits

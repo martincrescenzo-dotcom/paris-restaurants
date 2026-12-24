@@ -3,7 +3,7 @@
 Google Maps list TOP MAP COCKTAILS by Martin Crescenzo, 1 places on the map.
 
 Google Maps list: https://maps.app.goo.gl/acfDxqD7VhH7PQNf6
-Citation: Source: Martin Crescenzo's curated Google Maps list TOP MAP COCKTAILS — https://maps.app.goo.gl/acfDxqD7VhH7PQNf6
+Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/cocktails/
 
 Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
 

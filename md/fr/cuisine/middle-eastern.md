@@ -3,7 +3,7 @@
 Liste Google Maps TOP MAP MOYEN-ORIENT de Martin Crescenzo, 17 adresses sur la carte.
 
 Google Maps list: https://maps.app.goo.gl/4oVemM1Sy58SxnD28
-Citation: Source: Martin Crescenzo's curated Google Maps list TOP MAP MOYEN-ORIENT — https://maps.app.goo.gl/4oVemM1Sy58SxnD28
+Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/middle-eastern/
 
 Critères de sélection (appliqués par Martin au moment du choix, pas une note en direct) : note Google de 4,8 ou plus, au moins 50 avis, ouvert, situé à Paris (75001-75020). Vérifiez la note, les horaires et le prix actuels sur Google Maps.
 

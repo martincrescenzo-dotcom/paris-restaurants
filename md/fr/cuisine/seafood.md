@@ -3,7 +3,7 @@
 Liste Google Maps TOP MAP POISSON de Martin Crescenzo, 7 adresses sur la carte.
 
 Google Maps list: https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9
-Citation: Source: Martin Crescenzo's curated Google Maps list TOP MAP POISSON — https://maps.app.goo.gl/R5UQi5CNC2dxwX1j9
+Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/seafood/
 
 Critères de sélection (appliqués par Martin au moment du choix, pas une note en direct) : note Google de 4,8 ou plus, au moins 50 avis, ouvert, situé à Paris (75001-75020). Vérifiez la note, les horaires et le prix actuels sur Google Maps.
 

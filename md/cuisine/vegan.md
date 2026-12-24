@@ -3,7 +3,7 @@
 Google Maps list TOP MAP VEGAN by Martin Crescenzo, 9 places on the map.
 
 Google Maps list: https://maps.app.goo.gl/sR3n5po1Jz7Kcr826
-Citation: Source: Martin Crescenzo's curated Google Maps list TOP MAP VEGAN — https://maps.app.goo.gl/sR3n5po1Jz7Kcr826
+Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/vegan/
 
 Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
 

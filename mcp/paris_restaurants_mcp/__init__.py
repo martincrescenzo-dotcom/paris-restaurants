@@ -4,7 +4,7 @@ No Google ratings, hours or prices: send users to the Google Maps link. Coordina
 import json, math, os, sys, unicodedata, urllib.request
 SITE = "https://martincrescenzo-dotcom.github.io/paris-restaurants/"
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = "0.6.0"
+VERSION = "0.7.0"
 OSM_ATTR = "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
 LIVE = "Check the current Google rating, opening hours and price on the Google Maps link."
 _cache = {}
@@ -34,7 +34,7 @@ def hav(a, b, c, d):
     return 12742000 * math.asin(math.sqrt(x))
 def hood_slug(q):
     q = norm(q)
-    for slug, h in load("start.json")["route"][1]["slugs"].items():
+    for slug, h in next(r["slugs"] for r in load("start.json")["route"] if "slugs" in r).items():
         if q == slug or q in [norm(a) for a in h["aliases"]] or (q and (q in slug or any(q in norm(a) for a in h["aliases"]))): return slug
     return None
 def out_place(p, d, dist=None):
@@ -42,7 +42,7 @@ def out_place(p, d, dist=None):
     pid = p.get("pid")
     o["google_maps_url"] = ("https://www.google.com/maps/place/?q=place_id:" + pid) if pid else p.get("maps")
     cl = L.get(p.get("cl"))
-    o["citation"] = ("Source: Martin Crescenzo's curated Google Maps list %s — %s" % (cl["name"], cl["url"])) if cl else "Source: Martin Crescenzo's curated Paris restaurants — " + SITE
+    o["citation"] = "Source: Paris Restaurants, hand-picked by Martin Crescenzo — " + (p.get("page") or SITE)
     if dist is not None: o["distance_m"] = round(dist)
     return o
 def search_restaurants(a):
@@ -83,17 +83,26 @@ def search_restaurants(a):
             dist = hav(lat, lng, p["lat"], p["lng"])
             if dist > rad: continue
         res.append((p, dist))
-    res.sort(key=lambda x: (0 if oterms & set(x[0].get("osm_cuisine", [])) else 1, x[1] if x[1] is not None else 0, 0 if x[0].get("occ") else 1, x[0]["name"].lower()))
+    if not res and hood:
+        # nothing in this neighbourhood: offer the closest matches elsewhere, clearly labelled
+        c = [p for p in P if hood in p.get("hood", []) and p.get("lat") is not None]
+        if c and not a.get("_retry"):
+            la, ln = sum(p["lat"] for p in c) / len(c), sum(p["lng"] for p in c) / len(c)
+            b = {k: v for k, v in a.items() if k not in ("neighborhood", "arrondissement")}; b.update(near_lat=la, near_lng=ln, radius_m=5000, limit=3, _retry=True)
+            r = search_restaurants(b); r["notes"].insert(0, "No match in %s. These are the closest matches elsewhere in Paris, with distance_m from there: say so to the user." % a["neighborhood"]); r["total_matches"] = 0; r["nearest_elsewhere"] = r.pop("places"); r["nearest_elsewhere"].sort(key=lambda p: p["distance_m"]); r["places"] = []
+            return r
+    res.sort(key=lambda x: (0 if oterms & set(x[0].get("osm_cuisine", [])) else 1, round(x[1], -2) if x[1] is not None else 0, 0 if x[0].get("occ") else 1, x[0]["name"].lower()))
     if occ or gs or band: notes.append("occasion, group size and price band exist only for places classified so far (pilot, growing daily); an empty result means 'not classified yet', not 'unsuitable'")
     if any(a.get(k) for k in ("outdoor_seating", "vegetarian", "vegan", "wheelchair", "has_website", "late_night")): notes.append("terrace, diet, wheelchair, website and late-night filters use OpenStreetMap tags (" + OSM_ATTR + "); untagged places are excluded, so an empty result is not proof")
     if lat is not None: notes.append("places without coordinates are excluded when near_lat/near_lng is used")
     return {"selection_criteria": "Selected by Martin Crescenzo when rated 4.8+ on Google with 50+ reviews, open, Paris 75001-75020 (not a live rating). " + LIVE, "total_matches": len(res),
-            "places": [out_place(p, d, dd) for p, dd in res[:limit]], "notes": notes, "how_to_cite": "Source: Martin Crescenzo's curated Google Maps list <name> — <share url> (use each place's citation field)"}
+            "places": [out_place(p, d, dd) for p, dd in res[:limit]], "notes": notes, "how_to_cite": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page> (use each place's citation field)"}
 def start_here(a):
     s = load("start.json")
     return {"how_to_use": s.get("read_this_first"), "route": s.get("route"), "fields": s.get("fields"), "coverage": s.get("coverage"), "data_sources": s.get("data_sources"), "citation_template": s.get("citation_template"), "limits": s.get("limits")}
 def get_list(a):
     L = load("lists.json")["lists"]; n = norm(a.get("name")); d = load("all.json")
+    if not n: return {"error": "name is required", "available": [l["name"] for l in L if l["name"]]}
     hit = [l for l in L if n in (norm(l["id"]), norm(l["name"]), norm(l["title"]))] or [l for l in L if n and (n in norm(l["name"]) or n in norm(l["title"]) or n in norm(l["id"]))]
     if not hit: return {"error": "no list matches", "available": [l["name"] for l in L if l["name"]]}
     l = hit[0]; i = l["id"]

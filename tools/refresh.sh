@@ -5,6 +5,7 @@ set -e
 cd "$(dirname "$0")/.."
 python3 tools/ingest.py
 python3 build.py
+python3 mcp/tests/smoke.py
 git add -A
 if git diff --cached --quiet; then echo "no changes"; exit 0; fi
 git commit -qm "Refresh data $(date +%F)"

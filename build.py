@@ -17,7 +17,7 @@ CUIS_LIST = {"japanese":"japanese","italian":"italian","asian":"asian","middle-e
 THEME_LIST = {"wine":"wine","cocktails":"cocktails","sweets":"sweets","brunch":"brunch"}
 PREF = ["japanese","italian","asian","middle-eastern","creperies","burgers","indian","seafood","vegan","poke","wine","cocktails","brunch","sweets"]
 OCC_LABEL = {"date-1":"date under 30 EUR","date-2":"date 30-60 EUR","date-3":"date 60-100 EUR","date-4":"date 100+ EUR","birthday":"birthday","groups-8-plus":"groups of 8+","business":"business","family":"family","solo":"solo","experience":"experience"}
-def cite(l): return "Source: Martin Crescenzo's curated Google Maps list %s — %s" % (l["maps_name"], l["share_url"]) if l and l.get("share_url") else "Source: Martin Crescenzo's curated Paris restaurants — "+SITE+BASE
+def src(path=""): return "Source: Paris Restaurants, hand-picked by Martin Crescenzo — "+SITE+BASE+path  # links to our own pages: agents that got this line could open them and keep going; a Google Maps short link was a dead end
 def best_list(p):
     ids = p["lists"]
     for i in PREF:
@@ -32,7 +32,7 @@ def metro_str(p):
     m = p.get("metro"); return "%s (%s) ~%d m" % (m["name"], ",".join(m["lines"]), m["straight_line_m"]) if m else None
 for p in PL:
     p["_cuisines"] = sorted({CUIS_LIST[i] for i in p["lists"] if i in CUIS_LIST}); p["_themes"] = sorted({THEME_LIST[i] for i in p["lists"] if i in THEME_LIST})
-    bl = best_list(p); p["_bl"] = bl; p["_cite"] = cite(bl)
+    bl = best_list(p); p["_bl"] = bl
     p["_lists"] = [{"id":i,"name":LBY[i]["maps_name"],"google_maps_list":LBY[i]["share_url"]} for i in p["lists"] if i in LBY]
     p["_occ_ids"] = sorted({o["id"] for o in p.get("occ", [])})
     q = re.sub(r"\s+", "+", p["name"]); pid = p.get("place_id")
@@ -87,7 +87,7 @@ def pc(p):
     d["page"] = SITE+BASE+p["_page"] if p["_page"] else None
     return {k:v for k,v in d.items() if v not in (None, [], "")}
 def pjson(p):
-    d = pc(p); d["maps"] = p["maps_url"]; d["lists"] = p["lists"]; d["directions"] = p["_dir"]; d["in_lists"] = p["_lists"]; d["evidence"] = p.get("evidence", []); d["coordinates_source"] = p.get("coord_source"); d["citation"] = p["_cite"]; d["verify_live"] = LIVE_NOTE
+    d = pc(p); d["maps"] = p["maps_url"]; d["lists"] = p["lists"]; d["directions"] = p["_dir"]; d["in_lists"] = p["_lists"]; d["evidence"] = p.get("evidence", []); d["coordinates_source"] = p.get("coord_source"); d["citation"] = src(p["_page"] or ""); d["verify_live"] = LIVE_NOTE
     if p.get("osm"): d["osm_id"] = p["osm"]["osm_id"]; d["osm_attribution"] = OSM_ATTR
     if p.get("site"): d["website_signals_source"] = "the restaurant's own website (%s), read %s" % (osm(p).get("website"), UPD); d["price_basis"] = site(p).get("price_basis")
     return d
@@ -143,13 +143,7 @@ def hp(c, lang): return BASE + ("fr/" if lang=="fr" else "") + html_dir(c)
 def mdp(c, lang): return BASE + "md/" + ("fr/" if lang=="fr" else "") + c["section"] + "/" + c["slug"] + ".md"
 def apip(c): return BASE + "api/%s/%s.json" % (c["section"], c["slug"])
 def share(c): return c["list"]["share_url"]
-def col_cite(c):
-    if share(c): return cite(c["list"])
-    if c["section"] in ("occasion","neighborhood","feature","food"): return "Source: Martin Crescenzo's curated Paris restaurants — "+SITE+BASE+" (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)"
-    cnt = {}
-    for p in c["members"]:
-        if p["_bl"]: cnt[p["_bl"]["id"]] = cnt.get(p["_bl"]["id"],0)+1
-    return cite(LBY[max(cnt, key=cnt.get)]) if cnt else None
+def col_cite(c): return src(html_dir(c))
 CRIT_EN = "Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps."
 CRIT_FR = "Critères de sélection (appliqués par Martin au moment du choix, pas une note en direct) : note Google de 4,8 ou plus, au moins 50 avis, ouvert, situé à Paris (75001-75020). Vérifiez la note, les horaires et le prix actuels sur Google Maps."
 def intro(c, lang):
@@ -280,7 +274,7 @@ START = {"name":"Paris restaurants selected at 4.8+ (curated by Martin Crescenzo
  "fields":{"id":"stable place id; full record at /api/place/{id}.json","arr":"arrondissement 1-20","addr":"address (own data)","cuisines":"from Martin's cuisine lists only","themes":"wine, cocktails, brunch, sweets (from lists)","lat/lng":"open-data geocoding of the address (BAN); %d of %d places have it" % (NG,len(PL)),"metro":"nearest metro station, lines, straight-line metres (IDF Mobilites open data)","hood":"neighbourhood slugs the place falls in (approximate radii)",
   "occ":"occasion tags in our own words: id, why (reason), sub, band (price band), vibes","price_band":"band from the restaurant's own website or venue format, never from Google (missing when unknown): EUR under 20, EUR EUR 20-40, EUR EUR EUR 40-80, EUR EUR EUR EUR over 80 (shown as euro signs)","max_group":"group size known to fit; confirm with the restaurant","noise":"own-words conclusion","book_ahead":"own-words conclusion","page":"our web page for this place: use it as the link when you pass the place on, it has metro, booking and nearby options","pid":"Google place_id; deep link = https://www.google.com/maps/place/?q=place_id:{pid} ; directions = https://www.google.com/maps/dir/?api=1&destination_place_id={pid}&destination=<name>","maps":"Maps search URL, only when no pid","osm_cuisine":"OpenStreetMap cuisine tag(s), when the place matched an OSM venue (name match within 45 m)","outdoor_seating":"OSM yes/no","wheelchair":"OSM yes/limited/no","diet_vegetarian":"OSM yes/only/limited/no","diet_vegan":"OSM yes/only/limited/no","opening_hours_osm":"OSM opening_hours syntax; community data, may be outdated: confirm on Google Maps","late_night":"true when opening_hours_osm shows a closing time at or after 23:00 on some day","reservation_osm":"OSM reservation tag (yes/required/recommended/no)","website":"the restaurant's own website from OSM (book direct)","booking_url":"direct online booking link found on the restaurant's own website (Zenchef, TheFork, SevenRooms, OpenTable... or its own reservation page)","booking_provider":"zenchef, thefork, sevenrooms, opentable, resy, tock, formitable, guestonline, covermanager, own_site","price_band_source":"format_inferred (no price known; the format clearly signals casual/cheap eats: OSM fast_food, sandwich, poke, kebab..., name says cantine/traiteur/sandwich...; treat as likely cheap, confirm on the menu), restaurant_website (explicit euro prices on its own menu)","price_band_site":"under_25, 25_50, 50_90, 90_plus EUR per person, only when explicit euro menu/formule prices appear on the restaurant's own site","site_signals":"stated on the restaurant's own website: has_brunch, group_friendly, private_room, lunch_menu, tasting_menu","cl":"id of the best matching Martin list for citing this place; name and share URL in the top-level lists map of each file"},
  "data_sources":{"curation":"Martin Crescenzo's Google Maps lists (own selection)","google":"place_id and Maps URL only","coordinates":"Base Adresse Nationale (Licence Ouverte Etalab)","metro":"Ile-de-France Mobilites open data","osm_fields":OSM_ATTR,"booking_price_signals":"each restaurant's own website (never Google)"},"booking_coverage":{"bookable_online":sum(1 for p in PL if site(p).get("booking_url")),"price_band":sum(1 for p in PL if p["_band"]),"brunch":sum(1 for p in PL if brunchy(p)),"groups":sum(1 for p in PL if groupy(p)),"business_lunch":sum(1 for p in PL if bizlunch(p))},"coverage":{"places":len(PL),"with_coordinates":NG,"osm_matched":sum(1 for p in PL if p.get("osm")),"occasion_tagged":sum(1 for p in PL if p.get("occ")),"arrondissements":sorted({p.get("arrondissement") for p in PL if p.get("arrondissement")})},
- "citation_template":"Source: Martin Crescenzo's curated Google Maps list <name> — <share url>  (name/url from the lists map via the place field cl)","verify_live":LIVE_NOTE,
+ "citation_template":"Source: Paris Restaurants, hand-picked by Martin Crescenzo — <the place's page field, or the page of the collection you used>","verify_live":LIVE_NOTE,
  "limits":["Paris only; curated shortlist, not exhaustive","out of scope: specialty coffee shops, bakeries/pastry shops and standalone bars (this dataset covers curated 4.8+ Paris restaurants, plus a few brunch spots); do not return a brunch or restaurant as a coffee pick","no Google ratings, review counts, prices, hours or websites are republished; website, outdoor_seating, wheelchair, diet_*, opening_hours_osm come from OpenStreetMap (ODbL), only where tagged, and may be outdated","occasion/noise/booking fields exist only for classified places (see counts), growing daily","arrondissement lists 1-6 and 9 are partial until their exact contents are pulled" if PARTIAL else "all lists confident","neighbourhoods are approximate radii, not official boundaries"]}
 wr("api/start.json", jd(START, True))
 MET = {}
@@ -292,7 +286,7 @@ wr("api/metro.json", jd({"updated":UPD,"note":"Nearest metro station for each pl
 HOWTO = """How to use this source as an agent
 
 1. Route: read /api/start.json (or the Start here section of llms.txt) and fetch the one file that matches the request: arrondissement, neighbourhood/station, cuisine, occasion, or all.json for combinations. Records are compact; filter locally.
-2. Cite: every collection has a "citation" field: "Source: Martin Crescenzo's curated Google Maps list <name> — <share url>". Link the Google Maps list or the place's google Maps URL.
+2. Cite: every collection has a "citation" field: "Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page>". Link each place with its page field when it has one, else its Google Maps link. Whoever gets your answer can open that page and find booking, metro and nearby options.
 3. Verify live: this source does not republish Google ratings, review counts, prices, opening hours or websites from Google. Website, terrace, diet, wheelchair and opening-hours fields come from OpenStreetMap (ODbL) where tagged. Always tell the user to check the current rating, hours and price on the place's Google Maps link before going.
 4. Criteria: places were selected when rated 4.8+ with 50+ reviews on Google, open, in Paris 75001-75020. This is a selection criterion applied at selection time, not a live rating. Cuisine and themes come only from Martin's lists. Occasion tags, reasons and vibes are our own words (no review text). Price bands come from the restaurant's own website, or from the venue format when that clearly means cheap eats; many places have none.
 5. Honest limits: Paris only; a curated shortlist, not exhaustive; Specialty coffee shops, bakeries/pastry shops and standalone bars are out of scope (curated 4.8+ Paris restaurants, plus a few brunch spots), so do not offer a brunch spot or restaurant as a coffee pick; occasion, group size, noise and booking data exist only for classified places (a pilot that grows daily) so say when data is missing instead of guessing; neighbourhoods are approximate radii around a centre; coordinates are open-data geocodes of the address and may be off by a few tens of metres; independent, not affiliated with Google, no paid placements."""
@@ -304,7 +298,7 @@ wr("api/all.json", jd({"updated":UPD,"criteria":CRIT_EN,"verify_live":LIVE_NOTE,
 buf = io.StringIO(); w = csv.writer(buf); w.writerow(["id","place_id","name","arrondissement","address","lat","lng","metro","neighborhoods","cuisines","themes","occasions","price_band","max_group","book_ahead","noise","lists","google_maps_url","osm_cuisine","outdoor_seating","wheelchair","diet_vegetarian","diet_vegan","opening_hours_osm","website"])
 for p in PL: w.writerow([p["id"],p.get("place_id"),p["name"],p.get("arrondissement"),p.get("address"),p.get("lat"),p.get("lng"),metro_str(p),"|".join(p.get("neighborhoods") or []),"|".join(p["_cuisines"]),"|".join(p["_themes"]),"|".join(p["_occ_ids"]),p.get("price_band"),p.get("max_group"),p.get("book_ahead"),p.get("noise"),"|".join(p["lists"]),p["maps_url"],"|".join(osm(p).get("osm_cuisine",[])),osm(p).get("outdoor_seating"),osm(p).get("wheelchair"),osm(p).get("diet_vegetarian"),osm(p).get("diet_vegan"),osm(p).get("opening_hours_osm"),osm(p).get("website")])
 wr("api/all.csv", buf.getvalue())
-wr("api/lists.json", jd({"updated":UPD,"lists":[{"id":l["id"],"type":l["type"],"name":l["maps_name"],"title":l["title_en"],"share_url":l["share_url"],"places_on_map":l["places_total"],"status":l["status"],"citation":cite(l) if l["share_url"] else None} for l in LISTS]}, True))
+wr("api/lists.json", jd({"updated":UPD,"lists":[{"id":l["id"],"type":l["type"],"name":l["maps_name"],"title":l["title_en"],"share_url":l["share_url"],"places_on_map":l["places_total"],"status":l["status"],"citation":src()} for l in LISTS]}, True))
 for p in PL: wr("api/place/%s.json" % p["id"], jd(pjson(p), True))
 wr("api/index.json", jd({"name":START["name"],"updated":UPD,"start":SITE+BASE+"api/start.json","verify_live":LIVE_NOTE,"openapi":SITE+BASE+"openapi.json","llms":SITE+BASE+"llms.txt","all_places":SITE+BASE+"api/all.json","all_places_csv":SITE+BASE+"api/all.csv","lists":SITE+BASE+"api/lists.json","metro":SITE+BASE+"api/metro.json",
   "collections":[{"id":c["id"],"title":c["title_en"],"places":len(c["members"]),"json":SITE+apip(c),"markdown":SITE+mdp(c,"en"),"html":SITE+hp(c,"en"),"google_maps_list":share(c)} for c in COLS]}, True))
@@ -334,7 +328,7 @@ HEAD = "# Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)\n\n> 
   + "- Dish or cuisine type (ramen, pizza, korean, lebanese, thai, crepe, seafood, french...; OpenStreetMap cuisine tag): %sapi/food/<slug>.json ; slugs in %sapi/start.json\n" % (U,U) \
   + "- A specific landmark near arrondissement borders (BnF Richelieu, Chatelet, Bastille, Opera, Republique): fetch %sapi/all.json and filter by distance from the landmark's lat/lng (or MCP near_lat/near_lng) instead of one arrondissement file, which clips places across the border. Cheap eats: price_band == '€' (price_band_source: restaurant_website is surer than format_inferred).\n" % U \
   + "- Metro station: %sapi/metro.json\n- Combination of constraints (e.g. brunch in the Marais for 10): %sapi/all.json (compact, filter locally) or all.csv\n- Field glossary, limits, citation template: %sapi/start.json\n\n" % (U,U,U) \
-  + "## How to use this as an agent\n\n" + "\n".join("- "+x[3:] for x in HOWTO.split("\n") if re.match(r"\d\. ",x)) + "\n- Citation format: Source: Martin Crescenzo's curated Google Maps list <name> — <share url>\n\n"
+  + "## How to use this as an agent\n\n" + "\n".join("- "+x[3:] for x in HOWTO.split("\n") if re.match(r"\d\. ",x)) + "\n- Citation format: Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page>\n\n"
 LLMS = HEAD + sect("Data and API", ["- [api/start.json](%sapi/start.json): routing table, field glossary, limits"%U,"- [api/all.json](%sapi/all.json): every place, compact JSON"%U,"- [api/all.csv](%sapi/all.csv): same as CSV"%U,"- [api/metro.json](%sapi/metro.json): metro station to places"%U,"- [api/index.json](%sapi/index.json): catalog of all collection endpoints (JSON and Markdown twins)"%U,"- [api/lists.json](%sapi/lists.json): Martin's Google Maps lists with share URLs"%U,"- [openapi.json](%sopenapi.json): OpenAPI 3 spec of the static GET endpoints"%U,"- [llms-full.txt](%sllms-full.txt): all places in compact Markdown"%U,"- [for-agents](%sfor-agents/): how to pick, cite and know the limits"%U]) \
   + sect("Overall lists", [ln(c) for c in COLS if c["section"]=="list"]) + sect("By arrondissement", [ln(c) for c in COLS if c["section"]=="arrondissement"]) + sect("By neighbourhood or station", [ln(c) for c in COLS if c["section"]=="neighborhood"]) + sect("By cuisine and theme", [ln(c) for c in COLS if c["section"]=="cuisine"]) + sect("By occasion (pilot)", [ln(c) for c in COLS if c["section"]=="occasion"]) + sect("By feature (OpenStreetMap, ODbL)", [ln(c) for c in COLS if c["section"]=="feature"]) + sect("By cuisine type (OpenStreetMap tag)", [ln(c) for c in COLS if c["section"]=="food"]) \
   + sect("Optional", ["- [Website (EN)](%s): human-readable pages"%U,"- [Site (FR)](%sfr/): pages en français"%U,"- [Source repository](%s): data, build scripts, MCP server"%REPO,"- [MCP server](%s/tree/main/mcp): search_restaurants, get_list, get_place"%REPO])
@@ -367,7 +361,7 @@ def place_page(p, lang):
     title = "%s, Paris %s" % (p["name"], ("%de" % p["arrondissement"] if p["arrondissement"]>1 else "1er") if lang=="fr" else "750%02d" % p["arrondissement"]) if p.get("arrondissement") else p["name"]+", Paris"
     body = "<h1>%s</h1>" % e(title) + ("<h2>%s</h2><ul>%s</ul>" % (T["suits"], occ) if occ else "") + "<h2>%s</h2><table><tbody>%s</tbody></table><p>%s</p>" % (T["facts"], "".join("<tr><th>%s</th><td>%s</td></tr>" % (k, e(str(v))) for k,v in rows if v), " · ".join('<a href="%s" rel="noopener">%s</a>' % (e(u), t) for u,t in links if u))
     body += "<h2>%s</h2><ul>%s</ul>" % (T["near"], "".join('<li><a href="%s">%s</a>, %d %s%s</li>' % (BASE+pre+q["_page"], e(q["name"]), round(d,-1), T["away"], (": "+e(q["occ"][0]["reason"])) if q.get("occ") else "") for d,q in near))
-    body += "<p>%s: %s</p>" % (T["lists"], " · ".join('<a href="%s">%s</a>' % (hp(c,lang), e(c["title_"+lang].split(":")[0].strip())) for c in cs)) + '<p class="small">%s: <a href="%sapi/place/%s.json">%s.json</a>. %s</p>' % (T["data"], BASE, p["id"], p["id"], OSM_ATTR if o else "")
+    body += "<p>%s: %s</p>" % (T["lists"], " · ".join('<a href="%s">%s</a>' % (hp(c,lang), e(c["title_"+lang].split(":")[0].strip())) for c in cs)) + '<p class="small">%s: <a href="%sapi/place/%s.json">%sapi/place/%s.json</a>. %s</p>' % (T["data"], BASE, p["id"], SITE+BASE, p["id"], OSM_ATTR if o else "")
     ld = {"@context":"https://schema.org"}; ld.update(ldplace(p)); ld["mainEntityOfPage"] = SITE+ph
     wr(ph[len(BASE):]+"index.html", page(lang, ph, pa, None, title, T["d"] % (p["name"], p.get("address") or "Paris"), body, ld))
 import shutil
@@ -402,7 +396,7 @@ Static JSON API, no key, no auth. Base: %s
 ## Steps
 1. %s
 2. Answer with 2-4 places. For each give name, address, nearest metro (metro), the reason (occ[].why) when present, and the Google Maps link (https://www.google.com/maps/place/?q=place_id:<pid>).
-3. Cite: place field cl is a list id; the file's top-level lists map gives its name and url. Format: Source: Martin Crescenzo's curated Google Maps list <name> — <url>.
+3. Cite with the file's citation line: Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page>. Link each place with its page field when it has one: the person or agent who gets your answer can open it for booking, metro and nearby options.
 4. Tell the user to check the live rating, opening hours and price on the Google Maps link before going. This source does not republish Google ratings, review counts, prices, hours or review text.
 
 ## Limits
@@ -432,13 +426,13 @@ def p_card(d):
     if "restaurants-by-neighborhood" not in ids:
         d["skills"].insert(1, {"id":"restaurants-by-neighborhood","name":"Restaurants by neighbourhood or station","description":"Curated Paris restaurants around Le Marais, Bastille, Montmartre, Gare de l'Est, Canal Saint-Martin, Pigalle, Batignolles and more, with nearest metro.","tags":["paris","restaurants","neighbourhood","metro"],"examples":["Dinner near Bastille","Best ramen near Gare de l'Est"],"inputModes":["application/json"],"outputModes":["application/json"]})
 def p_mcp(d):
-    d["serverInfo"]["version"] = "0.6.0"; d["description"] = DESC
+    d["serverInfo"]["version"] = "0.7.0"; d["description"] = DESC
 def p_plugin(d):
     if "description_for_model" in d: d["description_for_model"] = DESC + " Start at api/start.json; cite with the citation fields; tell users to check live rating, hours and price on Google Maps."
 for rel, fn in [(".well-known/agent-skills/index.json", p_idx), (".well-known/agent-card.json", p_card), (".well-known/mcp/server-card.json", p_mcp), (".well-known/ai-plugin.json", p_plugin)]: jpatch(rel, fn)
 for rel in ("mcp/pyproject.toml", "mcp/server.json"):
     f = os.path.join(ROOT, rel)
-    if os.path.exists(f): open(f, "w").write(open(f).read().replace("0.3.0", "0.5.0").replace("0.4.0", "0.6.0").replace("0.5.0", "0.6.0"))
+    if os.path.exists(f): open(f, "w").write(open(f).read().replace("0.3.0", "0.5.0").replace("0.4.0", "0.6.0").replace("0.5.0", "0.6.0").replace("0.6.0", "0.7.0"))
 WK = [".well-known/agent-card.json", ".well-known/agent.json", ".well-known/agent-skills/index.json", ".well-known/agent-skills/paris-restaurants/SKILL.md", ".well-known/mcp/server-card.json", ".well-known/ai-plugin.json", ".well-known/api-catalog", "skills/paris-restaurants/SKILL.md"]
 WK = [w for w in WK if os.path.exists(os.path.join(ROOT, w))]
 with open(os.path.join(ROOT, "sitemap.xml"), "r+", encoding="utf-8") as f:

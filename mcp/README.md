@@ -7,7 +7,7 @@ Tools
 - `get_list(name)` returns a Google Maps list (e.g. "TOP MAP 11 ARRT") with its public share URL and places.
 - `get_place(id_or_name)`
 
-Always cite as: Source: Martin Crescenzo's curated Google Maps list <name> — <share url>.
+Always cite as: Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page> (each result has its own citation line).
 
 Install and run (no clone needed)
 ```

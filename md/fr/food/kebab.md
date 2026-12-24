@@ -2,7 +2,7 @@
 
 Adresses des listes de Martin, filtrées sur un tag OpenStreetMap (OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright). Les données OSM peuvent être incomplètes ou datées.
 
-Citation: Source: Martin Crescenzo's curated Paris restaurants — https://martincrescenzo-dotcom.github.io/paris-restaurants/ (per place: field cl = list id, see lists map; citation: Source: Martin Crescenzo's curated Google Maps list <name> — <url>)
+Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/food/kebab/
 
 Critères de sélection (appliqués par Martin au moment du choix, pas une note en direct) : note Google de 4,8 ou plus, au moins 50 avis, ouvert, situé à Paris (75001-75020). Vérifiez la note, les horaires et le prix actuels sur Google Maps.
 

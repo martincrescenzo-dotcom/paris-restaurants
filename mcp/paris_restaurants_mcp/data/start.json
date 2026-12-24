@@ -514,7 +514,7 @@
    20
   ]
  },
- "citation_template": "Source: Martin Crescenzo's curated Google Maps list <name> — <share url>  (name/url from the lists map via the place field cl)",
+ "citation_template": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — <the place's page field, or the page of the collection you used>",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "limits": [
   "Paris only; curated shortlist, not exhaustive",
