@@ -6,6 +6,8 @@ cd "$(dirname "$0")/.."
 python3 tools/ingest.py
 python3 build.py
 python3 mcp/tests/smoke.py
+# the published install command must work from this folder too
+printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}' | PARIS_RESTAURANTS_OFFLINE=1 timeout 120 uvx --no-cache --from ./mcp paris-restaurants-mcp | grep -q '"serverInfo"' || { echo "install test failed"; exit 1; }
 git add -A
 if git diff --cached --quiet; then echo "no changes"; exit 0; fi
 git commit -qm "Refresh data $(date +%F)"

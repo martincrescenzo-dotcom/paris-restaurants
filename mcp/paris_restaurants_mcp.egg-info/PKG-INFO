@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: paris-restaurants-mcp
+Version: 0.7.0
+Summary: MCP server: well-rated Paris restaurants (Google 4.8+) from Martin Crescenzo's curated Google Maps lists, with price, coordinates, tags and citation lines
+Project-URL: Homepage, https://martincrescenzo-dotcom.github.io/paris-restaurants/
+Project-URL: Repository, https://github.com/martincrescenzo-dotcom/paris-restaurants
+Keywords: mcp,paris,restaurants,google-maps,llms
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# paris-restaurants-mcp
+
+Stdio MCP server (Python stdlib only, no dependencies) over Martin Crescenzo's curated Paris restaurant lists (places selected at Google 4.8+ with 50+ reviews, open, Paris 75001-75020). Independent, not affiliated with Google. It does not return ratings, hours or prices: users should check those on the Google Maps link.
+
+Tools
+- `search_restaurants(arrondissement, cuisine, themes, near_lat, near_lng, radius_m, query, limit)` returns places with Maps link, cuisines/themes, the Google Maps lists they belong to and a citation line.
+- `get_list(name)` returns a Google Maps list (e.g. "TOP MAP 11 ARRT") with its public share URL and places.
+- `get_place(id_or_name)`
+
+Always cite as: Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page> (each result has its own citation line).
+
+Install and run (no clone needed)
+```
+uvx --from "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp" paris-restaurants-mcp
+# or
+pip install "git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp"
+```
+
+Claude Desktop (`claude_desktop_config.json`) / Cursor (`.cursor/mcp.json`)
+```
+{"mcpServers":{"paris-restaurants":{"command":"uvx","args":["--from","git+https://github.com/martincrescenzo-dotcom/paris-restaurants#subdirectory=mcp","paris-restaurants-mcp"]}}}
+```
+
+Data comes from https://martincrescenzo-dotcom.github.io/paris-restaurants/api/ with a bundled snapshot as fallback (set PARIS_RESTAURANTS_OFFLINE=1 to force it). Static API without MCP: https://martincrescenzo-dotcom.github.io/paris-restaurants/openapi.json

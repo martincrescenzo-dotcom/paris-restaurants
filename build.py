@@ -435,7 +435,10 @@ def p_plugin(d):
 for rel, fn in [(".well-known/agent-skills/index.json", p_idx), (".well-known/agent-card.json", p_card), (".well-known/mcp/server-card.json", p_mcp), (".well-known/ai-plugin.json", p_plugin)]: jpatch(rel, fn)
 for rel in ("mcp/pyproject.toml", "mcp/server.json"):
     f = os.path.join(ROOT, rel)
-    if os.path.exists(f): open(f, "w").write(open(f).read().replace("0.3.0", "0.5.0").replace("0.4.0", "0.6.0").replace("0.5.0", "0.6.0").replace("0.6.0", "0.7.0"))
+    if os.path.exists(f):
+        with open(f, encoding="utf-8") as h: t = h.read()  # read first: opening for write empties the file
+        t = re.sub(r'(\bversion"?\s*[=:]\s*")\d+\.\d+\.\d+"', r'\g<1>0.7.0"', t)
+        with open(f, "w", encoding="utf-8") as h: h.write(t)
 WK = [".well-known/agent-card.json", ".well-known/agent.json", ".well-known/agent-skills/index.json", ".well-known/agent-skills/paris-restaurants/SKILL.md", ".well-known/mcp/server-card.json", ".well-known/ai-plugin.json", ".well-known/api-catalog", "skills/paris-restaurants/SKILL.md"]
 WK = [w for w in WK if os.path.exists(os.path.join(ROOT, w))]
 with open(os.path.join(ROOT, "sitemap.xml"), "r+", encoding="utf-8") as f:

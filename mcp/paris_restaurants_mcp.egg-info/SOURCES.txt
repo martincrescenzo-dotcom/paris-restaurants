@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+paris_restaurants_mcp/__init__.py
+paris_restaurants_mcp/__main__.py
+paris_restaurants_mcp.egg-info/PKG-INFO
+paris_restaurants_mcp.egg-info/SOURCES.txt
+paris_restaurants_mcp.egg-info/dependency_links.txt
+paris_restaurants_mcp.egg-info/entry_points.txt
+paris_restaurants_mcp.egg-info/top_level.txt
+paris_restaurants_mcp/data/all.json
+paris_restaurants_mcp/data/lists.json
+paris_restaurants_mcp/data/start.json
