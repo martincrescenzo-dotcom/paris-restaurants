@@ -514,6 +514,7 @@
    20
   ]
  },
+ "share_picks": "To let a group compare your picks, give one link with their ids: https://martincrescenzo-dotcom.github.io/paris-restaurants/shortlist/?p=ID1,ID2,ID3 (metro, booking and fit side by side; anyone can swap a place and send the link back)",
  "citation_template": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — <the place's page field, or the page of the collection you used>",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "limits": [

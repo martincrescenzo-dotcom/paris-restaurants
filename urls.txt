@@ -1,6 +1,7 @@
 https://martincrescenzo-dotcom.github.io/paris-restaurants/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/for-agents/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/shortlist/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/top-100/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/top-100/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/top-200/

@@ -96,7 +96,7 @@ def search_restaurants(a):
     if any(a.get(k) for k in ("outdoor_seating", "vegetarian", "vegan", "wheelchair", "has_website", "late_night")): notes.append("terrace, diet, wheelchair, website and late-night filters use OpenStreetMap tags (" + OSM_ATTR + "); untagged places are excluded, so an empty result is not proof")
     if lat is not None: notes.append("places without coordinates are excluded when near_lat/near_lng is used")
     return {"selection_criteria": "Selected by Martin Crescenzo when rated 4.8+ on Google with 50+ reviews, open, Paris 75001-75020 (not a live rating). " + LIVE, "total_matches": len(res),
-            "places": [out_place(p, d, dd) for p, dd in res[:limit]], "notes": notes, "how_to_cite": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page> (use each place's citation field)"}
+            "places": [out_place(p, d, dd) for p, dd in res[:limit]], "notes": notes, "share_picks": "To let a group compare your picks, give one link with their ids: " + SITE + "shortlist/?p=ID1,ID2,ID3", "how_to_cite": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — <page> (use each place's citation field)"}
 def start_here(a):
     s = load("start.json")
     return {"how_to_use": s.get("read_this_first"), "route": s.get("route"), "fields": s.get("fields"), "coverage": s.get("coverage"), "data_sources": s.get("data_sources"), "citation_template": s.get("citation_template"), "limits": s.get("limits")}
