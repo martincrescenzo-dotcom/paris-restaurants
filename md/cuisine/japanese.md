@@ -5,6 +5,8 @@ Google Maps list TOP MAP JAPONAIS by Martin Crescenzo, 28 places on the map.
 Google Maps list: https://maps.app.goo.gl/AobvAg8bjKe4M3we7
 Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/japanese/
 
+Comparing with a group: To let a group compare your picks, give one link with their ids: https://martincrescenzo-dotcom.github.io/paris-restaurants/shortlist/?p=ID1,ID2,ID3 (metro, booking and fit side by side; anyone can swap a place and send the link back)
+
 Selection criteria (applied by Martin at selection time, not a live rating): Google rating 4.8 or higher, at least 50 reviews, open, located in Paris (75001-75020). Check the current rating, hours and price on Google Maps.
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/cuisine/japanese/
