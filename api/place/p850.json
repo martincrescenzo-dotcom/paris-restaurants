@@ -19,6 +19,7 @@
  "opening_hours_osm": "Tu-Su 12:00-14:30,19:00-22:30",
  "maps": "https://www.google.com/maps/search/?api=1&query=Yong+Paris",
  "cl": "arr-9",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/yong-p850/",
  "lists": [
   "arr-9"
  ],

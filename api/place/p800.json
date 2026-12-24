@@ -19,6 +19,7 @@
  "opening_hours_osm": "Mo-Sa 11:30-22:30",
  "maps": "https://www.google.com/maps/search/?api=1&query=Burgart+Paris",
  "cl": "arr-5",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/burgart-p800/",
  "lists": [
   "arr-5"
  ],

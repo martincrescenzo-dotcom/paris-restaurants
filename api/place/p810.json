@@ -12,6 +12,7 @@
  "opening_hours_osm": "Mo-Sa 12:00-14:30,19:00-22:00",
  "maps": "https://www.google.com/maps/search/?api=1&query=Tcham+Paris",
  "cl": "arr-5",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/tcham-p810/",
  "lists": [
   "arr-5"
  ],

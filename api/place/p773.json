@@ -20,6 +20,7 @@
  "outdoor_seating": "yes",
  "maps": "https://www.google.com/maps/search/?api=1&query=Tanori+Paris",
  "cl": "arr-3",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/tanori-p773/",
  "lists": [
   "arr-3"
  ],

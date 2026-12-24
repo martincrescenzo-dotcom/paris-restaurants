@@ -12,6 +12,7 @@
  "outdoor_seating": "yes",
  "maps": "https://www.google.com/maps/search/?api=1&query=Solstice+Paris",
  "cl": "arr-5",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/solstice-p796/",
  "lists": [
   "arr-5"
  ],

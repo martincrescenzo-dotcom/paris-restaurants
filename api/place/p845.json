@@ -21,6 +21,7 @@
  "opening_hours_osm": "Mo-Su 11:30-21:00",
  "maps": "https://www.google.com/maps/search/?api=1&query=D%C3%B6ner+Paris",
  "cl": "arr-9",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/doner-p845/",
  "lists": [
   "arr-9"
  ],

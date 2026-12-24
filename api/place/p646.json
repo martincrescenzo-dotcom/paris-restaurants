@@ -47,6 +47,7 @@
  "outdoor_seating": "yes",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Cancan+Pigalle+Paris",
  "cl": "arr-9",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-cancan-pigalle-p646/",
  "lists": [
   "top-100",
   "arr-9"
