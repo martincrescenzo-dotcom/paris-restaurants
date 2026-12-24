@@ -9,6 +9,12 @@
  "hood": [
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://www.le17-45.fr/fr/reservation",
  "booking_provider": "own_site",
  "site_signals": [

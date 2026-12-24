@@ -3,6 +3,9 @@
  "name": "Rêve de gosse",
  "arr": 17,
  "addr": "101 Rue Nollet, 75017",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.88906,
  "lng": 2.31761,
  "metro": "Pont Cardinet (14) ~190 m",
@@ -34,6 +37,10 @@
     "private room",
     "lively"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
  "site_signals": [
@@ -91,6 +98,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5705861302",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.revedegosseparis.com/), read 2026-12-24",
  "price_basis": null
 }

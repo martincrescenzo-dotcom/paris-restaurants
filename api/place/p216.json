@@ -12,6 +12,7 @@
  "outdoor_seating": "no",
  "opening_hours_osm": "We-Fr 17:00-23:30; Sa 15:00-23:30; Su 15:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJO_EnSPlz5kcRFF_eAaqq_hc",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+Plume+de+Ph%C3%A9nix&query_place_id=ChIJO_EnSPlz5kcRFF_eAaqq_hc",

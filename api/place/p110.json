@@ -13,6 +13,9 @@
   "pigalle",
   "saint-lazare"
  ],
+ "site_signals": [
+  "vegan_options"
+ ],
  "website": "https://greenfarmers-vegan.com/",
  "pid": "ChIJw2nOM-Rv5kcRkILdyC7xat4",
  "cl": "vegan",
@@ -38,6 +41,6 @@
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://greenfarmers-vegan.com/), read 2026-12-24",
  "price_basis": null
 }

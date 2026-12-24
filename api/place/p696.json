@@ -3,6 +3,9 @@
  "name": "Bomaye Burger",
  "arr": 10,
  "addr": "16 Rue de Paradis, 75010",
+ "cuisines": [
+  "burger"
+ ],
  "lat": 48.87475,
  "lng": 2.35382,
  "metro": "Château d'Eau / Mairie du 10e (4) ~290 m",
@@ -13,12 +16,20 @@
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
+ "site_signals": [
+  "sunday_open",
+  "vegan_options",
+  "vegetarian_options",
+  "walk_in"
+ ],
  "osm_cuisine": [
   "african",
   "burger"
  ],
  "opening_hours_osm": "Mo-Fr 12:00-15:00,19:00-23:00; We,Th 12:00-14:30,19:00-23:00; Sa,Su 12:00-16:00,19:00-23:00",
  "late_night": true,
+ "sunday_open": true,
+ "walk_in": true,
  "website": "https://www.bomayeclub.com",
  "pid": "ChIJp-lQJMhv5kcR1XpBMSPaaqM",
  "cl": "arr-10",

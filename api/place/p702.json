@@ -9,8 +9,17 @@
  "hood": [
   "canal-saint-martin"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=351791",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
  "booking_provider": "zenchef",
+ "site_signals": [
+  "lunch_menu",
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "french"
  ],
@@ -18,6 +27,7 @@
  "wheelchair": "limited",
  "opening_hours_osm": "Mo-Sa 18:00-00:00; Su 12:00-15:00,18:00-00:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://auptitcurieux.com/",
  "pid": "ChIJpcY4vuBt5kcRkFm7FJY0yP0",
  "cl": "arr-10",

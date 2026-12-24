@@ -3,6 +3,9 @@
  "name": "Cook'n Saj",
  "arr": 6,
  "addr": "5 Rue Bernard Palissy, 75006 Paris",
+ "cuisines": [
+  "lebanese"
+ ],
  "lat": 48.85314,
  "lng": 2.33197,
  "metro": "Saint-Germain-des-Prés (4) ~150 m",
@@ -10,12 +13,15 @@
   "saint-germain-des-pres"
  ],
  "site_signals": [
-  "has_brunch"
+  "sunday_open",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "syrian"
  ],
  "opening_hours_osm": "Tu-Fr 12:00-16:00,19:00-22:30; Sa 12:00-22:30",
+ "sunday_open": true,
  "website": "https://www.cooknsaj.com",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cook%27n+Saj+Paris",
  "cl": "arr-6",

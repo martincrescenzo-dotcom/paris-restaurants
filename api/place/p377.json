@@ -6,13 +6,21 @@
  "lat": 48.84483,
  "lng": 2.29636,
  "metro": "Commerce (8) ~180 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
-  "lunch_menu"
+  "lunch_menu",
+  "sunday_open"
  ],
  "osm_cuisine": [
   "chinese"
  ],
  "opening_hours_osm": "Tu-Sa 12:00-14:00, 19:00-21:00",
+ "sunday_open": true,
  "website": "https://www.cheztonton.fr",
  "pid": "ChIJIX0tsMBx5kcRKLLuSDXu2Mc",
  "cl": "arr-15",

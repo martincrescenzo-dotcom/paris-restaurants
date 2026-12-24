@@ -11,6 +11,7 @@
  "metro": "Pelleport (3bis) ~260 m",
  "outdoor_seating": "yes",
  "opening_hours_osm": "Mo,We,Th,Fr 11:00-16:00; Sa-Su 10:00-17:00",
+ "sunday_open": true,
  "pid": "ChIJASa1Y01t5kcReTqic-SH3zI",
  "cl": "brunch",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/brunchy-cafe-paris-p578/",

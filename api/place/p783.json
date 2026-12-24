@@ -12,6 +12,7 @@
  ],
  "opening_hours_osm": "Mo-Su 18:00-24:00",
  "late_night": true,
+ "sunday_open": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=Les+Amoureuses+Paris",
  "cl": "arr-4",
  "lists": [

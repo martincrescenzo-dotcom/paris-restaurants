@@ -10,6 +10,7 @@
   "montmartre"
  ],
  "opening_hours_osm": "Tu-Sa 10:00-20:00; Su 10:00-15:00",
+ "sunday_open": true,
  "pid": "ChIJV2eH5Rpv5kcRhBhh8ZqGmwc",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=Algarvinha&query_place_id=ChIJV2eH5Rpv5kcRhBhh8ZqGmwc",

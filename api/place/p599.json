@@ -19,6 +19,7 @@
  "wheelchair": "no",
  "opening_hours_osm": "Mo-Fr 12:00-15:00,18:00-23:00; Sa,Su 12:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJtzBKAblt5kcRlb2icS8aMPc",
  "cl": "asian",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/20liukoushui-hot-pot-nouilles-p599/",

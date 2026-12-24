@@ -21,6 +21,7 @@
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Su 11:00-02:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJxWv_dWBx5kcRYh9NwNNI_H8",
  "cl": "arr-14",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/famous-slice-p340/",

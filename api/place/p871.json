@@ -3,25 +3,35 @@
  "name": "Acai and You - Maubeuge | All week Brunch & Coffee",
  "arr": 9,
  "addr": "78 Rue de Maubeuge, 75009 Paris",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.87915,
  "lng": 2.34802,
  "metro": "Poissonnière (7) ~230 m",
  "hood": [
   "gare-du-nord"
  ],
- "price_band": "€",
- "price_band_source": "format_inferred",
- "price_band_basis": "OpenStreetMap marks it as fast food",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
  "booking_url": "https://acaiandyou.com/pages/reservations",
  "booking_provider": "own_site",
  "site_signals": [
-  "group_friendly",
   "has_brunch",
-  "private_room"
+  "private_room",
+  "walk_in"
  ],
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "opening_hours_osm": "10:00-17:00",
+ "walk_in": true,
  "website": "https://acaiandyou.com/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Acai+and+You+-+Maubeuge+%7C+All+week+Brunch+%26+Coffee+Paris",
  "cl": "arr-9",
@@ -44,5 +54,5 @@
  "osm_id": "node/9569463217",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://acaiandyou.com/), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 30 EUR"
 }

@@ -43,6 +43,9 @@
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food",
+ "site_signals": [
+  "sunday_open"
+ ],
  "vibes": [
   "calm",
   "quick"
@@ -55,6 +58,8 @@
  "wheelchair": "yes",
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Tu-Su 12:00-20:30",
+ "sunday_open": true,
+ "walk_in": true,
  "website": "https://taiyakioden.metro.bar/",
  "pid": "ChIJb24EIZ9x5kcRA7m-T6iSJTg",
  "cl": "japanese",
@@ -97,5 +102,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/taiyaki-oden-p078/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11377682669",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://taiyakioden.metro.bar/), read 2026-12-24",
+ "price_basis": null
 }

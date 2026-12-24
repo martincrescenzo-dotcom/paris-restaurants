@@ -14,6 +14,7 @@
  ],
  "outdoor_seating": "no",
  "opening_hours_osm": "Mo-Fr 11:00-15:00, Mo-Su 18:00-22:30",
+ "sunday_open": true,
  "website": "http://www.sushi-gare.fr/",
  "pid": "ChIJQ6kEE0Nw5kcR4lMbPPhl2Y8",
  "cl": "japanese",

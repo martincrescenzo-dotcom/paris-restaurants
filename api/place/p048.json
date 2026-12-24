@@ -9,6 +9,12 @@
  "hood": [
   "quartier-latin"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
   "group_friendly"
  ],
@@ -20,6 +26,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Su 11:45-22:30",
+ "sunday_open": true,
  "website": "https://www.bistrodeslettres.com",
  "pid": "ChIJI7jEef5x5kcRkWRFsJD96So",
  "cl": "top-200",

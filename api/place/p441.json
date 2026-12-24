@@ -13,6 +13,7 @@
  "price_band_source": "format_inferred",
  "price_band_basis": "name says street food",
  "opening_hours_osm": "Mo,Tu 19:00-22:30; We-Fr 12:00-15:00,19:00-22:30; Sa 12:00-16:00,19:00-22:30; Su 12:00-16:00",
+ "sunday_open": true,
  "pid": "ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",
  "cl": "arr-17",
  "maps": "https://www.google.com/maps/search/?api=1&query=Barepa+-+street+food+v%C3%A9n%C3%A9zu%C3%A9lienne&query_place_id=ChIJ4ZvovkJv5kcRWAhg3-1Rq4Q",

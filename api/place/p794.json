@@ -6,6 +6,12 @@
  "lat": 48.84134,
  "lng": 2.34307,
  "metro": "Censier Daubenton (7) ~640 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://www.leduods.fr/reservation-client",
  "booking_provider": "own_site",
  "site_signals": [

@@ -11,6 +11,9 @@
  ],
  "booking_url": "https://bookings.zenchef.com/results?rid=356054&fullscreen=1",
  "booking_provider": "zenchef",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "african",
   "japanese"

@@ -16,6 +16,7 @@
  "outdoor_seating": "yes",
  "opening_hours_osm": "Tu-We 12:00-14:30,19:00-22:30; Th-Sa 12:00-14:30,19:00-23:00; Su 12:00-16:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "http://www.eunoe-restaurant.com/",
  "pid": "ChIJOUI0wipt5kcR8PGfUPvkm4g",
  "cl": "arr-11",

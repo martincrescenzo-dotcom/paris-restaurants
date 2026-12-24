@@ -24,6 +24,7 @@
  ],
  "noise": "quiet",
  "book_ahead": "walk-in",
+ "walk_in": true,
  "pid": "ChIJmTLD0aBv5kcRwGg1p-kuLD0",
  "cl": "arr-9",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/la-sajerie-p113/",

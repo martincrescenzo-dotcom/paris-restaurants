@@ -3,6 +3,9 @@
  "name": "Restaurant TÊT",
  "arr": 11,
  "addr": "10 Bd du Temple, 75011",
+ "cuisines": [
+  "seafood"
+ ],
  "lat": 48.86408,
  "lng": 2.36645,
  "metro": "Filles Du Calvaire (8) ~90 m",
@@ -18,10 +21,15 @@
   {
    "id": "family",
    "why": "works for family meals"
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
  "site_signals": [
-  "lunch_menu"
+  "lunch_menu",
+  "vegan_options"
  ],
  "osm_cuisine": [
   "vietnamese"
@@ -29,6 +37,7 @@
  "wheelchair": "no",
  "opening_hours_osm": "Mo-Su 12:00-15:00,19:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://restaurant-tet.com/",
  "pid": "ChIJmzf7HSVv5kcRQm9fjbuImo4",
  "cl": "arr-11",

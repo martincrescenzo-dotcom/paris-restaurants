@@ -10,11 +10,19 @@
   "canal-saint-martin",
   "gare-de-l-est"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://www.sevenrooms.com/explore/ephemeragroup/reservations/create/search/?venues=wonderwoods%2Cwonderwoodsserris",
  "booking_provider": "sevenrooms",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "vegetarian_options",
+  "walk_in"
  ],
  "osm_cuisine": [
   "barbecue",
@@ -22,6 +30,8 @@
  ],
  "outdoor_seating": "no",
  "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "sunday_open": true,
+ "walk_in": true,
  "website": "https://www.ephemera-group.com/jungle-palace-ephemera",
  "pid": "ChIJqSmqRVdv5kcRWn3NXEJnXIg",
  "cl": "arr-10",

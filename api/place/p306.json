@@ -3,11 +3,20 @@
  "name": "I Piccoli",
  "arr": 13,
  "addr": "151 Rue du Chevaleret, 75013",
+ "cuisines": [
+  "italian"
+ ],
  "lat": 48.83243,
  "lng": 2.37129,
  "metro": "Chevaleret (6) ~360 m",
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
  "booking_url": "https://bookings.zenchef.com/results?rid=376575&pid=1001",
  "booking_provider": "zenchef",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "italian",
   "italian_pizza"
@@ -37,5 +46,5 @@
  "osm_id": "node/4814272792",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://ipiccoli.fr/), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median of 7 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR"
 }

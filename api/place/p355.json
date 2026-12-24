@@ -3,6 +3,9 @@
  "name": "MA-SHI-TA",
  "arr": 14,
  "addr": "9 Rue Poirier de Narçay, 75014",
+ "cuisines": [
+  "korean"
+ ],
  "lat": 48.82415,
  "lng": 2.32462,
  "metro": "Porte d'Orléans (4) ~110 m",
@@ -14,12 +17,21 @@
    "vibes": [
     "quiet"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
- "booking_url": "https://www.ma-shi-ta.com/reservation-14",
- "booking_provider": "own_site",
+ "booking_url": "https://cdn.formitable.com/sdk/v1/ft.sdk.min.js",
+ "booking_provider": "formitable",
  "site_signals": [
-  "group_friendly"
+  "group_friendly",
+  "lunch_menu"
  ],
  "vibes": [
   "quiet"

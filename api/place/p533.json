@@ -38,14 +38,18 @@
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
- "booking_url": "https://bookings.zenchef.com/results?rid=372997&pid=1001",
+ "booking_url": "https://bookings.zenchef.com/results?rid=372997&amp;pid=1001",
  "booking_provider": "zenchef",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "vibes": [
   "intimate",
   "reservations recommended"
  ],
  "noise": "calm",
  "opening_hours_osm": "Mo, Th-Su 12:00-14:00, 19:00-22:00",
+ "sunday_open": true,
  "website": "https://www.lematre.com",
  "pid": "ChIJj_jhijJv5kcR9gcsvsbORKQ",
  "cl": "arr-18",

@@ -2,6 +2,9 @@
  "id": "p600",
  "name": "Bombance",
  "arr": 4,
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.85977,
  "lng": 2.35519,
  "metro": "Rambuteau (11) ~200 m",
@@ -47,8 +50,11 @@
  "booking_provider": "opentable",
  "site_signals": [
   "group_friendly",
+  "has_brunch",
   "lunch_menu",
-  "private_room"
+  "private_room",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "vibes": [
   "quiet",

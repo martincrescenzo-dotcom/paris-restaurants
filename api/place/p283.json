@@ -15,6 +15,7 @@
  ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Mo-Sa 12:00-14:00,19:00-22:00; Su 12:00-14:30",
+ "sunday_open": true,
  "pid": "ChIJbTSO1Qdz5kcRTOCYgnPnSBI",
  "cl": "arr-12",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/mamalee-p283/",

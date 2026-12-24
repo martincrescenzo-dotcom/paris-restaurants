@@ -9,12 +9,20 @@
  "hood": [
   "opera"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "asian"
@@ -23,6 +31,7 @@
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Fr 12:00-15:00, 19:00-23:00; Sa-Su 12:00-14:30,18:00-22:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://mianfan.fr/restaurant-asiatique-paris-le-peletier/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mian+Fan+Paris",
  "cl": "arr-9",
@@ -45,5 +54,5 @@
  "osm_id": "node/11423456363",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://mianfan.fr/restaurant-asiatique-paris-le-peletier/), read 2026-12-24",
- "price_basis": "median of 27 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~22 EUR"
+ "price_basis": "median of 31 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~22 EUR"
 }

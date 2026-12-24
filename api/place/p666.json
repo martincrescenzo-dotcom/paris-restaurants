@@ -3,17 +3,35 @@
  "name": "Gioia e Gusto",
  "arr": 8,
  "addr": "49 Rue de Laborde, 75008",
+ "cuisines": [
+  "italian"
+ ],
  "lat": 48.87546,
  "lng": 2.31757,
  "metro": "Miromesnil (13,9) ~290 m",
  "hood": [
   "saint-lazare"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://gioiaegusto-paris.fr/fr/reservations",
+ "booking_provider": "own_site",
+ "site_signals": [
+  "group_friendly",
+  "private_room",
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "italian"
  ],
+ "website": "https://gioiaegusto-paris.fr/fr",
  "pid": "ChIJodG21D9v5kcRY3MShxiVTOY",
  "cl": "arr-8",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/gioia-e-gusto-p666/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Gioia+e+Gusto&query_place_id=ChIJodG21D9v5kcRY3MShxiVTOY",
  "lists": [
   "arr-8"
@@ -28,8 +46,10 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/gioia-e-gusto-p666/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13985489963",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://gioiaegusto-paris.fr/fr), read 2026-12-24",
+ "price_basis": null
 }

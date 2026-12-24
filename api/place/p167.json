@@ -9,6 +9,19 @@
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "50_90",
  "booking_url": "https://widget.thefork.com/en/00271e33-9de4-4e12-bd6b-8c6378ea8beb?step=date",
  "booking_provider": "thefork",
  "site_signals": [
@@ -46,5 +59,5 @@
  "osm_id": "node/3559369222",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://alluma-paris.com), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median of 7 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~66 EUR"
 }

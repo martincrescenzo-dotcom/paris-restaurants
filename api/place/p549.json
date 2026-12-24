@@ -3,6 +3,9 @@
  "name": "P1 Bouche",
  "arr": 18,
  "addr": "151bis Rue Marcadet, 75018",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.89125,
  "lng": 2.33848,
  "metro": "Lamarck Caulaincourt (12) ~180 m",
@@ -12,12 +15,16 @@
  "booking_url": "https://bookings.zenchef.com/results?rid=369592",
  "booking_provider": "zenchef",
  "site_signals": [
-  "has_brunch"
+  "has_brunch",
+  "sunday_open",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "french"
  ],
  "opening_hours_osm": "We-Fr 08:30-15:00; Sa-Su 09:00-16:00",
+ "sunday_open": true,
  "website": "https://atelierp1.fr/",
  "pid": "ChIJT5szon9v5kcRrnljD7T6e_0",
  "cl": "arr-18",

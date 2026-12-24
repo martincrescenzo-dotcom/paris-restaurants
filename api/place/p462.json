@@ -3,15 +3,22 @@
  "name": "Les Paresseux",
  "arr": 17,
  "addr": "41 Rue des Dames, 75017",
+ "themes": [
+  "wine"
+ ],
  "lat": 48.88412,
  "lng": 2.32315,
  "metro": "Rome (2) ~220 m",
  "hood": [
   "batignolles"
  ],
+ "site_signals": [
+  "wine_bar"
+ ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Mo-Su 18:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.lesparesseux.fr",
  "pid": "ChIJPft6gVZv5kcRtz0SWHW4VeU",
  "cl": "arr-17",
@@ -33,5 +40,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/les-paresseux-p462/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3961750083",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.lesparesseux.fr), read 2026-12-24",
+ "price_basis": null
 }

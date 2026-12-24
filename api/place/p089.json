@@ -3,6 +3,9 @@
  "name": "Origines",
  "arr": 8,
  "addr": "6 Rue de Ponthieu, 75008",
+ "cuisines": [
+  "seafood"
+ ],
  "lat": 48.87019,
  "lng": 2.31132,
  "metro": "Franklin D. Roosevelt (1,9) ~210 m",
@@ -42,8 +45,12 @@
    ]
   }
  ],
+ "price_band": "€€€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "90_plus",
  "booking_provider": "zenchef",
  "site_signals": [
+  "lunch_menu",
   "tasting_menu"
  ],
  "vibes": [
@@ -113,6 +120,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9997195637",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
- "price_basis": null
+ "website_signals_source": "the restaurant's own website (https://www.origines-restaurant.com/), read 2026-12-24",
+ "price_basis": "median of 25 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~100 EUR"
 }

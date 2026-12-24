@@ -15,6 +15,7 @@
  "booking_provider": "zenchef",
  "diet_vegan": "only",
  "opening_hours_osm": "Tu-Fr 19:00-21:30; Sa 11:30-15:00,19:00-21:30; Su 11:30-16:00",
+ "sunday_open": true,
  "website": "https://bookings.zenchef.com/results?rid=360558&pid=1001",
  "pid": "ChIJ5REfqVhv5kcRIe4neZ5dNLo",
  "cl": "vegan",

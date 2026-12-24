@@ -1,6 +1,9 @@
 {
  "id": "p622",
  "name": "Restaurant Da Giuseppe - Pizzeria Paris 10",
+ "cuisines": [
+  "italian"
+ ],
  "occ": [
   {
    "id": "date-2",

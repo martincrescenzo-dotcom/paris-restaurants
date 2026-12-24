@@ -9,11 +9,23 @@
  "hood": [
   "sentier-montorgueil"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=353129&fullscreen=1",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=353129&amp;fullscreen=1",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "walk_in"
  ],
  "osm_cuisine": [
   "mediterranean",
@@ -23,6 +35,8 @@
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Sa 11:30-23:00; Su off",
  "late_night": true,
+ "sunday_open": true,
+ "walk_in": true,
  "website": "https://restauranthelia.fr",
  "maps": "https://www.google.com/maps/search/?api=1&query=H%C3%A9lia+Grands+Boulevards+Paris",
  "cl": "arr-9",

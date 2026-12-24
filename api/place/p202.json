@@ -49,7 +49,9 @@
  "booking_url": "https://bookings.zenchef.com/results?rid=355667&fullscreen=1",
  "booking_provider": "zenchef",
  "site_signals": [
-  "tasting_menu"
+  "sunday_open",
+  "tasting_menu",
+  "terrace"
  ],
  "vibes": [
   "cozy",
@@ -63,6 +65,7 @@
  "book_ahead": "booking recommended, book ahead",
  "wheelchair": "limited",
  "opening_hours_osm": "Tu-Fr 18:45-22:30; Sa 12:00-14:00,18:45-22:30",
+ "sunday_open": true,
  "website": "https://jjbeaumarchais.com/",
  "pid": "ChIJwXqkdfdt5kcRyCmG8vJG0BE",
  "cl": "arr-11",

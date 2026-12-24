@@ -4,7 +4,8 @@
  "arr": 5,
  "addr": "4 Bd de Port-Royal, 75005",
  "cuisines": [
-  "asian"
+  "asian",
+  "japanese"
  ],
  "lat": 48.83705,
  "lng": 2.35092,

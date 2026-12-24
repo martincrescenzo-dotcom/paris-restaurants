@@ -10,8 +10,26 @@
   "saint-lazare",
   "opera"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "site_signals": [
+  "group_friendly",
+  "lunch_menu",
+  "vegan_options",
+  "vegetarian_options"
+ ],
+ "website": "https://becchi.fr/",
  "pid": "ChIJQ9-5v1Fv5kcRpxpKsz4nnD8",
  "cl": "arr-8",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/becchi-madeleine-p667/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Becchi+-+Madeleine&query_place_id=ChIJQ9-5v1Fv5kcRpxpKsz4nnD8",
  "lists": [
   "arr-8"
@@ -26,8 +44,10 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/becchi-madeleine-p667/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/815798234",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://becchi.fr/), read 2026-12-24",
+ "price_basis": null
 }

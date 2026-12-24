@@ -9,6 +9,9 @@
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-23:00",
  "late_night": true,
  "website": "https://www.restaurant-alkaram.fr",

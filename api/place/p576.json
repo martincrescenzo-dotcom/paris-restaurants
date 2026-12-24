@@ -6,11 +6,23 @@
  "lat": 48.85973,
  "lng": 2.40339,
  "metro": "Porte de Bagnolet (3) ~640 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
+ "site_signals": [
+  "lunch_menu",
+  "sunday_open",
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "west_african"
  ],
  "opening_hours_osm": "Mo-Sa 11:30-14:30,19:00-02:00; Su 19:00-02:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://aupetitbamako.eatbu.com/",
  "pid": "ChIJLxjie4Zt5kcR6Agt4V6D5as",
  "cl": "arr-20",
@@ -32,5 +44,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-petit-bamako-p576/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5679958423",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://aupetitbamako.eatbu.com/), read 2026-12-24",
+ "price_basis": null
 }

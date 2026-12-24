@@ -4,6 +4,7 @@
  "arr": 11,
  "addr": "2 Rue des Taillandiers, 75011",
  "cuisines": [
+  "japanese",
   "vegan"
  ],
  "lat": 48.85343,
@@ -16,6 +17,9 @@
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
+ "site_signals": [
+  "vegan_options"
+ ],
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "diet_vegan": "only",
@@ -49,5 +53,5 @@
  "osm_id": "node/7514785271",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://www.moricafeparis.com/), read 2026-12-24",
- "price_basis": "median of 22 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR"
+ "price_basis": "median of 48 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~11 EUR"
 }

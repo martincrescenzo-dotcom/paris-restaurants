@@ -3,6 +3,9 @@
  "name": "Umi Ramen",
  "arr": 9,
  "addr": "43 Rue Pierre Fontaine, 75009 Paris",
+ "cuisines": [
+  "japanese"
+ ],
  "lat": 48.8832,
  "lng": 2.33278,
  "metro": "Blanche (2) ~60 m",

@@ -11,6 +11,7 @@
  ],
  "opening_hours_osm": "Fr,Su 18:00-23:00, Mo-Th,Sa 11:00-15:00, Mo-Th,Sa 18:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://wakandafood.fr",
  "pid": "ChIJ9cxIebxz5kcRlKFpuVusEZg",
  "cl": "arr-12",

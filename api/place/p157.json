@@ -4,6 +4,7 @@
  "arr": 10,
  "addr": "6 Rue Pierre Chausson, 75010",
  "cuisines": [
+  "lebanese",
   "middle-eastern"
  ],
  "lat": 48.87052,
@@ -14,16 +15,25 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://bookings.zenchef.com/results?pid=1001&rid=361076",
  "booking_provider": "zenchef",
  "site_signals": [
-  "group_friendly"
+  "group_friendly",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "lebanese"
  ],
  "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.assanabelparis.com/restaurant/assanabel-republique/",
  "pid": "ChIJHVApmw5u5kcRFxz4fuR4sWQ",
  "cl": "middle-eastern",

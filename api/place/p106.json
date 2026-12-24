@@ -19,6 +19,7 @@
  ],
  "opening_hours_osm": "Mo-Sa 12:00-14:30; Mo-We 19:00-22:30; Th 19:00-23:00; Fr-Sa 18:45-23:00; Su 18:45-22:30",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://gaijinramenlab.com/",
  "pid": "ChIJI-yAvCxv5kcRBVtWuv2tBAs",
  "cl": "japanese",

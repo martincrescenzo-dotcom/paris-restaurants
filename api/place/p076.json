@@ -3,6 +3,12 @@
  "name": "Patang",
  "arr": 6,
  "addr": "15 Rue Gît-le-Cœur, 75006",
+ "cuisines": [
+  "indian"
+ ],
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.85358,
  "lng": 2.34256,
  "metro": "Saint-Michel Notre-Dame (4) ~70 m",
@@ -30,7 +36,8 @@
  ],
  "booking_provider": "zenchef",
  "site_signals": [
-  "has_brunch"
+  "has_brunch",
+  "vegetarian_options"
  ],
  "vibes": [
   "festive",
@@ -96,6 +103,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6097105389",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.patang-paris.fr/), read 2026-12-24",
  "price_basis": null
 }

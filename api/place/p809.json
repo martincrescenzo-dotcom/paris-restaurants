@@ -7,6 +7,7 @@
  "lng": 2.35622,
  "metro": "Censier Daubenton (7) ~340 m",
  "opening_hours_osm": "Mo-Sa 11:30-15:00,18:30-22:30; Su 18:30-22:30",
+ "sunday_open": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=Ranya+Paris",
  "cl": "arr-5",
  "lists": [

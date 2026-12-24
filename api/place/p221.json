@@ -6,6 +6,12 @@
  "lat": 48.85289,
  "lng": 2.38504,
  "metro": "Charonne (9) ~250 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_provider": "zenchef",
  "site_signals": [
   "group_friendly"

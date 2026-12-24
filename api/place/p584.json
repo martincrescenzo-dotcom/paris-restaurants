@@ -36,8 +36,12 @@
    ]
   }
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=357782&pid=1001",
+ "booking_url": "https://bookings.zenchef.com/results?rid=357782&#038;pid=1001",
  "booking_provider": "zenchef",
+ "site_signals": [
+  "terrace",
+  "vegetarian_options"
+ ],
  "vibes": [
   "festive",
   "intimate",

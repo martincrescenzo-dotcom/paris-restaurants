@@ -17,6 +17,12 @@
  "price_band_site": "under_25",
  "booking_url": "https://restaurantjoon.com/reservation",
  "booking_provider": "own_site",
+ "site_signals": [
+  "sunday_open",
+  "vegan_options",
+  "vegetarian_options"
+ ],
+ "sunday_open": true,
  "website": "https://restaurantjoon.com/",
  "pid": "ChIJMerciHZv5kcRqR9sjSRR00s",
  "cl": "asian",
@@ -45,6 +51,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3209525521",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
- "price_basis": "median of 38 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~25 EUR"
+ "website_signals_source": "the restaurant's own website (https://restaurantjoon.com/), read 2026-12-24",
+ "price_basis": "median of 67 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~15 EUR"
 }

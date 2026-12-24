@@ -31,6 +31,7 @@
  ],
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:30 , 19:00-22:30",
+ "walk_in": true,
  "website": "https://semola.fr/",
  "pid": "ChIJhfaJsOlz5kcRVLU69G1Rxrs",
  "cl": "italian",
@@ -75,5 +76,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/semola-pizzeria-pizza-a-emporter-paris-20-p596/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12169919393",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://semola.fr/), read 2026-12-24",
+ "price_basis": null
 }

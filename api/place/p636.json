@@ -26,6 +26,8 @@
    ]
   }
  ],
+ "booking_url": "https://www.midi12.com/wp-content/themes/midi12-v2/assets/js/reservation-policy.js?ver=1795180313",
+ "booking_provider": "own_site",
  "vibes": [
   "reservations recommended for lunch"
  ],
@@ -60,5 +62,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/midi12-champs-elysees-p636/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13694861401",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.midi12.com/), read 2026-12-24",
+ "price_basis": null
 }

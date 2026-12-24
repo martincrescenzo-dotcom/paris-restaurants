@@ -36,6 +36,7 @@
   "chinese"
  ],
  "outdoor_seating": "no",
+ "walk_in": true,
  "pid": "ChIJ75_tDgBv5kcRXaaFdvxh4Ac",
  "cl": "arr-9",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/atelier-malatang-p093/",

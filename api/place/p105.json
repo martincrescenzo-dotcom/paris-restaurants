@@ -3,6 +3,9 @@
  "name": "Focaccia Mia",
  "arr": 9,
  "addr": "23 Rue d'Abbeville, 75009",
+ "cuisines": [
+  "italian"
+ ],
  "lat": 48.87924,
  "lng": 2.34883,
  "metro": "Poissonnière (7) ~240 m",
@@ -29,6 +32,7 @@
  ],
  "book_ahead": "no reservations",
  "kids": "families come with kids",
+ "walk_in": true,
  "pid": "ChIJN1c3neFv5kcR_0IR9Oed93s",
  "cl": "arr-9",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/focaccia-mia-p105/",

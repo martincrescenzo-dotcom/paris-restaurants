@@ -3,6 +3,9 @@
  "name": "MAISON BINDER",
  "arr": 14,
  "addr": "43 Rue Hallé, 75014",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.83048,
  "lng": 2.3313,
  "metro": "Mouton Duvernet (4) ~140 m",
@@ -21,18 +24,29 @@
    "vibes": [
     "homey"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
- "price_band": "€€€",
+ "price_band": "€€",
  "price_band_source": "restaurant_website",
- "price_band_site": "50_90",
+ "price_band_site": "25_50",
  "booking_url": "https://bookings.zenchef.com/results?rid=361037&pid=1001&primaryColor=ffc666",
  "booking_provider": "zenchef",
  "site_signals": [
   "group_friendly",
   "has_brunch",
   "lunch_menu",
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "brunch": "popular veggie brunch",
  "vibes": [
@@ -43,6 +57,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "limited",
  "opening_hours_osm": "Mo-We 12:00-14:00,18:30-22:00; Sa 12:00-14:30,18:30-22:00; Su 11:30-14:30",
+ "sunday_open": true,
  "website": "https://maisonbinder.fr/",
  "pid": "ChIJvYNmsYdx5kcRIXI7fVLWAO4",
  "cl": "arr-14",
@@ -89,5 +104,5 @@
  "osm_id": "node/9956811676",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://maisonbinder.fr/), read 2026-12-24",
- "price_basis": "median of 80 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~51 EUR"
+ "price_basis": "median of 95 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~49 EUR"
 }

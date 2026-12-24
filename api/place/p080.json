@@ -6,15 +6,25 @@
  "cuisines": [
   "italian"
  ],
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.85646,
  "lng": 2.3056,
  "metro": "École Militaire (8) ~180 m",
  "hood": [
   "trocadero-tour-eiffel"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
   "has_brunch",
-  "lunch_menu"
+  "lunch_menu",
+  "sunday_open"
  ],
  "osm_cuisine": [
   "pizza",
@@ -22,6 +32,7 @@
  ],
  "opening_hours_osm": "Mo-Su 09:30-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://popupizza.fr/",
  "pid": "ChIJxQbQmSBw5kcR3YXTtqmlziI",
  "cl": "italian",

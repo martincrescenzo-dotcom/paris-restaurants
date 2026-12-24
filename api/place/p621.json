@@ -3,6 +3,9 @@
  "name": "Le Ju'",
  "arr": 4,
  "addr": "16 Rue des Archives, 75004",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.85772,
  "lng": 2.35475,
  "metro": "Hôtel de Ville de Paris - 4ème Arrondissement (1,11) ~250 m",
@@ -36,6 +39,13 @@
    ]
   }
  ],
+ "booking_url": "https://le-ju-paris.fr/fr/booking",
+ "booking_provider": "own_site",
+ "site_signals": [
+  "has_brunch",
+  "sunday_open",
+  "terrace"
+ ],
  "vibes": [
   "book ahead",
   "book ahead for weekends",
@@ -49,7 +59,8 @@
  "outdoor_seating": "yes",
  "opening_hours_osm": "Mo-Su 07:00-02:00",
  "late_night": true,
- "website": "https://leju.business.site/",
+ "sunday_open": true,
+ "website": "https://le-ju-paris.fr/",
  "pid": "ChIJ62uOOx1u5kcRhQssBujerII",
  "cl": "arr-4",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-ju-p621/",
@@ -76,5 +87,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-ju-p621/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/599513446",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://le-ju-paris.fr/), read 2026-12-24",
+ "price_basis": null
 }

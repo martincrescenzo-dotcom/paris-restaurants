@@ -10,6 +10,16 @@
   "bastille",
   "aligre"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",

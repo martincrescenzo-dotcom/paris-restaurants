@@ -11,6 +11,16 @@
   "republique",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
@@ -19,7 +29,8 @@
  "site_signals": [
   "group_friendly",
   "lunch_menu",
-  "private_room"
+  "private_room",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "french"

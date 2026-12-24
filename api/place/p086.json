@@ -32,6 +32,14 @@
    "vibes": [
     "intimate"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
  "price_band": "€€",
@@ -98,6 +106,6 @@
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/lorangerie-p086/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.orangerieparis.fr/), read 2026-12-24",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 25 EUR"
 }

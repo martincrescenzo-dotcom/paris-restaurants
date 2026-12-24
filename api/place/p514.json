@@ -40,12 +40,15 @@
    "vibes": [
     "kids OK"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
- "booking_url": "https://bookings.zenchef.com/results?fullscreen=1&rid=360520",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu"

@@ -3,6 +3,12 @@
  "name": "VIA EMILIA",
  "arr": 9,
  "addr": "22 Rue la Bruyère, 75009",
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [
+  "wine"
+ ],
  "lat": 48.87929,
  "lng": 2.33512,
  "metro": "Saint-Georges (12) ~240 m",
@@ -27,10 +33,15 @@
     "cozy",
     "reservations needed"
    ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
  "site_signals": [
-  "private_room"
+  "private_room",
+  "wine_bar"
  ],
  "vibes": [
   "cozy",

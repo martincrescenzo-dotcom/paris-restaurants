@@ -37,17 +37,22 @@
    "vibes": [
     "cozy"
    ]
+  },
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
   }
  ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
- "booking_url": "https://bookings.zenchef.com/results?rid=357374&pid=1001",
+ "booking_url": "https://bookings.zenchef.com/results?rid=357374&#038;pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
   "group_friendly",
   "private_room",
-  "tasting_menu"
+  "tasting_menu",
+  "vegan_options"
  ],
  "vibes": [
   "cozy",

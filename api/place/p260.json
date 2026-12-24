@@ -3,9 +3,22 @@
  "name": "BerbèrHygge",
  "arr": 12,
  "addr": "1 Rue de Wattignies, 75012",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.83702,
  "lng": 2.39195,
  "metro": "Dugommier (6) ~280 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
@@ -13,12 +26,16 @@
   "group_friendly",
   "has_brunch",
   "lunch_menu",
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "arab"
  ],
  "opening_hours_osm": "Tu-Sa 11:30-14:30,19:00-22:00; Su 11:30-14:30",
+ "sunday_open": true,
  "website": "https://berberhygge.fr/",
  "pid": "ChIJASIlxEFz5kcR_llGyQ5EvqE",
  "cl": "arr-12",

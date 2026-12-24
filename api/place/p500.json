@@ -15,6 +15,7 @@
  ],
  "opening_hours_osm": "Tu,We 18:00-23:00; Th 18:30-23:00; Fr,Sa 12:00-15:00,18:00-23:00; Su 12:00-22:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJf5xLfwpv5kcRrl5yBSTm-iE",
  "cl": "arr-18",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/amico-p500/",

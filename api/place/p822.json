@@ -9,15 +9,29 @@
  "hood": [
   "saint-germain-des-pres"
  ],
- "price_band": "€€",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€€€",
  "price_band_source": "restaurant_website",
- "price_band_site": "25_50",
+ "price_band_site": "50_90",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "terrace",
+  "vegetarian_options"
  ],
  "opening_hours_osm": "Tu-Th,Sa,Su 12:00-14:00, Fr 12:00-15:00, Tu-Sa 19:00-22:00",
+ "sunday_open": true,
  "website": "https://www.restaurantbaillotte.fr",
  "maps": "https://www.google.com/maps/search/?api=1&query=Baillotte+Paris",
  "cl": "arr-6",
@@ -40,5 +54,5 @@
  "osm_id": "node/5001826046",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://www.restaurantbaillotte.fr), read 2026-12-24",
- "price_basis": "median of 9 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~46 EUR"
+ "price_basis": "median of 29 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~51 EUR"
 }

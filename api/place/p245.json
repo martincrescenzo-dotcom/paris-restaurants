@@ -9,6 +9,12 @@
  "hood": [
   "bastille"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://www.pandapandagroup.com/reserver",
  "booking_provider": "own_site",
  "site_signals": [
@@ -19,6 +25,7 @@
  ],
  "outdoor_seating": "no",
  "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-22:15",
+ "sunday_open": true,
  "website": "https://www.pandapandagroup.com/fr/suzie-wong",
  "pid": "ChIJyWH-q6tz5kcRn4ZRaiL1XSY",
  "cl": "arr-11",

@@ -4,7 +4,8 @@
  "arr": 14,
  "addr": "5 Rue Sophie Germain, 75014",
  "cuisines": [
-  "japanese"
+  "japanese",
+  "seafood"
  ],
  "lat": 48.83081,
  "lng": 2.33075,
@@ -18,6 +19,14 @@
     "takeaway-leaning"
    ]
   }
+ ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
+ "booking_url": "https://www.sushikyomy.com/_nuxt/Reservation.BnWXGm2i.css",
+ "booking_provider": "own_site",
+ "site_signals": [
+  "vegetarian_options"
  ],
  "vibes": [
   "takeaway-leaning"
@@ -63,5 +72,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/sushi-kyomy-p368/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/2996097316",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.sushikyomy.com), read 2026-12-24",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 13 EUR"
 }

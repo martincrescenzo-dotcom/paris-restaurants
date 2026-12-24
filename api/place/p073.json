@@ -48,6 +48,7 @@
   "sushi"
  ],
  "opening_hours_osm": "Tu-Su 12:00-14:45,19:00-22:45",
+ "sunday_open": true,
  "pid": "ChIJEZfXAcVx5kcRHQGcF21SLyw",
  "cl": "arr-6",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/kanpai-paris-p073/",

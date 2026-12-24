@@ -12,7 +12,7 @@
  "hood": [
   "oberkampf"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=361511&fullscreen=1",
+ "booking_url": "https://bookings.zenchef.com/results?rid=361511&amp;fullscreen=1",
  "booking_provider": "zenchef",
  "osm_cuisine": [
   "indian"
@@ -22,6 +22,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "sunday_open": true,
  "website": "https://www.tandoor-club.com/restaurant/delhi-bazaar",
  "pid": "ChIJG6qb9Udt5kcR_i-B42z72So",
  "cl": "indian",

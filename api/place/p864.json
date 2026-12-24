@@ -3,6 +3,9 @@
  "name": "Gargouille",
  "arr": 9,
  "addr": "7 Rue Jean-Baptiste Pigalle, 75009 Paris",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.87825,
  "lng": 2.33222,
  "metro": "Trinité d'Estienne d'Orves (12) ~220 m",
@@ -10,8 +13,27 @@
   "pigalle",
   "saint-lazare"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
+ "booking_url": "https://www.gargouille-groupe.com/reservations",
+ "booking_provider": "own_site",
+ "site_signals": [
+  "group_friendly",
+  "has_brunch",
+  "sunday_open"
+ ],
+ "sunday_open": true,
+ "website": "https://www.gargouille-groupe.com/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Gargouille+Paris",
  "cl": "arr-9",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/gargouille-p864/",
  "lists": [
   "arr-9"
  ],
@@ -25,6 +47,8 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
- "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/gargouille-p864/",
+ "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
+ "website_signals_source": "the restaurant's own website (https://www.gargouille-groupe.com/), read 2026-12-24",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 13 EUR"
 }

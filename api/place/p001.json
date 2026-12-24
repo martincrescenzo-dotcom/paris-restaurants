@@ -19,6 +19,7 @@
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "opening_hours_osm": "Su-Mo 12:00-22:00; Tu-Sa 09:30-22:00",
+ "sunday_open": true,
  "pid": "ChIJadj6W_tv5kcRXkz_rc9ZreU",
  "cl": "creperies",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/cafe-courtial-la-crepe-p001/",

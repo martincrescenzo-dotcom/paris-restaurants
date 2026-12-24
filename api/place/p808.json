@@ -22,6 +22,7 @@
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Su 10:00-02:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://cheznicos.fr/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Nicos+Paris",
  "cl": "arr-5",

@@ -16,16 +16,23 @@
    "vibes": [
     "sharing plates"
    ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
  "site_signals": [
-  "private_room"
+  "group_friendly",
+  "private_room",
+  "sunday_open"
  ],
  "vibes": [
   "sharing plates"
  ],
  "opening_hours_osm": "Tu-We 12:00-14:30,19:00-23:00; Th-Sa 12:00-14:30,19:00-24:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.delta-paris.com/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Delta+Paris",
  "cl": "arr-6",

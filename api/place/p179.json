@@ -3,16 +3,21 @@
  "name": "BOBI - Filipino Food",
  "arr": 11,
  "addr": "17 Rue Oberkampf, 75011",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.86334,
  "lng": 2.36887,
  "metro": "Filles Du Calvaire (8) ~160 m",
  "hood": [
   "republique"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=356597&lang=fr&primaryColor=#46adc3",
+ "booking_url": "https://bookings.zenchef.com/results?rid=356597&amp;lang=fr&amp;primaryColor=#46adc3",
  "booking_provider": "zenchef",
  "site_signals": [
-  "has_brunch"
+  "has_brunch",
+  "sunday_open",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "filipino"
@@ -20,6 +25,7 @@
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "opening_hours_osm": "Tu-Sa 12:00-14:00, We-Sa 19:00-22:00, Su 12:00-15:00, Mo closed",
+ "sunday_open": true,
  "website": "https://www.bobiparis.com/",
  "pid": "ChIJX1F3zJxt5kcRz8LArmKeQKE",
  "cl": "arr-11",

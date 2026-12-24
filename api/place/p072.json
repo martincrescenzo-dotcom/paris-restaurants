@@ -21,6 +21,9 @@
  "price_band_basis": "OpenStreetMap marks it as fast food",
  "booking_url": "https://www.hando-paris.fr/reserver",
  "booking_provider": "own_site",
+ "site_signals": [
+  "sunday_open"
+ ],
  "vibes": [
   "counter"
  ],
@@ -28,6 +31,7 @@
  "book_ahead": "reservations accepted",
  "opening_hours_osm": "19:30-23:00, Mo-Fr 12:00-15:00, Sa-Su 12:30-17:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.hando-paris.fr",
  "pid": "ChIJl8oH3fRx5kcRMP4vN_R09FM",
  "cl": "arr-6",

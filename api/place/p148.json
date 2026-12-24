@@ -3,6 +3,12 @@
  "name": "Les Acolytes",
  "arr": 10,
  "addr": "195 rue de Saint Maur, 40 Rue Jacques Louvel-Tessier, 75010",
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.87128,
  "lng": 2.37024,
  "metro": "Goncourt (11) ~160 m",
@@ -29,9 +35,17 @@
    ]
   }
  ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
  "site_signals": [
+  "group_friendly",
   "has_brunch",
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "terrace",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "brunch": "brunch praised, open all day",
  "vibes": [
@@ -42,6 +56,7 @@
  ],
  "noise": "medium",
  "book_ahead": "booking recommended, book ahead",
+ "sunday_open": true,
  "website": "https://www.lesacolytes.paris/",
  "pid": "ChIJkUHWQPZt5kcR4pfe3uHvAKQ",
  "cl": "arr-10",
@@ -93,6 +108,6 @@
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/les-acolytes-p148/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
- "price_basis": null
+ "website_signals_source": "the restaurant's own website (https://www.lesacolytes.paris/), read 2026-12-24",
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 24 EUR"
 }

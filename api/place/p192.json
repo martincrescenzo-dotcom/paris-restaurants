@@ -3,17 +3,29 @@
  "name": "Coin Pop",
  "arr": 11,
  "addr": "24 Rue du Marché Popincourt, 75011",
+ "cuisines": [
+  "seafood"
+ ],
  "lat": 48.86442,
  "lng": 2.37365,
  "metro": "Parmentier (3) ~120 m",
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "terrace"
  ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Tu-Sa",
+ "sunday_open": true,
  "website": "https://coinpop.fr/",
  "pid": "ChIJ2-yke_Nt5kcRr8iuzqNRqds",
  "cl": "arr-11",

@@ -10,6 +10,12 @@
   "oberkampf",
   "belleville"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
@@ -17,7 +23,9 @@
  "booking_provider": "thefork",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "terrace",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "french",
@@ -47,5 +55,5 @@
  "osm_id": "node/12894650901",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://mijot.fr), read 2026-12-24",
- "price_basis": "median of 14 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR"
+ "price_basis": "median of 16 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR"
 }

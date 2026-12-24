@@ -13,6 +13,7 @@
  "wheelchair": "yes",
  "opening_hours_osm": "Tu-Su 12:00-15:00,19:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJV8vA9rxx5kcRvDsOgO8wi0w",
  "cl": "arr-14",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/raon-p365/",

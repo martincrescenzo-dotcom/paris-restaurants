@@ -9,8 +9,14 @@
  "hood": [
   "batignolles"
  ],
- "booking_url": "https://www.salicorne-batignolles.com/reservation",
- "booking_provider": "own_site",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=358509&fullscreen=1",
+ "booking_provider": "zenchef",
  "site_signals": [
   "private_room"
  ],

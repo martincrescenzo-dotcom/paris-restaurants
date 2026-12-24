@@ -13,6 +13,7 @@
   "pizza"
  ],
  "opening_hours_osm": "We-Su 12:00-14:30,19:00-22:30",
+ "sunday_open": true,
  "website": "https://www.pizzeriafratellicastellanoparis.fr/",
  "pid": "ChIJ4Yv3lDJx5kcRB1e3yk4S4-k",
  "cl": "italian",

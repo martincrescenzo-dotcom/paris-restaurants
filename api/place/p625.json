@@ -35,11 +35,16 @@
    ]
   }
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
  "booking_url": "https://www.sevenrooms.com/explore/maslowtemple/reservations/create/search/?venues=maslowtemple%2Cmaslow%2Cfellowparis",
  "booking_provider": "sevenrooms",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "terrace",
+  "vegetarian_options"
  ],
  "vibes": [
   "book ahead",
@@ -53,6 +58,7 @@
  "diet_vegetarian": "only",
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Sa 12:00-22:30; Su 11:15-20:00",
+ "sunday_open": true,
  "reservation_osm": "yes",
  "website": "https://maslow-restaurants.com/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Maslow+Paris",
@@ -82,5 +88,5 @@
  "osm_id": "node/3481937893",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://maslow-restaurants.com/), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 39 EUR"
 }

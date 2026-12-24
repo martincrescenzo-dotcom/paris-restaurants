@@ -13,7 +13,7 @@
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food",
- "booking_url": "https://bookings.zenchef.com/results?rid=380950&pid=1001",
+ "booking_url": "https://bookings.zenchef.com/results?rid=380950&amp;pid=1001",
  "booking_provider": "zenchef",
  "osm_cuisine": [
   "japanese"
@@ -21,6 +21,7 @@
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "sunday_open": true,
  "website": "https://www.noorifamily.com",
  "pid": "ChIJqaKCgK5v5kcRFhP-_l2HkwQ",
  "cl": "arr-10",

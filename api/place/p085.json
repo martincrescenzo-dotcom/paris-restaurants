@@ -4,7 +4,8 @@
  "arr": 8,
  "addr": "3 Rue d'Artois, 75008",
  "cuisines": [
-  "japanese"
+  "japanese",
+  "seafood"
  ],
  "lat": 48.87226,
  "lng": 2.30874,
@@ -12,12 +13,20 @@
  "hood": [
   "champs-elysees"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
-  "tasting_menu"
+  "tasting_menu",
+  "vegetarian_options"
  ],
  "website": "https://komatsubaki.fr/",
  "pid": "ChIJ3V68g8Zv5kcRviazXz56y2g",
  "cl": "japanese",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/komatsubaki-paris-p085/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Komatsubaki+Paris&query_place_id=ChIJ3V68g8Zv5kcRviazXz56y2g",
  "lists": [
   "arr-8",
@@ -38,8 +47,8 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/komatsubaki-paris-p085/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://komatsubaki.fr/), read 2026-12-24",
  "price_basis": null
 }

@@ -17,6 +17,7 @@
  "wheelchair": "no",
  "diet_vegetarian": "only",
  "opening_hours_osm": "Mo-Su 11:30-13:30, Mo-Sa 17:30-22:30",
+ "sunday_open": true,
  "pid": "ChIJB4j4dERx5kcRTCKWCbIMQyU",
  "cl": "vegan",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/buja-vegetarien-p298/",

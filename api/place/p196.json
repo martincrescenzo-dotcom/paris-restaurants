@@ -10,13 +10,25 @@
   "canal-saint-martin",
   "oberkampf"
  ],
- "booking_url": "https://www.deux-restaurant.fr/reservations",
- "booking_provider": "own_site",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
+ "booking_url": "https://widget.thefork.com/2a10e7c3-7d83-43b7-89b9-34a1bdecb330",
+ "booking_provider": "thefork",
  "site_signals": [
-  "private_room"
+  "group_friendly",
+  "private_room",
+  "terrace"
  ],
  "outdoor_seating": "no",
  "opening_hours_osm": "Tu 19:00-22:00; We-Sa 12:00-15:00,19:00-22:00; Su 12:00-15:00",
+ "sunday_open": true,
  "website": "https://www.deux-restaurant.fr/",
  "pid": "ChIJSQwPxwdt5kcRbleMxeNvh1Y",
  "cl": "arr-11",
@@ -40,5 +52,5 @@
  "osm_id": "node/6031800577",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://www.deux-restaurant.fr/), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median of 7 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~39 EUR"
 }

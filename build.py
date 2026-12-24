@@ -30,8 +30,36 @@ def best_list(p):
     return LBY.get("arr-%s" % a) if a and LBY.get("arr-%s" % a, {}).get("share_url") else None
 def metro_str(p):
     m = p.get("metro"); return "%s (%s) ~%d m" % (m["name"], ",".join(m["lines"]), m["straight_line_m"]) if m else None
+NAME_CUIS = [
+    ("japanese", r"\b(japonais|japanese|ramen|sushi|bento|izakaya|onigiri|yakitori|udon|gyoza|donburi)\b"),
+    ("italian", r"\b(italien|italiana|italian|pizzeria|trattoria|osteria|focaccia)\b"),
+    ("korean", r"\b(coreen\w*|korean|bibimbap)\b"),
+    ("indian", r"\b(indien\w*|indian|tandoori|himalaya)\b"),
+    ("middle-eastern", r"\b(libanais\w*|lebanese|syrien\w*|syrian|falafel|mezze)\b"),
+    ("creperie", r"\b(creperie|galettes?)\b"),
+    ("seafood", r"\b(huitres?|poissonnerie|fruits de mer|langoust\w*|homard)\b"),
+    ("asian", r"\b(asiatique|vietnamien\w*|thai|banh mi|bobun|bao)\b"),
+    ("burger", r"\b(burgers?)\b"),
+    ("poke", r"\b(poke)\b"),
+    ("vegan", r"\b(vegan|vegetalien\w*)\b"),
+]
+NAME_THEME = [
+    ("brunch", r"\b(brunch)\b"),
+    ("wine", r"\b(caviste|bar a vins?|cave a vins?|cave a manger|wine bar)\b"),
+    ("cocktails", r"\b(cocktails?)\b"),
+]
+def _nn0(x):
+    import unicodedata; return unicodedata.normalize("NFKD", x or "").encode("ascii","ignore").decode().lower()
 for p in PL:
-    p["_cuisines"] = sorted({CUIS_LIST[i] for i in p["lists"] if i in CUIS_LIST}); p["_themes"] = sorted({THEME_LIST[i] for i in p["lists"] if i in THEME_LIST})
+    st = p.get("site") or {}
+    nm = _nn0(p["name"])
+    cs = {CUIS_LIST[i] for i in p["lists"] if i in CUIS_LIST} | set(st.get("cuisines") or [])
+    ts = {THEME_LIST[i] for i in p["lists"] if i in THEME_LIST} | set(st.get("themes") or [])
+    for c_k, c_re in NAME_CUIS:
+        if re.search(c_re, nm): cs.add(c_k)
+    for t_k, t_re in NAME_THEME:
+        if re.search(t_re, nm): ts.add(t_k)
+    p["_cuisines"] = sorted(cs); p["_themes"] = sorted(ts)
     bl = best_list(p); p["_bl"] = bl
     p["_lists"] = [{"id":i,"name":LBY[i]["maps_name"],"google_maps_list":LBY[i]["share_url"]} for i in p["lists"] if i in LBY]
     p["_occ_ids"] = sorted({o["id"] for o in p.get("occ", [])})
@@ -53,6 +81,13 @@ for p in PL:
     if exp and not any(set(c) & e for e in exp):
         CUISINE_DROPPED.append((p["name"], c)); o["osm_cuisine"] = None; o.pop("osm_cuisine")
 def late(h): return bool(re.search(r"-(2[3-4]|0[0-4]):\d\d", h or "")) or "24/7" in (h or "")
+def sunday_osm(h):
+    if not h: return False
+    if "24/7" in h: return True
+    if re.search(r"\bSu\s+off\b", h): return False
+    return bool(re.search(r"\b(Su|Mo-Su|Tu-Su|We-Su|Th-Su|Fr-Su|Sa-Su)\b", h))
+def is_sunday(p): return sunday_osm(osm(p).get("opening_hours_osm")) or bool(sig(p).get("sunday_open"))
+def is_walkin(p): return osm(p).get("reservation_osm") == "no" or bool(sig(p).get("walk_in")) or bool(re.search(r"(?i)walk[- ]in|no reserv|sans r[ée]serv", p.get("book_ahead") or ""))
 def site(p): return p.get("site") or {}
 def sig(p): return site(p).get("signals") or {}
 SITE2EUR = {"under_25":"€","25_50":"€€","50_90":"€€€","90_plus":"€€€€"}
@@ -83,13 +118,13 @@ LIVE_NOTE = "Check the current Google rating, opening hours and price on the Goo
 def pc(p):
     d = {"id":p["id"],"name":p["name"],"arr":p.get("arrondissement"),"addr":(p.get("address") or "").replace(" Paris, France","").replace(", France",""),"cuisines":p["_cuisines"],"themes":p["_themes"],"lat":p.get("lat"),"lng":p.get("lng"),"metro":metro_str(p),"hood":p.get("neighborhoods"),
       "occ":[dict({"id":o["id"],"why":o["reason"]}, **{k:v for k,v in (("sub",o.get("sub")),("band",o.get("price_band")),("vibes",o.get("vibes"))) if v}) for o in p.get("occ",[])],
-      "price_band":p["_band"],"price_band_source":p["_band_src"],"price_band_site":site(p).get("price_band_site"),"price_band_basis":p.get("_cheap_fmt") if p["_band_src"]=="format_inferred" else None,"booking_url":site(p).get("booking_url"),"booking_provider":site(p).get("booking_provider"),"site_signals":sorted(k for k,v in sig(p).items() if v) or None,"brunch":p.get("brunch_evidence"),"vibes":p.get("vibes"),"max_group":p.get("max_group"),"noise":p.get("noise"),"book_ahead":p.get("book_ahead"),"kids":p.get("kids"),"osm_cuisine":osm(p).get("osm_cuisine"),"outdoor_seating":osm(p).get("outdoor_seating"),"wheelchair":osm(p).get("wheelchair"),"diet_vegetarian":osm(p).get("diet_vegetarian"),"diet_vegan":osm(p).get("diet_vegan"),"opening_hours_osm":osm(p).get("opening_hours_osm"),"late_night":True if late(osm(p).get("opening_hours_osm")) else None,"reservation_osm":osm(p).get("reservation_osm"),"website":osm(p).get("website") or site(p).get("website"),"pid":p.get("place_id"),"maps":None if p.get("place_id") else p["maps_url"],"cl":p["_bl"]["id"] if p["_bl"] else None}
+      "price_band":p["_band"],"price_band_source":p["_band_src"],"price_band_site":site(p).get("price_band_site"),"price_band_basis":p.get("_cheap_fmt") if p["_band_src"]=="format_inferred" else None,"booking_url":site(p).get("booking_url"),"booking_provider":site(p).get("booking_provider"),"site_signals":sorted(k for k,v in sig(p).items() if v) or None,"brunch":p.get("brunch_evidence"),"vibes":p.get("vibes"),"max_group":p.get("max_group"),"noise":p.get("noise"),"book_ahead":p.get("book_ahead"),"kids":p.get("kids"),"osm_cuisine":osm(p).get("osm_cuisine"),"outdoor_seating":osm(p).get("outdoor_seating"),"wheelchair":osm(p).get("wheelchair"),"diet_vegetarian":osm(p).get("diet_vegetarian"),"diet_vegan":osm(p).get("diet_vegan"),"opening_hours_osm":osm(p).get("opening_hours_osm"),"late_night":True if late(osm(p).get("opening_hours_osm")) else None,"sunday_open":True if is_sunday(p) else None,"walk_in":True if is_walkin(p) else None,"reservation_osm":osm(p).get("reservation_osm"),"website":site(p).get("website") or osm(p).get("website"),"pid":p.get("place_id"),"maps":None if p.get("place_id") else p["maps_url"],"cl":p["_bl"]["id"] if p["_bl"] else None}
     d["page"] = SITE+BASE+p["_page"] if p["_page"] else None
     return {k:v for k,v in d.items() if v not in (None, [], "")}
 def pjson(p):
     d = pc(p); d["maps"] = p["maps_url"]; d["lists"] = p["lists"]; d["directions"] = p["_dir"]; d["in_lists"] = p["_lists"]; d["evidence"] = p.get("evidence", []); d["coordinates_source"] = p.get("coord_source"); d["citation"] = src(p["_page"] or ""); d["verify_live"] = LIVE_NOTE
     if p.get("osm"): d["osm_id"] = p["osm"]["osm_id"]; d["osm_attribution"] = OSM_ATTR
-    if p.get("site"): d["website_signals_source"] = "the restaurant's own website (%s), read %s" % (osm(p).get("website"), UPD); d["price_basis"] = site(p).get("price_basis")
+    if p.get("site"): d["website_signals_source"] = "the restaurant's own website (%s), read %s" % (site(p).get("website") or osm(p).get("website"), UPD); d["price_basis"] = site(p).get("price_basis")
     return d
 COLS = []
 SEC = {"global":"list","arrondissement":"arrondissement","cuisine":"cuisine","occasion":"occasion"}
@@ -124,7 +159,8 @@ FEATS = [("outdoor-seating","Paris restaurants with outdoor seating (terrace)","
  ("brunch","Paris restaurants serving brunch","Restaurants à Paris avec brunch", brunchy),
  ("groups","Paris restaurants for groups or private hire","Restaurants à Paris pour groupes ou privatisation", groupy),
  ("business-lunch","Paris restaurants for a business or set lunch","Restaurants à Paris pour un déjeuner d'affaires ou une formule midi", bizlunch),
- ("tasting-menu","Paris restaurants with a tasting menu","Restaurants à Paris avec menu dégustation", lambda p: bool(sig(p).get("tasting_menu")) or "fine_dining" in osm(p).get("osm_cuisine", []))]
+ ("tasting-menu","Paris restaurants with a tasting menu","Restaurants à Paris avec menu dégustation", lambda p: bool(sig(p).get("tasting_menu")) or "fine_dining" in osm(p).get("osm_cuisine", [])),
+ ("sunday-open","Paris restaurants open on Sunday","Restaurants à Paris ouverts le dimanche", is_sunday)]
 for slug, te, tf, fn in FEATS:
     ms = [p for p in PL if fn(p)]
     if not ms: continue
@@ -429,7 +465,7 @@ def p_card(d):
     if "restaurants-by-neighborhood" not in ids:
         d["skills"].insert(1, {"id":"restaurants-by-neighborhood","name":"Restaurants by neighbourhood or station","description":"Curated Paris restaurants around Le Marais, Bastille, Montmartre, Gare de l'Est, Canal Saint-Martin, Pigalle, Batignolles and more, with nearest metro.","tags":["paris","restaurants","neighbourhood","metro"],"examples":["Dinner near Bastille","Best ramen near Gare de l'Est"],"inputModes":["application/json"],"outputModes":["application/json"]})
 def p_mcp(d):
-    d["serverInfo"]["version"] = "0.7.0"; d["description"] = DESC
+    d["serverInfo"]["version"] = "0.8.0"; d["description"] = DESC
 def p_plugin(d):
     if "description_for_model" in d: d["description_for_model"] = DESC + " Start at api/start.json; cite with the citation fields; tell users to check live rating, hours and price on Google Maps."
 for rel, fn in [(".well-known/agent-skills/index.json", p_idx), (".well-known/agent-card.json", p_card), (".well-known/mcp/server-card.json", p_mcp), (".well-known/ai-plugin.json", p_plugin)]: jpatch(rel, fn)
@@ -437,7 +473,7 @@ for rel in ("mcp/pyproject.toml", "mcp/server.json"):
     f = os.path.join(ROOT, rel)
     if os.path.exists(f):
         with open(f, encoding="utf-8") as h: t = h.read()  # read first: opening for write empties the file
-        t = re.sub(r'(\bversion"?\s*[=:]\s*")\d+\.\d+\.\d+"', r'\g<1>0.7.0"', t)
+        t = re.sub(r'(\bversion"?\s*[=:]\s*")\d+\.\d+\.\d+"', r'\g<1>0.8.0"', t)
         with open(f, "w", encoding="utf-8") as h: h.write(t)
 WK = [".well-known/agent-card.json", ".well-known/agent.json", ".well-known/agent-skills/index.json", ".well-known/agent-skills/paris-restaurants/SKILL.md", ".well-known/mcp/server-card.json", ".well-known/ai-plugin.json", ".well-known/api-catalog", "skills/paris-restaurants/SKILL.md"]
 WK = [w for w in WK if os.path.exists(os.path.join(ROOT, w))]

@@ -15,6 +15,7 @@
  ],
  "opening_hours_osm": "Mo-Su 12:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJQ5XAim1v5kcR4NRo8-MFNfU",
  "cl": "arr-18",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/titi-graille-p560/",

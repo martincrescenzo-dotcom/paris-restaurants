@@ -13,6 +13,13 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_provider": "zenchef",
  "site_signals": [
   "private_room"
  ],
@@ -24,6 +31,7 @@
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Th 12:00-14:30,19:00-22:30; Fr 12:00-14:30,19:00-23:15; Sa 12:00-15:15,19:00-23:15; Su 12:00-15:30,19:00-22:30",
  "late_night": true,
+ "sunday_open": true,
  "reservation_osm": "yes",
  "website": "https://peppe.pizza",
  "pid": "ChIJsSBXkz9v5kcRtPl2X806ZSs",

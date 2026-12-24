@@ -15,6 +15,12 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://yansai.fr/fr/reservations",
  "booking_provider": "own_site",
  "site_signals": [
@@ -27,6 +33,7 @@
  "outdoor_seating": "no",
  "wheelchair": "no",
  "opening_hours_osm": "Mo off; Tu-Su 12:00-14:30,19:00-22:00",
+ "sunday_open": true,
  "website": "https://yansai.fr",
  "pid": "ChIJU_-MsVlv5kcRR6i7seYe0yw",
  "cl": "asian",

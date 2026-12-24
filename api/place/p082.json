@@ -4,7 +4,8 @@
  "arr": 7,
  "addr": "34 Rue de l'Exposition, 75007",
  "cuisines": [
-  "asian"
+  "asian",
+  "seafood"
  ],
  "lat": 48.85688,
  "lng": 2.30341,
@@ -15,6 +16,9 @@
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "chinese"
  ],
@@ -48,5 +52,5 @@
  "osm_id": "node/10253011987",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://restaurant7nouilles.com/), read 2026-12-24",
- "price_basis": "median of 49 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~24 EUR"
+ "price_basis": "median of 75 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR"
 }

@@ -3,15 +3,41 @@
  "name": "Petit Boutary",
  "arr": 17,
  "addr": "16 Rue Jacquemont, 75017",
+ "cuisines": [
+  "japanese"
+ ],
  "lat": 48.88782,
  "lng": 2.32242,
  "metro": "La Fourche (13) ~260 m",
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://module.lafourchette.com/fr_FR/module/397429-e98db",
+ "booking_provider": "thefork",
+ "site_signals": [
+  "group_friendly",
+  "private_room",
+  "sunday_open",
+  "tasting_menu",
+  "terrace",
+  "vegetarian_options"
+ ],
  "outdoor_seating": "yes",
+ "sunday_open": true,
+ "website": "https://www.petitboutary.com/",
  "pid": "ChIJkXzvDPxv5kcR8dqA4rBhNmw",
  "cl": "arr-17",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/petit-boutary-p474/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Petit+Boutary&query_place_id=ChIJkXzvDPxv5kcR8dqA4rBhNmw",
  "lists": [
   "arr-17"
@@ -26,8 +52,10 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/petit-boutary-p474/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/8758561551",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.petitboutary.com/), read 2026-12-24",
+ "price_basis": null
 }

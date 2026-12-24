@@ -37,6 +37,7 @@
  "diet_vegetarian": "yes",
  "opening_hours_osm": "We-Su 12:00-15:00,19:00-23:00; Mo-Tu 19:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "reservation_osm": "yes",
  "website": "https://www.rangrestaurant.com",
  "pid": "ChIJMSLepZRt5kcRs6WCcoGDhJE",

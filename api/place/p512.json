@@ -3,6 +3,9 @@
  "name": "Cocotte et Tire-Bouchon",
  "arr": 18,
  "addr": "184 Rue Marcadet, 75018",
+ "themes": [
+  "wine"
+ ],
  "lat": 48.89159,
  "lng": 2.33642,
  "metro": "Lamarck Caulaincourt (12) ~270 m",
@@ -17,13 +20,18 @@
     "convivial",
     "jazz"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
  "site_signals": [
-  "lunch_menu"
+  "lunch_menu",
+  "wine_bar"
  ],
  "vibes": [
   "convivial",

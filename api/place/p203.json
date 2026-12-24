@@ -3,18 +3,28 @@
  "name": "Kafkaf",
  "arr": 11,
  "addr": "7 Rue Keller, 75011",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.85393,
  "lng": 2.37641,
  "metro": "Ledru Rollin (8) ~280 m",
  "hood": [
   "bastille"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap cuisine: sandwich",
  "site_signals": [
   "group_friendly",
-  "has_brunch"
+  "has_brunch",
+  "sunday_open"
  ],
  "osm_cuisine": [
   "cake",
@@ -26,6 +36,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "no",
  "opening_hours_osm": "Mo-Su 09:00-17:00",
+ "sunday_open": true,
  "website": "https://thehungryfamily.com/kafkaf/",
  "pid": "ChIJo5Al72xz5kcRFkvhZNO_uUw",
  "cl": "arr-11",

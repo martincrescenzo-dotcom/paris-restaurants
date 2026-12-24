@@ -13,6 +13,7 @@
   "japanese"
  ],
  "opening_hours_osm": "Mo-Fr 11:30-15:00,18:30-22:30; Sa-Su 18:30-22:30",
+ "sunday_open": true,
  "website": "https://mozartsushi.business.site",
  "pid": "ChIJv2SxW4V75kcRDK1UmcmSqLE",
  "cl": "japanese",

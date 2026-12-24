@@ -3,6 +3,9 @@
  "name": "Comité Caribe",
  "arr": 19,
  "addr": "7 Rue de Nantes, 75019",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.8914,
  "lng": 2.38279,
  "metro": "Corentin Cariou (7) ~360 m",
@@ -31,14 +34,20 @@
     "lively",
     "reservations accepted"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
  "booking_url": "https://bookings.zenchef.com/results?rid=364318&lang=fr",
  "booking_provider": "zenchef",
  "site_signals": [
+  "group_friendly",
   "has_brunch",
   "lunch_menu",
-  "private_room"
+  "private_room",
+  "vegetarian_options"
  ],
  "vibes": [
   "lively",

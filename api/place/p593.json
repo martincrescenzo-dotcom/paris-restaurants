@@ -27,6 +27,7 @@
  ],
  "opening_hours_osm": "Mo,Tu,Th-Sa 12:00-15:00,18:30-01:00, We,Su 18:30-01:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://enat-ethioipia-resto.com/",
  "pid": "ChIJvwDvt2Vt5kcRsbXQFTrOETU",
  "cl": "arr-20",

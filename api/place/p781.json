@@ -12,6 +12,7 @@
  ],
  "wheelchair": "limited",
  "opening_hours_osm": "We-Su 12:00-20:00",
+ "sunday_open": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=Atatakai+Paris",
  "cl": "arr-4",
  "lists": [

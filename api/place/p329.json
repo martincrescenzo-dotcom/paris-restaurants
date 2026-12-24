@@ -4,7 +4,8 @@
  "arr": 13,
  "addr": "69 Rue Broca, 75013",
  "cuisines": [
-  "asian"
+  "asian",
+  "korean"
  ],
  "lat": 48.83693,
  "lng": 2.34701,

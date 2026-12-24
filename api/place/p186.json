@@ -6,11 +6,19 @@
  "lat": 48.857,
  "lng": 2.37962,
  "metro": "Voltaire (9) ~100 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://chezfunda.fr/fr/booking",
  "booking_provider": "own_site",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "kurdish"
@@ -21,6 +29,7 @@
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Su 11:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "reservation_osm": "recommended",
  "website": "https://chezfunda.fr/fr/contact",
  "pid": "ChIJn0W4ymFt5kcRo74E4Wrk7bI",

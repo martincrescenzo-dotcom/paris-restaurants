@@ -12,10 +12,19 @@
  "hood": [
   "saint-lazare"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=363374&pid=1001",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=363374&amp;pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
-  "private_room"
+  "group_friendly",
+  "private_room",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "website": "https://unplugbar.com/",
  "pid": "ChIJUwJ8XkFv5kcRdZcCr0FyegE",
@@ -45,6 +54,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14079390601",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://unplugbar.com/), read 2026-12-24",
  "price_basis": null
 }

@@ -40,6 +40,7 @@
  ],
  "noise": "quiet",
  "book_ahead": "walk-in",
+ "walk_in": true,
  "pid": "ChIJj1WdBq5v5kcRy1lYbUDxEkE",
  "cl": "arr-8",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/cote-orient-p084/",

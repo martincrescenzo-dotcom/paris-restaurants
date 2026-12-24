@@ -10,7 +10,7 @@
   "marais",
   "bastille"
  ],
- "booking_url": "https://widget.thefork.com/fr/b739f759-2e9d-4921-82a2-13100bc7e209?step=date&utm_source=ilo-restaurant.eatbu.com",
+ "booking_url": "https://widget.thefork.com/fr/b739f759-2e9d-4921-82a2-13100bc7e209?step=date&amp;utm_source=ilo-restaurant.eatbu.com",
  "booking_provider": "thefork",
  "osm_cuisine": [
   "japanese"

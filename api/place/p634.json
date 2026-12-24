@@ -46,6 +46,7 @@
  "noise": "lively",
  "opening_hours_osm": "Mo 12:00-14:30; Tu-Th 11:30-14:30, 18:00-24:00; Fr 00:00-02:00, 18:00-24:00; Sa 00:00-02:00, 17:00-24:00; Su 00:00-02:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJk8s95NNv5kcR7JDpq8-ducA",
  "cl": "arr-9",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-cabanon-pigalle-p634/",

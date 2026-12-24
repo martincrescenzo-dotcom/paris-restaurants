@@ -3,6 +3,9 @@
  "name": "ZAÏ ZAÏ CAFÉ",
  "arr": 12,
  "addr": "11 Rue Dubrunfaut, 75012",
+ "themes": [
+  "wine"
+ ],
  "lat": 48.84014,
  "lng": 2.39039,
  "metro": "Dugommier (6) ~130 m",
@@ -23,10 +26,18 @@
     "festive",
     "lively"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
  "site_signals": [
-  "lunch_menu"
+  "group_friendly",
+  "lunch_menu",
+  "terrace",
+  "vegetarian_options",
+  "wine_bar"
  ],
  "vibes": [
   "festive",

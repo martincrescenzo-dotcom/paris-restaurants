@@ -3,16 +3,30 @@
  "name": "L’Art du Quotidien",
  "arr": 17,
  "addr": "98 R. de Lévis, 75017",
+ "themes": [
+  "wine"
+ ],
  "lat": 48.88509,
  "lng": 2.31112,
  "metro": "Malesherbes (3) ~290 m",
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
  "booking_provider": "zenchef",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "terrace",
+  "wine_bar"
  ],
  "outdoor_seating": "yes",
  "wheelchair": "limited",
@@ -41,5 +55,5 @@
  "osm_id": "node/4743690632",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://www.art-du-quotidien.fr/), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median of 29 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~27 EUR"
 }

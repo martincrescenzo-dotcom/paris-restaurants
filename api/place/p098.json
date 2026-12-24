@@ -34,9 +34,17 @@
    "vibes": [
     "intimate"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=361839&pid=1001",
+ "booking_url": "https://bookings.zenchef.com/results?rid=361839&amp;pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",

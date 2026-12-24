@@ -3,6 +3,9 @@
  "name": "Alliance",
  "arr": 5,
  "addr": "5 Rue de Poissy, 75005 Paris",
+ "themes": [
+  "wine"
+ ],
  "lat": 48.84993,
  "lng": 2.35329,
  "metro": "Maubert Mutualité (10) ~370 m",
@@ -10,13 +13,21 @@
   "quartier-latin",
   "ile-saint-louis-notre-dame"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://widget.thefork.com/fr/781aca47-ffa1-483b-9679-aa35e34d2ad3",
  "booking_provider": "thefork",
  "site_signals": [
-  "private_room"
+  "private_room",
+  "wine_bar"
  ],
  "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.restaurant-alliance.fr/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Alliance+Paris",
  "cl": "arr-5",

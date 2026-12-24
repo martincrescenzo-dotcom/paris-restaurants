@@ -3,11 +3,23 @@
  "name": "L'Amphi Quai de Seine",
  "arr": 1,
  "addr": "23 Av. Victoria, 75001 Paris",
+ "cuisines": [
+  "italian"
+ ],
+ "themes": [
+  "wine"
+ ],
  "lat": 48.85806,
  "lng": 2.34596,
  "metro": "Châtelet (1,11,14,4,7) ~100 m",
  "hood": [
   "chatelet-les-halles"
+ ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
  ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
@@ -16,11 +28,16 @@
  "booking_provider": "own_site",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "terrace",
+  "vegetarian_options",
+  "wine_bar"
  ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Mo-Su 00:00-02:00, 16:00-23:59",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.privateaser.com/lieu/143-Amphi",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27Amphi+Quai+de+Seine+Paris",
  "cl": "arr-1",
@@ -43,5 +60,5 @@
  "osm_id": "node/11302497269",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://www.privateaser.com/lieu/143-Amphi), read 2026-12-24",
- "price_basis": "median of 15 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR"
+ "price_basis": "median of 22 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR"
 }

@@ -4,7 +4,9 @@
  "arr": 2,
  "addr": "2 Rue du Ponceau, 75002",
  "cuisines": [
-  "asian"
+  "asian",
+  "japanese",
+  "seafood"
  ],
  "lat": 48.86682,
  "lng": 2.35205,
@@ -17,11 +19,17 @@
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "sunday_open",
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "chinese",
   "hot_pot"
  ],
  "opening_hours_osm": "Mo-Tu 18:30-22:30; We-Su 12:00-15:00,18:30-22:30",
+ "sunday_open": true,
  "website": "https://www.yuxiangting.fr",
  "pid": "ChIJh8nudgBv5kcR20AH5csyKBQ",
  "cl": "asian",

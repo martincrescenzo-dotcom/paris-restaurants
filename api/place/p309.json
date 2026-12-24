@@ -19,6 +19,7 @@
  "outdoor_seating": "no",
  "opening_hours_osm": "Mo-Su 11:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.ishinsushi.com/",
  "pid": "ChIJz5DroZRx5kcRAow67Qu1T40",
  "cl": "japanese",

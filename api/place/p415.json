@@ -47,6 +47,7 @@
  "noise": "low-medium",
  "book_ahead": "no reservations",
  "kids": "families come with kids",
+ "walk_in": true,
  "pid": "ChIJYVhH66Rv5kcR7BH8q6HHUKs",
  "cl": "burgers",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/burger-47-p415/",

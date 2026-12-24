@@ -40,6 +40,7 @@
  "noise": "quiet",
  "book_ahead": "walk-in",
  "kids": "kids love it",
+ "walk_in": true,
  "pid": "ChIJu6iiJLJz5kcRSBgHjnmPFfA",
  "cl": "burgers",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/m-a-d-waffles-chicken-burgers-p281/",

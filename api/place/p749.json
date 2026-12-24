@@ -12,6 +12,9 @@
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "name says cantine",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "asian"
  ],
@@ -38,5 +41,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/cantine-de-lotus-p749/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6297587400",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://cantinedelotus.com), read 2026-12-24",
+ "price_basis": null
 }

@@ -46,6 +46,7 @@
  "outdoor_seating": "yes",
  "opening_hours_osm": "Su-Th 19:00-23:30; Fr-Sa 19:00-24:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJNYK5UVxu5kcRk0bAtdNl2iw",
  "cl": "arr-18",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/il-padrino-p522/",

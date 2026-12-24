@@ -13,10 +13,18 @@
   "batignolles",
   "saint-lazare"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://bookings.zenchef.com/results?fullscreen=1&rid=363504&pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "wine_bar"
  ],
  "outdoor_seating": "yes",
  "website": "https://www.chonbou.fr/",
@@ -47,6 +55,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12027970369",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.chonbou.fr/), read 2026-12-24",
  "price_basis": null
 }

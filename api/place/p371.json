@@ -4,7 +4,8 @@
  "arr": 14,
  "addr": "2 Rue Niépce, 75014",
  "cuisines": [
-  "asian"
+  "asian",
+  "vegan"
  ],
  "lat": 48.83514,
  "lng": 2.31784,

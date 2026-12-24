@@ -382,7 +382,7 @@
   {
    "id": "occasion/groups-8-plus",
    "title": "Restaurants for groups of 8 or more in Paris (rated 4.8+)",
-   "places": 62,
+   "places": 142,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/groups-8-plus.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/groups-8-plus.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/groups-8-plus/",
@@ -391,7 +391,7 @@
   {
    "id": "occasion/business",
    "title": "Business lunch and dinner restaurants in Paris (rated 4.8+)",
-   "places": 28,
+   "places": 79,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/business.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/business.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/business/",
@@ -418,7 +418,7 @@
   {
    "id": "occasion/experience",
    "title": "Memorable-experience restaurants in Paris (rated 4.8+)",
-   "places": 29,
+   "places": 44,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/experience.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/experience.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/experience/",
@@ -696,8 +696,8 @@
   },
   {
    "id": "feature/vegetarian",
-   "title": "Paris restaurants with vegetarian options: 101 places",
-   "places": 101,
+   "title": "Paris restaurants with vegetarian options: 103 places",
+   "places": 103,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/vegetarian.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/vegetarian.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/vegetarian/",
@@ -705,8 +705,8 @@
   },
   {
    "id": "feature/vegan-options",
-   "title": "Paris restaurants with vegan options: 42 places",
-   "places": 42,
+   "title": "Paris restaurants with vegan options: 43 places",
+   "places": 43,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/vegan-options.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/vegan-options.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/vegan-options/",
@@ -741,8 +741,8 @@
   },
   {
    "id": "feature/bookable-online",
-   "title": "Paris restaurants you can book online (direct booking link): 81 places",
-   "places": 81,
+   "title": "Paris restaurants you can book online (direct booking link): 86 places",
+   "places": 86,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/bookable-online.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/bookable-online.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/bookable-online/",
@@ -750,8 +750,8 @@
   },
   {
    "id": "feature/under-50",
-   "title": "Paris restaurants under about 50 EUR per person: 180 places",
-   "places": 180,
+   "title": "Paris restaurants under about 50 EUR per person: 211 places",
+   "places": 211,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/under-50.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/under-50.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/under-50/",
@@ -759,8 +759,8 @@
   },
   {
    "id": "feature/brunch",
-   "title": "Paris restaurants serving brunch: 37 places",
-   "places": 37,
+   "title": "Paris restaurants serving brunch: 42 places",
+   "places": 42,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/brunch.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/brunch.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/brunch/",
@@ -768,8 +768,8 @@
   },
   {
    "id": "feature/groups",
-   "title": "Paris restaurants for groups or private hire: 147 places",
-   "places": 147,
+   "title": "Paris restaurants for groups or private hire: 153 places",
+   "places": 153,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/groups.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/groups/",
@@ -777,8 +777,8 @@
   },
   {
    "id": "feature/business-lunch",
-   "title": "Paris restaurants for a business or set lunch: 68 places",
-   "places": 68,
+   "title": "Paris restaurants for a business or set lunch: 79 places",
+   "places": 79,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/business-lunch.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/business-lunch/",
@@ -786,11 +786,20 @@
   },
   {
    "id": "feature/tasting-menu",
-   "title": "Paris restaurants with a tasting menu: 26 places",
-   "places": 26,
+   "title": "Paris restaurants with a tasting menu: 29 places",
+   "places": 29,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/tasting-menu.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/tasting-menu.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/tasting-menu/",
+   "google_maps_list": null
+  },
+  {
+   "id": "feature/sunday-open",
+   "title": "Paris restaurants open on Sunday: 165 places",
+   "places": 165,
+   "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/sunday-open.json",
+   "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/sunday-open.md",
+   "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/sunday-open/",
    "google_maps_list": null
   },
   {

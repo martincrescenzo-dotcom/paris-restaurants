@@ -3,6 +3,9 @@
  "name": "Focaccia NOVETTINO - Faubourg Poissonnière",
  "arr": 10,
  "addr": "54 Rue du Faubourg Poissonnière, 75010",
+ "cuisines": [
+  "italian"
+ ],
  "lat": 48.87477,
  "lng": 2.34814,
  "metro": "Poissonnière (7) ~260 m",

@@ -12,6 +12,7 @@
  "outdoor_seating": "yes",
  "opening_hours_osm": "Mo-Tu 11:00-15:00, 19:00-22:30; We-Th 19:00-22:30; Fr 11:30-15:00, 19:00-23:00; Sa-Su 19:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://la-min-paris.eatbu.com",
  "pid": "ChIJ1dINIrBz5kcRpaHwCQkrDdY",
  "cl": "arr-11",

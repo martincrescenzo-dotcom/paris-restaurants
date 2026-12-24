@@ -29,6 +29,7 @@
  "book_ahead": "no reservations",
  "wheelchair": "limited",
  "diet_vegetarian": "only",
+ "walk_in": true,
  "pid": "ChIJS7juq3dv5kcRnPpYcboCQp8",
  "cl": "arr-3",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/chez-eating-p028/",

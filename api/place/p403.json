@@ -17,6 +17,7 @@
   "bubble_tea"
  ],
  "opening_hours_osm": "Mo-Th 11:30-20:00, Fr 11:30-21:00, Sa-Su 13:00-20:00",
+ "sunday_open": true,
  "website": "https://www.popot.paris",
  "pid": "ChIJ84EA5f1x5kcRfWaW2MOtPSc",
  "cl": "asian",

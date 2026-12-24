@@ -3,16 +3,26 @@
  "name": "Le Sauvage",
  "arr": 8,
  "addr": "7 Rue Roy, 75008",
+ "themes": [
+  "wine"
+ ],
  "lat": 48.87523,
  "lng": 2.31834,
  "metro": "Saint-Augustin (9) ~280 m",
  "hood": [
   "saint-lazare"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://restaurant-lesauvage.fr/fr/booking",
  "booking_provider": "own_site",
  "site_signals": [
-  "private_room"
+  "private_room",
+  "wine_bar"
  ],
  "osm_cuisine": [
   "french"

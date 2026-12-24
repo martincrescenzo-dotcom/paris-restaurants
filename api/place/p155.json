@@ -33,6 +33,7 @@
  "diet_vegan": "no",
  "opening_hours_osm": "Su-Th 12:00-14:30,18:30-24:00, Fr,Sa 18:30-24:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJ__8vM3Zu5kcR9i5rIVKM4j0",
  "cl": "indian",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/petit-india-p155/",

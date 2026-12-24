@@ -32,6 +32,7 @@
  "wheelchair": "limited",
  "opening_hours_osm": "Mo-Su 08:00-24:00+",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJbz1dsQBz5kcRCXX_mRMBRT8",
  "cl": "arr-12",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/la-sorbonne-p276/",

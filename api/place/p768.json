@@ -3,6 +3,9 @@
  "name": "Restaurant Anne - Place des Vosges, le Pavillon de la Reine",
  "arr": 3,
  "addr": "28 Pl. des Vosges, 75003 Paris",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.85624,
  "lng": 2.36603,
  "metro": "Chemin Vert (8) ~180 m",
@@ -10,17 +13,27 @@
   "marais",
   "bastille"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=358340&fullscreen=1",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=358340&amp;fullscreen=1",
  "booking_provider": "zenchef",
  "site_signals": [
   "has_brunch",
-  "lunch_menu"
+  "lunch_menu",
+  "sunday_open",
+  "terrace",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "french"
  ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Mo-Tu off; We-Sa 12:30-14:00,19:00-21:30; Su 12:30-14:00",
+ "sunday_open": true,
  "reservation_osm": "yes",
  "website": "https://www.pavillon-de-la-reine.com/restaurant-bar",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Anne+-+Place+des+Vosges%2C+le+Pavillon+de+la+Reine+Paris",

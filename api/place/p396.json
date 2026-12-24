@@ -3,6 +3,9 @@
  "name": "Maison Park",
  "arr": 15,
  "addr": "10 Rue Desnouettes, 75015",
+ "cuisines": [
+  "korean"
+ ],
  "lat": 48.83615,
  "lng": 2.29281,
  "metro": "Convention (12) ~270 m",
@@ -30,6 +33,10 @@
     "intimate",
     "reservations needed"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
  "price_band": "€€",

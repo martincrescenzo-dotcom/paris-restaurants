@@ -32,7 +32,8 @@
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food; name says traiteur",
  "site_signals": [
-  "lunch_menu"
+  "lunch_menu",
+  "vegetarian_options"
  ],
  "vibes": [
   "advance notice for catering",

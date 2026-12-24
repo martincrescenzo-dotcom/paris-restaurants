@@ -29,13 +29,25 @@
    "vibes": [
     "intimate"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
   "private_room",
-  "tasting_menu"
+  "tasting_menu",
+  "terrace"
  ],
  "vibes": [
   "intimate",
@@ -95,5 +107,5 @@
  "osm_id": "node/11224787960",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://lesanimes-restaurant.fr/), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median set-menu/formule price on the restaurant's own website: 25 EUR"
 }

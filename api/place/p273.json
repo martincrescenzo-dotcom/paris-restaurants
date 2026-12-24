@@ -4,7 +4,8 @@
  "arr": 12,
  "addr": "11 Rue du Dr Goujon, 75012",
  "cuisines": [
-  "asian"
+  "asian",
+  "korean"
  ],
  "lat": 48.84018,
  "lng": 2.39827,
@@ -13,6 +14,7 @@
   "korean"
  ],
  "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00; Su 12:00-14:00",
+ "sunday_open": true,
  "website": "https://www.kimchistreet.com",
  "pid": "ChIJZ_4OEFpz5kcRaB4-2RBg9Qw",
  "cl": "asian",
@@ -40,5 +42,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/kimchi-street-p273/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14059982543",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.kimchistreet.com), read 2026-12-24",
+ "price_basis": null
 }

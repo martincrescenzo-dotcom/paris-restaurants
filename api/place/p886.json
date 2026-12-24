@@ -3,6 +3,9 @@
  "name": "Restaurant CHANEE THAÏ",
  "arr": 9,
  "addr": "7 Rue Manuel, 75009 Paris",
+ "cuisines": [
+  "asian"
+ ],
  "lat": 48.87824,
  "lng": 2.34047,
  "metro": "Saint-Georges (12) ~190 m",

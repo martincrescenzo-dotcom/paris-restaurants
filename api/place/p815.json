@@ -3,6 +3,9 @@
  "name": "Kozy Notre Dame- All day Brunch & Coffee",
  "arr": 5,
  "addr": "6 Rue du Petit Pont, 75005 Paris",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.85241,
  "lng": 2.34628,
  "metro": "Cluny - La Sorbonne (10) ~210 m",
@@ -11,6 +14,7 @@
   "saint-michel"
  ],
  "opening_hours_osm": "Mo-Fr 08:30-15:30, Sa-Su 09:00-16:30",
+ "sunday_open": true,
  "website": "https://www.kozy.fr/kozy-notredame-brunch",
  "maps": "https://www.google.com/maps/search/?api=1&query=Kozy+Notre+Dame-+All+day+Brunch+%26+Coffee+Paris",
  "cl": "arr-5",

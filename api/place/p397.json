@@ -51,6 +51,7 @@
  ],
  "opening_hours_osm": "Su-Th 12:00-22:30; Fr-Sa 12:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJuydi56Zx5kcRC0kh-pV5jwM",
  "cl": "arr-15",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/melagodo-p397/",

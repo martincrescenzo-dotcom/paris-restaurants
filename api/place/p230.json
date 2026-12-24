@@ -4,6 +4,7 @@
  "arr": 11,
  "addr": "1 Rue Léon Frot, 75011",
  "cuisines": [
+  "japanese",
   "poke"
  ],
  "lat": 48.85333,

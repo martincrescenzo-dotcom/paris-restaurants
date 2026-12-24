@@ -45,6 +45,7 @@
  "book_ahead": "booking recommended, book ahead",
  "opening_hours_osm": "We-Su 19:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJ9eWtfUNu5kcRy9RxnfNfLPo",
  "cl": "arr-18",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/signature-p556/",

@@ -3,6 +3,9 @@
  "name": "YOLEE restaurant coréen",
  "arr": 11,
  "addr": "61 Rue du Chemin Vert, 75011",
+ "cuisines": [
+  "korean"
+ ],
  "lat": 48.85995,
  "lng": 2.3773,
  "metro": "Saint-Ambroise (9) ~300 m",

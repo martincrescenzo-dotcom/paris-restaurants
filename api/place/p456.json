@@ -6,23 +6,39 @@
  "cuisines": [
   "vegan"
  ],
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.88161,
  "lng": 2.29804,
  "metro": "Péreire (3) ~370 m",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
- "booking_url": "https://bookings.zenchef.com/results?rid=350060&lang=fr",
+ "booking_url": "https://bookings.zenchef.com/results?rid=350060&amp;lang=fr",
  "booking_provider": "zenchef",
  "site_signals": [
   "group_friendly",
   "has_brunch",
   "private_room",
-  "tasting_menu"
+  "sunday_open",
+  "tasting_menu",
+  "vegan_options"
  ],
  "wheelchair": "no",
  "diet_vegan": "only",
  "opening_hours_osm": "Tu-Sa 12:00-14:15,18:45-22:30; Su 11:30-15:00; Mo 18:45-22:30",
+ "sunday_open": true,
  "website": "https://www.lepotagerdecharlotte.fr/",
  "pid": "ChIJF9uUrKBv5kcRBFPUbWf6M14",
  "cl": "vegan",

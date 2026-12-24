@@ -51,6 +51,7 @@
   "italian"
  ],
  "opening_hours_osm": "Mo-Su 12:00-14:00, 19:30-22:00",
+ "sunday_open": true,
  "pid": "ChIJmeao7e9v5kcRa1pBOn1fk8w",
  "cl": "arr-9",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/vale-ale-restaurant-pinseria-p134/",

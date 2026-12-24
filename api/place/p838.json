@@ -3,6 +3,9 @@
  "name": "Naï Naï - Bistrot chic asiatique",
  "arr": 9,
  "addr": "93 Rue de la Victoire, 75009 Paris",
+ "cuisines": [
+  "asian"
+ ],
  "lat": 48.87477,
  "lng": 2.3308,
  "metro": "Trinité d'Estienne d'Orves (12) ~240 m",
@@ -10,8 +13,24 @@
   "saint-lazare",
   "opera"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "25_50",
+ "site_signals": [
+  "group_friendly",
+  "terrace",
+  "vegetarian_options"
+ ],
+ "website": "https://nai-nai-restaurant.fr/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Na%C3%AF+Na%C3%AF+-+Bistrot+chic+asiatique+Paris",
  "cl": "arr-9",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/nai-nai-bistrot-chic-asiatique-p838/",
  "lists": [
   "arr-9"
  ],
@@ -25,8 +44,10 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/nai-nai-bistrot-chic-asiatique-p838/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/2334291864",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://nai-nai-restaurant.fr/), read 2026-12-24",
+ "price_basis": "median of 27 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~27 EUR"
 }

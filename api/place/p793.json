@@ -19,6 +19,7 @@
  "wheelchair": "no",
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Tu-Su 12:00-14:30,18:30-22:30",
+ "sunday_open": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=Momo+Paris",
  "cl": "arr-5",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/momo-p793/",

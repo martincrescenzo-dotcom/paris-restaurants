@@ -12,18 +12,32 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
  "site_signals": [
   "group_friendly",
-  "lunch_menu"
+  "lunch_menu",
+  "sunday_open",
+  "terrace",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "japanese"
  ],
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:30, 19:00-22:30; Su 12:00-15:30, 19:00-22:30",
+ "sunday_open": true,
  "website": "https://nakatsu.fr/",
  "pid": "ChIJW8bKgPJv5kcRV7X9qGsXCWo",
  "cl": "japanese",

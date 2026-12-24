@@ -30,6 +30,7 @@
  "noise": "quiet",
  "book_ahead": "no reservations",
  "kids": "families come with kids",
+ "walk_in": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=Ficelle+Paris",
  "cl": "arr-10",
  "lists": [

@@ -4,7 +4,8 @@
  "arr": 5,
  "addr": "33 Rue Descartes, 75005",
  "cuisines": [
-  "asian"
+  "asian",
+  "korean"
  ],
  "lat": 48.84566,
  "lng": 2.34922,
@@ -17,6 +18,7 @@
  ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Tu-Su 12:00-15:00,19:00-22:30",
+ "sunday_open": true,
  "pid": "ChIJi0KFxzNx5kcR2FsKYZY-IZA",
  "cl": "asian",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/daejang-restaurant-coreen-p069/",

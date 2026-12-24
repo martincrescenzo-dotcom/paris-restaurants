@@ -9,13 +9,17 @@
  "hood": [
   "montmartre"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=357279&lang=fr&primaryColor=555",
+ "booking_url": "https://bookings.zenchef.com/results?rid=357279&#038;lang=fr&#038;primaryColor=555",
  "booking_provider": "zenchef",
+ "site_signals": [
+  "sunday_open"
+ ],
  "osm_cuisine": [
   "italian"
  ],
  "opening_hours_osm": "Tu-Th 12:00-14:30,19:30-22:30; Fr 12:00-14:30,19:30-23:00; Sa 12:00-15:00,19:30-23:00; 12:00-15:00,19:30-22:30",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://lebobby.com",
  "pid": "ChIJs1Cy4cRv5kcRCbGxR9U7tx0",
  "cl": "arr-18",

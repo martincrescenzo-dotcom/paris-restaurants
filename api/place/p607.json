@@ -21,6 +21,7 @@
   "vietnamese"
  ],
  "opening_hours_osm": "Mo-Su 11:00-20:00",
+ "sunday_open": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=Hanoi+Pho+Paris",
  "cl": "top-200",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/hanoi-pho-p607/",

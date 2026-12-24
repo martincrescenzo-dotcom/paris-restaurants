@@ -16,6 +16,7 @@
  "wheelchair": "yes",
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Tu-Th 12:00-15:00,18:00-22:30; Fr-Sa 12:00-16:00,18:00-22:30; Su 12:00-16:00,18:00-22:00",
+ "sunday_open": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=Eleni+Paris",
  "cl": "arr-5",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/eleni-p813/",

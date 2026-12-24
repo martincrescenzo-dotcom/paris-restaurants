@@ -9,12 +9,17 @@
  "hood": [
   "quartier-latin"
  ],
- "booking_provider": "zenchef",
+ "booking_url": "https://lacoteoulacuisse.com/fr/reservations",
+ "booking_provider": "own_site",
+ "site_signals": [
+  "sunday_open"
+ ],
  "osm_cuisine": [
   "french"
  ],
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30",
+ "sunday_open": true,
  "website": "https://lacoteoulacuisse.com",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+C%C3%B4te+ou+la+Cuisse+Paris",
  "cl": "arr-5",

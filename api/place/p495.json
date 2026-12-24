@@ -13,6 +13,7 @@
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Tu 12:00-23:59; Th-Sa 12:00-23:59; Su 12:00-16:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJdaT8gmVv5kcRWVzHe4AyyBo",
  "cl": "arr-18",
  "maps": "https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo",

@@ -37,6 +37,7 @@
   "crepe"
  ],
  "opening_hours_osm": "Mo off; Tu-Sa 12:00-14:30,19:00-22:30; Su 12:00-14:30,19:00-21:30",
+ "sunday_open": true,
  "reservation_osm": "yes",
  "website": "https://tanguy-crepes.fr",
  "pid": "ChIJETeoPUNv5kcRGEyZMQzdh8k",

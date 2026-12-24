@@ -29,6 +29,7 @@
  ],
  "opening_hours_osm": "Mo-Fr 11:30-14:30,18:30-22:30; Sa,Su 18:30-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJLR9z9ftx5kcRA7C3t-0dNTg",
  "cl": "italian",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/pizza-angelina-pizzeria-paris-14-p363/",

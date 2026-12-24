@@ -12,6 +12,7 @@
  ],
  "opening_hours_osm": "Tu-Fr 09:00-23:59; Sa 00:00-02:00, 10:00-23:59; Su 00:00-02:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.10pigalle.fr/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Num%C3%A9ro+10+Paris",
  "cl": "arr-9",

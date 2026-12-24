@@ -17,6 +17,7 @@
  ],
  "opening_hours_osm": "Mo-Th,Su 12:00-23:00; Fr-Sa 12:00-24:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.bernadettegalette.fr/",
  "pid": "ChIJtcsZqpNt5kcRrYnKYFKDBVQ",
  "cl": "arr-11",

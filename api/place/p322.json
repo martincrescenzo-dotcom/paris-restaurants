@@ -6,8 +6,10 @@
  "lat": 48.83243,
  "lng": 2.37129,
  "metro": "Chevaleret (6) ~360 m",
- "booking_url": "https://bookings.zenchef.com/results?rid=360425&pid=1001",
  "booking_provider": "zenchef",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "fine_dining"
  ],

@@ -3,6 +3,9 @@
  "name": "Le Rigodon",
  "arr": 11,
  "addr": "10 Rue des Trois Bornes, 75011",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.8667,
  "lng": 2.37298,
  "metro": "Parmentier (3) ~200 m",
@@ -10,12 +13,20 @@
   "canal-saint-martin",
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "site_signals": [
   "has_brunch",
-  "lunch_menu"
+  "lunch_menu",
+  "sunday_open",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "french",
@@ -23,6 +34,7 @@
  ],
  "wheelchair": "no",
  "opening_hours_osm": "Tu-Su 09:30-12:15,12:30-14:45,15:00-19:15,19:30-22:30; Su 10:00-13:00",
+ "sunday_open": true,
  "website": "https://www.lerigodon.fr/",
  "pid": "ChIJCxv3v5Rt5kcRg2oTJUvAGBI",
  "cl": "arr-11",

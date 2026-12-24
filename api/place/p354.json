@@ -12,6 +12,7 @@
  "wheelchair": "yes",
  "opening_hours_osm": "Mo-Su 11:00-24:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJM04Wm59x5kcRjzoYD3hutkU",
  "cl": "arr-14",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/les-delices-du-maroc-p354/",

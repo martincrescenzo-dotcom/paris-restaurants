@@ -32,6 +32,7 @@
  "noise": "medium",
  "book_ahead": "reservations accepted",
  "opening_hours_osm": "Su-Fr 12:00-22:30",
+ "sunday_open": true,
  "website": "https://www.fimmina-pizzeria.fr/",
  "pid": "ChIJVyS6_vJv5kcRczHAlkqvutE",
  "cl": "italian",
@@ -77,6 +78,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10604080605",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.fimmina-pizzeria.fr/), read 2026-12-24",
  "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~31 EUR"
 }

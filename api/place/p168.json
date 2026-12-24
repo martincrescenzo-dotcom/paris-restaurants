@@ -20,6 +20,7 @@
  ],
  "opening_hours_osm": "Mo-Th 11:30-15:00,18:00-24:00, Fr 11:00-15:00,18:00-24:00, Sa,Su 11:30-15:00,18:00-01:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://artisanalpizza.fr/",
  "pid": "ChIJb_ib1Ppt5kcRrgHryS8CkwI",
  "cl": "italian",
@@ -48,6 +49,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9706107764",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://artisanalpizza.fr/), read 2026-12-24",
  "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR"
 }

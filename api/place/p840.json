@@ -3,6 +3,9 @@
  "name": "ASPIC",
  "arr": 9,
  "addr": "24 Rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris",
+ "cuisines": [
+  "seafood"
+ ],
  "lat": 48.87918,
  "lng": 2.34369,
  "metro": "Cadet (7) ~360 m",
@@ -10,10 +13,22 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_provider": "zenchef",
  "site_signals": [
   "private_room",
-  "tasting_menu"
+  "tasting_menu",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "french"

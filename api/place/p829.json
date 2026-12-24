@@ -3,17 +3,34 @@
  "name": "MANAL",
  "arr": 6,
  "addr": "77 Rue de Rennes, 75006 Paris",
+ "cuisines": [
+  "lebanese"
+ ],
  "lat": 48.8505,
  "lng": 2.33032,
  "metro": "Saint-Sulpice (4) ~70 m",
  "hood": [
   "saint-germain-des-pres"
  ],
- "booking_provider": "opentable",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://manalrestaurant.fr/fr/reservations",
+ "booking_provider": "own_site",
  "site_signals": [
   "group_friendly",
   "private_room",
-  "tasting_menu"
+  "sunday_open",
+  "tasting_menu",
+  "terrace",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "lebanese"
@@ -22,6 +39,7 @@
  "diet_vegan": "yes",
  "opening_hours_osm": "11:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://manalrestaurant.fr",
  "maps": "https://www.google.com/maps/search/?api=1&query=MANAL+Paris",
  "cl": "arr-6",

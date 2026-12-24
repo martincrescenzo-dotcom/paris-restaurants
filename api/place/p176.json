@@ -9,12 +9,19 @@
  "hood": [
   "aligre"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
   "lunch_menu"
  ],
  "website": "https://www.chez-pierrot.com/",
  "pid": "ChIJycSQ9xJz5kcRhnEfnvMSxk0",
  "cl": "arr-11",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bistrot-chez-pierrot-live-musique-bonne-humeur-p176/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+Chez+Pierrot+-+Live+Musique+%26+Bonne+Humeur&query_place_id=ChIJycSQ9xJz5kcRhnEfnvMSxk0",
  "lists": [
   "arr-11"
@@ -29,8 +36,8 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bistrot-chez-pierrot-live-musique-bonne-humeur-p176/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.chez-pierrot.com/), read 2026-12-24",
  "price_basis": null
 }

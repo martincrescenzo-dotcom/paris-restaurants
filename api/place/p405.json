@@ -6,6 +6,20 @@
  "lat": 48.83393,
  "lng": 2.30965,
  "metro": "Plaisance / Vercingétorix (13) ~400 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "experience",
+   "why": "tasting menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "50_90",
@@ -39,5 +53,5 @@
  "osm_id": "node/9469292786",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://restaurant-goulu.paris), read 2026-12-24",
- "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~60 EUR"
+ "price_basis": "median of 16 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~65 EUR"
 }

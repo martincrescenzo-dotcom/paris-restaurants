@@ -9,12 +9,21 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_provider": "zenchef",
  "site_signals": [
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "terrace"
  ],
  "opening_hours_osm": "Mo off; Tu,Th-Fr 12:00-14:30,18:30-23:00; We 18:30-23:00; Sa 12:00-15:00,18:30-23:00; Su 11:30-15:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.lelamarck.fr",
  "pid": "ChIJr5_76w1v5kcRjUBXG0ejPlw",
  "cl": "arr-18",

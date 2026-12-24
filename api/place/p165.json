@@ -24,6 +24,14 @@
    "vibes": [
     "intimate"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
   }
  ],
  "price_band": "€€",
@@ -35,7 +43,10 @@
   "group_friendly",
   "lunch_menu",
   "private_room",
-  "tasting_menu"
+  "tasting_menu",
+  "terrace",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "brunch": "multi-course brunch",
  "vibes": [
@@ -48,6 +59,7 @@
   "fine_dining"
  ],
  "opening_hours_osm": "Tu 19:30-22:30; We-Su 12:00-14:00, 19:30-22:30",
+ "sunday_open": true,
  "website": "https://acmeparis11.fr/",
  "pid": "ChIJzztiaENt5kcRcdB70FUQ87E",
  "cl": "arr-11",
@@ -104,5 +116,5 @@
  "osm_id": "node/6575669658",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://acmeparis11.fr/), read 2026-12-24",
- "price_basis": "median of 22 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~34 EUR"
+ "price_basis": "median of 40 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~34 EUR"
 }

@@ -18,6 +18,7 @@
  ],
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Sa 11:30-22:30; Su 11:30-15:00",
+ "sunday_open": true,
  "pid": "ChIJ_bH19fZt5kcR6WYnnEXGo-0",
  "cl": "poke",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/poke-go-p572/",

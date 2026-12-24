@@ -8,6 +8,7 @@
  "metro": "Charonne (9) ~110 m",
  "outdoor_seating": "yes",
  "opening_hours_osm": "We-Fr 10:00-17:00; Sa,Su 10:00-18:00",
+ "sunday_open": true,
  "pid": "ChIJy1sily9z5kcRH0Fqx8I1ssg",
  "cl": "arr-11",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/agria-coffee-shop-p166/",

@@ -4,11 +4,18 @@
  "arr": 11,
  "addr": "103 Rue de Charonne, 75011",
  "cuisines": [
+  "lebanese",
   "middle-eastern"
  ],
  "lat": 48.85459,
  "lng": 2.38455,
  "metro": "Charonne (9) ~60 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_url": "https://bistrot-beyrouth-paris.fr/fr/booking",
  "booking_provider": "own_site",
  "site_signals": [
@@ -48,6 +55,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4916526859",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://bistrot-beyrouth-paris.fr/), read 2026-12-24",
  "price_basis": null
 }

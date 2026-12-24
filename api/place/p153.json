@@ -4,7 +4,8 @@
  "arr": 10,
  "addr": "43 Rue de Chabrol, 75010",
  "cuisines": [
-  "asian"
+  "asian",
+  "korean"
  ],
  "lat": 48.87683,
  "lng": 2.35288,

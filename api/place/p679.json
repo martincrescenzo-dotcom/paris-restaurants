@@ -3,6 +3,9 @@
  "name": "Chez Alex Bento Japonais",
  "arr": 8,
  "addr": "17 Rue de Constantinople, 75008",
+ "cuisines": [
+  "japanese"
+ ],
  "lat": 48.87996,
  "lng": 2.32022,
  "metro": "Europe (3) ~200 m",

@@ -11,6 +11,7 @@
  ],
  "wheelchair": "no",
  "opening_hours_osm": "Tu-Su 12:00-14:30,19:00-22:30",
+ "sunday_open": true,
  "pid": "ChIJV4S6eNdx5kcRlwchD_OyMGo",
  "cl": "arr-14",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-ruisseau-paris-14-p352/",

@@ -9,7 +9,7 @@
  "lat": 48.85652,
  "lng": 2.38128,
  "metro": "Voltaire (9) ~180 m",
- "booking_url": "https://bookings.zenchef.com/results?rid=364490&pid=1001",
+ "booking_url": "https://bookings.zenchef.com/results?rid=364490&#038;pid=1001",
  "booking_provider": "zenchef",
  "osm_cuisine": [
   "pizza"

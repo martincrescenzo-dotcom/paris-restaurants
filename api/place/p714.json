@@ -3,6 +3,9 @@
  "name": "Sandra's Kitchen - Brunch Paris 10",
  "arr": 10,
  "addr": "216 Rue Saint-Maur, 75010",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.87354,
  "lng": 2.37062,
  "metro": "Goncourt (11) ~400 m",

@@ -10,12 +10,21 @@
   "canal-saint-martin",
   "republique"
  ],
- "site_signals": [
-  "private_room"
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
  ],
+ "site_signals": [
+  "private_room",
+  "sunday_open"
+ ],
+ "sunday_open": true,
  "website": "https://boukan.site.bykomdab.com/",
  "pid": "ChIJjyA79Hdz5kcRNbvI7ozbKFE",
  "cl": "top-200",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/boukan-caribbean-smokehouse-p027/",
  "maps": "https://www.google.com/maps/search/?api=1&query=BOUKAN+CARIBBEAN+SMOKEHOUSE&query_place_id=ChIJjyA79Hdz5kcRNbvI7ozbKFE",
  "lists": [
   "top-200"
@@ -30,8 +39,8 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/boukan-caribbean-smokehouse-p027/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://boukan.site.bykomdab.com/), read 2026-12-24",
  "price_basis": null
 }

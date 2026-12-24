@@ -22,6 +22,7 @@
  "wheelchair": "no",
  "opening_hours_osm": "Mo-Th 12:00-15:00,19:00-23:00, Fr 12:00-24:00, Sa 11:00-24:00, Su 11:00-23:00",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJe57iZgRx5kcRjNemUi7zaXQ",
  "cl": "burgers",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/avec-amour-le-burger-montparnasse-p332/",

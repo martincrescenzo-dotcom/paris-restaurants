@@ -1,6 +1,9 @@
 {
  "id": "p639",
  "name": "Dare Wok paris thai",
+ "cuisines": [
+  "asian"
+ ],
  "maps": "https://www.google.com/maps/search/?api=1&query=Dare+Wok+paris+thai+Paris",
  "cl": "top-100",
  "lists": [

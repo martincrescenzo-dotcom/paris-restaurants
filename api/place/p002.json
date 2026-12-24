@@ -28,6 +28,7 @@
  ],
  "outdoor_seating": "no",
  "opening_hours_osm": "Mo-Su 12:00-21:30",
+ "sunday_open": true,
  "pid": "ChIJcdQdeONv5kcRkBbsstAd38w",
  "cl": "arr-1",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/guli-p002/",

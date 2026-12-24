@@ -3,6 +3,9 @@
  "name": "Focaccia NOVETTINO - Madeleine",
  "arr": 9,
  "addr": "34 Rue Godot de Mauroy, 75009 Paris",
+ "cuisines": [
+  "italian"
+ ],
  "lat": 48.87225,
  "lng": 2.32749,
  "metro": "Havre - Caumartin (3,9) ~150 m",
@@ -13,6 +16,10 @@
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
+ "site_signals": [
+  "sunday_open",
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "italian"
  ],
@@ -20,6 +27,7 @@
  "wheelchair": "limited",
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Mo-Fr 11:00-16:00",
+ "sunday_open": true,
  "website": "https://www.novettino.com/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Focaccia+NOVETTINO+-+Madeleine+Paris",
  "cl": "arr-9",

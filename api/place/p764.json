@@ -3,6 +3,9 @@
  "name": "Loaf Banh mi Corner",
  "arr": 3,
  "addr": "4 Rue du Vertbois, 75003 Paris",
+ "cuisines": [
+  "asian"
+ ],
  "lat": 48.86662,
  "lng": 2.36009,
  "metro": "Temple (3) ~50 m",

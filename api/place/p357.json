@@ -3,6 +3,12 @@
  "name": "Maison Sūkoon Vegan",
  "arr": 14,
  "addr": "142 Av. du Maine, 75014",
+ "cuisines": [
+  "vegan"
+ ],
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.83463,
  "lng": 2.32384,
  "metro": "Pernety (13) ~380 m",
@@ -24,8 +30,12 @@
    ]
   }
  ],
+ "booking_provider": "zenchef",
  "site_signals": [
-  "has_brunch"
+  "has_brunch",
+  "sunday_open",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "vibes": [
   "cozy",
@@ -37,6 +47,7 @@
  "wheelchair": "no",
  "diet_vegan": "only",
  "opening_hours_osm": "Mo-Sa 11:30-15:30; Su 10:30-16:00; Mo-Sa 18:30-22:30",
+ "sunday_open": true,
  "website": "https://www.maisonsukoon.com/",
  "pid": "ChIJQYumFj5v5kcRbt8FrR2wnrk",
  "cl": "arr-14",

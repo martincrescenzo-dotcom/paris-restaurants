@@ -13,11 +13,13 @@
   "gare-du-nord"
  ],
  "site_signals": [
-  "has_brunch"
+  "has_brunch",
+  "walk_in"
  ],
  "diet_vegetarian": "yes",
  "diet_vegan": "no",
  "opening_hours_osm": "Mo,Tu 09:00-18:00, We-Fr 09:00-22:00, Sa 10:00-22:00",
+ "walk_in": true,
  "website": "https://leandres.paris/",
  "pid": "ChIJsWuZXmpu5kcRTPc_JcoDhFU",
  "cl": "brunch",

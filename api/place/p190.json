@@ -9,16 +9,25 @@
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: sandwich; name says street food",
  "site_signals": [
-  "group_friendly"
+  "group_friendly",
+  "sunday_open",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "sandwich"
  ],
  "outdoor_seating": "no",
+ "sunday_open": true,
  "website": "https://claudine-slowdwich.com",
  "pid": "ChIJaXg2o9tt5kcRAmFxcYxGHok",
  "cl": "arr-11",

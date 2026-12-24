@@ -35,6 +35,7 @@
  "diet_vegan": "no",
  "opening_hours_osm": "Tu-Su 11:30-14:30, 18:00-23:30",
  "late_night": true,
+ "sunday_open": true,
  "pid": "ChIJMTVoVZNx5kcRsEdlOaWBfKI",
  "cl": "italian",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/uno-italian-pizza-p370/",

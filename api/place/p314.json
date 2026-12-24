@@ -6,16 +6,26 @@
  "lat": 48.83165,
  "lng": 2.37602,
  "metro": "Bibliothèque François Mitterrand Emile Durkheim (14) ~200 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "site_signals": [
-  "private_room"
+  "private_room",
+  "terrace",
+  "vegan_options",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "african"
  ],
  "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-22:30",
+ "sunday_open": true,
  "website": "https://www.savane-mousson.fr/le-bus-paris-13eme/",
  "pid": "ChIJgcYDC1pz5kcR4X5TFvYPhYQ",
  "cl": "arr-13",

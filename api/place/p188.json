@@ -36,6 +36,9 @@
   }
  ],
  "booking_provider": "zenchef",
+ "site_signals": [
+  "terrace"
+ ],
  "vibes": [
   "festive",
   "kids OK",
@@ -48,6 +51,7 @@
  "kids": "families come with kids",
  "opening_hours_osm": "We-Su 11:45-24:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://www.chezpradel.fr/",
  "pid": "ChIJNw5V4Ypt5kcRYR3wsK3hZ6A",
  "cl": "arr-11",
@@ -101,6 +105,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3379306263",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.chezpradel.fr/), read 2026-12-24",
  "price_basis": null
 }

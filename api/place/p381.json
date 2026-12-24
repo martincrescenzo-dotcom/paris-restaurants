@@ -3,19 +3,33 @@
  "name": "Harper's Paris 15",
  "arr": 15,
  "addr": "46 Bis Bd du Montparnasse, 75015",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.84457,
  "lng": 2.3212,
  "metro": "Gare Montparnasse (12,13,4,6) ~210 m",
  "hood": [
   "montparnasse"
  ],
- "booking_url": "https://www.opentable.fr/r/harpers-bazar-reservations-paris?restref=364908&lang=fr-FR&ot_source=Restaurant%20website",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://www.opentable.fr/r/harpers-bazar-reservations-paris?restref=364908&amp;lang=fr-FR&amp;ot_source=Restaurant%20website",
  "booking_provider": "opentable",
  "site_signals": [
+  "group_friendly",
   "has_brunch",
-  "private_room"
+  "private_room",
+  "sunday_open",
+  "terrace",
+  "vegetarian_options"
  ],
  "outdoor_seating": "yes",
+ "sunday_open": true,
  "website": "https://www.harpers-restaurant.com/",
  "pid": "ChIJ04fqLM1x5kcRwZp44k_mdCY",
  "cl": "arr-15",

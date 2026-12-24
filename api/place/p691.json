@@ -9,6 +9,12 @@
  "hood": [
   "canal-saint-martin"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "50_90",
@@ -22,6 +28,7 @@
  ],
  "outdoor_seating": "no",
  "opening_hours_osm": "Tu 19:30-22:30; We-Sa 12:00-14:00,19:30-22:30; Su,Mo off",
+ "sunday_open": true,
  "website": "https://www.elsass.restaurant/",
  "pid": "ChIJXwO32AVt5kcRXrI_5bT5HaU",
  "cl": "arr-10",

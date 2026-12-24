@@ -9,10 +9,17 @@
  "hood": [
   "montmartre"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=360763&pid=1001",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "booking_url": "https://bookings.zenchef.com/results?rid=360763&amp;pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
-  "group_friendly"
+  "group_friendly",
+  "sunday_open"
  ],
  "osm_cuisine": [
   "french"
@@ -22,6 +29,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "yes",
  "opening_hours_osm": "Tu-Sa 10:00-18:00",
+ "sunday_open": true,
  "website": "https://www.cafecontresort.fr",
  "pid": "ChIJ2wXMwVRv5kcRnyVmQ0QG7x0",
  "cl": "arr-18",

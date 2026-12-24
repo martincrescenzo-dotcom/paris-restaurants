@@ -6,10 +6,17 @@
  "lat": 48.83612,
  "lng": 2.29126,
  "metro": "Convention (12) ~380 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_provider": "zenchef",
  "site_signals": [
   "group_friendly",
-  "private_room"
+  "private_room",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "french"

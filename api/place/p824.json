@@ -6,6 +6,12 @@
  "lat": 48.84039,
  "lng": 2.33509,
  "metro": "Raspail (4,6) ~350 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",

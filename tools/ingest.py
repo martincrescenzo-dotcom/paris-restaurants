@@ -305,9 +305,26 @@ for p in P:
         elif w["booking_provider"] == "own_site": pass
     if w.get("price_band_site"): site["price_band_site"] = w["price_band_site"]; site["price_basis"] = w.get("price_basis")
     if w.get("site_signals"): site["signals"] = w["site_signals"]
-    if p["id"] in DISC and not (p.get("osm") or {}).get("website"): site["website"] = DISC[p["id"]]
-    if site: site["source"] = "restaurant_website"; p["site"] = site; stats["site_" + "_".join(sorted(k for k in site if k in ("booking_url","price_band_site")) or ["signals"])] += 1
+    if w.get("site_cuisines"): site["cuisines"] = w["site_cuisines"]
+    if w.get("site_themes"): site["themes"] = w["site_themes"]
+    if p["id"] in DISC: site["website"] = DISC[p["id"]]
+    if site:
+        site["source"] = "restaurant_website"; p["site"] = site
+        stats["site_" + "_".join(sorted(k for k in site if k in ("booking_url","price_band_site")) or ["signals"])] += 1
+        # Add conservative occasion tags backed directly by the restaurant's own website (never Google)
+        ss = site.get("signals") or {}
+        have_occ = {o["id"] for o in p.get("occ", [])}
+        if ss.get("lunch_menu") and "business" not in have_occ:
+            p.setdefault("occ", []).append({"id": "business", "reason": "lunch set menu stated on the restaurant's own website"})
+            have_occ.add("business")
+        if ss.get("tasting_menu") and "experience" not in have_occ:
+            p.setdefault("occ", []).append({"id": "experience", "reason": "tasting menu stated on the restaurant's own website"})
+            have_occ.add("experience")
+        if (ss.get("group_friendly") or ss.get("private_room")) and "groups-8-plus" not in have_occ:
+            p.setdefault("occ", []).append({"id": "groups-8-plus", "reason": "groups or private dining stated on the restaurant's own website"})
+            have_occ.add("groups-8-plus")
 stats["site_places"] = sum(1 for p in P if p.get("site"))
+stats["occ_places"] = sum(1 for p in P if p.get("occ"))
 B2 = {"generated": __import__("datetime").date.today().isoformat(), "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons and vibes: our own words (no review text or counts, no Google ratings, prices, hours or attributes). Price bands: restaurants' own websites or venue format only.", "restaurants": P}
 json.dump(B2, open(pub_f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump({"confident_lists": sorted(conf), "partial_lists": sorted(LID[n] for n in cov if n in LID and LID[n] not in conf)}, open(os.path.join(ROOT, "data", "coverage.json"), "w"), indent=1)

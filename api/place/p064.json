@@ -13,6 +13,8 @@
   "lebanese"
  ],
  "opening_hours_osm": "Mo-Su 12:00-15:00, 18:30-22:30",
+ "sunday_open": true,
+ "walk_in": true,
  "reservation_osm": "no",
  "pid": "ChIJO1zRe31x5kcRp1SrbxehAK4",
  "cl": "middle-eastern",

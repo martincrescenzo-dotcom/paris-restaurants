@@ -3,6 +3,9 @@
  "name": "FLUFFY'S - Bakery et brunch",
  "arr": 2,
  "addr": "44 Rue de Cléry, 75002 Paris",
+ "themes": [
+  "brunch"
+ ],
  "lat": 48.8683,
  "lng": 2.34737,
  "metro": "Sentier (3) ~110 m",
@@ -14,6 +17,7 @@
  "outdoor_seating": "no",
  "wheelchair": "yes",
  "opening_hours_osm": "We-Fr 09:00-18:00; Sa-Su 11:00-18:00",
+ "sunday_open": true,
  "maps": "https://www.google.com/maps/search/?api=1&query=FLUFFY%27S+-+Bakery+et+brunch+Paris",
  "cl": "arr-2",
  "lists": [

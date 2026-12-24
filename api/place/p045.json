@@ -16,8 +16,10 @@
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
- "booking_url": "https://pho-saintmartin.fr/reservation/",
- "booking_provider": "own_site",
+ "booking_provider": "zenchef",
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "osm_cuisine": [
   "vietnamese"
  ],
@@ -54,6 +56,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5353492578",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
- "price_basis": "median of 48 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~22 EUR"
+ "website_signals_source": "the restaurant's own website (https://pho-saintmartin.fr/), read 2026-12-24",
+ "price_basis": "median of 88 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~14 EUR"
 }

@@ -56,6 +56,7 @@
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Sa 11:00-23:00; Su 11:00-16:00",
  "late_night": true,
+ "sunday_open": true,
  "website": "https://lacantinedesam.fr",
  "pid": "ChIJ-9EC0-xv5kcR-kti5w4dnoE",
  "cl": "vegan",

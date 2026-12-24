@@ -13,6 +13,9 @@
   "chatelet-les-halles",
   "sentier-montorgueil"
  ],
+ "site_signals": [
+  "wine_bar"
+ ],
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "opening_hours_osm": "Tu-Fr 12:00-14:00,18:00-23:00, Sa 18:00-24:00",
@@ -44,5 +47,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/vin-huit-rue-leopold-bellan-p021/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5180365683",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.vinhuit.com), read 2026-12-24",
+ "price_basis": null
 }

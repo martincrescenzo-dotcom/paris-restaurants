@@ -6,14 +6,22 @@
  "lat": 48.8814,
  "lng": 2.30259,
  "metro": "Courcelles (2) ~250 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "booking_provider": "zenchef",
  "site_signals": [
-  "private_room"
+  "private_room",
+  "terrace"
  ],
  "osm_cuisine": [
   "filipino"
  ],
  "opening_hours_osm": "We 16:00-22:00; Th-Fr 12:30-22:00; Sa-Su 13:00-22:00",
+ "sunday_open": true,
  "website": "https://www.lalaskitchenparis.com/",
  "pid": "ChIJL1LPwS1v5kcRI4WXRvcsQKE",
  "cl": "arr-17",

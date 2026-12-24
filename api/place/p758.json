@@ -10,13 +10,20 @@
   "sentier-montorgueil",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
  "booking_url": "https://maylis.site.bykomdab.com/fr/reserver",
  "booking_provider": "own_site",
  "site_signals": [
-  "private_room"
+  "private_room",
+  "sunday_open"
  ],
  "osm_cuisine": [
   "empanada",
@@ -24,6 +31,7 @@
  ],
  "outdoor_seating": "yes",
  "opening_hours_osm": "Tu-We 11:45-15:30,17:00-22:00; Th-Fr 11:45-14:30,17:00-22:00; Sa 11:45-22:00",
+ "sunday_open": true,
  "website": "https://maylis.site.bykomdab.com/fr/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Mayli%27s+Resto+%26+Co+Paris",
  "cl": "arr-2",

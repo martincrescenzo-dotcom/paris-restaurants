@@ -33,6 +33,9 @@
    ]
   }
  ],
+ "site_signals": [
+  "vegetarian_options"
+ ],
  "vibes": [
   "lively"
  ],
@@ -98,5 +101,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/rouge-do-p159/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/2606753207",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.rougedo.com/), read 2026-12-24",
+ "price_basis": null
 }

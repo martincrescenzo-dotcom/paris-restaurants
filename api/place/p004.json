@@ -3,6 +3,9 @@
  "name": "Restaurant Omar Dhiab",
  "arr": 1,
  "addr": "23 Rue Hérold, 75001",
+ "cuisines": [
+  "seafood"
+ ],
  "lat": 48.86515,
  "lng": 2.34194,
  "metro": "Bourse (3) ~390 m",
@@ -41,8 +44,8 @@
  "price_band": "€€€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "90_plus",
- "booking_url": "https://omardhiab.com/pages/reserver",
- "booking_provider": "own_site",
+ "booking_url": "https://widget.thefork.com/fr/ebec1f97-dabc-48c9-832f-9db877881abc",
+ "booking_provider": "thefork",
  "vibes": [
   "cozy",
   "intimate",

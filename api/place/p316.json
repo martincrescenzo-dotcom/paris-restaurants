@@ -34,6 +34,7 @@
  "wheelchair": "no",
  "opening_hours_osm": "Mo-Sa 12:00-02:00",
  "late_night": true,
+ "walk_in": true,
  "pid": "ChIJu8enqfBz5kcR-G8Kz53-VDE",
  "cl": "arr-13",
  "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-petit-sfax-p316/",

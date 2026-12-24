@@ -26,9 +26,13 @@
     "sharing plates",
     "intimate"
    ]
+  },
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
   }
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=360486&pid=1001",
+ "booking_url": "https://bookings.zenchef.com/results?rid=360486&amp;pid=1001",
  "booking_provider": "zenchef",
  "site_signals": [
   "lunch_menu",
@@ -89,6 +93,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3812591363",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.oya-paris.com/), read 2026-12-24",
  "price_basis": null
 }

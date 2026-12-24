@@ -3,12 +3,18 @@
  "name": "Lancetta",
  "arr": 13,
  "addr": "26 Rue Bobillot, 75013",
+ "cuisines": [
+  "italian"
+ ],
  "lat": 48.82896,
  "lng": 2.35325,
  "metro": "Corvisart (6) ~230 m",
  "hood": [
   "butte-aux-cailles",
   "place-d-italie"
+ ],
+ "site_signals": [
+  "terrace"
  ],
  "osm_cuisine": [
   "italian"
@@ -36,5 +42,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/lancetta-p313/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4464142189",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://lancetta.eatbu.com), read 2026-12-24",
+ "price_basis": null
 }

@@ -10,6 +10,7 @@
   "oberkampf"
  ],
  "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
+ "sunday_open": true,
  "website": "https://en.ephemera-group.com/stellar-ephemera",
  "pid": "ChIJrbxjimxt5kcR8wRf2dLRao4",
  "cl": "arr-11",

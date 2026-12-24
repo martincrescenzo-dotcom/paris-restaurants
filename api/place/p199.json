@@ -3,6 +3,9 @@
  "name": "Fong Lai 蓬莱",
  "arr": 11,
  "addr": "24 Rue Jean-Pierre Timbaud, 75011",
+ "cuisines": [
+  "seafood"
+ ],
  "lat": 48.86545,
  "lng": 2.36907,
  "metro": "Oberkampf (5,9) ~100 m",
@@ -10,13 +13,20 @@
   "canal-saint-martin",
   "republique"
  ],
- "price_band": "€€",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€",
  "price_band_source": "restaurant_website",
- "price_band_site": "25_50",
+ "price_band_site": "under_25",
  "booking_url": "https://www.fonglai.fr/reservation",
  "booking_provider": "own_site",
  "site_signals": [
-  "group_friendly"
+  "group_friendly",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "chinese"
@@ -46,5 +56,5 @@
  "osm_id": "node/3164587329",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://www.fonglai.fr/), read 2026-12-24",
- "price_basis": "median of 38 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR"
+ "price_basis": "median of 44 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~25 EUR"
 }

@@ -6,8 +6,18 @@
  "lat": 48.8426,
  "lng": 2.34231,
  "metro": "Place Monge (7) ~730 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
  "site_signals": [
-  "lunch_menu"
+  "lunch_menu",
+  "vegetarian_options"
  ],
  "osm_cuisine": [
   "chinese"
@@ -37,5 +47,5 @@
  "osm_id": "node/9750553488",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
  "website_signals_source": "the restaurant's own website (https://xuehong.jimdofree.com), read 2026-12-24",
- "price_basis": null
+ "price_basis": "median of 7 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~17 EUR"
 }

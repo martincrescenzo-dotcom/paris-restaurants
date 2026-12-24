@@ -13,6 +13,7 @@
  "diet_vegetarian": "yes",
  "diet_vegan": "no",
  "opening_hours_osm": "Tu-Su 12:00-14:30, 19:30-22:30",
+ "sunday_open": true,
  "pid": "ChIJtxZeb3Jt5kcRqe3jQMBgEzA",
  "cl": "arr-11",
  "maps": "https://www.google.com/maps/search/?api=1&query=L%27insolite&query_place_id=ChIJtxZeb3Jt5kcRqe3jQMBgEzA",

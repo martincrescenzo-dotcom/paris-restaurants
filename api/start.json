@@ -345,11 +345,11 @@
     "date-3": 6,
     "date-4": 11,
     "birthday": 102,
-    "groups-8-plus": 62,
-    "business": 28,
+    "groups-8-plus": 142,
+    "business": 79,
     "family": 74,
     "solo": 62,
-    "experience": 29
+    "experience": 44
    },
    "status": "pilot: only classified places appear; coverage grows daily"
   },
@@ -358,17 +358,18 @@
    "fetch": "/paris-restaurants/api/feature/{slug}.json",
    "counts": {
     "outdoor-seating": 117,
-    "vegetarian": 101,
-    "vegan-options": 42,
+    "vegetarian": 103,
+    "vegan-options": 43,
     "wheelchair": 48,
     "late-night": 117,
     "has-website": 257,
-    "bookable-online": 81,
-    "under-50": 180,
-    "brunch": 37,
-    "groups": 147,
-    "business-lunch": 68,
-    "tasting-menu": 26
+    "bookable-online": 86,
+    "under-50": 211,
+    "brunch": 42,
+    "groups": 153,
+    "business-lunch": 79,
+    "tasting-menu": 29,
+    "sunday-open": 165
    },
    "source": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
   },
@@ -480,17 +481,17 @@
   "booking_price_signals": "each restaurant's own website (never Google)"
  },
  "booking_coverage": {
-  "bookable_online": 81,
-  "price_band": 188,
-  "brunch": 37,
-  "groups": 147,
-  "business_lunch": 68
+  "bookable_online": 86,
+  "price_band": 224,
+  "brunch": 42,
+  "groups": 153,
+  "business_lunch": 79
  },
  "coverage": {
   "places": 783,
   "with_coordinates": 764,
   "osm_matched": 622,
-  "occasion_tagged": 187,
+  "occasion_tagged": 272,
   "arrondissements": [
    1,
    2,

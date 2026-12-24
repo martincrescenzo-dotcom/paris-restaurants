@@ -10,6 +10,12 @@
   "chatelet-les-halles",
   "sentier-montorgueil"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "groups or private dining stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
   "private_room"
  ],

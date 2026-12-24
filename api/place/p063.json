@@ -3,6 +3,9 @@
  "name": "Ostra Paris",
  "arr": 5,
  "addr": "17 Rue du Petit Pont, 75005",
+ "cuisines": [
+  "seafood"
+ ],
  "lat": 48.85226,
  "lng": 2.34652,
  "metro": "Cluny - La Sorbonne (10) ~210 m",
@@ -91,6 +94,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3085086585",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (None), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://ostra.fr/), read 2026-12-24",
  "price_basis": null
 }

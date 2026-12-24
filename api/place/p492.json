@@ -9,6 +9,9 @@
  "hood": [
   "batignolles"
  ],
+ "price_band": "€",
+ "price_band_source": "restaurant_website",
+ "price_band_site": "under_25",
  "osm_cuisine": [
   "coffee_shop"
  ],
@@ -33,5 +36,7 @@
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/very-french-beans-cafe-kitchen-british-deli-p492/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/7995899174",
- "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"
+ "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
+ "website_signals_source": "the restaurant's own website (https://www.veryfrenchbeans.fr/), read 2026-12-24",
+ "price_basis": "median of 25 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~7 EUR"
 }

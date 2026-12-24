@@ -11,12 +11,16 @@
   "republique",
   "strasbourg-saint-denis"
  ],
- "booking_url": "https://bookings.zenchef.com/results?rid=348002&lang=fr&type=web&pid=1001&mini=",
+ "booking_url": "https://bookings.zenchef.com/results?rid=348002&#038;lang=fr&#038;type=web&#038;pid=1001&#038;mini=",
  "booking_provider": "zenchef",
+ "site_signals": [
+  "sunday_open"
+ ],
  "outdoor_seating": "no",
  "wheelchair": "limited",
  "diet_vegetarian": "yes",
  "opening_hours_osm": "Tu-Sa 12:00-14:00, 18:00-22:00",
+ "sunday_open": true,
  "reservation_osm": "recommended",
  "website": "https://www.lesresistants.fr/",
  "pid": "ChIJLx6HlUNv5kcRk-ZtS3bpJZ8",

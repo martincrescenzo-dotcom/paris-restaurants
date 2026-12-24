@@ -6,6 +6,12 @@
  "lat": 48.8479,
  "lng": 2.40571,
  "metro": "Porte de Vincennes (1) ~190 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "lunch set menu stated on the restaurant's own website"
+  }
+ ],
  "site_signals": [
   "lunch_menu"
  ],
