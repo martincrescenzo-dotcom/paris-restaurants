@@ -1,2 +1,0 @@
-[console_scripts]
-paris-restaurants-mcp = paris_restaurants_mcp:main
