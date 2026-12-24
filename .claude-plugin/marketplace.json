@@ -1,0 +1,25 @@
+{
+  "name": "paris-restaurants",
+  "description": "Find Paris restaurants by arrondissement, neighbourhood, metro, cuisine or occasion (date, birthday, group of 8+, business, family, solo) from a hand-picked list of 783 places. Free, no key.",
+  "owner": {
+    "name": "Martin Crescenzo",
+    "url": "https://martincrescenzo-dotcom.github.io/"
+  },
+  "plugins": [
+    {
+      "name": "paris-restaurants",
+      "source": "./",
+      "description": "Find Paris restaurants by arrondissement, neighbourhood, metro, cuisine or occasion (date, birthday, group of 8+, business, family, solo) from a hand-picked list of 783 places. Free, no key.",
+      "version": "0.6.0",
+      "category": "travel",
+      "tags": [
+        "paris",
+        "restaurants",
+        "travel",
+        "food",
+        "trip-planning",
+        "mcp"
+      ]
+    }
+  ]
+}

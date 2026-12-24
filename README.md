@@ -129,6 +129,14 @@ Website: https://martincrescenzo-dotcom.github.io/paris-restaurants/ (FR: https:
 | Paris restaurants serving turkish: 5 places (OpenStreetMap cuisine tag) | 5 | [EN](https://martincrescenzo-dotcom.github.io/paris-restaurants/food/turkish/) · [FR](https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/turkish/) · [MD](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/turkish.md) | - |
 | Paris restaurants serving vietnamese: 21 places (OpenStreetMap cuisine tag) | 21 | [EN](https://martincrescenzo-dotcom.github.io/paris-restaurants/food/vietnamese/) · [FR](https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/food/vietnamese/) · [MD](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/food/vietnamese.md) | - |
 
+## Install in your agent
+
+Skill (Claude Code, Cursor, Codex and others): `npx skills add martincrescenzo-dotcom/paris-restaurants`
+
+Claude Code plugin (skill and MCP server): `/plugin marketplace add martincrescenzo-dotcom/paris-restaurants` then `/plugin install paris-restaurants@paris-restaurants`
+
+Shared trip or team repo: add the skill with `--project` scope or commit an `.mcp.json` (see [mcp/README.md](mcp/README.md)), and every agent that opens the repo gets the tool.
+
 ## For agents
 
 How to use this source as an agent
