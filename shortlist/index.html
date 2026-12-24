@@ -12,4 +12,4 @@ function draw(){var c=$("c");c.textContent="";ids.forEach(function(i){var p=P[i]
 function find(){var q=norm($("q").value),r=$("r");r.textContent="";if(q.length<2)return;L.filter(function(p){return ids.indexOf(p.id)<0&&norm([p.name,p.metro,(p.osm_cuisine||[]).join(" "),(p.cuisines||[]).join(" ")].join(" ")).indexOf(q)>=0}).slice(0,10).forEach(function(p){var b=el("button","Add "+p.name+(p.metro?" ("+p.metro+")":""));b.onclick=function(){if(ids.length<8){ids.push(p.id);save();find()}};r.appendChild(b)})}
 $("q").oninput=find;$("cp").onclick=function(){navigator.clipboard.writeText(location.href).then(function(){$("ok").textContent="Copied."},function(){$("ok").textContent=location.href})};
 fetch("/paris-restaurants/api/all.json").then(function(r){return r.json()}).then(function(d){L=d.places;L.forEach(function(p){P[p.id]=p});draw()}).catch(function(){$("m").textContent="The list did not load. Reload the page to try again."})})();
-<\/script></body></html>
+</script></body></html>
