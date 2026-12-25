@@ -103,8 +103,8 @@ Un ensemble de listes Google Maps, sélectionnées à la main, des restaurants l
 - [Restaurants à Paris réservables en ligne (lien direct) : 86 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/bookable-online.md)
 - [Restaurants à Paris à moins de 50 EUR environ par personne : 211 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/under-50.md)
 - [Restaurants à Paris avec brunch : 42 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/brunch.md)
-- [Restaurants à Paris pour groupes ou privatisation : 153 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/groups.md)
-- [Restaurants à Paris pour un déjeuner d'affaires ou une formule midi : 79 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/business-lunch.md)
+- [Restaurants à Paris pour groupes ou privatisation : 154 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/groups.md)
+- [Restaurants à Paris pour un déjeuner d'affaires ou une formule midi : 81 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/business-lunch.md)
 - [Restaurants à Paris avec menu dégustation : 29 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/tasting-menu.md)
 - [Restaurants à Paris ouverts le dimanche : 165 adresses](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/fr/feature/sunday-open.md)
 

@@ -120,6 +120,6 @@
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/la-cuisine-de-l-himalaya-p145/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (https://cuisinehimalaya.com/), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://cuisinehimalaya.com/), read 2026-12-25",
  "price_basis": "median of 66 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~22 EUR"
 }

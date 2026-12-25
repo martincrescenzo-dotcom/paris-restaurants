@@ -103,8 +103,8 @@ A hand-curated set of Google Maps lists of the best-rated restaurants in Paris. 
 - [Paris restaurants you can book online (direct booking link): 86 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/bookable-online.md)
 - [Paris restaurants under about 50 EUR per person: 211 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/under-50.md)
 - [Paris restaurants serving brunch: 42 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/brunch.md)
-- [Paris restaurants for groups or private hire: 153 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md)
-- [Paris restaurants for a business or set lunch: 79 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md)
+- [Paris restaurants for groups or private hire: 154 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md)
+- [Paris restaurants for a business or set lunch: 81 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md)
 - [Paris restaurants with a tasting menu: 29 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/tasting-menu.md)
 - [Paris restaurants open on Sunday: 165 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/sunday-open.md)
 

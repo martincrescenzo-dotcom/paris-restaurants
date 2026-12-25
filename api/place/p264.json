@@ -9,9 +9,24 @@
  "lat": 48.83669,
  "lng": 2.39262,
  "metro": "Dugommier (6) ~340 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small budget-friendly Vietnamese banh mi canteen in the 12th for quick lunches",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "busy at lunch"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "name says banh mi",
+ "vibes": [
+  "busy at lunch",
+  "walk-in"
+ ],
  "osm_cuisine": [
   "vietnamese"
  ],

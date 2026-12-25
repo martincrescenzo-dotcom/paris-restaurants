@@ -1,6 +1,6 @@
 # Dîner en amoureux à Paris, tranche de prix 2 (notés 4,8+)
 
-Pilote : 41 adresses classées pour l'instant pour cette occasion, chacune avec une raison en nos mots. D'autres chaque jour.
+Pilote : 43 adresses classées pour l'instant pour cette occasion, chacune avec une raison en nos mots. D'autres chaque jour.
 
 Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-2/
 
@@ -11,9 +11,11 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/occasion/date-2/
 
 - **adraba** (p496): 40 Rue Véron, 75018 Paris, France; metro Blanche (2) ~220 m; groups up to 8; book: booking recommended, book ahead; noise: lively; why: candlelit sharing plates for a date. [Google Maps](https://www.google.com/maps/search/?api=1&query=adraba&query_place_id=ChIJ81Z3EIhv5kcR-eurCHPgU14)
+- **AHO • cucina moderna** (p574): italian; 67 Rue des Vignoles, 75020 Paris, France; metro Buzenval / Avron (2,9) ~400 m; noise: calm; why: calm romantic modern seasonal Italian room in the 20th. [Google Maps](https://www.google.com/maps/search/?api=1&query=AHO+%E2%80%A2+cucina+moderna&query_place_id=ChIJx3g6o4xt5kcRcjy4wOzbDlE)
 - **Alegria** (p412): 98 Rue Boileau, 75016 Paris, France; metro Exelmans (9) ~320 m; groups up to 4; noise: calm; why: refined calm Auteuil bistronomy with cocktails and romantic setting. [Google Maps](https://www.google.com/maps/search/?api=1&query=Alegria&query_place_id=ChIJO9utbgB75kcRgzc5E2mdknI)
 - **Aléa** (p499): osm cuisine: french; 39 Rue Lamarck, 75018 Paris, France; metro Lamarck Caulaincourt (12) ~190 m; groups up to 8; book: booking recommended, book ahead; noise: quiet; why: calm modern room, creative French cooking. [Google Maps](https://www.google.com/maps/search/?api=1&query=Al%C3%A9a&query_place_id=ChIJkT3sLqhv5kcRPfbrX2E5u18)
 - **Assanabel** (p624): groups up to 8; noise: moderate; why: cosy elegant Saint-Germain banquettes for couple dinners. [Google Maps](https://www.google.com/maps/search/?api=1&query=Assanabel+Paris)
+- **AU VIEUX HANOI** (p331): asian; osm cuisine: vietnamese; 41 Rue Bezout, 75014 Paris, France; metro Alésia (4) ~140 m; noise: calm; book: https://auvieuxhanoi.com/reservations/; wheelchair: yes; hours (OSM): Mo-Sa 12:00-14:30, 19:00-22:30; site: https://auvieuxhanoi.com; why: calm pleasant ambiance suited to a relaxed couple dinner. [Google Maps](https://www.google.com/maps/search/?api=1&query=AU+VIEUX+HANOI&query_place_id=ChIJ0cnBCg9x5kcRXhOs9lQJO_E)
 - **B.Better** (p037): vegan; 26 Rue Beautreillis, 75004 Paris, France; metro Sully Morland (7) ~300 m; groups up to 12; book: booking recommended, book ahead; noise: moderate; book: https://bookings.zenchef.com/results?rid=357374&#038;pid=1001; price (own site): 25-50 EUR; site says: private_room, group_friendly, tasting_menu, vegan_options; vegetarian: yes; vegan: yes; hours (OSM): Tu-Sa 12:00-14:30,18:00-21:30; site: https://bbetterparis.fr/; why: vegan tapas and cocktails for a couple dinner. [Google Maps](https://www.google.com/maps/search/?api=1&query=B.Better&query_place_id=ChIJXafW7Bpx5kcRLCOtDXT-7SE)
 - **BISTROT KINZO** (p096): 13 Rue Rougemont, 75009 Paris, France; metro Grands Boulevards (8,9) ~130 m; book: book ahead; noise: quiet; why: couples come for the blind tasting menu with pairings. [Google Maps](https://www.google.com/maps/search/?api=1&query=BISTROT+KINZO&query_place_id=ChIJOw-KKP9v5kcRi1QDm5ojkXI)
 - **Bombance** (p600): brunch; osm cuisine: regional; metro Rambuteau (11) ~200 m; groups up to 10; book: book ahead; noise: quiet; price (own site): 25-50 EUR; site says: has_brunch, private_room, group_friendly, lunch_menu, vegetarian_options, vegan_options; wheelchair: no; site: https://bombanceparis.fr/; why: wedding anniversaries, calm room. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bombance+Paris)

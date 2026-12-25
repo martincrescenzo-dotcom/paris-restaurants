@@ -14,9 +14,26 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick budget kebab and burger counter in the 9th with a few stools",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "no reservations",
+    "takeaway-oriented"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
+ "vibes": [
+  "no reservations",
+  "takeaway-oriented",
+  "walk-in"
+ ],
  "osm_cuisine": [
   "kebab"
  ],
@@ -56,6 +73,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4874157926",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.chezcleopatre.fr/), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://www.chezcleopatre.fr/), read 2026-12-25",
  "price_basis": "median of 19 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~17 EUR"
 }

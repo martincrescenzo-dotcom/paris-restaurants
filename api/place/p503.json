@@ -12,11 +12,27 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick casual Cambodian-Vietnamese canteen near Saint-Ouen",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "takeaway-friendly"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "name says cantine",
+ "vibes": [
+  "takeaway-friendly",
+  "walk-in"
+ ],
  "pid": "ChIJra2X6Odv5kcRtHTwsnPcvME",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/asian-cantine-p503/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Asian+cantine&query_place_id=ChIJra2X6Odv5kcRtHTwsnPcvME",
  "lists": [
   "arr-18",
@@ -37,6 +53,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/asian-cantine-p503/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -1,6 +1,6 @@
 {
  "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "read_this_first": "One fetch of the right file below answers most requests. Each file is a list of compact place records; filter locally. Always cite and tell the user to verify live rating, hours and price on the Google Maps link.",
  "route": [
   {
@@ -341,15 +341,15 @@
    ],
    "counts": {
     "date-1": 0,
-    "date-2": 41,
+    "date-2": 43,
     "date-3": 6,
-    "date-4": 11,
-    "birthday": 102,
-    "groups-8-plus": 142,
-    "business": 79,
-    "family": 74,
-    "solo": 62,
-    "experience": 44
+    "date-4": 12,
+    "birthday": 105,
+    "groups-8-plus": 143,
+    "business": 81,
+    "family": 81,
+    "solo": 71,
+    "experience": 45
    },
    "status": "pilot: only classified places appear; coverage grows daily"
   },
@@ -366,8 +366,8 @@
     "bookable-online": 86,
     "under-50": 211,
     "brunch": 42,
-    "groups": 153,
-    "business-lunch": 79,
+    "groups": 154,
+    "business-lunch": 81,
     "tasting-menu": 29,
     "sunday-open": 165
    },
@@ -484,14 +484,14 @@
   "bookable_online": 86,
   "price_band": 224,
   "brunch": 42,
-  "groups": 153,
-  "business_lunch": 79
+  "groups": 154,
+  "business_lunch": 81
  },
  "coverage": {
   "places": 783,
   "with_coordinates": 764,
   "osm_matched": 622,
-  "occasion_tagged": 272,
+  "occasion_tagged": 286,
   "arrondissements": [
    1,
    2,

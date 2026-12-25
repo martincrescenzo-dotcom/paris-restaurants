@@ -10,7 +10,7 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/food/asian/
 
-- **Banhmila** (p439): asian; osm cuisine: asian; 24 Rue Biot, 75017 Paris, France; metro Place de Clichy (13,2) ~190 m; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=Banhmila&query_place_id=ChIJNSz5AO9v5kcRvdtDjeAe5wA)
+- **Banhmila** (p439): asian; osm cuisine: asian; 24 Rue Biot, 75017 Paris, France; metro Place de Clichy (13,2) ~190 m; noise: calm; wheelchair: no. [Google Maps](https://www.google.com/maps/search/?api=1&query=Banhmila&query_place_id=ChIJNSz5AO9v5kcRvdtDjeAe5wA)
 - **BONHEUR** (p876): osm cuisine: asian; 17 Rue de Montyon, 75009 Paris; metro Grands Boulevards (8,9) ~220 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=BONHEUR+Paris)
 - **Cantine de Lotus** (p749): osm cuisine: asian; 7 Rue de la Michodière, 75002 Paris; metro Quatre Septembre (3) ~120 m; site says: vegetarian_options; vegetarian: only; vegan: yes; hours (OSM): Mo-Sa 12:00-15:00, 18:30-21:30; site: https://cantinedelotus.com. [Google Maps](https://www.google.com/maps/search/?api=1&query=Cantine+de+Lotus+Paris)
 - **Chez Neung** (p801): osm cuisine: asian; 70 Bd Saint-Marcel, 75005 Paris; metro Les Gobelins (7) ~230 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chez+Neung+Paris)

@@ -12,9 +12,24 @@
  "hood": [
   "montparnasse"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick smash-burger counter in Montparnasse with fast lunch service",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "small dine-in room"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food",
+ "vibes": [
+  "small dine-in room",
+  "walk-in"
+ ],
  "osm_cuisine": [
   "burger"
  ],

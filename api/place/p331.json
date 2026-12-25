@@ -9,8 +9,39 @@
  "lat": 48.82877,
  "lng": 2.32883,
  "metro": "Alésia (4) ~140 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "calm Vietnamese spot in the 14th noted for fast weekday lunches with colleagues",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "calm family-friendly Vietnamese room with shareable plates",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "calm pleasant ambiance suited to a relaxed couple dinner",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  }
+ ],
  "booking_url": "https://auvieuxhanoi.com/reservations/",
  "booking_provider": "own_site",
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "vietnamese"
  ],
@@ -45,6 +76,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/7294855787",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://auvieuxhanoi.com), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://auvieuxhanoi.com), read 2026-12-25",
  "price_basis": null
 }

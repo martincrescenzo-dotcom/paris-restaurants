@@ -12,9 +12,31 @@
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "casual Oberkampf pizzeria welcoming groups of eight or more",
+   "vibes": [
+    "casual",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kid-friendly pizzeria with small-size pizzas for children",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
+ "vibes": [
+  "casual",
+  "kids OK",
+  "reservations accepted"
+ ],
  "osm_cuisine": [
   "pizza"
  ],
@@ -49,6 +71,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9706107764",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://artisanalpizza.fr/), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://artisanalpizza.fr/), read 2026-12-25",
  "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR"
 }

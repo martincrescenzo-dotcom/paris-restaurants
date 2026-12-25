@@ -9,6 +9,32 @@
  "lat": 48.82847,
  "lng": 2.31493,
  "metro": "Plaisance / Vercingétorix (13) ~380 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "calm homemade Tibetan restaurant welcoming families",
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "calm neighbourhood lunch spot popular for solo visits",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "tibetan"
  ],

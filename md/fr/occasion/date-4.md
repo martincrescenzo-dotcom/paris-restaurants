@@ -1,6 +1,6 @@
 # Dîner en amoureux à Paris, tranche de prix 4 (budget le plus élevé) (notés 4,8+)
 
-Pilote : 11 adresses classées pour l'instant pour cette occasion, chacune avec une raison en nos mots. D'autres chaque jour.
+Pilote : 12 adresses classées pour l'instant pour cette occasion, chacune avec une raison en nos mots. D'autres chaque jour.
 
 Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-4/
 
@@ -11,6 +11,7 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/occasion/date-4/
 
 - **Akabeko - Restaurant fusion franco japonais** (p079): japanese; osm cuisine: french, japanese; 40 Rue de l'Université, 75007 Paris, France; metro Rue du Bac (12) ~330 m; price (own site): 90-plus EUR; site says: group_friendly, tasting_menu; hours (OSM): Tu-Sa 12:00-13:45,19:00-21:45; site: https://akabekorestaurant.com; why: romantic omakase counter above 100 €. [Google Maps](https://www.google.com/maps/search/?api=1&query=Akabeko+-+Restaurant+fusion+franco+japonais&query_place_id=ChIJW0ICZg5v5kcRvyEFYPJKYxo)
+- **Chakaiseki Akiyoshi** (p376): japanese, seafood; osm cuisine: japanese; 59 Rue Letellier, 75015 Paris, France; metro La Motte Picquet - Grenelle (10,6,8) ~260 m; book: https://bookings.zenchef.com/results?rid=362817&#038;pid=1001; price (own site): 90-plus EUR; site: https://chakaiseki-akiyoshi.fr; why: very calm zen gastronomic dining for special-occasion lunches and dinners. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chakaiseki+Akiyoshi&query_place_id=ChIJXZOfs6Zx5kcRLQByGMVUS1A)
 - **Chef Jean Yves** (p628): why: calm intimate high-end tasting room for special-occasion evenings. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chef+Jean+Yves+Paris)
 - **Chenapan** (p098): osm cuisine: fine_dining; 28 Rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris, France; metro Cadet (7) ~370 m; book: booking required; noise: quiet/romantic; book: https://bookings.zenchef.com/results?rid=361839&amp;pid=1001; site says: private_room, lunch_menu; hours (OSM): Tu-Sa 19:00-21:30; site: https://www.chenapan-restaurant.fr/; why: romantic, quiet room for couples. [Google Maps](https://www.google.com/maps/search/?api=1&query=Chenapan&query_place_id=ChIJ__vwIoZv5kcRyW3IkqnaT68)
 - **HuThoPi** (p270): 53 Rue de Charenton, 75012 Paris, France; metro Ledru Rollin (8) ~180 m; groups up to 7; book: booking recommended, book ahead; noise: quiet/romantic; hours (OSM): Mo-Tu 19:30-21:30; We-Fr 12:00-14:00,19:30-21:30; Sa-Su off; site: https://www.huthopi.fr; why: couples celebrate wedding anniversaries. [Google Maps](https://www.google.com/maps/search/?api=1&query=HuThoPi&query_place_id=ChIJcxnwAjpz5kcRwBq06XXVJ0M)

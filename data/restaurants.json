@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons and vibes: our own words (no review text or counts, no Google ratings, prices, hours or attributes). Price bands: restaurants' own websites or venue format only.",
  "restaurants": [
   {
@@ -4622,6 +4622,23 @@
     "opening_hours_osm": "Mo-Sa 11:00-22:30",
     "osm_type": "fast_food"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "quick budget kebab and burger counter in the 9th with a few stools",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "no reservations",
+      "takeaway-oriented"
+     ]
+    }
+   ],
+   "vibes": [
+    "no reservations",
+    "takeaway-oriented",
+    "walk-in"
+   ],
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median of 19 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~17 EUR",
@@ -8108,6 +8125,28 @@
     "opening_hours_osm": "Mo-Th 11:30-15:00,18:00-24:00, Fr 11:00-15:00,18:00-24:00, Sa,Su 11:30-15:00,18:00-01:00",
     "osm_type": "fast_food"
    },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "casual Oberkampf pizzeria welcoming groups of eight or more",
+     "vibes": [
+      "casual",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kid-friendly pizzeria with small-size pizzas for children",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "casual",
+    "kids OK",
+    "reservations accepted"
+   ],
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median of 8 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR",
@@ -8306,6 +8345,55 @@
     "opening_hours_osm": "Tu-Sa 12:00-23:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "Lebanese bistro-chic on Rue de Charonne offering business lunches and team meals",
+     "vibes": [
+      "reservations recommended"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "convivial dining room welcoming groups of ten or more and professional events",
+     "vibes": [
+      "book ahead for groups"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "frequent birthday dinners for larger groups of friends",
+     "sub": "large",
+     "vibes": [
+      "convivial",
+      "book ahead"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "privatisation offered for group and birthday events",
+     "sub": "private",
+     "vibes": [
+      "privatisation on request"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly Lebanese room welcoming children",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "book ahead for groups",
+    "convivial",
+    "kids OK",
+    "privatisation on request",
+    "reservations recommended"
+   ],
+   "noise": "calm",
    "site": {
     "booking_provider": "own_site",
     "booking_url": "https://bistrot-beyrouth-paris.fr/fr/booking",
@@ -8317,13 +8405,7 @@
     ],
     "website": "https://bistrot-beyrouth-paris.fr/",
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p176",
@@ -8456,7 +8538,31 @@
     ],
     "straight_line_m": 120
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "family",
+     "reason": "cosy kosher brunch cafe on Rue de Charonne that adapts well to children",
+     "vibes": [
+      "reservation required",
+      "small space"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "popular for intimate birthday brunches with friends",
+     "sub": "small",
+     "vibes": [
+      "reservation required",
+      "small space"
+     ]
+    }
+   ],
+   "vibes": [
+    "reservation required",
+    "small space"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p179",
@@ -12214,7 +12320,22 @@
     ],
     "opening_hours_osm": "Mo-Sa 12:00-15:00, Mo-Fr 18:00-22:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small budget-friendly Vietnamese banh mi canteen in the 12th for quick lunches",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "busy at lunch"
+     ]
+    }
+   ],
+   "vibes": [
+    "busy at lunch",
+    "walk-in"
+   ]
   },
   {
    "id": "p265",
@@ -13718,7 +13839,23 @@
     "diet_vegetarian": "only",
     "opening_hours_osm": "Mo-Su 11:30-13:30, Mo-Sa 17:30-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm vegetarian and vegan Thai-Vietnamese spot in Butte-aux-Cailles for fast lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p299",
@@ -14889,6 +15026,37 @@
     "opening_hours_osm": "Mo-Sa 12:00-14:30, 19:00-22:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "calm Vietnamese spot in the 14th noted for fast weekday lunches with colleagues",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "calm family-friendly Vietnamese room with shareable plates",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "calm pleasant ambiance suited to a relaxed couple dinner",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reservations accepted"
+   ],
+   "noise": "calm",
    "site": {
     "booking_provider": "own_site",
     "booking_url": "https://auvieuxhanoi.com/reservations/",
@@ -14928,7 +15096,22 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Th 12:00-15:00,19:00-23:00, Fr 12:00-24:00, Sa 11:00-24:00, Su 11:00-23:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "quick smash-burger counter in Montparnasse with fast lunch service",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "small dine-in room"
+     ]
+    }
+   ],
+   "vibes": [
+    "small dine-in room",
+    "walk-in"
+   ]
   },
   {
    "id": "p333",
@@ -14994,7 +15177,33 @@
     ],
     "opening_hours_osm": "Mo-Sa 11:00-14:30,18:30-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "calm homemade Tibetan restaurant welcoming families",
+     "vibes": [
+      "calm",
+      "kids OK",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "calm neighbourhood lunch spot popular for solo visits",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p335",
@@ -15091,7 +15300,31 @@
     ],
     "straight_line_m": 140
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm casual Vietnamese lunch spot in the 14th popular for solo dining",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual family-friendly Vietnamese room with terrace",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p339",
@@ -16765,6 +16998,46 @@
     ],
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "Michelin-starred kaiseki with tea ceremony at an intimate hushed counter",
+     "vibes": [
+      "reservation mandatory well ahead"
+     ]
+    },
+    {
+     "id": "date-4",
+     "reason": "very calm zen gastronomic dining for special-occasion lunches and dinners",
+     "vibes": [
+      "intimate",
+      "reservation mandatory"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "milestone birthdays and wedding anniversaries with personal touches from the chef",
+     "sub": "small",
+     "vibes": [
+      "reservation mandatory well ahead"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "intimate counter seating suited to solo fine-dining guests",
+     "sub": "counter",
+     "vibes": [
+      "counter",
+      "reservation mandatory"
+     ]
+    }
+   ],
+   "vibes": [
+    "counter",
+    "intimate",
+    "reservation mandatory",
+    "reservation mandatory well ahead"
+   ],
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=362817&#038;pid=1001",
@@ -19248,7 +19521,23 @@
     "outdoor_seating": "no",
     "wheelchair": "no",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small casual Vietnamese banh mi spot in the 17th for quick walk-in lunches",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "small room"
+     ]
+    }
+   ],
+   "vibes": [
+    "small room",
+    "walk-in"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p440",
@@ -21680,6 +21969,20 @@
     "opening_hours_osm": "Mo-Sa 12:00-15:00,19:00-23:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "family-friendly Sicilian pizzeria and trattoria in Montmartre with terrace",
+     "vibes": [
+      "kids OK",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "reservations accepted"
+   ],
    "site": {
     "booking_provider": "own_site",
     "booking_url": "https://amoredafrancesca.fr/fr/booking",
@@ -21712,6 +22015,21 @@
    },
    "neighborhoods": [
     "batignolles"
+   ],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "quick casual Cambodian-Vietnamese canteen near Saint-Ouen",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "takeaway-friendly"
+     ]
+    }
+   ],
+   "vibes": [
+    "takeaway-friendly",
+    "walk-in"
    ]
   },
   {
@@ -24599,7 +24917,22 @@
     ],
     "straight_line_m": 400
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "date-2",
+     "reason": "calm romantic modern seasonal Italian room in the 20th",
+     "vibes": [
+      "calm",
+      "reservations recommended for dinner"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "reservations recommended for dinner"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p575",

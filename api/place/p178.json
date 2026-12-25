@@ -9,8 +9,33 @@
  "lat": 48.85621,
  "lng": 2.39306,
  "metro": "Alexandre Dumas (2) ~120 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "cosy kosher brunch cafe on Rue de Charonne that adapts well to children",
+   "vibes": [
+    "reservation required",
+    "small space"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "popular for intimate birthday brunches with friends",
+   "sub": "small",
+   "vibes": [
+    "reservation required",
+    "small space"
+   ]
+  }
+ ],
+ "vibes": [
+  "reservation required",
+  "small space"
+ ],
+ "noise": "calm",
  "pid": "ChIJF9pN6TNt5kcRfZt34R7lp8E",
  "cl": "brunch",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bloomy-brunch-p178/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Bloomy+Brunch&query_place_id=ChIJF9pN6TNt5kcRfZt34R7lp8E",
  "lists": [
   "arr-11",
@@ -31,6 +56,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bloomy-brunch-p178/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

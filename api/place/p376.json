@@ -10,11 +10,51 @@
  "lat": 48.84699,
  "lng": 2.29884,
  "metro": "La Motte Picquet - Grenelle (10,6,8) ~260 m",
+ "occ": [
+  {
+   "id": "experience",
+   "why": "Michelin-starred kaiseki with tea ceremony at an intimate hushed counter",
+   "vibes": [
+    "reservation mandatory well ahead"
+   ]
+  },
+  {
+   "id": "date-4",
+   "why": "very calm zen gastronomic dining for special-occasion lunches and dinners",
+   "vibes": [
+    "intimate",
+    "reservation mandatory"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "milestone birthdays and wedding anniversaries with personal touches from the chef",
+   "sub": "small",
+   "vibes": [
+    "reservation mandatory well ahead"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "intimate counter seating suited to solo fine-dining guests",
+   "sub": "counter",
+   "vibes": [
+    "counter",
+    "reservation mandatory"
+   ]
+  }
+ ],
  "price_band": "€€€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "90_plus",
  "booking_url": "https://bookings.zenchef.com/results?rid=362817&#038;pid=1001",
  "booking_provider": "zenchef",
+ "vibes": [
+  "counter",
+  "intimate",
+  "reservation mandatory",
+  "reservation mandatory well ahead"
+ ],
  "osm_cuisine": [
   "japanese"
  ],
@@ -46,6 +86,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5228002921",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://chakaiseki-akiyoshi.fr), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://chakaiseki-akiyoshi.fr), read 2026-12-25",
  "price_basis": "median of 14 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~348 EUR"
 }

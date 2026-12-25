@@ -13,6 +13,22 @@
   "butte-aux-cailles",
   "place-d-italie"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm vegetarian and vegan Thai-Vietnamese spot in Butte-aux-Cailles for fast lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "outdoor_seating": "yes",
  "wheelchair": "no",
  "diet_vegetarian": "only",

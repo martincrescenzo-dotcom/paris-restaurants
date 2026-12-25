@@ -482,6 +482,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bistrot-chez-pi
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/bistrot-chez-pierrot-live-musique-bonne-humeur-p176/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/blanca-restaurant-p177/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/blanca-restaurant-p177/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bloomy-brunch-p178/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/bloomy-brunch-p178/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bobi-filipino-food-p179/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/bobi-filipino-food-p179/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/cafe-celeste-p182/
@@ -704,6 +706,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/binchotan-resta
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/binchotan-restaurant-montparnasse-p335/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bowl-co-p337/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/bowl-co-p337/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/chez-an-au-coin-du-vietnam-p338/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/chez-an-au-coin-du-vietnam-p338/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/dokkebi14-p339/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/dokkebi14-p339/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/famous-slice-p340/
@@ -838,6 +842,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/sapore-p433/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/sapore-p433/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/talai-lamo-restaurant-p436/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/talai-lamo-restaurant-p436/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/banhmila-p439/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/banhmila-p439/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bistro-djougo-p442/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/bistro-djougo-p442/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/buzkashi-restaurant-p443/
@@ -890,6 +896,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/amico-p500/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/amico-p500/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/amore-da-francesca-restaurant-pizzeria-p501/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/amore-da-francesca-restaurant-pizzeria-p501/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/asian-cantine-p503/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/asian-cantine-p503/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-detour-18-p504/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/au-detour-18-p504/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bobby-p507/
@@ -970,6 +978,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/poke-go-p572/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/poke-go-p572/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/spiceboard-p573/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/spiceboard-p573/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/aho-cucina-moderna-p574/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/aho-cucina-moderna-p574/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-petit-bamako-p576/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/au-petit-bamako-p576/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/becchi-nation-cours-de-vincennes-p577/

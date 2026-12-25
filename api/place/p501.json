@@ -12,8 +12,22 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "family-friendly Sicilian pizzeria and trattoria in Montmartre with terrace",
+   "vibes": [
+    "kids OK",
+    "reservations accepted"
+   ]
+  }
+ ],
  "booking_url": "https://amoredafrancesca.fr/fr/booking",
  "booking_provider": "own_site",
+ "vibes": [
+  "kids OK",
+  "reservations accepted"
+ ],
  "osm_cuisine": [
   "italian"
  ],
@@ -47,6 +61,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1674955048",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://amoredafrancesca.fr/), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://amoredafrancesca.fr/), read 2026-12-25",
  "price_basis": null
 }

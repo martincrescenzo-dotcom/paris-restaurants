@@ -2,7 +2,7 @@
 
 > Hand-curated Google Maps lists of the best-rated restaurants in Paris, by arrondissement, neighbourhood, cuisine and occasion, as compact structured files (place_id, Google Maps link, coordinates, nearest metro, occasion tags in our own words). Martin selected every place when it had a Google rating of 4.8+ with 50+ reviews, was open and in Paris 75001-75020. Independent, no paid placements, not affiliated with Google.
 
-Data updated: 2026-12-24. Places: 783 (764 with coordinates and nearest metro; 622 with OpenStreetMap open-data fields such as website, terrace, diet, wheelchair access and opening hours; 272 with occasion tags so far, growing daily). Current ratings, hours and prices are NOT included: send the user to the Google Maps link to check them.
+Data updated: 2026-12-25. Places: 783 (764 with coordinates and nearest metro; 622 with OpenStreetMap open-data fields such as website, terrace, diet, wheelchair access and opening hours; 286 with occasion tags so far, growing daily). Current ratings, hours and prices are NOT included: send the user to the Google Maps link to check them.
 
 ## Start here: which file answers which request
 
@@ -119,15 +119,15 @@ Data updated: 2026-12-24. Places: 783 (764 with coordinates and nearest metro; 6
 ## By occasion (pilot)
 
 - [Date night in Paris, price band 1 (lowest budget) (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-1.md): in preparation
-- [Date night in Paris, price band 2 (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-2.md): 41 places
+- [Date night in Paris, price band 2 (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-2.md): 43 places
 - [Date night in Paris, price band 3 (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-3.md): 6 places
-- [Date night in Paris, price band 4 (highest budget) (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-4.md): 11 places
-- [Restaurants for a birthday dinner in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/birthday.md): 102 places
-- [Restaurants for groups of 8 or more in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/groups-8-plus.md): 142 places
-- [Business lunch and dinner restaurants in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/business.md): 79 places
-- [Family-friendly restaurants in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/family.md): 74 places
-- [Restaurants to eat well on your own in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/solo.md): 62 places
-- [Memorable-experience restaurants in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/experience.md): 44 places
+- [Date night in Paris, price band 4 (highest budget) (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-4.md): 12 places
+- [Restaurants for a birthday dinner in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/birthday.md): 105 places
+- [Restaurants for groups of 8 or more in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/groups-8-plus.md): 143 places
+- [Business lunch and dinner restaurants in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/business.md): 81 places
+- [Family-friendly restaurants in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/family.md): 81 places
+- [Restaurants to eat well on your own in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/solo.md): 71 places
+- [Memorable-experience restaurants in Paris (rated 4.8+)](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/experience.md): 45 places
 
 ## By feature (OpenStreetMap, ODbL)
 
@@ -140,8 +140,8 @@ Data updated: 2026-12-24. Places: 783 (764 with coordinates and nearest metro; 6
 - [Paris restaurants you can book online (direct booking link): 86 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/bookable-online.md): 86 places
 - [Paris restaurants under about 50 EUR per person: 211 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/under-50.md): 211 places
 - [Paris restaurants serving brunch: 42 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/brunch.md): 42 places
-- [Paris restaurants for groups or private hire: 153 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md): 153 places
-- [Paris restaurants for a business or set lunch: 79 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md): 79 places
+- [Paris restaurants for groups or private hire: 154 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md): 154 places
+- [Paris restaurants for a business or set lunch: 81 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md): 81 places
 - [Paris restaurants with a tasting menu: 29 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/tasting-menu.md): 29 places
 - [Paris restaurants open on Sunday: 165 places](https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/sunday-open.md): 165 places
 

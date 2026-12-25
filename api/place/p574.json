@@ -9,8 +9,24 @@
  "lat": 48.85538,
  "lng": 2.40155,
  "metro": "Buzenval / Avron (2,9) ~400 m",
+ "occ": [
+  {
+   "id": "date-2",
+   "why": "calm romantic modern seasonal Italian room in the 20th",
+   "vibes": [
+    "calm",
+    "reservations recommended for dinner"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "reservations recommended for dinner"
+ ],
+ "noise": "calm",
  "pid": "ChIJx3g6o4xt5kcRcjy4wOzbDlE",
  "cl": "italian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/aho-cucina-moderna-p574/",
  "maps": "https://www.google.com/maps/search/?api=1&query=AHO+%E2%80%A2+cucina+moderna&query_place_id=ChIJx3g6o4xt5kcRcjy4wOzbDlE",
  "lists": [
   "arr-20",
@@ -31,6 +47,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/aho-cucina-moderna-p574/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

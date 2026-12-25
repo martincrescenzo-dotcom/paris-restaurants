@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Well-rated Paris restaurants by arrondissement, neighbourhood, cuisine or occasion, from Martin Crescenzo's curated Google Maps lists (selected at Google 4.8+ with 50+ reviews), with nearest metro, place_id, Google Maps link and a citation line.",
       "url": "/paris-restaurants/.well-known/agent-skills/paris-restaurants/SKILL.md",
-      "digest": "sha256:49d8e2fde44e10c1b3a1ad412f8e63bf6e02b50fdf0b2b1780916bef0e9d3467"
+      "digest": "sha256:543010c12070184040fa33a5db72db10bfd6f380020174755af6a2873c1ec17d"
     }
   ]
 }

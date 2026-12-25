@@ -12,8 +12,42 @@
  "metro": "Charonne (9) ~60 m",
  "occ": [
   {
+   "id": "business",
+   "why": "Lebanese bistro-chic on Rue de Charonne offering business lunches and team meals",
+   "vibes": [
+    "reservations recommended"
+   ]
+  },
+  {
    "id": "groups-8-plus",
-   "why": "groups or private dining stated on the restaurant's own website"
+   "why": "convivial dining room welcoming groups of ten or more and professional events",
+   "vibes": [
+    "book ahead for groups"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "frequent birthday dinners for larger groups of friends",
+   "sub": "large",
+   "vibes": [
+    "convivial",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "privatisation offered for group and birthday events",
+   "sub": "private",
+   "vibes": [
+    "privatisation on request"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly Lebanese room welcoming children",
+   "vibes": [
+    "kids OK"
+   ]
   }
  ],
  "booking_url": "https://bistrot-beyrouth-paris.fr/fr/booking",
@@ -21,6 +55,15 @@
  "site_signals": [
   "private_room"
  ],
+ "vibes": [
+  "book ahead",
+  "book ahead for groups",
+  "convivial",
+  "kids OK",
+  "privatisation on request",
+  "reservations recommended"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "lebanese"
  ],
@@ -55,6 +98,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4916526859",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://bistrot-beyrouth-paris.fr/), read 2026-12-24",
+ "website_signals_source": "the restaurant's own website (https://bistrot-beyrouth-paris.fr/), read 2026-12-25",
  "price_basis": null
 }
