@@ -12,9 +12,25 @@
  "hood": [
   "saint-lazare"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm casual smash-burger spot in the 8th",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  }
+ ],
  "site_signals": [
   "vegan_options"
  ],
+ "vibes": [
+  "calm",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "burger"
  ],
@@ -46,6 +62,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4569466041",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://ohmyfrenchburger.eatbu.com/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://ohmyfrenchburger.eatbu.com/), read 2026-12-29",
  "price_basis": null
 }

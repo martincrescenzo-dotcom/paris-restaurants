@@ -12,11 +12,30 @@
  "hood": [
   "nation"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm neighbourhood Chinese dumpling shop on Av. Philippe Auguste for casual lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "small room",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "reservations accepted",
+  "small room"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "chinese"
  ],
  "pid": "ChIJVVmCtXVy5kcRU9QnMDn_5iY",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/chez-ravioli-chen-chen-p189/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Ravioli+Chen+Chen&query_place_id=ChIJVVmCtXVy5kcRU9QnMDn_5iY",
  "lists": [
   "arr-11",
@@ -37,7 +56,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/chez-ravioli-chen-chen-p189/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12174262341",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

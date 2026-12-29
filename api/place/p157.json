@@ -18,7 +18,36 @@
  "occ": [
   {
    "id": "groups-8-plus",
-   "why": "groups or private dining stated on the restaurant's own website"
+   "why": "generous Lebanese mezze restaurant near République welcoming large groups",
+   "vibes": [
+    "reserve for dinner",
+    "lively"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "festive birthday service with candles, music and surprises for big tables",
+   "sub": "large",
+   "vibes": [
+    "reserve for dinner",
+    "lively"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "warm special-occasion Lebanese dining for couple and small family birthdays",
+   "sub": "small",
+   "vibes": [
+    "reserve for dinner"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "attentive family-friendly Lebanese dining room in the 10th",
+   "vibes": [
+    "kids OK",
+    "reserve for dinner"
+   ]
   }
  ],
  "booking_url": "https://bookings.zenchef.com/results?pid=1001&rid=361076",
@@ -28,6 +57,12 @@
   "vegan_options",
   "vegetarian_options"
  ],
+ "vibes": [
+  "kids OK",
+  "lively",
+  "reserve for dinner"
+ ],
+ "noise": "lively",
  "osm_cuisine": [
   "lebanese"
  ],
@@ -62,6 +97,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5967259477",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.assanabelparis.com/restaurant/assanabel-republique/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://www.assanabelparis.com/restaurant/assanabel-republique/), read 2026-12-29",
  "price_basis": null
 }

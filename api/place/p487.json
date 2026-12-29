@@ -9,8 +9,34 @@
  "lat": 48.87765,
  "lng": 2.28744,
  "metro": "Porte Maillot (1) ~310 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "casual Italian panuozzi and pizza lunch spot in the 17th",
+   "sub": "quick",
+   "vibes": [
+    "terrace",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly neighbourhood Italian room with terrace",
+   "vibes": [
+    "kids OK",
+    "terrace"
+   ]
+  }
+ ],
+ "vibes": [
+  "kids OK",
+  "reservations accepted",
+  "terrace"
+ ],
+ "noise": "moderate",
  "pid": "ChIJidZqyvFv5kcRju7VHvRBfWM",
  "cl": "italian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/simo-e-i-suoi-fratelli-p487/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Simo+e+i+suoi+Fratelli&query_place_id=ChIJidZqyvFv5kcRju7VHvRBfWM",
  "lists": [
   "arr-17",
@@ -31,6 +57,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/simo-e-i-suoi-fratelli-p487/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

@@ -9,6 +9,21 @@
  "lat": 48.83712,
  "lng": 2.29991,
  "metro": "Convention (12) ~270 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "handmade Chinese noodle spot in the 15th for a quick lunch break",
+   "sub": "quick",
+   "vibes": [
+    "small room",
+    "takeaway-leaning"
+   ]
+  }
+ ],
+ "vibes": [
+  "small room",
+  "takeaway-leaning"
+ ],
  "osm_cuisine": [
   "chinese"
  ],

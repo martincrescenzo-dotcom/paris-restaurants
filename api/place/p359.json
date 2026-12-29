@@ -9,6 +9,55 @@
  "lat": 48.83393,
  "lng": 2.32464,
  "metro": "Pernety (13) ~440 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "lively Italian trattoria in the 14th welcoming groups of friends",
+   "vibes": [
+    "lively",
+    "reserve for dinner"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "fun lively staff and festive atmosphere for friends birthday parties",
+   "sub": "large",
+   "vibes": [
+    "lively",
+    "reserve for dinner"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly trattoria with kids menu and mini pizzas",
+   "vibes": [
+    "kids OK",
+    "high chairs"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "casual Italian lunch spot used for meals with colleagues",
+   "vibes": [
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "pasta finished in a cheese wheel with playful service",
+   "vibes": [
+    "lively"
+   ]
+  }
+ ],
+ "vibes": [
+  "high chairs",
+  "kids OK",
+  "lively",
+  "reservations accepted",
+  "reserve for dinner"
+ ],
+ "noise": "lively",
  "osm_cuisine": [
   "italian"
  ],
@@ -17,6 +66,7 @@
  "diet_vegetarian": "yes",
  "pid": "ChIJwfKScqBx5kcRnVAP20FzxKA",
  "cl": "italian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/o-bella-ciao-p359/",
  "maps": "https://www.google.com/maps/search/?api=1&query=O%27Bella+Ciao&query_place_id=ChIJwfKScqBx5kcRnVAP20FzxKA",
  "lists": [
   "arr-14",
@@ -37,7 +87,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/o-bella-ciao-p359/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/7491742085",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

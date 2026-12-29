@@ -12,6 +12,32 @@
  "hood": [
   "belleville"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "very quiet Vietnamese home-cooking spot in the 19th welcoming families and children",
+   "vibes": [
+    "very quiet",
+    "kids OK",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "small calm Vietnamese canteen popular for regular weekday lunches",
+   "sub": "quick",
+   "vibes": [
+    "busy at lunch",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "busy at lunch",
+  "kids OK",
+  "reservations accepted",
+  "very quiet"
+ ],
  "osm_cuisine": [
   "vietnamese"
  ],

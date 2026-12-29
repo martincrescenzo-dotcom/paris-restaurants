@@ -12,9 +12,27 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm Indian restaurant and caterer in the 17th with changing daily lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "counter and table service",
+    "reservations accepted"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "name says traiteur",
+ "vibes": [
+  "calm",
+  "counter and table service",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "indian"
  ],
@@ -23,6 +41,7 @@
  "diet_vegan": "yes",
  "pid": "ChIJOyxcR31v5kcRY-cySX073Mw",
  "cl": "indian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/dalmania-restaurant-traiteur-indien-p447/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Dalmania+-+Restaurant+Traiteur+indien&query_place_id=ChIJOyxcR31v5kcRY-cySX073Mw",
  "lists": [
   "arr-17",
@@ -43,7 +62,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/dalmania-restaurant-traiteur-indien-p447/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11208467651",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

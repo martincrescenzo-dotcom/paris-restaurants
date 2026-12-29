@@ -12,9 +12,25 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "casual Lebanese shawarma and falafel snack in the 18th open late",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "limited seating"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food",
+ "vibes": [
+  "calm",
+  "limited seating"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "lebanese"
  ],

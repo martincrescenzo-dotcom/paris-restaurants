@@ -10,6 +10,37 @@
  "lat": 48.84018,
  "lng": 2.39827,
  "metro": "Daumesnil (6,8) ~190 m",
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "calm authentic Korean restaurant in the 12th able to serve groups of nine or more smoothly",
+   "vibes": [
+    "calm",
+    "reserve for dinner"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "welcoming Korean dining room for birthdays with candles",
+   "sub": "small",
+   "vibes": [
+    "reserve for dinner"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "homemade Korean dishes adaptable for children",
+   "vibes": [
+    "kids OK",
+    "reserve for dinner"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reserve for dinner"
+ ],
  "osm_cuisine": [
   "korean"
  ],
@@ -43,6 +74,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14059982543",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.kimchistreet.com), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://www.kimchistreet.com), read 2026-12-29",
  "price_basis": null
 }

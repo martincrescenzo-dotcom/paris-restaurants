@@ -12,11 +12,28 @@
  "hood": [
   "champs-elysees"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick healthy poke bowl lunch counter in the 8th",
+   "sub": "quick",
+   "vibes": [
+    "walk-in only",
+    "kiosk ordering"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "on Martin's poke list; name says poke",
+ "vibes": [
+  "kiosk ordering",
+  "walk-in only"
+ ],
+ "noise": "calm",
  "pid": "ChIJy64Lvppl5kcRosF0jgd7FyU",
  "cl": "poke",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/oh-my-poke-neuilly-p680/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Oh+My+Poke+Neuilly&query_place_id=ChIJy64Lvppl5kcRosF0jgd7FyU",
  "lists": [
   "arr-8",
@@ -37,6 +54,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/oh-my-poke-neuilly-p680/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

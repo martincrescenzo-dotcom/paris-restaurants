@@ -9,6 +9,20 @@
  "lat": 48.85483,
  "lng": 2.26904,
  "metro": "Ranelagh (9) ~110 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "family-friendly neighbourhood sushi and yakitori restaurant in the 16th",
+   "vibes": [
+    "kids OK",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "kids OK",
+  "reservations accepted"
+ ],
  "osm_cuisine": [
   "japanese"
  ],

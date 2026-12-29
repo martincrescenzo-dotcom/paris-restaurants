@@ -9,6 +9,21 @@
  "lat": 48.87743,
  "lng": 2.29881,
  "metro": "Ternes (2) ~70 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "Japanese bento and sushi takeaway popular for office lunches in the 8th",
+   "sub": "quick",
+   "vibes": [
+    "takeaway only",
+    "no seating"
+   ]
+  }
+ ],
+ "vibes": [
+  "no seating",
+  "takeaway only"
+ ],
  "osm_cuisine": [
   "japanese"
  ],
@@ -16,6 +31,7 @@
  "wheelchair": "no",
  "pid": "ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
  "cl": "japanese",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/okame-p088/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Okam%C3%A9&query_place_id=ChIJ5yeLLJVv5kcR6SPNg8sNgiw",
  "lists": [
   "arr-8",
@@ -36,7 +52,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/okame-p088/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6577220042",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

@@ -9,6 +9,31 @@
  "lat": 48.84909,
  "lng": 2.31914,
  "metro": "Vaneau (10) ~160 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "small woman-owned Neapolitan pizzeria in the 7th welcoming families with children",
+   "vibes": [
+    "kids OK",
+    "reservation required"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "calm small-room pizzeria in the 7th for casual lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservation required"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reservation required"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "italian",
   "pizza"

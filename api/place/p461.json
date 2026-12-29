@@ -12,10 +12,49 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "vaulted back room accommodating groups up to fourteen",
+   "vibes": [
+    "book ahead for back room"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "welcomes group birthday bookings in the vaulted back room",
+   "sub": "large",
+   "vibes": [
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "casual smash-burger bistrot in the 17th popular for quick lunches",
+   "sub": "quick",
+   "vibes": [
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "burger bistrot with homemade kids menu",
+   "vibes": [
+    "kids menu available"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead for back room",
+  "kids menu available",
+  "reservations accepted"
+ ],
+ "noise": "moderate",
  "outdoor_seating": "no",
  "wheelchair": "limited",
  "pid": "ChIJTSY4lhhv5kcRSw7ZfUxlGN4",
  "cl": "burgers",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/les-frerots-burger-bistrot-p461/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Les+Fr%C3%A9rots+Burger++bistrot&query_place_id=ChIJTSY4lhhv5kcRSw7ZfUxlGN4",
  "lists": [
   "arr-17",
@@ -36,7 +75,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/les-frerots-burger-bistrot-p461/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4515215629",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

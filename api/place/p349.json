@@ -9,8 +9,24 @@
  "lat": 48.82894,
  "lng": 2.33286,
  "metro": "Mouton Duvernet (4) ~330 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm casual pan-Asian spot on Rue Bezout for solo or quick lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  }
+ ],
  "booking_url": "https://www.thefork.fr/restaurant/le-florissant-r485485",
  "booking_provider": "thefork",
+ "vibes": [
+  "calm",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "asian"
  ],
@@ -46,6 +62,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/667338349",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://leflorissant.com/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://leflorissant.com/), read 2026-12-29",
  "price_basis": null
 }

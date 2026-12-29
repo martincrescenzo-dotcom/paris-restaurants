@@ -13,6 +13,22 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm wine shop and cave a manger near Gare de Lyon serving a short midday lunch menu",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "small space"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "small space"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "chinese"
  ],

@@ -9,6 +9,25 @@
  "lat": 48.87371,
  "lng": 2.34801,
  "metro": "Bonne Nouvelle (8,9) ~350 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "Italian street food counter for quick puccia and focaccia lunches",
+   "sub": "quick",
+   "vibes": [
+    "walk-in only",
+    "takeaway-leaning"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "casual family-friendly Italian street food spot with high chairs",
+   "vibes": [
+    "kids OK",
+    "walk-in only"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "restaurant_website",
  "price_band_site": "under_25",
@@ -16,6 +35,11 @@
   "sunday_open",
   "vegan_options",
   "vegetarian_options"
+ ],
+ "vibes": [
+  "kids OK",
+  "takeaway-leaning",
+  "walk-in only"
  ],
  "opening_hours_osm": "Mo-Sa 11:30-22:30",
  "sunday_open": true,
@@ -47,6 +71,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13195359529",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://naturale-paris.fr/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://naturale-paris.fr/), read 2026-12-29",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 14 EUR"
 }

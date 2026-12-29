@@ -14,6 +14,24 @@
   "gare-de-l-est",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm vegetarian Syrian canteen in the 10th popular for regular lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reserve link available"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "casual family-friendly mezze and falafel spot welcoming children",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
@@ -23,6 +41,12 @@
   "vegan_options",
   "vegetarian_options"
  ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reserve link available"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "syrian"
  ],
@@ -57,6 +81,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3969301650",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.ledailysyrien.com/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://www.ledailysyrien.com/), read 2026-12-29",
  "price_basis": "median of 14 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~26 EUR"
 }

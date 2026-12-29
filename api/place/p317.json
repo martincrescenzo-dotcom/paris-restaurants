@@ -9,8 +9,49 @@
  "lat": 48.83676,
  "lng": 2.34894,
  "metro": "Les Gobelins (7) ~280 m",
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "free privatizable basement room with karaoke for birthday parties",
+   "sub": "private",
+   "vibes": [
+    "book weekends",
+    "private basement room"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "spacious private basement room suited to groups of ten to twenty",
+   "vibes": [
+    "book ahead for private room"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "warm family-run Asian restaurant with adapted portions for young children",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "intimate decor suited to a relaxed couple dinner",
+   "vibes": [
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead for private room",
+  "book weekends",
+  "kids OK",
+  "private basement room",
+  "reservations accepted"
+ ],
+ "noise": "moderate",
  "pid": "ChIJbUv6gF9x5kcR4D6_z44YS8E",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-wokcafe-paris-p317/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+WokCafe+Paris&query_place_id=ChIJbUv6gF9x5kcR4D6_z44YS8E",
  "lists": [
   "arr-13",
@@ -31,6 +72,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-wokcafe-paris-p317/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

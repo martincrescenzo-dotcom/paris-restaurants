@@ -14,6 +14,32 @@
  "metro": "La Muette (9) ~450 m",
  "occ": [
   {
+   "id": "birthday",
+   "why": "upscale Nordic seafood restaurant in Passy with a privatizable wine cellar for twenty to twenty-five guests",
+   "sub": "private",
+   "vibes": [
+    "reservation required",
+    "cellar privatisation"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "calm upscale oyster and salmon dining room in Passy",
+   "vibes": [
+    "calm",
+    "reservation required"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "counter and table service in a calm Passy seafood room",
+   "sub": "counter",
+   "vibes": [
+    "calm",
+    "reservation required"
+   ]
+  },
+  {
    "id": "business",
    "why": "lunch set menu stated on the restaurant's own website"
   },
@@ -30,6 +56,12 @@
   "private_room",
   "wine_bar"
  ],
+ "vibes": [
+  "calm",
+  "cellar privatisation",
+  "reservation required"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "seafood"
  ],
@@ -63,6 +95,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/2285384053",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://huitres-et-saumons-de-passy.fr/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://huitres-et-saumons-de-passy.fr/), read 2026-12-29",
  "price_basis": null
 }

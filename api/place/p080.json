@@ -17,6 +17,15 @@
  ],
  "occ": [
   {
+   "id": "family",
+   "why": "family-oriented pizza bistro near the Eiffel Tower with build-your-own kids pizza and praised weekend brunch",
+   "vibes": [
+    "kids menu",
+    "high chairs",
+    "book ahead at peak"
+   ]
+  },
+  {
    "id": "business",
    "why": "lunch set menu stated on the restaurant's own website"
   }
@@ -26,6 +35,12 @@
   "lunch_menu",
   "sunday_open"
  ],
+ "vibes": [
+  "book ahead at peak",
+  "high chairs",
+  "kids menu"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "pizza",
   "regional"
@@ -61,6 +76,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10782444606",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://popupizza.fr/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://popupizza.fr/), read 2026-12-29",
  "price_basis": null
 }

@@ -14,9 +14,27 @@
   "gare-de-l-est",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm quick poke bowl lunch spot on Bd de Magenta",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "walk-in",
+    "takeaway-friendly"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food; on Martin's poke list; name says poke",
+ "vibes": [
+  "calm",
+  "takeaway-friendly",
+  "walk-in"
+ ],
+ "noise": "calm",
  "opening_hours_osm": "Mo-Sa 11:30-15:00",
  "website": "https://cozypoke.ojscafe.com/",
  "pid": "ChIJmX-_Ti5v5kcRK9I5YVBzqBE",

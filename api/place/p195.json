@@ -12,8 +12,50 @@
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "trendy modern Indian dining room in the 11th handling colleague lunches of up to twelve",
+   "vibes": [
+    "busy",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "buzzy sharing-plate Indian spot welcoming groups of twelve or more",
+   "vibes": [
+    "book a week ahead for groups"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "popular for birthday dinners with advance notes on booking",
+   "sub": "large",
+   "vibes": [
+    "lively",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kid-friendly modern Indian room welcoming family groups",
+   "vibes": [
+    "kids OK",
+    "book ahead"
+   ]
+  }
+ ],
  "booking_url": "https://bookings.zenchef.com/results?rid=361511&amp;fullscreen=1",
  "booking_provider": "zenchef",
+ "vibes": [
+  "book a week ahead for groups",
+  "book ahead",
+  "busy",
+  "kids OK",
+  "lively"
+ ],
+ "noise": "moderate",
  "osm_cuisine": [
   "indian"
  ],
@@ -51,6 +93,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3688329411",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.tandoor-club.com/restaurant/delhi-bazaar), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://www.tandoor-club.com/restaurant/delhi-bazaar), read 2026-12-29",
  "price_basis": null
 }

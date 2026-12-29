@@ -12,8 +12,32 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "lively Montmartre wine bar and bistrot for wine-focused birthday dinners",
+   "sub": "small",
+   "vibes": [
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "trendy Montmartre wine bar with curated wine advice and small plates",
+   "vibes": [
+    "lively",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "lively",
+  "reservations accepted"
+ ],
+ "noise": "lively",
  "pid": "ChIJg-mb4G9v5kcRWsVeuKsy6sk",
  "cl": "wine",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/les-darons-wine-bar-p541/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Les+Darons+Wine+Bar&query_place_id=ChIJg-mb4G9v5kcRWsVeuKsy6sk",
  "lists": [
   "arr-18",
@@ -34,7 +58,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/les-darons-wine-bar-p541/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/12169945590",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

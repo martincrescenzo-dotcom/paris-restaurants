@@ -9,8 +9,32 @@
  "lat": 48.88096,
  "lng": 2.29194,
  "metro": "Ternes (2) ~570 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "regular weekday lunch go-to for colleagues and nearby office workers in the 17th",
+   "vibes": [
+    "lunch-oriented",
+    "takeaway-friendly"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "quick Japanese bento spot oriented toward weekday lunches",
+   "sub": "quick",
+   "vibes": [
+    "walk-in or order"
+   ]
+  }
+ ],
+ "vibes": [
+  "lunch-oriented",
+  "takeaway-friendly",
+  "walk-in or order"
+ ],
  "pid": "ChIJl78IQZJv5kcRbkA_CLQflPM",
  "cl": "japanese",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/lebon-bento-p458/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Lebon+Bento&query_place_id=ChIJl78IQZJv5kcRbkA_CLQflPM",
  "lists": [
   "arr-17",
@@ -31,6 +55,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/lebon-bento-p458/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

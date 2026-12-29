@@ -12,9 +12,24 @@
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "quick Vietnamese banh mi and bo bun counter on Rue du Chemin Vert",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "lunch-focused"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap cuisine: sandwich; name says banh mi",
+ "vibes": [
+  "lunch-focused",
+  "walk-in"
+ ],
  "osm_cuisine": [
   "beef_noodle",
   "sandwich",

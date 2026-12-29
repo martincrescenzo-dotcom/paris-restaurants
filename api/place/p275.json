@@ -13,8 +13,33 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm casual Lebanese pita and plates spot in the 12th for easy lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "friendly kid-welcoming Lebanese spot with generous plates",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "pid": "ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
  "cl": "middle-eastern",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/la-planche-libanaise-p275/",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+planche+libanaise&query_place_id=ChIJkVxCe7Vz5kcRaZbJp4D2nZ0",
  "lists": [
   "arr-12",
@@ -35,6 +60,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/la-planche-libanaise-p275/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

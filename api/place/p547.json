@@ -14,6 +14,23 @@
  ],
  "occ": [
   {
+   "id": "solo",
+   "why": "small Japanese fried chicken specialist in the 18th with a weekday lunch formula",
+   "sub": "quick",
+   "vibes": [
+    "walk-in only",
+    "small room"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "casual kid-welcoming Japanese spot with terrace",
+   "vibes": [
+    "kids OK",
+    "walk-in only"
+   ]
+  },
+  {
    "id": "business",
    "why": "lunch set menu stated on the restaurant's own website"
   },
@@ -31,6 +48,11 @@
   "sunday_open",
   "terrace",
   "vegetarian_options"
+ ],
+ "vibes": [
+  "kids OK",
+  "small room",
+  "walk-in only"
  ],
  "osm_cuisine": [
   "japanese"
@@ -66,6 +88,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9907687386",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://nakatsu.fr/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://nakatsu.fr/), read 2026-12-29",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 16 EUR"
 }

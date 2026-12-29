@@ -12,8 +12,36 @@
  "hood": [
   "canal-saint-martin"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "calm Breton creperie with games, books, and a giant drawing wall for children",
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "full or partial privatisation offered for birthday celebrations",
+   "sub": "private",
+   "vibes": [
+    "privatisation on request",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "privatisation on request",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "pid": "ChIJVa31Mmpt5kcRi21C1emid48",
  "cl": "creperies",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/creperie-armorix-p140/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Armorix&query_place_id=ChIJVa31Mmpt5kcRi21C1emid48",
  "lists": [
   "arr-10",
@@ -34,6 +62,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/creperie-armorix-p140/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

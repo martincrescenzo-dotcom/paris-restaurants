@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-29",
  "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons and vibes: our own words (no review text or counts, no Google ratings, prices, hours or attributes). Price bands: restaurants' own websites or venue format only.",
  "restaurants": [
   {
@@ -2675,7 +2675,38 @@
      "nepalese"
     ],
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "fast generous Indian and Nepalese momo lunch spot in the 5th",
+     "sub": "quick",
+     "vibes": [
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual family-friendly Indian and Nepalese dining room",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "accommodates casual groups of eight despite a narrow dining room",
+     "vibes": [
+      "narrow room",
+      "book ahead"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "kids OK",
+    "narrow room",
+    "reservations accepted"
+   ]
   },
   {
    "id": "p066",
@@ -3534,6 +3565,27 @@
     "opening_hours_osm": "Mo-Su 09:30-23:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "family-oriented pizza bistro near the Eiffel Tower with build-your-own kids pizza and praised weekend brunch",
+     "vibes": [
+      "kids menu",
+      "high chairs",
+      "book ahead at peak"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "lunch set menu stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "book ahead at peak",
+    "high chairs",
+    "kids menu"
+   ],
+   "noise": "calm",
    "site": {
     "signals": {
      "has_brunch": true,
@@ -3544,13 +3596,7 @@
      "brunch"
     ],
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "business",
-     "reason": "lunch set menu stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p081",
@@ -3579,7 +3625,23 @@
    "osm": {
     "osm_id": "node/14257955435",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small family-run handmade Chinese dumpling shop on a quiet street in the 7th",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "small room"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "small room"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p082",
@@ -3614,6 +3676,32 @@
     "opening_hours_osm": "Mo-Sa 11:45-14:45,18:30-22:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "casual hand-cut Chinese noodle canteen in the 7th for quick lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "often full at lunch"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "welcoming neighbourhood noodle spot for family lunches",
+     "vibes": [
+      "kids OK",
+      "compact strollers advised"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "compact strollers advised",
+    "kids OK",
+    "often full at lunch"
+   ],
+   "noise": "calm",
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median of 75 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~20 EUR",
@@ -3656,7 +3744,32 @@
      "pizza"
     ],
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "small woman-owned Neapolitan pizzeria in the 7th welcoming families with children",
+     "vibes": [
+      "kids OK",
+      "reservation required"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "calm small-room pizzeria in the 7th for casual lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservation required"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reservation required"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p084",
@@ -3753,6 +3866,47 @@
    "neighborhoods": [
     "champs-elysees"
    ],
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "upscale omakase and kaiseki sushi counter on Rue d-Artois for special evenings",
+     "vibes": [
+      "reservation required well ahead"
+     ]
+    },
+    {
+     "id": "date-4",
+     "reason": "quiet intimate upscale dining room and counter suited to couple dinners",
+     "vibes": [
+      "intimate",
+      "reservation required"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "popular for milestone couple birthday dinners with personal dessert touches",
+     "sub": "small",
+     "vibes": [
+      "reservation required well ahead"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "intimate counter seating suited to solo fine-dining guests",
+     "sub": "counter",
+     "vibes": [
+      "counter",
+      "reservation required"
+     ]
+    }
+   ],
+   "vibes": [
+    "counter",
+    "intimate",
+    "reservation required",
+    "reservation required well ahead"
+   ],
+   "noise": "quiet",
    "site": {
     "signals": {
      "tasting_menu": true,
@@ -3764,13 +3918,7 @@
     ],
     "website": "https://komatsubaki.fr/",
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "experience",
-     "reason": "tasting menu stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p086",
@@ -3898,6 +4046,22 @@
     ],
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm casual smash-burger spot in the 8th",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ],
+   "noise": "calm",
    "site": {
     "signals": {
      "vegan_options": true
@@ -3936,7 +4100,22 @@
     "outdoor_seating": "no",
     "wheelchair": "no",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "Japanese bento and sushi takeaway popular for office lunches in the 8th",
+     "sub": "quick",
+     "vibes": [
+      "takeaway only",
+      "no seating"
+     ]
+    }
+   ],
+   "vibes": [
+    "no seating",
+    "takeaway only"
+   ]
   },
   {
    "id": "p089",
@@ -6661,7 +6840,34 @@
    },
    "neighborhoods": [
     "canal-saint-martin"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "family",
+     "reason": "calm Breton creperie with games, books, and a giant drawing wall for children",
+     "vibes": [
+      "calm",
+      "kids OK",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "full or partial privatisation offered for birthday celebrations",
+     "sub": "private",
+     "vibes": [
+      "privatisation on request",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "privatisation on request",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p141",
@@ -6693,7 +6899,36 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Fr 12:00-15:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm organic buckwheat creperie near Gare de l-Est suited to fast lunch breaks",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "fast lunch",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "calm kid-friendly organic creperie with high chairs and gluten-free options",
+     "vibes": [
+      "calm",
+      "kids OK",
+      "high chairs"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "fast lunch",
+    "high chairs",
+    "kids OK",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p143",
@@ -6922,6 +7157,30 @@
     "diet_vegan": "yes",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm vegetarian Syrian canteen in the 10th popular for regular lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reserve link available"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual family-friendly mezze and falafel spot welcoming children",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reserve link available"
+   ],
+   "noise": "calm",
    "site": {
     "booking_provider": "zenchef",
     "price_band_site": "25_50",
@@ -6965,7 +7224,22 @@
      "french"
     ],
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "evening Neapolitan pizzeria in Passage Brady attached to bar le m7 that handles large groups",
+     "vibes": [
+      "evening-only",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "evening-only",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p148",
@@ -7292,6 +7566,37 @@
     "canal-saint-martin",
     "republique"
    ],
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "vegan-forward pizzeria on Rue Bichat where staff mark birthday occasions",
+     "sub": "small",
+     "vibes": [
+      "reserve for dinner"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "casual pizzeria that has welcomed parties of eight",
+     "vibes": [
+      "reserve for dinner",
+      "lively when full"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly pizzeria with high chairs and terrace",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "lively when full",
+    "reserve for dinner"
+   ],
+   "noise": "moderate",
    "site": {
     "booking_provider": "zenchef",
     "price_band_site": "25_50",
@@ -7365,6 +7670,30 @@
     "website": "https://naturale-paris.fr/",
     "opening_hours_osm": "Mo-Sa 11:30-22:30"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "Italian street food counter for quick puccia and focaccia lunches",
+     "sub": "quick",
+     "vibes": [
+      "walk-in only",
+      "takeaway-leaning"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual family-friendly Italian street food spot with high chairs",
+     "vibes": [
+      "kids OK",
+      "walk-in only"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "takeaway-leaning",
+    "walk-in only"
+   ],
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median set-menu/formule price on the restaurant's own website: 14 EUR",
@@ -7532,6 +7861,47 @@
     "opening_hours_osm": "Mo-Su 12:00-14:30,19:00-23:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "generous Lebanese mezze restaurant near République welcoming large groups",
+     "vibes": [
+      "reserve for dinner",
+      "lively"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "festive birthday service with candles, music and surprises for big tables",
+     "sub": "large",
+     "vibes": [
+      "reserve for dinner",
+      "lively"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "warm special-occasion Lebanese dining for couple and small family birthdays",
+     "sub": "small",
+     "vibes": [
+      "reserve for dinner"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "attentive family-friendly Lebanese dining room in the 10th",
+     "vibes": [
+      "kids OK",
+      "reserve for dinner"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "lively",
+    "reserve for dinner"
+   ],
+   "noise": "lively",
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?pid=1001&rid=361076",
@@ -7544,13 +7914,7 @@
      "lebanese"
     ],
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p158",
@@ -7574,7 +7938,23 @@
     ],
     "straight_line_m": 70
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "tiny neighbourhood Thai and Vietnamese spot in the 10th popular for quick lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "takeaway-leaning"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "takeaway-leaning"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p159",
@@ -9193,7 +9573,25 @@
      "chinese"
     ],
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm neighbourhood Chinese dumpling shop on Av. Philippe Auguste for casual lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "small room",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "reservations accepted",
+    "small room"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p190",
@@ -9355,7 +9753,30 @@
     ],
     "opening_hours_osm": "Tu-Fr 12:00-14:30,19:00-22:00; Sa 12:00-15:00,19:00-22:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "quiet family-run Breton creperie on Av. Ledru-Rollin with terrace",
+     "vibes": [
+      "quiet",
+      "walk-in only"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "popular midday galette lunch spot for colleagues in the 11th",
+     "vibes": [
+      "walk-in only",
+      "no reservations"
+     ]
+    }
+   ],
+   "vibes": [
+    "no reservations",
+    "quiet",
+    "walk-in only"
+   ]
   },
   {
    "id": "p194",
@@ -9428,6 +9849,48 @@
     "opening_hours_osm": "Mo-Su 12:00-14:30, 19:00-22:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "trendy modern Indian dining room in the 11th handling colleague lunches of up to twelve",
+     "vibes": [
+      "busy",
+      "book ahead"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "buzzy sharing-plate Indian spot welcoming groups of twelve or more",
+     "vibes": [
+      "book a week ahead for groups"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "popular for birthday dinners with advance notes on booking",
+     "sub": "large",
+     "vibes": [
+      "lively",
+      "book ahead"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kid-friendly modern Indian room welcoming family groups",
+     "vibes": [
+      "kids OK",
+      "book ahead"
+     ]
+    }
+   ],
+   "vibes": [
+    "book a week ahead for groups",
+    "book ahead",
+    "busy",
+    "kids OK",
+    "lively"
+   ],
+   "noise": "moderate",
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=361511&amp;fullscreen=1",
@@ -10614,7 +11077,22 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "Mo-Fr 12:00-16:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "quick Vietnamese banh mi and bo bun counter on Rue du Chemin Vert",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "lunch-focused"
+     ]
+    }
+   ],
+   "vibes": [
+    "lunch-focused",
+    "walk-in"
+   ]
   },
   {
    "id": "p225",
@@ -10649,6 +11127,29 @@
     "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "cosy pizza and homemade pasta spot in the 11th suited to family lunches",
+     "vibes": [
+      "kids OK",
+      "book ahead"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "warm neighbourhood Italian room for small birthday and anniversary dinners",
+     "sub": "small",
+     "vibes": [
+      "book ahead"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "kids OK"
+   ],
+   "noise": "calm",
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=364490&#038;pid=1001",
@@ -10969,7 +11470,23 @@
     ],
     "straight_line_m": 170
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm sushi, poke and bubble tea counter in the 11th",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "takeaway-leaning"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "takeaway-leaning"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p231",
@@ -11147,7 +11664,23 @@
     ],
     "outdoor_seating": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small calm pizzeria on Faubourg Saint-Antoine for casual lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservation required"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "reservation required"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p236",
@@ -12584,7 +13117,23 @@
     ],
     "opening_hours_osm": "Mo 10:00-19:00; Tu-We 10:00-20:00; Th-Fr 10:00-20:30; Sa 10:00-13:00,16:30-20:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm wine shop and cave a manger near Gare de Lyon serving a short midday lunch menu",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "small space"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "small space"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p270",
@@ -12759,6 +13308,37 @@
     "opening_hours_osm": "Tu-Sa 12:00-14:00,19:00-22:00; Su 12:00-14:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "calm authentic Korean restaurant in the 12th able to serve groups of nine or more smoothly",
+     "vibes": [
+      "calm",
+      "reserve for dinner"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "welcoming Korean dining room for birthdays with candles",
+     "sub": "small",
+     "vibes": [
+      "reserve for dinner"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "homemade Korean dishes adaptable for children",
+     "vibes": [
+      "kids OK",
+      "reserve for dinner"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reserve for dinner"
+   ],
    "site": {
     "cuisines": [
      "korean"
@@ -12828,7 +13408,31 @@
    "neighborhoods": [
     "gare-de-lyon",
     "aligre"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm casual Lebanese pita and plates spot in the 12th for easy lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "friendly kid-welcoming Lebanese spot with generous plates",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p276",
@@ -13447,7 +14051,33 @@
    "osm": {
     "osm_id": "node/971811000",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "fast customisable Hawaiian poke and sushi counter near Gare de Lyon",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "takeaway-friendly"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual poke spot with terrace and high chairs",
+     "vibes": [
+      "kids OK",
+      "terrace"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "takeaway-friendly",
+    "terrace"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p290",
@@ -14225,7 +14855,48 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Su 11:00-23:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "calm generous Japanese spot in the 13th welcoming groups of nine or more",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "warm couple-run sushi restaurant happy to help with student and friend birthdays",
+     "sub": "small",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "quiet Japanese room suited to a relaxed evening for two",
+     "vibes": [
+      "quiet",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "calm welcoming neighbourhood sushi spot kind with children",
+     "vibes": [
+      "calm",
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids OK",
+    "quiet",
+    "reservations accepted"
+   ]
   },
   {
    "id": "p310",
@@ -14544,7 +15215,47 @@
     ],
     "straight_line_m": 280
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "free privatizable basement room with karaoke for birthday parties",
+     "sub": "private",
+     "vibes": [
+      "book weekends",
+      "private basement room"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "spacious private basement room suited to groups of ten to twenty",
+     "vibes": [
+      "book ahead for private room"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "warm family-run Asian restaurant with adapted portions for young children",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "intimate decor suited to a relaxed couple dinner",
+     "vibes": [
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead for private room",
+    "book weekends",
+    "kids OK",
+    "private basement room",
+    "reservations accepted"
+   ],
+   "noise": "moderate"
   },
   {
    "id": "p319",
@@ -15780,6 +16491,22 @@
     "opening_hours_osm": "12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm casual pan-Asian spot on Rue Bezout for solo or quick lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ],
+   "noise": "calm",
    "site": {
     "booking_provider": "thefork",
     "booking_url": "https://www.thefork.fr/restaurant/le-florissant-r485485",
@@ -16291,7 +17018,56 @@
     "wheelchair": "limited",
     "diet_vegetarian": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "lively Italian trattoria in the 14th welcoming groups of friends",
+     "vibes": [
+      "lively",
+      "reserve for dinner"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "fun lively staff and festive atmosphere for friends birthday parties",
+     "sub": "large",
+     "vibes": [
+      "lively",
+      "reserve for dinner"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly trattoria with kids menu and mini pizzas",
+     "vibes": [
+      "kids OK",
+      "high chairs"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "casual Italian lunch spot used for meals with colleagues",
+     "vibes": [
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "experience",
+     "reason": "pasta finished in a cheese wheel with playful service",
+     "vibes": [
+      "lively"
+     ]
+    }
+   ],
+   "vibes": [
+    "high chairs",
+    "kids OK",
+    "lively",
+    "reservations accepted",
+    "reserve for dinner"
+   ],
+   "noise": "lively"
   },
   {
    "id": "p360",
@@ -17155,7 +17931,33 @@
     ],
     "opening_hours_osm": "We-Su 12:00-14:30,19:00-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "popular family-friendly Neapolitan pizzeria in the 15th",
+     "vibes": [
+      "lively",
+      "book ahead for dinner"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "lively neighbourhood Neapolitan pizzeria for small-group birthday dinners",
+     "sub": "small",
+     "vibes": [
+      "small room",
+      "book days ahead"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead for dinner",
+    "book days ahead",
+    "lively",
+    "small room"
+   ],
+   "noise": "lively"
   },
   {
    "id": "p380",
@@ -18079,7 +18881,22 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Sa 12:00-15:00, 18:00-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "handmade Chinese noodle spot in the 15th for a quick lunch break",
+     "sub": "quick",
+     "vibes": [
+      "small room",
+      "takeaway-leaning"
+     ]
+    }
+   ],
+   "vibes": [
+    "small room",
+    "takeaway-leaning"
+   ]
   },
   {
    "id": "p400",
@@ -18897,6 +19714,48 @@
     "opening_hours_osm": "Tu-Sa 10:00-12:00,15:00-18:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "upscale Nordic seafood restaurant in Passy with a privatizable wine cellar for twenty to twenty-five guests",
+     "sub": "private",
+     "vibes": [
+      "reservation required",
+      "cellar privatisation"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "calm upscale oyster and salmon dining room in Passy",
+     "vibes": [
+      "calm",
+      "reservation required"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "counter and table service in a calm Passy seafood room",
+     "sub": "counter",
+     "vibes": [
+      "calm",
+      "reservation required"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "lunch set menu stated on the restaurant's own website"
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "groups or private dining stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "calm",
+    "cellar privatisation",
+    "reservation required"
+   ],
+   "noise": "calm",
    "site": {
     "booking_provider": "thefork",
     "booking_url": "https://module.lafourchette.com/fr_FR/module/8768-9cf2e",
@@ -18913,17 +19772,7 @@
      "wine"
     ],
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "business",
-     "reason": "lunch set menu stated on the restaurant's own website"
-    },
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p423",
@@ -18969,7 +19818,23 @@
     ],
     "straight_line_m": 260
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm oyster bar and seafood shop in the 16th with terrace and solo seating",
+     "sub": "counter",
+     "vibes": [
+      "calm",
+      "takeaway-heavy"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "takeaway-heavy"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p425",
@@ -19107,7 +19972,21 @@
     ],
     "opening_hours_osm": "Mo-Fr 11:30-15:00,18:30-22:30; Sa-Su 18:30-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "family-friendly neighbourhood sushi and yakitori restaurant in the 16th",
+     "vibes": [
+      "kids OK",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "reservations accepted"
+   ]
   },
   {
    "id": "p429",
@@ -19955,7 +20834,25 @@
     "diet_vegetarian": "yes",
     "diet_vegan": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm Indian restaurant and caterer in the 17th with changing daily lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "counter and table service",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "counter and table service",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p449",
@@ -20196,6 +21093,50 @@
     "opening_hours_osm": "Tu-Sa 12:00-14:15,18:45-22:30; Su 11:30-15:00; Mo 18:45-22:30",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "date-2",
+     "reason": "upscale trendy vegan bistronomic room in the 17th",
+     "vibes": [
+      "reservation required",
+      "lively when full"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "welcomes groups of eight or more with advance booking",
+     "vibes": [
+      "reservation required",
+      "book ahead"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "popular for birthday dinners with advance notes on booking",
+     "sub": "small",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly vegan restaurant offering kids portions",
+     "vibes": [
+      "kids OK",
+      "reservation required"
+     ]
+    },
+    {
+     "id": "experience",
+     "reason": "tasting menu stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "kids OK",
+    "lively when full",
+    "reservation required"
+   ],
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=350060&amp;lang=fr",
@@ -20213,17 +21154,7 @@
      "brunch"
     ],
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "experience",
-     "reason": "tasting menu stated on the restaurant's own website"
-    },
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p457",
@@ -20275,7 +21206,30 @@
     ],
     "straight_line_m": 570
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "business",
+     "reason": "regular weekday lunch go-to for colleagues and nearby office workers in the 17th",
+     "vibes": [
+      "lunch-oriented",
+      "takeaway-friendly"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "quick Japanese bento spot oriented toward weekday lunches",
+     "sub": "quick",
+     "vibes": [
+      "walk-in or order"
+     ]
+    }
+   ],
+   "vibes": [
+    "lunch-oriented",
+    "takeaway-friendly",
+    "walk-in or order"
+   ]
   },
   {
    "id": "p459",
@@ -20367,7 +21321,45 @@
     "outdoor_seating": "no",
     "wheelchair": "limited",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "vaulted back room accommodating groups up to fourteen",
+     "vibes": [
+      "book ahead for back room"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "welcomes group birthday bookings in the vaulted back room",
+     "sub": "large",
+     "vibes": [
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "casual smash-burger bistrot in the 17th popular for quick lunches",
+     "sub": "quick",
+     "vibes": [
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "burger bistrot with homemade kids menu",
+     "vibes": [
+      "kids menu available"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead for back room",
+    "kids menu available",
+    "reservations accepted"
+   ],
+   "noise": "moderate"
   },
   {
    "id": "p462",
@@ -20831,7 +21823,39 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Sa 12:00-15:00, 18:00-23:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "rectangular slice pizzeria in the 17th suited to quick casual lunches",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual family-friendly neighbourhood pizzeria with table service",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "accepts group bookings for casual pizza-by-the-slice lunches",
+     "vibes": [
+      "book ahead for groups"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead for groups",
+    "calm",
+    "kids OK",
+    "reservations accepted"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p476",
@@ -21415,7 +22439,32 @@
     ],
     "straight_line_m": 310
    },
-   "neighborhoods": []
+   "neighborhoods": [],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "casual Italian panuozzi and pizza lunch spot in the 17th",
+     "sub": "quick",
+     "vibes": [
+      "terrace",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly neighbourhood Italian room with terrace",
+     "vibes": [
+      "kids OK",
+      "terrace"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "reservations accepted",
+    "terrace"
+   ],
+   "noise": "moderate"
   },
   {
    "id": "p488",
@@ -21447,7 +22496,22 @@
     "wheelchair": "no",
     "diet_vegetarian": "yes",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "tiny authentic Vietnamese restaurant in the 17th for casual lunches",
+     "sub": "quick",
+     "vibes": [
+      "very small room",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "reservations accepted",
+    "very small room"
+   ]
   },
   {
    "id": "p489",
@@ -23634,7 +24698,30 @@
    "osm": {
     "osm_id": "node/12169945590",
     "osm_type": "bar"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "lively Montmartre wine bar and bistrot for wine-focused birthday dinners",
+     "sub": "small",
+     "vibes": [
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "trendy Montmartre wine bar with curated wine advice and small plates",
+     "vibes": [
+      "lively",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "lively",
+    "reservations accepted"
+   ],
+   "noise": "lively"
   },
   {
    "id": "p544",
@@ -23820,6 +24907,38 @@
     "opening_hours_osm": "Tu-Sa 12:00-14:30, 19:00-22:30; Su 12:00-15:30, 19:00-22:30",
     "osm_type": "fast_food"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small Japanese fried chicken specialist in the 18th with a weekday lunch formula",
+     "sub": "quick",
+     "vibes": [
+      "walk-in only",
+      "small room"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual kid-welcoming Japanese spot with terrace",
+     "vibes": [
+      "kids OK",
+      "walk-in only"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "lunch set menu stated on the restaurant's own website"
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "groups or private dining stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "small room",
+    "walk-in only"
+   ],
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median set-menu/formule price on the restaurant's own website: 16 EUR",
@@ -23831,17 +24950,7 @@
      "sunday_open": true
     },
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "business",
-     "reason": "lunch set menu stated on the restaurant's own website"
-    },
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p548",
@@ -24014,7 +25123,23 @@
     ],
     "outdoor_seating": "yes",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "casual Lebanese shawarma and falafel snack in the 18th open late",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "limited seating"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "limited seating"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p554",
@@ -24462,7 +25587,33 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Fr 12:00-15:00, Mo,Tu,Th,Fr 19:00-22:00, Sa 12:00-17:00,18:30-22:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "very quiet Vietnamese home-cooking spot in the 19th welcoming families and children",
+     "vibes": [
+      "very quiet",
+      "kids OK",
+      "reservations accepted"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "small calm Vietnamese canteen popular for regular weekday lunches",
+     "sub": "quick",
+     "vibes": [
+      "busy at lunch",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "busy at lunch",
+    "kids OK",
+    "reservations accepted",
+    "very quiet"
+   ]
   },
   {
    "id": "p564",
@@ -24816,7 +25967,23 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Sa 11:30-22:30; Su 11:30-15:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small poke, saimin and bubble tea counter opposite La Villette",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "takeaway-leaning"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "takeaway-leaning"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p573",
@@ -28338,7 +29505,23 @@
    },
    "neighborhoods": [
     "champs-elysees"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "quick healthy poke bowl lunch counter in the 8th",
+     "sub": "quick",
+     "vibes": [
+      "walk-in only",
+      "kiosk ordering"
+     ]
+    }
+   ],
+   "vibes": [
+    "kiosk ordering",
+    "walk-in only"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p681",
@@ -28396,7 +29579,25 @@
     "website": "https://cozypoke.ojscafe.com/",
     "opening_hours_osm": "Mo-Sa 11:30-15:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm quick poke bowl lunch spot on Bd de Magenta",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "walk-in",
+      "takeaway-friendly"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "takeaway-friendly",
+    "walk-in"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p684",

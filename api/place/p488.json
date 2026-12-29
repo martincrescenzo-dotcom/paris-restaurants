@@ -9,6 +9,21 @@
  "lat": 48.88229,
  "lng": 2.2945,
  "metro": "Péreire (3) ~370 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "tiny authentic Vietnamese restaurant in the 17th for casual lunches",
+   "sub": "quick",
+   "vibes": [
+    "very small room",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "reservations accepted",
+  "very small room"
+ ],
  "osm_cuisine": [
   "vietnamese"
  ],
@@ -16,6 +31,7 @@
  "diet_vegetarian": "yes",
  "pid": "ChIJUfJf04hx5kcRJmrbk6m3xyM",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/soleil-hanoi-p488/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Soleil+Hanoi&query_place_id=ChIJUfJf04hx5kcRJmrbk6m3xyM",
  "lists": [
   "arr-17",
@@ -36,7 +52,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/soleil-hanoi-p488/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14102815506",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

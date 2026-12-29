@@ -9,8 +9,31 @@
  "lat": 48.85652,
  "lng": 2.38128,
  "metro": "Voltaire (9) ~180 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "cosy pizza and homemade pasta spot in the 11th suited to family lunches",
+   "vibes": [
+    "kids OK",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "warm neighbourhood Italian room for small birthday and anniversary dinners",
+   "sub": "small",
+   "vibes": [
+    "book ahead"
+   ]
+  }
+ ],
  "booking_url": "https://bookings.zenchef.com/results?rid=364490&#038;pid=1001",
  "booking_provider": "zenchef",
+ "vibes": [
+  "book ahead",
+  "kids OK"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "pizza"
  ],
@@ -45,6 +68,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/11203416586",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.marthapizzeamore.com/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://www.marthapizzeamore.com/), read 2026-12-29",
  "price_basis": null
 }

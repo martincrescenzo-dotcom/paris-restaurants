@@ -12,6 +12,29 @@
  "hood": [
   "bastille"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "quiet family-run Breton creperie on Av. Ledru-Rollin with terrace",
+   "vibes": [
+    "quiet",
+    "walk-in only"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "popular midday galette lunch spot for colleagues in the 11th",
+   "vibes": [
+    "walk-in only",
+    "no reservations"
+   ]
+  }
+ ],
+ "vibes": [
+  "no reservations",
+  "quiet",
+  "walk-in only"
+ ],
  "osm_cuisine": [
   "crepe"
  ],

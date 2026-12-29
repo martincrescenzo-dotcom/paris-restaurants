@@ -9,6 +9,32 @@
  "lat": 48.84768,
  "lng": 2.29443,
  "metro": "Avenue Émile Zola (10) ~90 m",
+ "occ": [
+  {
+   "id": "family",
+   "why": "popular family-friendly Neapolitan pizzeria in the 15th",
+   "vibes": [
+    "lively",
+    "book ahead for dinner"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "lively neighbourhood Neapolitan pizzeria for small-group birthday dinners",
+   "sub": "small",
+   "vibes": [
+    "small room",
+    "book days ahead"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead for dinner",
+  "book days ahead",
+  "lively",
+  "small room"
+ ],
+ "noise": "lively",
  "osm_cuisine": [
   "pizza"
  ],

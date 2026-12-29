@@ -9,8 +9,25 @@
  "lat": 48.86523,
  "lng": 2.28489,
  "metro": "Trocadéro (6,9) ~260 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm oyster bar and seafood shop in the 16th with terrace and solo seating",
+   "sub": "counter",
+   "vibes": [
+    "calm",
+    "takeaway-heavy"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "takeaway-heavy"
+ ],
+ "noise": "calm",
  "pid": "ChIJs6-Idftv5kcRFSlhGijKP-s",
  "cl": "seafood",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/la-route-de-l-huitre-p424/",
  "maps": "https://www.google.com/maps/search/?api=1&query=La+route+de+l%27hu%C3%AEtre&query_place_id=ChIJs6-Idftv5kcRFSlhGijKP-s",
  "lists": [
   "arr-16",
@@ -31,6 +48,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/la-route-de-l-huitre-p424/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

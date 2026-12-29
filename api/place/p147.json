@@ -13,8 +13,24 @@
   "canal-saint-martin",
   "strasbourg-saint-denis"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "evening Neapolitan pizzeria in Passage Brady attached to bar le m7 that handles large groups",
+   "vibes": [
+    "evening-only",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "evening-only",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "pid": "ChIJT5zam9Vv5kcRHkVDd60OTrs",
  "cl": "italian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-petit-brady-pizzeria-paris-10-p147/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Brady+-+Pizzeria+Paris+10&query_place_id=ChIJT5zam9Vv5kcRHkVDd60OTrs",
  "lists": [
   "arr-10",
@@ -35,7 +51,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/le-petit-brady-pizzeria-paris-10-p147/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/13393649228",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

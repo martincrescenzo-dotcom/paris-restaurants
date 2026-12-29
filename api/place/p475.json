@@ -12,9 +12,41 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "rectangular slice pizzeria in the 17th suited to quick casual lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "casual family-friendly neighbourhood pizzeria with table service",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "accepts group bookings for casual pizza-by-the-slice lunches",
+   "vibes": [
+    "book ahead for groups"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food",
+ "vibes": [
+  "book ahead for groups",
+  "calm",
+  "kids OK",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "pizza"
  ],

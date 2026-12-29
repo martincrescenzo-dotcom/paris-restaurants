@@ -12,6 +12,22 @@
  "hood": [
   "nation"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small calm pizzeria on Faubourg Saint-Antoine for casual lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "reservation required"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "reservation required"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "pizza"
  ],

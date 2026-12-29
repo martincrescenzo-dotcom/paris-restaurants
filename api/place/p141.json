@@ -9,6 +9,35 @@
  "lat": 48.87552,
  "lng": 2.34948,
  "metro": "Poissonnière (7) ~180 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm organic buckwheat creperie near Gare de l-Est suited to fast lunch breaks",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "fast lunch",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "calm kid-friendly organic creperie with high chairs and gluten-free options",
+   "vibes": [
+    "calm",
+    "kids OK",
+    "high chairs"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "fast lunch",
+  "high chairs",
+  "kids OK",
+  "reservations accepted"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "crepe"
  ],

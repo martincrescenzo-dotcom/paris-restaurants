@@ -10,12 +10,44 @@
  "lat": 48.84069,
  "lng": 2.3447,
  "metro": "Censier Daubenton (7) ~510 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "fast generous Indian and Nepalese momo lunch spot in the 5th",
+   "sub": "quick",
+   "vibes": [
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "casual family-friendly Indian and Nepalese dining room",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "accommodates casual groups of eight despite a narrow dining room",
+   "vibes": [
+    "narrow room",
+    "book ahead"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "kids OK",
+  "narrow room",
+  "reservations accepted"
+ ],
  "osm_cuisine": [
   "indian",
   "nepalese"
  ],
  "pid": "ChIJ61BlpSFx5kcRuFZt-FhbA8w",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/rivieres-dhimalaya-p065/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Rivi%C3%A8res+d%E2%80%99himalaya&query_place_id=ChIJ61BlpSFx5kcRuFZt-FhbA8w",
  "lists": [
   "asian",
@@ -42,7 +74,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/rivieres-dhimalaya-p065/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10807924222",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

@@ -12,8 +12,25 @@
  "hood": [
   "trocadero-tour-eiffel"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small family-run handmade Chinese dumpling shop on a quiet street in the 7th",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "small room"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "small room"
+ ],
+ "noise": "calm",
  "pid": "ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/ravioli-queen-7-p081/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Ravioli+Queen+%E8%8B%97%E5%A7%90%E5%AE%B6%E6%89%8B%E5%B7%A5%E9%A5%BA%E5%AD%90%E9%A6%867%E5%8C%BA&query_place_id=ChIJDUx_o0Nx5kcRRjip6-wz7Qs",
  "lists": [
   "arr-7",
@@ -34,7 +51,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/ravioli-queen-7-p081/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14257955435",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

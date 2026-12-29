@@ -12,6 +12,47 @@
  "hood": [
   "place-d-italie"
  ],
+ "occ": [
+  {
+   "id": "groups-8-plus",
+   "why": "calm generous Japanese spot in the 13th welcoming groups of nine or more",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "warm couple-run sushi restaurant happy to help with student and friend birthdays",
+   "sub": "small",
+   "vibes": [
+    "calm",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "quiet Japanese room suited to a relaxed evening for two",
+   "vibes": [
+    "quiet",
+    "reservations accepted"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "calm welcoming neighbourhood sushi spot kind with children",
+   "vibes": [
+    "calm",
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids OK",
+  "quiet",
+  "reservations accepted"
+ ],
  "osm_cuisine": [
   "japanese",
   "sushi"

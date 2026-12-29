@@ -16,13 +16,48 @@
  "occ": [
   {
    "id": "experience",
-   "why": "tasting menu stated on the restaurant's own website"
+   "why": "upscale omakase and kaiseki sushi counter on Rue d-Artois for special evenings",
+   "vibes": [
+    "reservation required well ahead"
+   ]
+  },
+  {
+   "id": "date-4",
+   "why": "quiet intimate upscale dining room and counter suited to couple dinners",
+   "vibes": [
+    "intimate",
+    "reservation required"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "popular for milestone couple birthday dinners with personal dessert touches",
+   "sub": "small",
+   "vibes": [
+    "reservation required well ahead"
+   ]
+  },
+  {
+   "id": "solo",
+   "why": "intimate counter seating suited to solo fine-dining guests",
+   "sub": "counter",
+   "vibes": [
+    "counter",
+    "reservation required"
+   ]
   }
  ],
  "site_signals": [
   "tasting_menu",
   "vegetarian_options"
  ],
+ "vibes": [
+  "counter",
+  "intimate",
+  "reservation required",
+  "reservation required well ahead"
+ ],
+ "noise": "quiet",
  "website": "https://komatsubaki.fr/",
  "pid": "ChIJ3V68g8Zv5kcRviazXz56y2g",
  "cl": "japanese",
@@ -49,6 +84,6 @@
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
  "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/komatsubaki-paris-p085/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
- "website_signals_source": "the restaurant's own website (https://komatsubaki.fr/), read 2026-12-25",
+ "website_signals_source": "the restaurant's own website (https://komatsubaki.fr/), read 2026-12-29",
  "price_basis": null
 }

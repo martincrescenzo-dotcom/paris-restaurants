@@ -14,11 +14,38 @@
   "gare-de-lyon",
   "aligre"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "fast customisable Hawaiian poke and sushi counter near Gare de Lyon",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "takeaway-friendly"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "casual poke spot with terrace and high chairs",
+   "vibes": [
+    "kids OK",
+    "terrace"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "on Martin's poke list; name says poke",
+ "vibes": [
+  "calm",
+  "kids OK",
+  "takeaway-friendly",
+  "terrace"
+ ],
+ "noise": "calm",
  "pid": "ChIJm07X17tz5kcRxtEORTyDFJE",
  "cl": "poke",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/poke-starhealthy-food-p289/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Poke+Star%E3%80%8Ahealthy+food%E3%80%8B&query_place_id=ChIJm07X17tz5kcRxtEORTyDFJE",
  "lists": [
   "arr-12",
@@ -39,7 +66,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/poke-starhealthy-food-p289/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/971811000",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

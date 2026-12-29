@@ -9,8 +9,25 @@
  "lat": 48.88081,
  "lng": 2.36553,
  "metro": "Louis Blanc (7,7bis) ~70 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "tiny neighbourhood Thai and Vietnamese spot in the 10th popular for quick lunches",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "takeaway-leaning"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "takeaway-leaning"
+ ],
+ "noise": "calm",
  "pid": "ChIJz7-YjORv5kcRQW3grxzesuU",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/restaurant-thai-manilat-p158/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Tha%C3%AF+Manilat&query_place_id=ChIJz7-YjORv5kcRQW3grxzesuU",
  "lists": [
   "arr-10",
@@ -31,6 +48,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/restaurant-thai-manilat-p158/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }
