@@ -9,10 +9,26 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "small Portuguese deli and eatery at the foot of Montmartre with homemade daily dishes",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "takeaway-friendly"
+   ]
+  }
+ ],
+ "vibes": [
+  "takeaway-friendly",
+  "walk-in"
+ ],
  "opening_hours_osm": "Tu-Sa 10:00-20:00; Su 10:00-15:00",
  "sunday_open": true,
  "pid": "ChIJV2eH5Rpv5kcRhBhh8ZqGmwc",
  "cl": "arr-18",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/algarvinha-p497/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Algarvinha&query_place_id=ChIJV2eH5Rpv5kcRhBhh8ZqGmwc",
  "lists": [
   "arr-18"
@@ -27,7 +43,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/algarvinha-p497/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9907687383",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

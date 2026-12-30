@@ -12,7 +12,35 @@
  "occ": [
   {
    "id": "groups-8-plus",
-   "why": "groups or private dining stated on the restaurant's own website"
+   "why": "build-your-own boards bar in Pigalle with a basement room for big groups",
+   "vibes": [
+    "book ahead",
+    "up to ~22"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "popular for group birthdays downstairs with sharing boards",
+   "sub": "large",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "downstairs room used for private birthday parties of about twenty",
+   "sub": "private",
+   "vibes": [
+    "confirm exclusivity when booking"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "relaxed sharing-board and wine evening for two in Pigalle",
+   "vibes": [
+    "calm",
+    "book for dinner"
+   ]
   }
  ],
  "booking_url": "https://www.le17-45.fr/fr/reservation",
@@ -20,6 +48,13 @@
  "site_signals": [
   "group_friendly",
   "private_room"
+ ],
+ "vibes": [
+  "book ahead",
+  "book for dinner",
+  "calm",
+  "confirm exclusivity when booking",
+  "up to ~22"
  ],
  "osm_cuisine": [
   "deli",
@@ -49,6 +84,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6992391774",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.le17-45.fr/), read 2026-12-29",
+ "website_signals_source": "the restaurant's own website (https://www.le17-45.fr/), read 2026-12-31",
  "price_basis": null
 }

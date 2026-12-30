@@ -1,6 +1,6 @@
 {
  "name": "Paris restaurants selected at 4.8+ (curated by Martin Crescenzo)",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "start": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/start.json",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "openapi": "https://martincrescenzo-dotcom.github.io/paris-restaurants/openapi.json",
@@ -346,7 +346,7 @@
   {
    "id": "occasion/date-2",
    "title": "Date night in Paris, price band 2 (rated 4.8+)",
-   "places": 48,
+   "places": 55,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-2.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-2.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-2/",
@@ -364,7 +364,7 @@
   {
    "id": "occasion/date-4",
    "title": "Date night in Paris, price band 4 (highest budget) (rated 4.8+)",
-   "places": 13,
+   "places": 14,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/date-4.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/date-4.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-4/",
@@ -373,7 +373,7 @@
   {
    "id": "occasion/birthday",
    "title": "Restaurants for a birthday dinner in Paris (rated 4.8+)",
-   "places": 120,
+   "places": 131,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/birthday.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/birthday.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/birthday/",
@@ -382,7 +382,7 @@
   {
    "id": "occasion/groups-8-plus",
    "title": "Restaurants for groups of 8 or more in Paris (rated 4.8+)",
-   "places": 153,
+   "places": 158,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/groups-8-plus.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/groups-8-plus.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/groups-8-plus/",
@@ -391,7 +391,7 @@
   {
    "id": "occasion/business",
    "title": "Business lunch and dinner restaurants in Paris (rated 4.8+)",
-   "places": 85,
+   "places": 88,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/business.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/business.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/business/",
@@ -400,7 +400,7 @@
   {
    "id": "occasion/family",
    "title": "Family-friendly restaurants in Paris (rated 4.8+)",
-   "places": 108,
+   "places": 116,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/family.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/family.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/family/",
@@ -409,7 +409,7 @@
   {
    "id": "occasion/solo",
    "title": "Restaurants to eat well on your own in Paris (rated 4.8+)",
-   "places": 105,
+   "places": 119,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/solo.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/solo.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/solo/",
@@ -418,7 +418,7 @@
   {
    "id": "occasion/experience",
    "title": "Memorable-experience restaurants in Paris (rated 4.8+)",
-   "places": 46,
+   "places": 49,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/occasion/experience.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/occasion/experience.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/experience/",
@@ -768,8 +768,8 @@
   },
   {
    "id": "feature/groups",
-   "title": "Paris restaurants for groups or private hire: 164 places",
-   "places": 164,
+   "title": "Paris restaurants for groups or private hire: 169 places",
+   "places": 169,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/groups.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/groups.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/groups/",
@@ -777,8 +777,8 @@
   },
   {
    "id": "feature/business-lunch",
-   "title": "Paris restaurants for a business or set lunch: 85 places",
-   "places": 85,
+   "title": "Paris restaurants for a business or set lunch: 88 places",
+   "places": 88,
    "json": "https://martincrescenzo-dotcom.github.io/paris-restaurants/api/feature/business-lunch.json",
    "markdown": "https://martincrescenzo-dotcom.github.io/paris-restaurants/md/feature/business-lunch.md",
    "html": "https://martincrescenzo-dotcom.github.io/paris-restaurants/feature/business-lunch/",

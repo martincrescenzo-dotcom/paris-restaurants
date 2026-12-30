@@ -13,8 +13,23 @@
   "canal-saint-martin",
   "republique"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "colourful bao burger and bento spot near Canal Saint-Martin with quick service",
+   "sub": "quick",
+   "vibes": [
+    "walk-in OK",
+    "terrace"
+   ]
+  }
+ ],
  "site_signals": [
   "terrace"
+ ],
+ "vibes": [
+  "terrace",
+  "walk-in OK"
  ],
  "outdoor_seating": "no",
  "wheelchair": "no",
@@ -48,6 +63,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3659114782",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.superbao.fr/), read 2026-12-29",
+ "website_signals_source": "the restaurant's own website (https://www.superbao.fr/), read 2026-12-31",
  "price_basis": null
 }

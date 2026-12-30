@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-31",
  "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons and vibes: our own words (no review text or counts, no Google ratings, prices, hours or attributes). Price bands: restaurants' own websites or venue format only.",
  "restaurants": [
   {
@@ -2110,7 +2110,22 @@
     ],
     "outdoor_seating": "no",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "quiet woman-run Vietnamese restaurant on Rue Saint-Jacques with lunch set menus",
+     "sub": "quick",
+     "vibes": [
+      "quiet",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "quiet",
+    "reservations accepted"
+   ]
   },
   {
    "id": "p048",
@@ -4344,6 +4359,48 @@
     "osm_id": "node/14079390601",
     "osm_type": "bar"
    },
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "travel-themed cocktail bar with passport menu and mixology workshops",
+     "vibes": [
+      "book ahead",
+      "workshops by reservation"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "cosy romantic cocktail and tapas evening in the 8th",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "personalised touches for birthdays and anniversaries over cocktails",
+     "sub": "small",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "cocktail bar that has hosted birthday parties of about twenty",
+     "sub": "large",
+     "vibes": [
+      "book well ahead for big parties"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "groups or private dining stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "book well ahead for big parties",
+    "workshops by reservation"
+   ],
    "site": {
     "booking_provider": "zenchef",
     "booking_url": "https://bookings.zenchef.com/results?rid=363374&amp;pid=1001",
@@ -4355,13 +4412,7 @@
     },
     "website": "https://unplugbar.com/",
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p093",
@@ -8088,6 +8139,21 @@
     "opening_hours_osm": "Mo-Fr 12:00-14:30,19:00-22:00; Sa 12:00-15:00,19:00-22:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "colourful bao burger and bento spot near Canal Saint-Martin with quick service",
+     "sub": "quick",
+     "vibes": [
+      "walk-in OK",
+      "terrace"
+     ]
+    }
+   ],
+   "vibes": [
+    "terrace",
+    "walk-in OK"
+   ],
    "site": {
     "signals": {
      "terrace": true
@@ -8121,6 +8187,21 @@
     "gare-de-l-est",
     "republique",
     "strasbourg-saint-denis"
+   ],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "tiny sushi stand inside the Saint-Quentin covered market, handy before a train",
+     "sub": "counter",
+     "vibes": [
+      "about a dozen seats",
+      "walk-in"
+     ]
+    }
+   ],
+   "vibes": [
+    "about a dozen seats",
+    "walk-in"
    ]
   },
   {
@@ -8414,7 +8495,23 @@
     "outdoor_seating": "yes",
     "opening_hours_osm": "We-Fr 10:00-17:00; Sa,Su 10:00-18:00",
     "osm_type": "cafe"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "cosy specialty coffee shop on Boulevard Voltaire with homemade brunch",
+     "sub": "quick",
+     "vibes": [
+      "quiet",
+      "fills fast"
+     ]
+    }
+   ],
+   "vibes": [
+    "fills fast",
+    "quiet"
+   ],
+   "noise": "quiet"
   },
   {
    "id": "p167",
@@ -8451,6 +8548,37 @@
     "reservation_osm": "yes",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "date-2",
+     "reason": "calm, cosy, dimly lit Levantine bistronomy in the 11th",
+     "vibes": [
+      "quiet",
+      "book for dinner"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "staff remember candle requests for family and couple birthdays",
+     "sub": "small",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "lunch set menu stated on the restaurant's own website"
+    },
+    {
+     "id": "experience",
+     "reason": "tasting menu stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "book for dinner",
+    "quiet"
+   ],
    "site": {
     "booking_provider": "thefork",
     "booking_url": "https://widget.thefork.com/en/00271e33-9de4-4e12-bd6b-8c6378ea8beb?step=date",
@@ -8461,17 +8589,7 @@
      "tasting_menu": true
     },
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "business",
-     "reason": "lunch set menu stated on the restaurant's own website"
-    },
-    {
-     "id": "experience",
-     "reason": "tasting menu stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p168",
@@ -12379,7 +12497,22 @@
     "wheelchair": "no",
     "opening_hours_osm": "Mo-Fr 08:30-18:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "colourful small banh mi shop in the 11th, open early for breakfast and lunch",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "midday queue"
+     ]
+    }
+   ],
+   "vibes": [
+    "midday queue",
+    "walk-in"
+   ]
   },
   {
    "id": "p251",
@@ -15579,7 +15712,22 @@
     ],
     "opening_hours_osm": "Mo-Sa 11:00-22:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "generous homemade Berliner-style döner and grill near Pitié-Salpêtrière",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "walk-in"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "walk-in"
+   ]
   },
   {
    "id": "p328",
@@ -15611,7 +15759,22 @@
     ],
     "opening_hours_osm": "Mo-Fr 11:00-20:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "cheap homemade banh mi and bowls inside the Pitié-Salpêtrière hospital",
+     "sub": "quick",
+     "vibes": [
+      "takeaway only",
+      "no seating"
+     ]
+    }
+   ],
+   "vibes": [
+    "no seating",
+    "takeaway only"
+   ]
   },
   {
    "id": "p329",
@@ -17675,6 +17838,61 @@
     "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-23:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "calm Lebanese room used for lunches with colleagues and training groups",
+     "vibes": [
+      "quiet",
+      "phone ahead"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "has served dinners for groups of about 20",
+     "vibes": [
+      "book ahead",
+      "up to ~20"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "birthday dinners for parties of around nine with surprise sweets",
+     "sub": "large",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "warm family-run setting for small birthday dinners",
+     "sub": "small",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-run Lebanese spot that welcomes children",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "quiet, warm and romantic neighbourhood Lebanese dinner for two",
+     "vibes": [
+      "quiet"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "kids OK",
+    "phone ahead",
+    "quiet",
+    "up to ~20"
+   ],
    "site": {
     "price_band_site": "25_50",
     "price_basis": "median set-menu/formule price on the restaurant's own website: 30 EUR",
@@ -19274,7 +19492,31 @@
     "outdoor_seating": "no",
     "opening_hours_osm": "Mo-Fr 11:00-15:00, Mo-Su 18:00-22:30",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "calm friendly neighbourhood sushi restaurant near Porte de Vanves",
+     "sub": "quick",
+     "vibes": [
+      "calm",
+      "no booking needed"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "small local Japanese spot with a kids menu",
+     "vibes": [
+      "kids menu"
+     ]
+    }
+   ],
+   "vibes": [
+    "calm",
+    "kids menu",
+    "no booking needed"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p409",
@@ -19363,7 +19605,32 @@
      "italian"
     ],
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "traditional Breton crêperie run by a couple with kids menu, books and crayons",
+     "vibes": [
+      "quiet",
+      "kids menu"
+     ]
+    },
+    {
+     "id": "solo",
+     "reason": "affordable quiet crêperie in the 15th for a lunch break",
+     "sub": "quick",
+     "vibes": [
+      "quiet",
+      "walk-in OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids menu",
+    "quiet",
+    "walk-in OK"
+   ],
+   "noise": "quiet"
   },
   {
    "id": "p412",
@@ -20365,7 +20632,44 @@
    "osm": {
     "osm_id": "node/2836148701",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "kosher dairy Italian restaurant used for private events of 20 to 30",
+     "sub": "private",
+     "vibes": [
+      "arrange in advance"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "frequent family birthday celebrations with generous desserts",
+     "sub": "large",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "handles private groups up to about 30",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "warm welcome for families with several children",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "arrange in advance",
+    "book ahead",
+    "kids OK"
+   ]
   },
   {
    "id": "p439",
@@ -22602,7 +22906,23 @@
    "osm": {
     "osm_id": "node/7888322739",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "very small sushi restaurant in the 17th for a quick lunch",
+     "sub": "quick",
+     "vibes": [
+      "tiny room",
+      "limited opening days"
+     ]
+    }
+   ],
+   "vibes": [
+    "limited opening days",
+    "tiny room"
+   ],
+   "noise": "calm"
   },
   {
    "id": "p492",
@@ -22665,6 +22985,21 @@
    },
    "neighborhoods": [
     "batignolles"
+   ],
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "tiny chef-run Vietnamese restaurant with terrace in the 17th",
+     "sub": "quick",
+     "vibes": [
+      "small room",
+      "reservations accepted"
+     ]
+    }
+   ],
+   "vibes": [
+    "reservations accepted",
+    "small room"
    ]
   },
   {
@@ -22718,7 +23053,51 @@
     "diet_vegan": "yes",
     "opening_hours_osm": "Mo-Tu 12:00-23:59; Th-Sa 12:00-23:59; Su 12:00-16:00",
     "osm_type": "bar"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "Montmartre bar-restaurant with a basement for private parties, karaoke and dancing",
+     "sub": "private",
+     "vibes": [
+      "book ahead",
+      "confirm space"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "frequent birthday parties with music in the evening",
+     "sub": "large",
+     "vibes": [
+      "lively at night"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "takes large group bookings, up to about 30",
+     "vibes": [
+      "book ahead",
+      "confirm setup"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "daytime lunches with children welcome, games and a play area downstairs",
+     "vibes": [
+      "quiet by day",
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "confirm setup",
+    "confirm space",
+    "kids OK",
+    "lively at night",
+    "quiet by day"
+   ],
+   "noise": "quiet"
   },
   {
    "id": "p496",
@@ -22837,7 +23216,22 @@
    "osm": {
     "osm_id": "node/9907687383",
     "opening_hours_osm": "Tu-Sa 10:00-20:00; Su 10:00-15:00"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small Portuguese deli and eatery at the foot of Montmartre with homemade daily dishes",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "takeaway-friendly"
+     ]
+    }
+   ],
+   "vibes": [
+    "takeaway-friendly",
+    "walk-in"
+   ]
   },
   {
    "id": "p498",
@@ -22865,7 +23259,22 @@
    "osm": {
     "osm_id": "node/6205585902",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "Lebanese saj and shawarma spot in the 18th open late",
+     "sub": "quick",
+     "vibes": [
+      "quiet",
+      "walk-in"
+     ]
+    }
+   ],
+   "vibes": [
+    "quiet",
+    "walk-in"
+   ]
   },
   {
    "id": "p499",
@@ -22998,7 +23407,29 @@
     ],
     "opening_hours_osm": "Tu,We 18:00-23:00; Th 18:30-23:00; Fr,Sa 12:00-15:00,18:00-23:00; Su 12:00-22:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "date-2",
+     "reason": "cosy small Montmartre Italian with homemade pasta for a romantic evening",
+     "vibes": [
+      "book for dinner"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "warm room for a birthday dinner between friends",
+     "sub": "small",
+     "vibes": [
+      "book for dinner",
+      "small room"
+     ]
+    }
+   ],
+   "vibes": [
+    "book for dinner",
+    "small room"
+   ]
   },
   {
    "id": "p501",
@@ -25517,6 +25948,46 @@
     "opening_hours_osm": "Tu-Fr 19:00-21:30; Sa 11:30-15:00,19:00-21:30; Su 11:30-16:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "cosy vegan restaurant near Montmartre where children are welcomed",
+     "vibes": [
+      "kids OK",
+      "terrace"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "warm vegan setting for birthday dinners and birthday brunches",
+     "sub": "small",
+     "vibes": [
+      "book online"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "has taken birthday bookings of about sixteen for shared plant-based meals",
+     "vibes": [
+      "book online ahead"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "calm cosy vegan brunch or dinner for two near Montmartre",
+     "vibes": [
+      "quiet",
+      "book online"
+     ]
+    }
+   ],
+   "vibes": [
+    "book online",
+    "book online ahead",
+    "kids OK",
+    "quiet",
+    "terrace"
+   ],
    "site": {
     "booking_provider": "zenchef",
     "source": "restaurant_website"
@@ -28916,7 +29387,57 @@
    },
    "neighborhoods": [
     "montparnasse"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "business",
+     "reason": "quiet woman-run bistronomic room in the 7th with a short seasonal lunch menu",
+     "vibes": [
+      "quiet",
+      "book ahead"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "has hosted booked lunches for 15 to 18 people",
+     "vibes": [
+      "book ahead",
+      "up to ~18"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "can be privately hired for small events",
+     "sub": "private",
+     "vibes": [
+      "arrange in advance"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "attentive staff mark birthdays at lunch and dinner",
+     "sub": "small",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "calm creative six-course dinner for two in the 7th",
+     "vibes": [
+      "quiet",
+      "book for dinner"
+     ]
+    }
+   ],
+   "vibes": [
+    "arrange in advance",
+    "book ahead",
+    "book for dinner",
+    "quiet",
+    "up to ~18"
+   ],
+   "noise": "quiet"
   },
   {
    "id": "p660",
@@ -32889,6 +33410,44 @@
     "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "date-4",
+     "reason": "two-Michelin-star French-Japanese tasting menu in the 5th",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "refined tasting-menu lunch suited to an important meal",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "experience",
+     "reason": "chef-driven fine dining with a shared mystery lunch table",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "frequent choice for birthdays and wedding anniversaries",
+     "sub": "small",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "groups or private dining stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "reservation required"
+   ],
    "site": {
     "booking_provider": "thefork",
     "booking_url": "https://widget.thefork.com/fr/781aca47-ffa1-483b-9679-aa35e34d2ad3",
@@ -32900,13 +33459,7 @@
      "wine"
     ],
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p803",
@@ -33923,7 +34476,28 @@
    "neighborhoods": [
     "montmartre",
     "pigalle"
-   ]
+   ],
+   "occ": [
+    {
+     "id": "experience",
+     "reason": "Ethiopian cooking shared on injera with a traditional coffee ceremony",
+     "vibes": [
+      "small quiet room"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "kind hosts who adapt spice levels for small children",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "small quiet room"
+   ],
+   "noise": "very quiet"
   },
   {
    "id": "p837",
@@ -33959,6 +34533,47 @@
     "opening_hours_osm": "Tu-Sa 17:45-01:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "build-your-own boards bar in Pigalle with a basement room for big groups",
+     "vibes": [
+      "book ahead",
+      "up to ~22"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "popular for group birthdays downstairs with sharing boards",
+     "sub": "large",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "downstairs room used for private birthday parties of about twenty",
+     "sub": "private",
+     "vibes": [
+      "confirm exclusivity when booking"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "relaxed sharing-board and wine evening for two in Pigalle",
+     "vibes": [
+      "calm",
+      "book for dinner"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "book for dinner",
+    "calm",
+    "confirm exclusivity when booking",
+    "up to ~22"
+   ],
    "site": {
     "booking_provider": "own_site",
     "booking_url": "https://www.le17-45.fr/fr/reservation",
@@ -33967,13 +34582,7 @@
      "group_friendly": true
     },
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p838",
@@ -34947,6 +35556,45 @@
     "opening_hours_osm": "10:00-17:00",
     "osm_type": "fast_food"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "all-week brunch and acai café on Rue de Maubeuge",
+     "sub": "quick",
+     "vibes": [
+      "walk-in",
+      "busy at peak"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "casual daytime café where families with children are welcome",
+     "vibes": [
+      "kids OK",
+      "small room"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "popular for birthday brunches with friends",
+     "sub": "small",
+     "vibes": [
+      "walk-in",
+      "come early"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "groups or private dining stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "busy at peak",
+    "come early",
+    "kids OK",
+    "small room",
+    "walk-in"
+   ],
    "site": {
     "booking_provider": "own_site",
     "booking_url": "https://acaiandyou.com/pages/reservations",
@@ -34961,13 +35609,7 @@
      "brunch"
     ],
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p872",

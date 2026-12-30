@@ -11,6 +11,22 @@
  ],
  "occ": [
   {
+   "id": "date-2",
+   "why": "calm, cosy, dimly lit Levantine bistronomy in the 11th",
+   "vibes": [
+    "quiet",
+    "book for dinner"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "staff remember candle requests for family and couple birthdays",
+   "sub": "small",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
    "id": "business",
    "why": "lunch set menu stated on the restaurant's own website"
   },
@@ -27,6 +43,11 @@
  "site_signals": [
   "lunch_menu",
   "tasting_menu"
+ ],
+ "vibes": [
+  "book ahead",
+  "book for dinner",
+  "quiet"
  ],
  "osm_cuisine": [
   "mediterranean"
@@ -58,6 +79,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3559369222",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://alluma-paris.com), read 2026-12-29",
+ "website_signals_source": "the restaurant's own website (https://alluma-paris.com), read 2026-12-31",
  "price_basis": "median of 7 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~66 EUR"
 }

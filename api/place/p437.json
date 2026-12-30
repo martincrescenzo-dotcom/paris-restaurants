@@ -6,8 +6,46 @@
  "lat": 48.88827,
  "lng": 2.30635,
  "metro": "Wagram (3) ~510 m",
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "kosher dairy Italian restaurant used for private events of 20 to 30",
+   "sub": "private",
+   "vibes": [
+    "arrange in advance"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "frequent family birthday celebrations with generous desserts",
+   "sub": "large",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "handles private groups up to about 30",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "warm welcome for families with several children",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "arrange in advance",
+  "book ahead",
+  "kids OK"
+ ],
  "pid": "ChIJLZ04xl5v5kcRoECGqfqqk54",
  "cl": "arr-17",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/alfonso-halavi-p437/",
  "maps": "https://www.google.com/maps/search/?api=1&query=ALFONSO+HALAVI&query_place_id=ChIJLZ04xl5v5kcRoECGqfqqk54",
  "lists": [
   "arr-17"
@@ -22,7 +60,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/alfonso-halavi-p437/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/2836148701",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

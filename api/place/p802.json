@@ -15,6 +15,35 @@
  ],
  "occ": [
   {
+   "id": "date-4",
+   "why": "two-Michelin-star French-Japanese tasting menu in the 5th",
+   "vibes": [
+    "reservation required"
+   ]
+  },
+  {
+   "id": "business",
+   "why": "refined tasting-menu lunch suited to an important meal",
+   "vibes": [
+    "reservation required"
+   ]
+  },
+  {
+   "id": "experience",
+   "why": "chef-driven fine dining with a shared mystery lunch table",
+   "vibes": [
+    "reservation required"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "frequent choice for birthdays and wedding anniversaries",
+   "sub": "small",
+   "vibes": [
+    "reservation required"
+   ]
+  },
+  {
    "id": "groups-8-plus",
    "why": "groups or private dining stated on the restaurant's own website"
   }
@@ -24,6 +53,9 @@
  "site_signals": [
   "private_room",
   "wine_bar"
+ ],
+ "vibes": [
+  "reservation required"
  ],
  "opening_hours_osm": "Mo-Fr 12:00-14:00, 19:30-23:00, Sa-Su closed",
  "late_night": true,
@@ -49,6 +81,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4399470176",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.restaurant-alliance.fr/), read 2026-12-29",
+ "website_signals_source": "the restaurant's own website (https://www.restaurant-alliance.fr/), read 2026-12-31",
  "price_basis": null
 }

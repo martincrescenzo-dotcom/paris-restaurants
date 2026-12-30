@@ -6,11 +6,66 @@
  "lat": 48.83846,
  "lng": 2.29709,
  "metro": "Convention (12) ~160 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "calm Lebanese room used for lunches with colleagues and training groups",
+   "vibes": [
+    "quiet",
+    "phone ahead"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "has served dinners for groups of about 20",
+   "vibes": [
+    "book ahead",
+    "up to ~20"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "birthday dinners for parties of around nine with surprise sweets",
+   "sub": "large",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "warm family-run setting for small birthday dinners",
+   "sub": "small",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-run Lebanese spot that welcomes children",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "quiet, warm and romantic neighbourhood Lebanese dinner for two",
+   "vibes": [
+    "quiet"
+   ]
+  }
+ ],
  "price_band": "€€",
  "price_band_source": "restaurant_website",
  "price_band_site": "25_50",
  "site_signals": [
   "vegetarian_options"
+ ],
+ "vibes": [
+  "book ahead",
+  "kids OK",
+  "phone ahead",
+  "quiet",
+  "up to ~20"
  ],
  "opening_hours_osm": "Tu-Sa 12:00-14:30,19:00-23:00",
  "late_night": true,
@@ -36,6 +91,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/9623068748",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.restaurant-alkaram.fr), read 2026-12-29",
+ "website_signals_source": "the restaurant's own website (https://www.restaurant-alkaram.fr), read 2026-12-31",
  "price_basis": "median set-menu/formule price on the restaurant's own website: 30 EUR"
 }

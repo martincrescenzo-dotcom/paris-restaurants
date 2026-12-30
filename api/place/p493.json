@@ -12,8 +12,24 @@
  "hood": [
   "batignolles"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "tiny chef-run Vietnamese restaurant with terrace in the 17th",
+   "sub": "quick",
+   "vibes": [
+    "small room",
+    "reservations accepted"
+   ]
+  }
+ ],
+ "vibes": [
+  "reservations accepted",
+  "small room"
+ ],
  "pid": "ChIJeZZVljFv5kcRpBESgH0uNNg",
  "cl": "asian",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/vus-hanoi-restaurant-p493/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Vu%E2%80%99s+Hanoi+Restaurant&query_place_id=ChIJeZZVljFv5kcRpBESgH0uNNg",
  "lists": [
   "arr-17",
@@ -34,6 +50,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/vus-hanoi-restaurant-p493/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

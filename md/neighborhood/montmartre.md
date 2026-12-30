@@ -10,8 +10,8 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/neighborhood/montmartre/
 
-- **Adama cuisine ethiopian** (p836): 42 Rue Claude Rodier, 75009 Paris; metro Anvers (2) ~390 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Adama+cuisine+ethiopian+Paris)
-- **ADN Montmartre** (p495): 14 Rue Muller, 75018 Paris, France; metro Château Rouge (4) ~230 m; vegetarian: only; vegan: yes; hours (OSM): Mo-Tu 12:00-23:59; Th-Sa 12:00-23:59; Su 12:00-16:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo)
+- **Adama cuisine ethiopian** (p836): 42 Rue Claude Rodier, 75009 Paris; metro Anvers (2) ~390 m; noise: very quiet. [Google Maps](https://www.google.com/maps/search/?api=1&query=Adama+cuisine+ethiopian+Paris)
+- **ADN Montmartre** (p495): 14 Rue Muller, 75018 Paris, France; metro Château Rouge (4) ~230 m; noise: quiet; vegetarian: only; vegan: yes; hours (OSM): Mo-Tu 12:00-23:59; Th-Sa 12:00-23:59; Su 12:00-16:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo)
 - **adraba** (p496): 40 Rue Véron, 75018 Paris, France; metro Blanche (2) ~220 m; groups up to 8; book: booking recommended, book ahead; noise: lively. [Google Maps](https://www.google.com/maps/search/?api=1&query=adraba&query_place_id=ChIJ81Z3EIhv5kcR-eurCHPgU14)
 - **Algarvinha** (p497): 18 Rue Ramey, 75018 Paris, France; metro Château Rouge (4) ~240 m; hours (OSM): Tu-Sa 10:00-20:00; Su 10:00-15:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Algarvinha&query_place_id=ChIJV2eH5Rpv5kcRhBhh8ZqGmwc)
 - **Altanoor 18** (p498): 142 Rue Marcadet, 75018 Paris, France; metro Lamarck Caulaincourt (12) ~180 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=Altanoor+18&query_place_id=ChIJ1QSirjFv5kcRixHyhYFu1zc)

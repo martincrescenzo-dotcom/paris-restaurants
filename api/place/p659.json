@@ -9,8 +9,59 @@
  "hood": [
   "montparnasse"
  ],
+ "occ": [
+  {
+   "id": "business",
+   "why": "quiet woman-run bistronomic room in the 7th with a short seasonal lunch menu",
+   "vibes": [
+    "quiet",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "has hosted booked lunches for 15 to 18 people",
+   "vibes": [
+    "book ahead",
+    "up to ~18"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "can be privately hired for small events",
+   "sub": "private",
+   "vibes": [
+    "arrange in advance"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "attentive staff mark birthdays at lunch and dinner",
+   "sub": "small",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "calm creative six-course dinner for two in the 7th",
+   "vibes": [
+    "quiet",
+    "book for dinner"
+   ]
+  }
+ ],
+ "vibes": [
+  "arrange in advance",
+  "book ahead",
+  "book for dinner",
+  "quiet",
+  "up to ~18"
+ ],
+ "noise": "quiet",
  "pid": "ChIJfc2eoT1x5kcRAU_o-0uqeHk",
  "cl": "arr-7",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/a-table-p659/",
  "maps": "https://www.google.com/maps/search/?api=1&query=A+Table+%21&query_place_id=ChIJfc2eoT1x5kcRAU_o-0uqeHk",
  "lists": [
   "arr-7"
@@ -25,6 +76,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/a-table-p659/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

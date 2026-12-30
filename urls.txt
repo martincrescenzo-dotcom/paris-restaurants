@@ -310,6 +310,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/pho-saint-marti
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/pho-saint-martin-p045/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/poget-de-witte-p046/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/poget-de-witte-p046/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/an-an-restaurant-vietnamien-p047/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/an-an-restaurant-vietnamien-p047/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bistro-des-lettres-p048/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/bistro-des-lettres-p048/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/khonkaen-udon-thai-p054/
@@ -474,6 +476,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/rouge-do-p159/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/rouge-do-p159/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/superbao-paris-10-p161/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/superbao-paris-10-p161/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/sushi-bar-p162/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/sushi-bar-p162/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/tanguy-p163/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/tanguy-p163/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/a-smorfia-pizzeria-p164/
@@ -844,6 +848,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/sushi-gare-p408
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/sushi-gare-p408/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/tiam-chez-darius-p410/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/tiam-chez-darius-p410/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/ty-galettes-p411/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/ty-galettes-p411/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/alegria-p412/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/alegria-p412/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/burger-47-p415/
@@ -870,6 +876,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/sapore-p433/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/sapore-p433/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/talai-lamo-restaurant-p436/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/talai-lamo-restaurant-p436/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/alfonso-halavi-p437/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/alfonso-halavi-p437/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/banhmila-p439/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/banhmila-p439/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bistro-djougo-p442/
@@ -924,10 +932,20 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/simo-e-i-suoi-f
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/simo-e-i-suoi-fratelli-p487/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/soleil-hanoi-p488/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/soleil-hanoi-p488/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/sushi-in-sushi-p491/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/sushi-in-sushi-p491/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/very-french-beans-cafe-kitchen-british-deli-p492/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/very-french-beans-cafe-kitchen-british-deli-p492/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/vus-hanoi-restaurant-p493/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/vus-hanoi-restaurant-p493/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/adn-montmartre-p495/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/adn-montmartre-p495/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/adraba-p496/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/adraba-p496/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/algarvinha-p497/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/algarvinha-p497/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/altanoor-18-p498/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/altanoor-18-p498/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/alea-p499/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/alea-p499/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/amico-p500/
@@ -1090,6 +1108,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/milagro-p656/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/milagro-p656/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/pertinence-p657/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/pertinence-p657/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/a-table-p659/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/a-table-p659/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/gioia-e-gusto-p666/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/gioia-e-gusto-p666/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/becchi-madeleine-p667/
@@ -1218,6 +1238,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/honey-home-p831
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/honey-home-p831/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/foodelice-p835/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/foodelice-p835/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/adama-cuisine-ethiopian-p836/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/adama-cuisine-ethiopian-p836/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/17-45-paris-pigalle-planches-a-composer-p837/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/17-45-paris-pigalle-planches-a-composer-p837/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/nai-nai-bistrot-chic-asiatique-p838/

@@ -10,7 +10,7 @@ Critères de sélection (appliqués par Martin au moment du choix, pas une note 
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/neighborhood/montparnasse/
 
-- **A Table !** (p659): 28 Rue du Général Bertrand, 75007 Paris, France; metro Duroc (10,13) ~220 m. [Google Maps](https://www.google.com/maps/search/?api=1&query=A+Table+%21&query_place_id=ChIJfc2eoT1x5kcRAU_o-0uqeHk)
+- **A Table !** (p659): 28 Rue du Général Bertrand, 75007 Paris, France; metro Duroc (10,13) ~220 m; noise: quiet. [Google Maps](https://www.google.com/maps/search/?api=1&query=A+Table+%21&query_place_id=ChIJfc2eoT1x5kcRAU_o-0uqeHk)
 - **Aristotte** (p818): osm cuisine: sandwich; 23 Rue Bréa, 75006 Paris; metro Vavin (4) ~70 m; hours (OSM): Mo-Fr 10:00-15:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=Aristotte+Paris)
 - **Armand Bar & Cantine** (p330): 33 Rue de la Gaité, 75014 Paris, France; metro Gaîté (13) ~90 m; terrace; vegetarian: yes; vegan: yes; wheelchair: no; hours (OSM): Tu-Sa 11:00-24:00; Tu 23:00-24:00 closed, Tu-Fr 15:00-17:30 closed. [Google Maps](https://www.google.com/maps/search/?api=1&query=Armand+Bar+%26+Cantine&query_place_id=ChIJlxJkqstx5kcR8iPyxKeFn6I)
 - **avec amour - le burger Montparnasse** (p332): burger; osm cuisine: burger; 100 Rue du Château, 75014 Paris, France; metro Pernety (13) ~190 m; wheelchair: no; hours (OSM): Mo-Th 12:00-15:00,19:00-23:00, Fr 12:00-24:00, Sa 11:00-24:00, Su 11:00-23:00. [Google Maps](https://www.google.com/maps/search/?api=1&query=avec+amour+-+le+burger+Montparnasse&query_place_id=ChIJe57iZgRx5kcRjNemUi7zaXQ)

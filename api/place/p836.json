@@ -10,8 +10,30 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "experience",
+   "why": "Ethiopian cooking shared on injera with a traditional coffee ceremony",
+   "vibes": [
+    "small quiet room"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "kind hosts who adapt spice levels for small children",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "kids OK",
+  "small quiet room"
+ ],
+ "noise": "very quiet",
  "maps": "https://www.google.com/maps/search/?api=1&query=Adama+cuisine+ethiopian+Paris",
  "cl": "arr-9",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/adama-cuisine-ethiopian-p836/",
  "lists": [
   "arr-9"
  ],
@@ -25,6 +47,6 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/adama-cuisine-ethiopian-p836/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link."
 }

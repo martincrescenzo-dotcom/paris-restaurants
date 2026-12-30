@@ -14,6 +14,37 @@
  ],
  "occ": [
   {
+   "id": "experience",
+   "why": "travel-themed cocktail bar with passport menu and mixology workshops",
+   "vibes": [
+    "book ahead",
+    "workshops by reservation"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "cosy romantic cocktail and tapas evening in the 8th",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "personalised touches for birthdays and anniversaries over cocktails",
+   "sub": "small",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "cocktail bar that has hosted birthday parties of about twenty",
+   "sub": "large",
+   "vibes": [
+    "book well ahead for big parties"
+   ]
+  },
+  {
    "id": "groups-8-plus",
    "why": "groups or private dining stated on the restaurant's own website"
   }
@@ -25,6 +56,11 @@
   "private_room",
   "vegan_options",
   "vegetarian_options"
+ ],
+ "vibes": [
+  "book ahead",
+  "book well ahead for big parties",
+  "workshops by reservation"
  ],
  "website": "https://unplugbar.com/",
  "pid": "ChIJUwJ8XkFv5kcRdZcCr0FyegE",
@@ -54,6 +90,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/14079390601",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://unplugbar.com/), read 2026-12-29",
+ "website_signals_source": "the restaurant's own website (https://unplugbar.com/), read 2026-12-31",
  "price_basis": null
 }

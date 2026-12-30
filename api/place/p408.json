@@ -9,6 +9,30 @@
  "lat": 48.82926,
  "lng": 2.30172,
  "metro": "Porte de Vanves (13) ~320 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "calm friendly neighbourhood sushi restaurant near Porte de Vanves",
+   "sub": "quick",
+   "vibes": [
+    "calm",
+    "no booking needed"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "small local Japanese spot with a kids menu",
+   "vibes": [
+    "kids menu"
+   ]
+  }
+ ],
+ "vibes": [
+  "calm",
+  "kids menu",
+  "no booking needed"
+ ],
+ "noise": "calm",
  "osm_cuisine": [
   "japanese"
  ],

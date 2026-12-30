@@ -9,9 +9,24 @@
  "lat": 48.83723,
  "lng": 2.36012,
  "metro": "Saint-Marcel (5) ~150 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "cheap homemade banh mi and bowls inside the Pitié-Salpêtrière hospital",
+   "sub": "quick",
+   "vibes": [
+    "takeaway only",
+    "no seating"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food",
+ "vibes": [
+  "no seating",
+  "takeaway only"
+ ],
  "osm_cuisine": [
   "vietnamese"
  ],

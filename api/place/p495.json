@@ -9,6 +9,50 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "Montmartre bar-restaurant with a basement for private parties, karaoke and dancing",
+   "sub": "private",
+   "vibes": [
+    "book ahead",
+    "confirm space"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "frequent birthday parties with music in the evening",
+   "sub": "large",
+   "vibes": [
+    "lively at night"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "takes large group bookings, up to about 30",
+   "vibes": [
+    "book ahead",
+    "confirm setup"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "daytime lunches with children welcome, games and a play area downstairs",
+   "vibes": [
+    "quiet by day",
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "confirm setup",
+  "confirm space",
+  "kids OK",
+  "lively at night",
+  "quiet by day"
+ ],
+ "noise": "quiet",
  "diet_vegetarian": "only",
  "diet_vegan": "yes",
  "opening_hours_osm": "Mo-Tu 12:00-23:59; Th-Sa 12:00-23:59; Su 12:00-16:00",
@@ -16,6 +60,7 @@
  "sunday_open": true,
  "pid": "ChIJdaT8gmVv5kcRWVzHe4AyyBo",
  "cl": "arr-18",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/adn-montmartre-p495/",
  "maps": "https://www.google.com/maps/search/?api=1&query=ADN+Montmartre&query_place_id=ChIJdaT8gmVv5kcRWVzHe4AyyBo",
  "lists": [
   "arr-18"
@@ -30,7 +75,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/adn-montmartre-p495/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/498913739",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

@@ -12,7 +12,47 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "family",
+   "why": "cosy vegan restaurant near Montmartre where children are welcomed",
+   "vibes": [
+    "kids OK",
+    "terrace"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "warm vegan setting for birthday dinners and birthday brunches",
+   "sub": "small",
+   "vibes": [
+    "book online"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "has taken birthday bookings of about sixteen for shared plant-based meals",
+   "vibes": [
+    "book online ahead"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "calm cosy vegan brunch or dinner for two near Montmartre",
+   "vibes": [
+    "quiet",
+    "book online"
+   ]
+  }
+ ],
  "booking_provider": "zenchef",
+ "vibes": [
+  "book online",
+  "book online ahead",
+  "kids OK",
+  "quiet",
+  "terrace"
+ ],
  "diet_vegan": "only",
  "opening_hours_osm": "Tu-Fr 19:00-21:30; Sa 11:30-15:00,19:00-21:30; Su 11:30-16:00",
  "sunday_open": true,
@@ -44,6 +84,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6470496250",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://bookings.zenchef.com/results?rid=360558&pid=1001), read 2026-12-29",
+ "website_signals_source": "the restaurant's own website (https://bookings.zenchef.com/results?rid=360558&pid=1001), read 2026-12-31",
  "price_basis": null
 }

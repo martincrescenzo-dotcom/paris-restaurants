@@ -10,6 +10,28 @@
   "montmartre",
   "pigalle"
  ],
+ "occ": [
+  {
+   "id": "date-2",
+   "why": "cosy small Montmartre Italian with homemade pasta for a romantic evening",
+   "vibes": [
+    "book for dinner"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "warm room for a birthday dinner between friends",
+   "sub": "small",
+   "vibes": [
+    "book for dinner",
+    "small room"
+   ]
+  }
+ ],
+ "vibes": [
+  "book for dinner",
+  "small room"
+ ],
  "osm_cuisine": [
   "italian"
  ],

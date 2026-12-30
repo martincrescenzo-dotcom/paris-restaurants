@@ -9,8 +9,24 @@
  "hood": [
   "montmartre"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "Lebanese saj and shawarma spot in the 18th open late",
+   "sub": "quick",
+   "vibes": [
+    "quiet",
+    "walk-in"
+   ]
+  }
+ ],
+ "vibes": [
+  "quiet",
+  "walk-in"
+ ],
  "pid": "ChIJ1QSirjFv5kcRixHyhYFu1zc",
  "cl": "arr-18",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/altanoor-18-p498/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Altanoor+18&query_place_id=ChIJ1QSirjFv5kcRixHyhYFu1zc",
  "lists": [
   "arr-18"
@@ -25,7 +41,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/altanoor-18-p498/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/6205585902",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

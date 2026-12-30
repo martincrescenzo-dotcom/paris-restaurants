@@ -12,9 +12,24 @@
  "hood": [
   "oberkampf"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "colourful small banh mi shop in the 11th, open early for breakfast and lunch",
+   "sub": "quick",
+   "vibes": [
+    "walk-in",
+    "midday queue"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap cuisine: sandwich; name says banh mi",
+ "vibes": [
+  "midday queue",
+  "walk-in"
+ ],
  "osm_cuisine": [
   "asian",
   "sandwich",
