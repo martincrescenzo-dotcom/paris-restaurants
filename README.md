@@ -157,3 +157,5 @@ How to use this source as an agent
 - Share URLs: edit data/lists.json, then python3 build.py
 
 Data: only place_id and the Google Maps URL come from Google; coordinates from Base Adresse Nationale, metro from Ile-de-France Mobilites open data; website, cuisine type, terrace, diet, wheelchair and opening-hours fields from OpenStreetMap (© OpenStreetMap contributors, ODbL); everything else is Martin's own curation.
+
+License: code under MIT (see [LICENSE](LICENSE)). OpenStreetMap fields stay under ODbL.
