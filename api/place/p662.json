@@ -6,15 +6,46 @@
  "lat": 48.8757,
  "lng": 2.29672,
  "metro": "Charles de Gaulle - Etoile (1,2,6) ~110 m",
+ "occ": [
+  {
+   "id": "business",
+   "why": "chic daytime café near the Arc de Triomphe suggested for professional meetings",
+   "vibes": [
+    "book ahead at peak"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "brunch café with high chairs that suits families",
+   "vibes": [
+    "kids OK",
+    "high chairs"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "photogenic daytime brunch date spot near Étoile",
+   "vibes": [
+    "book ahead at weekends"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: sandwich",
+ "vibes": [
+  "book ahead at peak",
+  "book ahead at weekends",
+  "high chairs",
+  "kids OK"
+ ],
  "osm_cuisine": [
   "sandwich"
  ],
  "wheelchair": "no",
  "pid": "ChIJbcys6nZv5kcRa3ZxDfbj74Q",
  "cl": "arr-8",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/azur-cafe-p662/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Azur+Caf%C3%A9&query_place_id=ChIJbcys6nZv5kcRa3ZxDfbj74Q",
  "lists": [
   "arr-8"
@@ -29,7 +60,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/azur-cafe-p662/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/4153519663",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

@@ -9,9 +9,32 @@
  "hood": [
   "chatelet-les-halles"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "healthy sandwich and salad lunch spot near Châtelet",
+   "sub": "quick",
+   "vibes": [
+    "weekday lunch",
+    "takeaway-friendly"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-friendly lunch spot with a kids menu",
+   "vibes": [
+    "kids menu"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: sandwich",
+ "vibes": [
+  "kids menu",
+  "takeaway-friendly",
+  "weekday lunch"
+ ],
  "osm_cuisine": [
   "dessert",
   "salad",

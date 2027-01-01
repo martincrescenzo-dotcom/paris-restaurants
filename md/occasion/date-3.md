@@ -1,6 +1,6 @@
 # Date night in Paris, price band 3 (rated 4.8+)
 
-Pilot: 6 places classified so far for this occasion, each with a reason in our own words. More every day.
+Pilot: 7 places classified so far for this occasion, each with a reason in our own words. More every day.
 
 Citation: Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-3/
 
@@ -10,6 +10,7 @@ Selection criteria (applied by Martin at selection time, not a live rating): Goo
 
 Page: https://martincrescenzo-dotcom.github.io/paris-restaurants/occasion/date-3/
 
+- **Au P'tit Curieux** (p702): osm cuisine: french; 27 Rue de Sambre-et-Meuse, 75010 Paris, France; metro Colonel Fabien (2) ~350 m; site says: lunch_menu, vegetarian_options; wheelchair: limited; hours (OSM): Mo-Sa 18:00-00:00; Su 12:00-15:00,18:00-00:00; site: https://auptitcurieux.com/; why: dimly lit, intimate bistronomic restaurant in the 10th, consistently described as romantic. [Google Maps](https://www.google.com/maps/search/?api=1&query=Au+P%27tit+Curieux&query_place_id=ChIJpcY4vuBt5kcRkFm7FJY0yP0)
 - **Bistrot Instinct** (p026): osm cuisine: french; 19 Rue de Picardie, 75003 Paris, France; metro Filles Du Calvaire (8) ~300 m; groups up to 8; book: booking recommended, book ahead; noise: moderate; site: https://instinct-paris.com; why: romantic two-floor bistronomic room. [Google Maps](https://www.google.com/maps/search/?api=1&query=Bistrot+Instinct&query_place_id=ChIJzX94Mqpv5kcR789tzbYvWzc)
 - **JJ Beaumarchais** (p202): 92 Bd Beaumarchais, 75011 Paris, France; metro Saint-Sébastien Froissart (8) ~150 m; groups up to 10; book: booking recommended, book ahead; noise: moderate/lively; book: https://bookings.zenchef.com/results?rid=355667&fullscreen=1; price (own site): 50-90 EUR; site says: tasting_menu, terrace, sunday_open; wheelchair: limited; hours (OSM): Tu-Fr 18:45-22:30; Sa 12:00-14:00,18:45-22:30; site: https://jjbeaumarchais.com/; why: green cozy room suited to couples. [Google Maps](https://www.google.com/maps/search/?api=1&query=JJ+Beaumarchais&query_place_id=ChIJwXqkdfdt5kcRyCmG8vJG0BE)
 - **La Chaise Haute** (p524): 42 Rue Véron, 75018 Paris, France; metro Blanche (2) ~220 m; groups up to 20; book: booking recommended, book ahead; noise: quiet/moderate; why: romantic semi-gastronomic room, suited to couples. [Google Maps](https://www.google.com/maps/search/?api=1&query=La+Chaise+Haute&query_place_id=ChIJt9g4Dm9v5kcRYLT0JlW5V_g)

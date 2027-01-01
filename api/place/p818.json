@@ -9,9 +9,24 @@
  "hood": [
   "montparnasse"
  ],
+ "occ": [
+  {
+   "id": "solo",
+   "why": "woman-run weekday lunch counter near Vavin with a salad bar",
+   "sub": "quick",
+   "vibes": [
+    "weekdays only",
+    "short queue at peak"
+   ]
+  }
+ ],
  "price_band": "€",
  "price_band_source": "format_inferred",
  "price_band_basis": "OpenStreetMap marks it as fast food; OpenStreetMap cuisine: sandwich",
+ "vibes": [
+  "short queue at peak",
+  "weekdays only"
+ ],
  "osm_cuisine": [
   "sandwich"
  ],

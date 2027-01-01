@@ -11,6 +11,36 @@
  ],
  "occ": [
   {
+   "id": "date-3",
+   "why": "dimly lit, intimate bistronomic restaurant in the 10th, consistently described as romantic",
+   "vibes": [
+    "reservation required"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "frequent choice for couple and family celebrations",
+   "sub": "small",
+   "vibes": [
+    "reservation required"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "has hosted birthday dinners for groups of about nine",
+   "sub": "large",
+   "vibes": [
+    "reservation required"
+   ]
+  },
+  {
+   "id": "groups-8-plus",
+   "why": "handles group dinners of up to about 15",
+   "vibes": [
+    "book well ahead"
+   ]
+  },
+  {
    "id": "business",
    "why": "lunch set menu stated on the restaurant's own website"
   }
@@ -19,6 +49,10 @@
  "site_signals": [
   "lunch_menu",
   "vegetarian_options"
+ ],
+ "vibes": [
+  "book well ahead",
+  "reservation required"
  ],
  "osm_cuisine": [
   "french"
@@ -50,6 +84,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/3054316287",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://auptitcurieux.com/), read 2026-12-31",
+ "website_signals_source": "the restaurant's own website (https://auptitcurieux.com/), read 2027-01-01",
  "price_basis": null
 }

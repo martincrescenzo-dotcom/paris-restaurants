@@ -11,6 +11,29 @@
  ],
  "occ": [
   {
+   "id": "solo",
+   "why": "bohemian neighbourhood bistro near Clichy with an affordable lunch menu",
+   "sub": "quick",
+   "vibes": [
+    "walk-in OK at lunch"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "board-game bistro where evenings with children work well",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "relaxed bistro for small birthday dinners with sharing platters",
+   "sub": "small",
+   "vibes": [
+    "book via TheFork"
+   ]
+  },
+  {
    "id": "groups-8-plus",
    "why": "groups or private dining stated on the restaurant's own website"
   }
@@ -23,6 +46,11 @@
   "private_room",
   "terrace",
   "vegetarian_options"
+ ],
+ "vibes": [
+  "book via TheFork",
+  "kids OK",
+  "walk-in OK at lunch"
  ],
  "outdoor_seating": "yes",
  "wheelchair": "yes",
@@ -50,6 +78,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/10979155306",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://www.audetour18.fr/), read 2026-12-31",
+ "website_signals_source": "the restaurant's own website (https://www.audetour18.fr/), read 2027-01-01",
  "price_basis": "median of 20 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~12 EUR"
 }

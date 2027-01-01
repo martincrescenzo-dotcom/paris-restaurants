@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "note": "Places recorded as added to Martin Crescenzo's Google Maps lists (own curation). Field osm: OpenStreetMap contributors (ODbL), matched by name within 45 m. Coordinates: geocoded from the address with the open Base Adresse Nationale; nearest metro: Ile-de-France Mobilites open data. Occasion tags, reasons and vibes: our own words (no review text or counts, no Google ratings, prices, hours or attributes). Price bands: restaurants' own websites or venue format only.",
  "restaurants": [
   {
@@ -8681,7 +8681,31 @@
      "maltese"
     ],
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "birthday",
+     "reason": "small cosy solidarity restaurant near République for a simple birthday dinner",
+     "sub": "small",
+     "vibes": [
+      "few tables",
+      "book ahead"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-style homemade dinners, listed as good for children",
+     "vibes": [
+      "dinner only",
+      "book ahead"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "dinner only",
+    "few tables"
+   ]
   },
   {
    "id": "p171",
@@ -12641,7 +12665,38 @@
     "osm_id": "node/4437906794",
     "opening_hours_osm": "Tu-Su 07:00-21:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "family",
+     "reason": "neighbourhood brasserie near the Vincennes aquarium where staff are attentive to children",
+     "vibes": [
+      "kids OK",
+      "terrace"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "convivial yet elegant brasserie dinner for two in the 12th",
+     "vibes": [
+      "book for dinner"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "warm room for family birthdays and couple anniversaries",
+     "sub": "small",
+     "vibes": [
+      "book ahead"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "book for dinner",
+    "kids OK",
+    "terrace"
+   ]
   },
   {
    "id": "p257",
@@ -12742,7 +12797,22 @@
     ],
     "opening_hours_osm": "Mo-Fr 12:00-20:00; Sa 12:00-17:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small family-run Vietnamese spot with a vinyl shop near Bercy",
+     "sub": "quick",
+     "vibes": [
+      "limited seating",
+      "come early"
+     ]
+    }
+   ],
+   "vibes": [
+    "come early",
+    "limited seating"
+   ]
   },
   {
    "id": "p259",
@@ -12774,6 +12844,21 @@
     "opening_hours_osm": "Mo-Fr 10:30-19:30; Sa 10:30-18:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "small Polish deli and caterer near Nation with a few tables for homemade lunches",
+     "sub": "quick",
+     "vibes": [
+      "no reservations",
+      "takeaway-friendly"
+     ]
+    }
+   ],
+   "vibes": [
+    "no reservations",
+    "takeaway-friendly"
+   ],
    "site": {
     "price_band_site": "under_25",
     "price_basis": "median of 19 euro prices on the restaurant's own website x1.7 (starter+main estimate): ~12 EUR",
@@ -16019,7 +16104,30 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Sa 12:00-15:00,18:00-23:00",
     "osm_type": "restaurant"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "woman-run Chinese noodle and dumpling spot on Rue d'Alésia",
+     "sub": "quick",
+     "vibes": [
+      "quiet",
+      "quick service"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "simple noodle dishes and a warm welcome for young children",
+     "vibes": [
+      "kids OK"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids OK",
+    "quick service",
+    "quiet"
+   ]
   },
   {
    "id": "p334",
@@ -23558,6 +23666,40 @@
     "opening_hours_osm": "Mo-Th 08:00-00:00; Fr,Sa 08:00-01:30",
     "osm_type": "bar"
    },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "bohemian neighbourhood bistro near Clichy with an affordable lunch menu",
+     "sub": "quick",
+     "vibes": [
+      "walk-in OK at lunch"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "board-game bistro where evenings with children work well",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "relaxed bistro for small birthday dinners with sharing platters",
+     "sub": "small",
+     "vibes": [
+      "book via TheFork"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "groups or private dining stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "book via TheFork",
+    "kids OK",
+    "walk-in OK at lunch"
+   ],
    "site": {
     "booking_provider": "zenchef",
     "price_band_site": "under_25",
@@ -23568,13 +23710,7 @@
      "vegetarian_options": true
     },
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "groups-8-plus",
-     "reason": "groups or private dining stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p506",
@@ -26633,6 +26769,54 @@
     "opening_hours_osm": "Mo-Sa 11:30-14:30,19:00-02:00; Su 19:00-02:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "groups-8-plus",
+     "reason": "West African restaurant in the 20th that serves big tables together, up to about 15",
+     "vibes": [
+      "book ahead",
+      "fills quickly"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "popular for family and friends birthday meals of a dozen or more",
+     "sub": "large",
+     "vibes": [
+      "book ahead"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "quiet family-friendly room where conversation is easy",
+     "vibes": [
+      "kids OK"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "calm affordable spot used for lunches between colleagues",
+     "vibes": [
+      "quiet",
+      "book via TheFork"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "cosy, quiet Malian and Senegalese dinner for two",
+     "vibes": [
+      "quiet",
+      "book ahead"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead",
+    "book via TheFork",
+    "fills quickly",
+    "kids OK",
+    "quiet"
+   ],
    "site": {
     "signals": {
      "lunch_menu": true,
@@ -26640,13 +26824,7 @@
      "sunday_open": true
     },
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "business",
-     "reason": "lunch set menu stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p577",
@@ -29516,7 +29694,37 @@
     ],
     "wheelchair": "no",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "business",
+     "reason": "chic daytime café near the Arc de Triomphe suggested for professional meetings",
+     "vibes": [
+      "book ahead at peak"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "brunch café with high chairs that suits families",
+     "vibes": [
+      "kids OK",
+      "high chairs"
+     ]
+    },
+    {
+     "id": "date-2",
+     "reason": "photogenic daytime brunch date spot near Étoile",
+     "vibes": [
+      "book ahead at weekends"
+     ]
+    }
+   ],
+   "vibes": [
+    "book ahead at peak",
+    "book ahead at weekends",
+    "high chairs",
+    "kids OK"
+   ]
   },
   {
    "id": "p664",
@@ -30861,6 +31069,46 @@
     "opening_hours_osm": "Mo-Sa 18:00-00:00; Su 12:00-15:00,18:00-00:00",
     "osm_type": "restaurant"
    },
+   "occ": [
+    {
+     "id": "date-3",
+     "reason": "dimly lit, intimate bistronomic restaurant in the 10th, consistently described as romantic",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "frequent choice for couple and family celebrations",
+     "sub": "small",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "birthday",
+     "reason": "has hosted birthday dinners for groups of about nine",
+     "sub": "large",
+     "vibes": [
+      "reservation required"
+     ]
+    },
+    {
+     "id": "groups-8-plus",
+     "reason": "handles group dinners of up to about 15",
+     "vibes": [
+      "book well ahead"
+     ]
+    },
+    {
+     "id": "business",
+     "reason": "lunch set menu stated on the restaurant's own website"
+    }
+   ],
+   "vibes": [
+    "book well ahead",
+    "reservation required"
+   ],
    "site": {
     "booking_provider": "zenchef",
     "signals": {
@@ -30868,13 +31116,7 @@
      "vegetarian_options": true
     },
     "source": "restaurant_website"
-   },
-   "occ": [
-    {
-     "id": "business",
-     "reason": "lunch set menu stated on the restaurant's own website"
-    }
-   ]
+   }
   },
   {
    "id": "p703",
@@ -31736,7 +31978,30 @@
     "diet_vegetarian": "yes",
     "opening_hours_osm": "Mo-Fr 12:00-15:30",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "healthy sandwich and salad lunch spot near Châtelet",
+     "sub": "quick",
+     "vibes": [
+      "weekday lunch",
+      "takeaway-friendly"
+     ]
+    },
+    {
+     "id": "family",
+     "reason": "family-friendly lunch spot with a kids menu",
+     "vibes": [
+      "kids menu"
+     ]
+    }
+   ],
+   "vibes": [
+    "kids menu",
+    "takeaway-friendly",
+    "weekday lunch"
+   ]
   },
   {
    "id": "p734",
@@ -32924,7 +33189,22 @@
     "osm_id": "node/13370070207",
     "wheelchair": "limited",
     "opening_hours_osm": "We-Su 12:00-20:00"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "tiny Japanese bento and gyudon spot in the Marais",
+     "sub": "quick",
+     "vibes": [
+      "stool seating",
+      "takeaway-friendly"
+     ]
+    }
+   ],
+   "vibes": [
+    "stool seating",
+    "takeaway-friendly"
+   ]
   },
   {
    "id": "p782",
@@ -33865,7 +34145,22 @@
     ],
     "opening_hours_osm": "Mo-Fr 10:00-15:00",
     "osm_type": "fast_food"
-   }
+   },
+   "occ": [
+    {
+     "id": "solo",
+     "reason": "woman-run weekday lunch counter near Vavin with a salad bar",
+     "sub": "quick",
+     "vibes": [
+      "weekdays only",
+      "short queue at peak"
+     ]
+    }
+   ],
+   "vibes": [
+    "short queue at peak",
+    "weekdays only"
+   ]
   },
   {
    "id": "p819",

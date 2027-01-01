@@ -6,6 +6,29 @@
  "lat": 48.82792,
  "lng": 2.3308,
  "metro": "Alésia (4) ~270 m",
+ "occ": [
+  {
+   "id": "solo",
+   "why": "woman-run Chinese noodle and dumpling spot on Rue d'Alésia",
+   "sub": "quick",
+   "vibes": [
+    "quiet",
+    "quick service"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "simple noodle dishes and a warm welcome for young children",
+   "vibes": [
+    "kids OK"
+   ]
+  }
+ ],
+ "vibes": [
+  "kids OK",
+  "quick service",
+  "quiet"
+ ],
  "osm_cuisine": [
   "chinese"
  ],

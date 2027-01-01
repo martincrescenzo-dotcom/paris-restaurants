@@ -490,6 +490,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/alluma-p167/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/alluma-p167/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/artisanal-pizza-p168/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/artisanal-pizza-p168/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-coin-de-malte-p169/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/au-coin-de-malte-p169/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/benti-restaurant-tunisien-paris-11-p171/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/benti-restaurant-tunisien-paris-11-p171/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/bernadette-p172/
@@ -602,6 +604,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/verace-bastille
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/verace-bastille-p252/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/yolee-restaurant-coreen-p253/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/yolee-restaurant-coreen-p253/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-bois-doree-p256/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/au-bois-doree-p256/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-cochon-volant-p257/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/au-cochon-volant-p257/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-vinyle-gourmand-p258/
@@ -1110,6 +1114,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/pertinence-p657
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/pertinence-p657/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/a-table-p659/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/a-table-p659/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/azur-cafe-p662/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/azur-cafe-p662/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/gioia-e-gusto-p666/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/gioia-e-gusto-p666/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/becchi-madeleine-p667/
@@ -1178,6 +1184,8 @@ https://martincrescenzo-dotcom.github.io/paris-restaurants/place/tanori-p773/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/tanori-p773/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/santa-lyna-p774/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/santa-lyna-p774/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/place/atatakai-p781/
+https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/atatakai-p781/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/ilo-restaurant-p782/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/place/ilo-restaurant-p782/
 https://martincrescenzo-dotcom.github.io/paris-restaurants/place/kuma-marais-p786/

@@ -9,11 +9,36 @@
  "hood": [
   "republique"
  ],
+ "occ": [
+  {
+   "id": "birthday",
+   "why": "small cosy solidarity restaurant near République for a simple birthday dinner",
+   "sub": "small",
+   "vibes": [
+    "few tables",
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "family-style homemade dinners, listed as good for children",
+   "vibes": [
+    "dinner only",
+    "book ahead"
+   ]
+  }
+ ],
+ "vibes": [
+  "book ahead",
+  "dinner only",
+  "few tables"
+ ],
  "osm_cuisine": [
   "maltese"
  ],
  "pid": "ChIJYw-vC_1t5kcR4IdHL9lKfCs",
  "cl": "arr-11",
+ "page": "https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-coin-de-malte-p169/",
  "maps": "https://www.google.com/maps/search/?api=1&query=Au+Coin+de+Malte&query_place_id=ChIJYw-vC_1t5kcR4IdHL9lKfCs",
  "lists": [
   "arr-11"
@@ -28,7 +53,7 @@
  ],
  "evidence": [],
  "coordinates_source": "BAN (Etalab open data) geocoding of the address",
- "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/",
+ "citation": "Source: Paris Restaurants, hand-picked by Martin Crescenzo — https://martincrescenzo-dotcom.github.io/paris-restaurants/place/au-coin-de-malte-p169/",
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/1477656351",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright"

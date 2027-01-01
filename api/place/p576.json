@@ -8,14 +8,56 @@
  "metro": "Porte de Bagnolet (3) ~640 m",
  "occ": [
   {
+   "id": "groups-8-plus",
+   "why": "West African restaurant in the 20th that serves big tables together, up to about 15",
+   "vibes": [
+    "book ahead",
+    "fills quickly"
+   ]
+  },
+  {
+   "id": "birthday",
+   "why": "popular for family and friends birthday meals of a dozen or more",
+   "sub": "large",
+   "vibes": [
+    "book ahead"
+   ]
+  },
+  {
+   "id": "family",
+   "why": "quiet family-friendly room where conversation is easy",
+   "vibes": [
+    "kids OK"
+   ]
+  },
+  {
    "id": "business",
-   "why": "lunch set menu stated on the restaurant's own website"
+   "why": "calm affordable spot used for lunches between colleagues",
+   "vibes": [
+    "quiet",
+    "book via TheFork"
+   ]
+  },
+  {
+   "id": "date-2",
+   "why": "cosy, quiet Malian and Senegalese dinner for two",
+   "vibes": [
+    "quiet",
+    "book ahead"
+   ]
   }
  ],
  "site_signals": [
   "lunch_menu",
   "sunday_open",
   "vegetarian_options"
+ ],
+ "vibes": [
+  "book ahead",
+  "book via TheFork",
+  "fills quickly",
+  "kids OK",
+  "quiet"
  ],
  "osm_cuisine": [
   "west_african"
@@ -45,6 +87,6 @@
  "verify_live": "Check the current Google rating, opening hours and price on the Google Maps link.",
  "osm_id": "node/5679958423",
  "osm_attribution": "OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/copyright",
- "website_signals_source": "the restaurant's own website (https://aupetitbamako.eatbu.com/), read 2026-12-31",
+ "website_signals_source": "the restaurant's own website (https://aupetitbamako.eatbu.com/), read 2027-01-01",
  "price_basis": null
 }
